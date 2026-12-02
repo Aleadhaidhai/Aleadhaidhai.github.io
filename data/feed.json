@@ -1,0 +1,2597 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T15:00:11Z",
+  "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
+  "site_url": "https://aleadhaidhai.github.io",
+  "stats": {
+    "total": 111,
+    "last_24h": 33,
+    "by_product": {
+      "claude-code": 31,
+      "codex": 46,
+      "gemini": 40
+    },
+    "by_source": {
+      "x": 45,
+      "github": 25,
+      "status": 2,
+      "hn": 0,
+      "v2ex": 3,
+      "news": 36
+    },
+    "by_category": {
+      "reset": 30,
+      "quota": 63,
+      "subscription": 57,
+      "billing": 6,
+      "account": 1
+    },
+    "by_severity": {
+      "critical": 0,
+      "high": 77,
+      "medium": 34,
+      "info": 0
+    }
+  },
+  "service_status": {
+    "codex": {
+      "provider": "OpenAI / Codex",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "url": "https://status.openai.com",
+      "updated_at": "2026-10-16T20:01:40Z",
+      "active_incidents": 0
+    },
+    "claude-code": {
+      "provider": "Anthropic / Claude Code",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "url": "https://status.claude.com",
+      "updated_at": "2026-12-02T14:39:31.792Z",
+      "active_incidents": 0
+    },
+    "gemini": {
+      "provider": "Google / Gemini",
+      "indicator": "none",
+      "description": "All Systems Operational",
+      "url": "https://status.cloud.google.com",
+      "updated_at": "2026-12-02T14:59:54Z",
+      "active_incidents": 0
+    }
+  },
+  "source_health": {
+    "x_api_v2": {
+      "status": "disabled",
+      "note": "Set X_BEARER_TOKEN secret to enable"
+    },
+    "x_twitterapi_io": {
+      "status": "disabled",
+      "note": "Set TWITTERAPI_IO_KEY secret to enable"
+    },
+    "x_rsshub": {
+      "status": "disabled",
+      "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
+    },
+    "x_gnews": {
+      "status": "ok",
+      "count": 53,
+      "errors": []
+    },
+    "github_issues": {
+      "status": "ok",
+      "count": 35,
+      "errors": []
+    },
+    "official_status": {
+      "status": "ok",
+      "count": 2,
+      "errors": []
+    },
+    "hacker_news": {
+      "status": "ok",
+      "count": 0,
+      "errors": []
+    },
+    "v2ex": {
+      "status": "ok",
+      "count": 3,
+      "errors": []
+    },
+    "tech_news": {
+      "status": "ok",
+      "count": 36,
+      "errors": []
+    }
+  },
+  "items": [
+    {
+      "id": "b32b3dcdc78892b7",
+      "title": "#58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!",
+      "summary": "I've been a Plus subscriber for a while, and I'm genuinely disappointed by this announcement. I use ChatGPT heavily throughout the day, both professionally and personally. Medium is my go-to for most tasks, and I regularly rely on Work for more demanding projects. Having to worry about one eating into the other's allowance would be incredibly frustrating. And no, unlimited Ins…",
+      "url": "https://github.com/openai/codex/issues/58742",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "mariereveron",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 28,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-02T14:54:17Z",
+      "collected_at": "2026-12-02T14:59:44Z"
+    },
+    {
+      "id": "c88604ee58a92468",
+      "title": "#62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs",
+      "summary": "Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…",
+      "url": "https://github.com/openai/codex/issues/62938",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "tapperwijn89",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 14,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-02T14:53:40Z",
+      "collected_at": "2026-12-02T14:59:44Z"
+    },
+    {
+      "id": "8537068270feb03c",
+      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
+      "url": "https://github.com/openai/codex/issues/58530",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "HoshizoraArchive",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 366,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-02T14:50:20Z",
+      "collected_at": "2026-12-02T14:59:44Z"
+    },
+    {
+      "id": "158e83d99ed7aeda",
+      "title": "#65266 Codex CLI with ChatGPT Plus persistently returns \"Selected model is at capacity\" across all GPT-6.x/GPT-5.6 models",
+      "summary": "What version of Codex CLI is running? codex-cli 0.173.0 What subscription do you have? Plus Which model were you using? gpt-6.2-sol What platform is your computer? Linux 5.19.0-32-generic x86_64 x86_64 What terminal emulator and version are you using (if applicable)? mobax Codex doctor report What issue are you seeing? Subject: Codex Plus workspace persistently returns \"Select…",
+      "url": "https://github.com/openai/codex/issues/65266",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Hoshea99",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-02T14:37:53Z",
+      "collected_at": "2026-12-02T14:59:44Z"
+    },
+    {
+      "id": "bc8f3147bf54cec1",
+      "title": "KYC 所在国家 要和 Claude Code 日常使用的国家保持一致吗？",
+      "summary": "刚刚不在一起，结果 KYC 完，直接挂了。 这个号本来是 ios 订阅号，之前一直挺好，这次 KYC 完直接挂。",
+      "url": "https://www.v2ex.com/t/1261720",
+      "source_type": "v2ex",
+      "source_name": "V2EX · Claude",
+      "author": "VPSYOU",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [],
+      "published_at": "2026-12-02T14:37:19Z",
+      "collected_at": "2026-12-02T15:00:01Z"
+    },
+    {
+      "id": "b32ec3614cc28c71",
+      "title": "#113534 You've hit your weekly limit · resets 6pm (Europe/Paris)",
+      "summary": "Bug Description Subject: [Bug Report] Abnormal weekly quota burn (15–20% in under 1 hour) – Ultra Plan / Claude Code / Fable 5.2 Account / Plan: Ultra Plan Affected Product: Claude Code (Fable 5.2 model) Incident Date & Time: December 2, 2026, between ~13:00 UTC and 14:04 UTC Weekly Billing Window: November 25, 2026 (17:00 UTC) – December 2, 2026 (17:00 UTC) Problem Descriptio…",
+      "url": "https://github.com/anthropics/claude-code/issues/113534",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "fandl-matrix",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost",
+        "platform:vscode"
+      ],
+      "published_at": "2026-12-02T14:23:29Z",
+      "collected_at": "2026-12-02T14:59:39Z"
+    },
+    {
+      "id": "eac939c9bf42ca12",
+      "title": "#65250 Repeated server_overloaded errors across Codex CLI, Desktop and ChatGPT Work despite 97% remaining weekly quota",
+      "summary": "What version of Codex CLI is running? codex-cli 0.173.0 What subscription do you have? ChatGPT Pro Lite Which model were you using? Pro 100 What platform is your computer? Linux 6.1.0-31-amd64 x86_64 unknown What terminal emulator and version are you using (if applicable)? herdr Codex doctor report What issue are you seeing? What steps can reproduce the bug? Uploaded thread: 0…",
+      "url": "https://github.com/openai/codex/issues/65250",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "feng-y",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "CLI",
+        "connectivity"
+      ],
+      "published_at": "2026-12-02T13:17:51Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "1341f0952f21be03",
+      "title": "#65246 Display applicable usage and credit multipliers in the desktop speed picker",
+      "summary": "What variant of Codex are you using? Codex desktop app What feature would you like to see? Problem The Codex desktop speed picker communicates performance benefits without adequately disclosing their associated usage costs. Fast displays “1.5x speed, more usage” without specifying the usage multiplier. Ultrafast omits usage figures from its caption. Standard is labeled “Defaul…",
+      "url": "https://github.com/openai/codex/issues/65246",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "wallawallaslytherin",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "enhancement",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-02T12:55:39Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "5827d452171e83ab",
+      "title": "#89171 [BUG] Stale Apple subscription state blocks web billing after cancellation — account shows Free but backend shows active Pro",
+      "summary": "What's happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic's own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…",
+      "url": "https://github.com/anthropics/claude-code/issues/89171",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "whitedemong",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 25,
+      "tags": [
+        "bug"
+      ],
+      "published_at": "2026-12-02T12:35:47Z",
+      "collected_at": "2026-12-02T14:59:39Z"
+    },
+    {
+      "id": "fc2f62ddc0f13bfa",
+      "title": "#111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage",
+      "summary": "Summary Since Nov 23, 2026 (after the \"Elevated errors for multiple models\" incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven't changed, and I'm using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…",
+      "url": "https://github.com/anthropics/claude-code/issues/111886",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "Deadline1996",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 10,
+      "tags": [
+        "bug",
+        "has repro",
+        "platform:windows",
+        "area:cost",
+        "platform:vscode"
+      ],
+      "published_at": "2026-12-02T12:35:08Z",
+      "collected_at": "2026-12-02T14:59:39Z"
+    },
+    {
+      "id": "271a9b59fbf79628",
+      "title": "#113513 [Bug] Single prompt spawns dozens of subagents unprompted, consuming >60% of weekly limit",
+      "summary": "Bug Description Runaway subagent spawning: a single prompt led Claude to spawn dozens of subagents on its own (40 in session c2f30b6a-6d1a-4888-9a72-0bb322df2829, ~1.13B tokens incl. cache reads; 32 in session 20d1d737-cb3a-4c72-adba-1c4f2987985b, ~1.48B tokens). This consumed over 60% of my weekly Ultra limit on 2026-11-30. I did not ask for parallel agents. Expected: no larg…",
+      "url": "https://github.com/anthropics/claude-code/issues/113513",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "lakeside-digital-dev",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:linux",
+        "area:cost",
+        "area:agents"
+      ],
+      "published_at": "2026-12-02T12:28:07Z",
+      "collected_at": "2026-12-02T14:59:36Z"
+    },
+    {
+      "id": "f49c738dfef59dcd",
+      "title": "#113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume",
+      "summary": "Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…",
+      "url": "https://github.com/anthropics/claude-code/issues/113511",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "gontran-bit",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost",
+        "regression"
+      ],
+      "published_at": "2026-12-02T12:19:50Z",
+      "collected_at": "2026-12-02T14:59:39Z"
+    },
+    {
+      "id": "5f4ed567d7512a96",
+      "title": "#113510 Single prompt spawns dozens of subagents unprompted and burns >60% of weekly limit",
+      "summary": "Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…",
+      "url": "https://github.com/anthropics/claude-code/issues/113510",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "lakeside-digital-dev",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:linux",
+        "area:cost",
+        "area:agents"
+      ],
+      "published_at": "2026-12-02T12:17:03Z",
+      "collected_at": "2026-12-02T14:59:36Z"
+    },
+    {
+      "id": "58ed5dd8a94686da",
+      "title": "#65233 usage is disappearing in 5 min",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.6357.0 What subscription do you have? plus What platform is your computer? win What issue are you seeing? Before starting this conversation, I had 100% of my Codex usage allowance remaining. After just 5 minutes and 58 seconds of activity in a single conversation, Codex exhausted my entire usage l…",
+      "url": "https://github.com/openai/codex/issues/65233",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Extra125",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-02T11:36:47Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "fad8ac22a95b5775",
+      "title": "#65228 Pro 500: Codex throughput halved since Nov 29, not restored after weekly reset; Fast/Ultrafast served as service_tier \"default\"",
+      "summary": "What version of Codex CLI is running? 0.169.0 when measured (0.173.0 installed now) What subscription do you have? ChatGPT Pro 500 ($500/month) Which model were you using? gpt-6.2-astra, gpt-6.2-sol What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 (CLI); comparison scripts ran from WSL Ubuntu on the same machine What terminal emulator and version are you u…",
+      "url": "https://github.com/openai/codex/issues/65228",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "jacksoncoin0202-ops",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI",
+        "performance"
+      ],
+      "published_at": "2026-12-02T11:20:02Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "2476ff2a6aebe531",
+      "title": "#65227 usage Issues",
+      "summary": "What version of Codex CLI is running? 0.171.0-alpha.13.2 What subscription do you have? plus Which model were you using? gpt 6.1 sol, gpt astra 6.1 , gpt astra 6.2, gpt astra 6.2 sol What platform is your computer? Darwin 27.2.0 arm64 arm What terminal emulator and version are you using (if applicable)? terminal Codex doctor report What issue are you seeing? Subject: Codex Usa…",
+      "url": "https://github.com/openai/codex/issues/65227",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Mavi2902",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-02T11:16:44Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "918fa9535570dbc7",
+      "title": "#64598 [bug] HTTP 200 then stream closed with \"Selected model is at capacity\", ~300s retry delay, 46% success over six days",
+      "summary": "Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting \"Selected model is at capacity. Please try a different model.\" It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…",
+      "url": "https://github.com/openai/codex/issues/64598",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "sunweiyao9-netizen",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 21,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-02T11:07:06Z",
+      "collected_at": "2026-12-02T14:59:42Z"
+    },
+    {
+      "id": "583a74fabe24def0",
+      "title": "#111743 Max plan: unexpired limit resets (which cover Claude Code usage) removed without redemption — 3+ accounts affected, no support path",
+      "summary": "Limit resets apply across the whole account, including Claude Code usage. On my Max account they have disappeared before their expiry dates, and support cannot investigate. Opening this as a new issue because #110052 was auto-closed by the bot, and at least three Max users have now reported the same thing (see #110052 and the comment there from Nov 21). - Plan: Max, no downgra…",
+      "url": "https://github.com/anthropics/claude-code/issues/111743",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "apolentini-crypto",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "reset",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "invalid"
+      ],
+      "published_at": "2026-12-02T10:53:30Z",
+      "collected_at": "2026-12-02T14:59:36Z"
+    },
+    {
+      "id": "83ec9bfbaf6dfe09",
+      "title": "好几个 google 账号的 gemini ai pro 会员掉了。",
+      "summary": "在闲鱼上找人冲的那种 gemini ai pro 会员，这几天好几个账号都陆续掉了会员。 你们有这种情况吗？ 感觉剩下的 1 个也危险了。",
+      "url": "https://www.v2ex.com/t/1261673",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "sn0wdr1am",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 13,
+      "tags": [],
+      "published_at": "2026-12-02T10:16:53Z",
+      "collected_at": "2026-12-02T15:00:01Z"
+    },
+    {
+      "id": "e7d3039c12c793ad",
+      "title": "#107432 [BUG] OAuth login still issued with rateLimitTier default_claude_max_5x after upgrading to Ultra; fresh sign-in doesn't fix it; weekly limit still Max 5x",
+      "summary": "After a mid-week plan upgrade from Max 5x to Ultra, the OAuth login that Claude Code receives is still issued with the old Max 5x tier. A fresh sign-out and sign-in does not change it. The account profile shows the new tier at the same time. Non-secret fields read on 5 Nov 2026 at about 03:16 UTC, after signing out of the desktop app and back in: | Source | Field | Value | |--…",
+      "url": "https://github.com/anthropics/claude-code/issues/107432",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "parveensamplay99-ship-it",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 8,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost",
+        "area:auth",
+        "stale"
+      ],
+      "published_at": "2026-12-02T10:10:00Z",
+      "collected_at": "2026-12-02T14:59:39Z"
+    },
+    {
+      "id": "86411bd958ea3f93",
+      "title": "Codex is getting another usage reset tomorrow 🔥 ​ OpenAI says the previous reset is complete, and the next one will happen by the end of the day tomorrow",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yU2FvT3E1djFSdG9Jelc3R0hLdnNWbHlzZ2xjM2tGU2RxRXNRRlpoN2VxUHFkUmNGWXRqaXhjcV9tVFZEa25FdDRJbV9yS1d3c0xkU0Rmb3AtSnZxaFVBVnhENkk?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T10:05:28Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "875af3241e822b52",
+      "title": "@OpenAI @OpenAIDevs @thsottiaux Feature request: Configurable usage reserves for Codex CLI Goals. With the rollout of shared usage limits across ChatGPT and Codex, users need a simple way to preserve…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FRWxqa2FMWUVKQU4yTkZDV0ZHVDZzLV9TbU13OWxtWEFXWWNPRU5sV2VyYy1LQVN0LWQzYTJhYkwyQzctUzZrNVZZWkJ0RHVLWDZlay0ybVF4UVRRQkFDUFhLbw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T09:54:14Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "c8865c9a1ff19f9a",
+      "title": "Tibo Confirmed the first global Codex quota RESET has just finished rolling out, and OpenAI is already giving everyone ANOTHER RESET TOMORROW EOD! Meanwhile, Google reset Gemini quotas for all Antigr…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ck82TThrVjl6ZUt4X0lOS3VsSGJ6U3JwQUJTamQ2ai1aamkxeWUyVXE5TUotbnNuOVhYUkh2VzN3MU1ROWxWTWJ6ZXVXWnRaMm1nNk9qbEFRYWk0bWln?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T07:21:03Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "2d8f868317da2ba2",
+      "title": "Codex just did a global usage reset. And another one tomorrow, \"by EOD\". Half my timeline is celebrating like it's payday :) It's basicallyyyy a slot machine: - Limits got tighter a week ago - Then a…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FOWk0MTdNZUMxSDZYT0VzOTV2MDl4ZkwxLWlxQ0pKMU5ZZWFoQWd3ZXZLWjdaTGh5ajJOcFdfV09qVlhMbmpyM1ZXTUtod3JTNkdNZ2xJR21UQVE2ZlVya1dDQ0ROdw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T06:53:04Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "9e14ca58155d553a",
+      "title": "[Claude Status · resolved] Delays in the arrival of purchased Claude credits",
+      "summary": "The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.",
+      "url": "https://stspg.io/k6j638b4nthq",
+      "source_type": "status",
+      "source_name": "Claude Status",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "resolved",
+        "minor"
+      ],
+      "published_at": "2026-12-02T05:10:19Z",
+      "collected_at": "2026-12-02T14:59:53Z"
+    },
+    {
+      "id": "2875915a901fe63d",
+      "title": "Tibo the reset guy is SO back... Codex limits just reset and we're getting another reset tomorrow. he also confirmed that the project he teased back in August that would make Codex seem primitive was…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZmY5bnMtY2htYmZOWHBLNEpkbTlfY182RzlEaHJiNURYMldxYmRRaEtXaFpnc1hYYlcxYl9ZR0RUenJOODJDd04yMXFtZGp4Q2N6dXRscW1NcVM3VDB5N0VB?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T04:53:55Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "ebcea5f4493e88ec",
+      "title": "谷歌 Antigravity 重置 Gemini 额度，开放第三方框架调用 - 白鲸出海",
+      "summary": "谷歌 Antigravity 重置 Gemini 额度，开放第三方框架调用 白鲸出海",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5udzJ1YWUtZWtuWGlEdHlWckhnMkJfLTJyeG5YRGdDeFFKVTAxTEp3c1ExSGZjUDVYeHZnOXdFNTQtTzZqZlV4UWdtWTY4cXJFblNvY0V5UWc?oc=5",
+      "source_type": "news",
+      "source_name": "白鲸出海",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T01:53:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "784340cd6d204207",
+      "title": "codex 额度要重置了",
+      "summary": "充值时间：(2026 年 12 月 3 日，周四)上午 8:00 Tibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。我们又回来了",
+      "url": "https://www.v2ex.com/t/1261433",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "Jack66",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 54,
+      "tags": [],
+      "published_at": "2026-12-02T00:56:38Z",
+      "collected_at": "2026-12-02T15:00:02Z"
+    },
+    {
+      "id": "06539b3f251c2c1d",
+      "title": "#30574 ACP: account quota is fetched on authenticate and after each response, but never reaches the client",
+      "summary": "What would you like to be added? Pass the Code Assist account quota that Gemini CLI already fetches on to ACP clients, in _meta: - authenticate response: _meta.quota.buckets, from config.getLastRetrievedQuota(). - session/prompt response: the same buckets next to the existing token_count and model_usage in _meta.quota. buckets would be RetrieveUserQuotaResponse.buckets as Code…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30574",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "dongs0104",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "status/need-triage"
+      ],
+      "published_at": "2026-12-02T00:44:29Z",
+      "collected_at": "2026-12-02T14:59:46Z"
+    },
+    {
+      "id": "e0fb8489b2e38c81",
+      "title": "hit your usage limit again? you don't have to stop coding! i built dl so you can run deepseek and kimi inside the agent you already use: claude code, opencode, codex, grok build (rip cursor 🥲) and mo…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4VnZvZEFlYlBuR2xKUUV5R1dnWEVKNW1RV0pyOUpodjBSZThzVk5lenVUTmlPbjJGWTNaeVdiYXNtRmlKX3dpU0FRU05jUnhHbTVGcFEtb1ZGaTFfYkE?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T17:00:00Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "ce752fb1979b790a",
+      "title": "Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave https://t.co/NViYngk0Di by @technacity",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVWcwdG03N012a1FfeE8td0JnNC1EOXlUVE1MSFFWT1BXQ1lDWmc2T0xDUG02eTR1ay0wOVJIckJIcGNaTWk5ajUtNmxna0NfalBta1VnMnhLNG9uSlpqSA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T16:20:36Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "31f7fd3dcf5490e0",
+      "title": "Gemini免费额度关停背后的模型服务架构重构 - CSDN",
+      "summary": "Gemini免费额度关停背后的模型服务架构重构 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3dERFREp3d0RRSldlc0hRSlpRcUhQVGhaOWFsYXBFSUlRVmpMMVdkZ3hwVG84cDVMNVRFTEdGa2lsMWd3UXZidldfV3ViRGdHVHJ4UUR5QnRUVkZXQTdJ?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T16:06:45Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "274b39df38ee1eba",
+      "title": "Paying for Claude Pro or Max? Check this before your next Claude Code session. If ANTHROPIC_API_KEY is set in your environment, Claude Code can use API billing instead of your subscription even if yo…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iVG5uRW9ocDhSa1pfNDUyWG84aEFiZzVKY2JQWHJpaXRRcE16SnlVOVRMaE5jVzdDUk5pUmw5dTNBdjBCUUVONUFrZkg4NjBKNGxlb0lzTzBZSm1ESkIw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T15:45:34Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "bc7fa1af1fdfd627",
+      "title": "I got my Codex usage reset today in the morning, I got a banked reset expiring at midnight and there is a global reset just 1 hour after that. First part is covered, but now I'm looking for ideas how…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1eDdmczNXcl9FeE1EY3o5dlQ3WW9ON1V1MUhmM2VMWjBVUE5PZ1g3NFJnRk5JUDZzWTFTY3FmWUZhYXI2SWRCRnNOSkh4UURVRWpsRDlHVVdsNURYT1E?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T13:38:29Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "4ecd2d6415f7d450",
+      "title": "Claude can now block insecure PRs before they merge. But the GitHub version won't run on your Claude subscription. It needs tokens from API keys 💸 BOO 👎 Here's how to get security reviews on every PR…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XUi0wSnFwSU05d2dCclJESVVBbGo0WC1nY1ZkdUotd3hadThGZl9KLUFYYXpjeEg2TWNjM2hYTlBOc3BCZFNtWW5NTk5wSEVTRTY3MklaNGZCbm8?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T11:46:43Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "3b9fd60a4438c50d",
+      "title": "🚨 Starting today, merged usage limits are rolling out to ChatGPT and Codex users on Plus, Pro and Business using ChatGPT Thinking for research will also consume your Codex allowance, with usage measu…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV3FOU05hRzNvU2lVZFdyWGxjanlYRTJPcjVfbjZRQV9BNnFTVWFrdjRXTW9lOEtBbUp0MElfNjVaNGxFTlJSRE9ndW9vY0E5RUptRmlfUFFIMmM?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T11:05:29Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "8cb181673d2c787d",
+      "title": "OpenAI Codex to Reset Usage Quotas on December 2 - KuCoin",
+      "summary": "OpenAI Codex to Reset Usage Quotas on December 2 KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGZIVGhQR3NKZmNsSllZdmRjWlpYX1dXa195VHp5UEhCRXRVeHpTM1dhV0I5SmdUbm9pMjF2MUNfc1luYXVlX2xqWE43SFExcm80MVYwQldnQ0NDVjgxZklzRzJFMDQ1ZHA2bW15dU5LN2RLN3lUamNVQTJ2dDNYaTAwbVdfSmdCUWc?oc=5",
+      "source_type": "news",
+      "source_name": "KuCoin",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T10:36:07Z",
+      "collected_at": "2026-12-02T15:00:06Z"
+    },
+    {
+      "id": "225d7d5b02b543b0",
+      "title": "OpenAI Codex负责人Tibo：使用额度将于12月2日8:00全局重置 - TradingView",
+      "summary": "OpenAI Codex负责人Tibo：使用额度将于12月2日8:00全局重置 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RdmFEenREVFkxTTJNcmdTem9VV2c4VVNCaTZqb3ZzeGd4TzNnU3N2UFNmZi1CZ0habDh5d1ZHcDV5bTIzNldmTnZkRE5BTmItVjFKU1dGX0IybnlDXzVacVlDbkhyQnc?oc=5",
+      "source_type": "news",
+      "source_name": "TradingView",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T10:19:54Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "f0f17a6508b16b42",
+      "title": "谷歌Antigravity重置Gemini额度并更新服务条款 - DoNews",
+      "summary": "谷歌Antigravity重置Gemini额度并更新服务条款 DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUFBfbHhyM3F0UXpLbjhVRTM1WUVkQ3JuLWdFenBFdE9xbkduR0tBWEdIS3pQNXBtakwwMHVlWTZwX0NDQ1ZkSVNPWTVNc2ZpaXNweVNkbmZvRXdjX1E?oc=5",
+      "source_type": "news",
+      "source_name": "DoNews",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T09:40:03Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "b215af2e97057de2",
+      "title": "谷歌Antigravity重置Gemini额度 允许跨框架调用 - 新浪网",
+      "summary": "谷歌Antigravity重置Gemini额度 允许跨框架调用 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JdmdraEEyYzBlcjVpZTlhdEhrLU5qZTFONU16MUlSLVMzX3BRbWdhTTI4UjFKd1ZNN1N6VWFzUVcyYjNYSThnNmFnUk10VEM1c3VTdnZWcW9ITFF0QUF3d2xvSzlsYkdnYXBSZGVBVFg?oc=5",
+      "source_type": "news",
+      "source_name": "新浪网",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T09:34:06Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "c8640c2b97decaeb",
+      "title": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY - 新浪财经",
+      "summary": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9URk9vaGhSSEdjNjJ6Wmo0bUNrRVBPQXdXYlI1RE1ULVhjNVNmb2FPN0NtNFh5YXI0c3lwU2N3eHVwYmI2Q3BJWUQxZjJsTnBzTFgxcHlyQnJmM1A0Z2dacnZqWklRamV3VU9WVmc1czNYU3FPNDRDUzd5eXkwVXM?oc=5",
+      "source_type": "news",
+      "source_name": "新浪财经",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T09:30:57Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "b4369eff3be55b9d",
+      "title": "GOOGLE 🔥: Gemini usage quota on Antigravity has been reset once again. Gemini 3.8 Flash and Gemini 4 Argon models are leaving from the model selector as well. Looks like we need one more model on the…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16Sk0zaGN1VVNDNE0tS2wzMmJ5emc4SmU5ckRaWE9WQWRkUXRTZFpRRFRUT0JZWUh6bVJLc1dYRU5yeU4xZE5pM2JrOWlFdm9FSmx2VkZKaHhyaWMxc005b3JqLVQ0Zw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T08:21:25Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "9e08c316ad095d55",
+      "title": "GPT-6.5 Nova coming soon? Tibo's \"We're so back\" Codex reset lands around 4 PM PT today. We checked the viral chart and past resets: so far it's a weak launch clue. https://t.co/RnNlDcCB70 #OpenAI #C…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tNEV4YmQ1TFF3WFk5cE50bG9RV0xHV0lFa2gzdTQ2TWNWcXN6bGF1ZkptZkhRUjBZU25SaWZpM3V3Y2dETGhEbFo5QjBXelpuZU1zZ2JwMGhvWnJINFZBaGd3?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T08:07:16Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "63aa4db6942bcee6",
+      "title": "New Gemini Quota reset just landed for Antigravity users. Have fun with more of Gemini 4 Neon.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnTWNsSXUzUTNYT1pYMTBwQ05tazNkUmgxWGJQVHc1dUxzMlJTZWhGX0t1UVJONEo5UXMyOUVJYVdJcmdRcjNCNXpCczlnQ0RtMEd2dTZMcVJZbXlyYmZhX0JKclBXUQ?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T06:34:58Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "fd882c8831988484",
+      "title": "Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolida…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tVERGQjlHVTdxQUhtNGNyeU83eS1Ma05VdjI0SGhVbFRuMjUzbjNvS3pLWHFRVzhTUlBidDFQblROdTh6RHROSTlScjM5ZW55bUNRLWM2djQ1VEFNQTdZQQ?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-01T06:19:52Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "f2db0b10b31effac",
+      "title": "My banked Codex reset was set to expire today. OpenAI blocked me from using it: \"Your usage does not need a reset right now.\" Policy says you have to burn over 20% of your quota first. I was at ~18%,…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PcFpkWTZzeG05R09KSkRWRkJBNEl3dFRnNGVpUVN3RjFlWmVTZk0zdVNzYWtHUUFLNjdmSFhabE5HTGMyVmQ3dDZxbzlUQXBXRkpJQVdMUzZZZzZMNHhqWA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T21:24:33Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "b47325452ab05069",
+      "title": "Hey @thsottiaux @JustinBleuel why wont Codex let me use a reset? The reset is expiring in a few minutes, so I thought I would apply it even though I've got plenty of usage left. cc @btibor91",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80MEE2TmVSM25RRU9fUDdRRUx1UDZvMzF0ek9xdXpSdG8zbUY3WG8tamRsWFNEZ3NsQVZGSmlWRWNGUzVFdXdsX2gtTEhodXFQUWVQc2tFUldmVGhJNU1CNzd6QXYxQQ?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T19:40:01Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "3d88867d1835b804",
+      "title": "The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't support subscription sign-in. /plugin install claude-security@cl…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMHhiV200OUpIdFI1OEp4aXFvS0NBeG5tcFRTYnloM0hiVlpEcjBRSlhxMngyekxDTTMzOTROUEJaS25BbG5CZmM4ZGd0YlJoN211TnlMd1BaZzlYQWhIcQ?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T19:37:45Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "c38ffa4c63c4e4f6",
+      "title": "Codex预告明早8点重置全体用户额度，刚好撞上7点多到期的重置卡 - BlockBeats",
+      "summary": "Codex预告明早8点重置全体用户额度，刚好撞上7点多到期的重置卡 BlockBeats",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HMEM4NENlMlktV3RISEJJYnQ1WW1pQWdOc0ZrNGxHdHpYMGNGS3l6bHJSSE1ZMkdpMWxMMDRoMWVObE1GZzNpRkdMZXpIRGNOVzJMd0JB?oc=5",
+      "source_type": "news",
+      "source_name": "BlockBeats",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T15:45:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "b5c0f04240958650",
+      "title": "From December, ChatGPT and Codex pull from one shared usage limit on Plus and Pro. OpenAI says only its heaviest users will hit the wall sooner. The heaviest users pay you the most. Those are the cus…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZS0FMYkVMVzNkWnQyWDY0VlVmUktENGFGN1B6MnluVVlyMG0yNGRSV1ZOay10TXQ5ZGp1TlR4VXJWOU9VN2RCNVJoSUg5M3lhemRPUkFfREc3dEVEeEhxcUZmZVEyYWs?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T11:02:29Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "53df26b3ad8691e2",
+      "title": "Anthropic Claude功能详解，能做什么与套餐介绍 - Meteora Web",
+      "summary": "Anthropic Claude功能详解，能做什么与套餐介绍 Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkExSVpRRGRaU2syR082MER6Qjd5YU1HdGRUZXVSd19zUjdWYjZSOWlSNFZRay1wald6UG1NVHJ3akZFMDFpeWNuQTN1TldCWVk0VmFKUEIxcFBuYmZlTUJZN3RDdWx0RmdIY1Q3dy02SXBWWkRmQk5aZzBTek1xQWp6ODlQbHBLcFJYX19LTGtkeFB2X1E4?oc=5",
+      "source_type": "news",
+      "source_name": "Meteora Web",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T10:13:10Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "267b907591c4b3e8",
+      "title": "ChatGPT要和Codex共用额度，免费重置时代结束了- 产业链 - 光通信Pro",
+      "summary": "ChatGPT要和Codex共用额度，免费重置时代结束了- 产业链 光通信Pro",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45RlE0VXhNOTBFbVVVX21VNFd3WkJ5VVRuSFVFTHV4ZVdoSUxGenNiVzRINXZ0UkVVOVdIWHdER0RiOFJqaVZJWUVHVjlsVlphekJYbUtHTQ?oc=5",
+      "source_type": "news",
+      "source_name": "光通信Pro",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T09:13:40Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "de3d633ad43baba3",
+      "title": "i switched from Claude Max to Google Ultra last week. my honest review: - Neon is faster - the quota lasts longer than I expected - Antigravity is really good - but I still went back to Claude every…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kY2tqdGFEdG81YkhHd3lycHdxckxrUHlyRlFiUnNLQkNFVHF4TF9SMDd3SHJac3NEMHVzdXRYUUlSYk9YSDZSZjV1eDlRUDRiX1NzcHNnSTNFY1hubEE?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-30T05:40:48Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "2550e351f4223ab3",
+      "title": "I dropped my Google Antigravity subscription immediately I don’t need this headache from their AI team when I’m trying to publish Android apps and run a YouTube channel",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ETEZFTGVQREY1WlFmbGd3RWZ6S1kxREp3eDVITVo5X3k0TThTV3hVUHhod1hDLWtfcnNjWEZKcU1FdGVLRENEOVNGZ3B1UUJjcmxIVkNfOVlNSmhrMUZMM3Rn?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T20:21:56Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "d235d140d166d367",
+      "title": "Something changed with Antigravity’s quota. Either Google cut the allowance or changed how usage is being counted and I’m seeing it even on Ultra 20x. Here’s what I’ve noticed: 1. The same workload s…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IVUc0VzhXanpxRnRXZE9ETHExNkdJQndOeHhnSzFKQmszRVpwQk4tQ3pSRzNKa3QtZFhSOEgxUWpzTjl6aWdqUXhBbER1NmxBY3N0czF6LUM0WkY3ZlBFVUpCUmdYRHpqY2ltNHppWm8?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T19:39:57Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "4e86f6834182e057",
+      "title": "Claude Code can now search X for you! Introducing the grok-bot mod for Claude Code. It uses your existing Grok Bot subscription to hand off any tasks via a webhook routine. This lets you use Grok Bot…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yNHNQb0pxclJyOFZEcWxEYjY4bmxJeEpmVEQzUUtjMGdqRzEtM2FUQWJZNTdvUUVEQ3lEWlBPMFZHTjNlZGNsNkk4SnA0ZXZDaU5rZHJMSzd3THhZNy1aRw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T19:32:12Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "8fd230728aba55a0",
+      "title": "Vibe coding tip: A cost-efficient Claude Code + Codex + Gemini agent team, orchestrated by Opus 5.5. Split by quota and cost. When Codex's weekly quota runs low, Claude takes over review, and token-h…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50MGN5VDgzMmFjU29wQU5JRTVISnk0R0k1MWNxTDk3WU41QXE2OEY2MGhEakZweENYbG1WNEhqTUJDdUhMdUx6eUhaTFdNU1ZBN2VJelBmSVBtZGhvWlE?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex",
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T15:00:03Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "e19c69b4f8bf2f86",
+      "title": "#30531 [Bug] Disproportionately fast weekly usage limit exhaustion on Google AI Pro ($20/mo)",
+      "summary": "Summary Disproportionately fast weekly usage limit exhaustion on Google AI Pro ($20/mo) in Antigravity compared to equivalent $20/mo plans. Description On the Google AI Pro ($20/month) subscription in Antigravity (macOS), I am hitting the weekly usage limit extremely fast (within 1–2 days), even when performing relatively simple tasks with fewer prompts and shorter context win…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30531",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "nqthiep",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "status/need-triage"
+      ],
+      "published_at": "2026-11-29T12:10:50Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "924301712749e7b7",
+      "title": "Claude Code永久提升标准周限额，AI编码工具迈向生产友好期 - CSDN",
+      "summary": "Claude Code永久提升标准周限额，AI编码工具迈向生产友好期 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XejlvdU9uX29QT1pyM2RNdVd5dkpCUkJiVFB4NzNwMFZ2V2NoWnJqd1FJMmVMaGtVOU8xUTd2WVhYZk1tcXp5MnBXd1pSZTBpU28zX193MUNwSC1iOTMw?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T11:08:17Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "6ca976e882bc66a2",
+      "title": "Claude Code每周限额下调17%，开发者如何优化与应对？ - CSDN",
+      "summary": "Claude Code每周限额下调17%，开发者如何优化与应对？ CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POUFab1FDQlBmV2c4S0hVWXp3X1A5b09lQ1c0eVlsM3llRDdoZ3d5TGo0eFB3SUZ0U3RDTl9YUVRQVXNGeDR5c2dGTDE1bUtIWEZUZG82SjB2TUpDVkxZ?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T08:03:50Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "f0bd1f62ad111347",
+      "title": "Running low on Antigravity quota? Try agy-fast, an open-source plugin. One user reported a single task dropping from 15% of their quota to 2-3%. It batches searches, file edits, and test runs into MC…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BazMtVEVuSGpvdXZoT2FqeGpoZjNNZWl0TURWRnV6SlNUd0YtTkNEbTRFTW1ldUoxN2g5TU12UDNFR1dGb3lRRWktMG15dWVEdktkRXBla1ZGRFk?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-29T03:06:52Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "b0d7df8796f80f85",
+      "title": "🚨 Antigravity CLI users !! Drop the --agent flag right now if you want your weekly quota to last 4x longer. Controlled tests on agy v1.5.17 and v1.5.18 show custom agents, plugin agents, and their su…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFYzVHUmhyVTlNcHN5VmFHTkJybkFOTUpaNERzdzFqTC1oeGwwYnA4UTZIVm55cGRHR1hEWTd5R1dNRWtOSU85SGZhaV9Xcm9hZUlwdDQzLWU5YWVXYjZ5eA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-28T17:57:02Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "24d38425ec27fafc",
+      "title": "Hi @antigravity reset the quota again please? i dont know what to do on my weekend if im losing my limit early, maybe just movies or series marathon 🤣 One you could think about why you should resetti…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxOGF3a1Iyc3FDVlN3OHdBa2IxbDdrcS1yNEd0Um1DTnZIdmxjd2FISUJPUUxRaE9jTXlUdWZLdkVUdGl0ZEQtRTRkaG9WYzlsUmtEcXRnLUNXX1hYVU5IR1BLdWQ0dEdMM3NyOA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-28T04:14:39Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "63a8e8dda61e48de",
+      "title": "Bought a gemini ultra subscription tonight. looks like google won't let me run it in my remote coding sandbox or \"wrap agy -p in automated agent loops / task queues / scripts\". those are explicitly d…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAybnR3TEFjVlRreW9sVzh2eXdpSXNnWXY4QzZNSkhDQkZCLWdTQjhVaFotM2RYb214QnREU1V1RTc1eFg5SWlKS05hR1V6YmZkRFE2a2ZNX1RnajlJY0ZyMFdFRk5xTWM?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-28T02:25:42Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "83ce39a95760aafb",
+      "title": "#29534 Gemini Code Assist entitlement not provisioned for active Google AI Pro account (Error: Not eligible for Gemini Code Assist for individuals)",
+      "summary": "What happened? Environment & Setup: OS: macOS (Apple Silicon / Darwin) Client: Antigravity IDE Account Type: Personal Google Account (@gmail.com) Subscription: Google AI Pro (active & confirmed via Google One / Jio benefit) Description of Bug: I am unable to use Gemini Code Assist inside Antigravity IDE despite having an active, eligible Google AI Pro subscription tier. Initia…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/29534",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "Akshay-jk2004",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "status/need-triage",
+        "area/security",
+        "Stale"
+      ],
+      "published_at": "2026-11-28T01:36:46Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "66dc599fe90ed8b9",
+      "title": "OpenAI开源SIWC开发套件：ChatGPT会员额度直连本地工具，API Key时代走向终结 - 积墨 AI",
+      "summary": "OpenAI开源SIWC开发套件：ChatGPT会员额度直连本地工具，API Key时代走向终结 积墨 AI",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNzFRMnZEV2lvVjNqQnFFRnJsclNqSWZaT0IzQ1NaRlpnVHZTZlFkWGJhM3hfcTZpN1YxZkRmaEJ1VU5hZE0yaElkZWRSUG5jSFduZGpUTUtXQ0hZSnM2MnB6SWwyY19QTV9mcWlEVlBiS1NvMDV1eEZzc0I4OTk0MG1qM05fOUJQUmJlRmwyem5SQlZJa2lZNEFYdC1iZUg5SjFsZUg0czJkalJtU1VyTDVvRHVNVS1EaW1zcEs4Y201MmZJQzU0?oc=5",
+      "source_type": "news",
+      "source_name": "积墨 AI",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-28T00:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "26f7068ff0259a59",
+      "title": "I'm wondering always on the Fable usage on the claude code subscription as I never select Fable. All tasks that I will do are from Mythos 5.2 and Opus 5.5. Fable never worked for me, it's always hitt…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9odzhKS1lDV3YyX0NLUEFjSFIwTDJjVjk2OEo5Yk9QUWtVakxhLVpheDFSVl9lVHZRQ2habU5xLUhRaFptTjFBenBOaU4zY0liTUtwTTQ1Q3FJYWc?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-27T14:54:57Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "4febc7eb75dfc37e",
+      "title": "订阅制AI用量上限的评估与工程化：从Claude Max争议说起 - CSDN",
+      "summary": "订阅制AI用量上限的评估与工程化：从Claude Max争议说起 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yV2JlVGl0LXlyS0JkUUhmLXcyZUxidElndEJfN2JBbG1LOG5GWEo4MGtPUzg5cTlRejAtU0drVDZXZUFqaTNuWnhIVS0tZDF4QjY0THpOdGppa3pYUFBF?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-27T08:31:40Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "58c0614a292a6de4",
+      "title": "Tai must be having Claude pro subscription. Automated a workflow. Go to parliament website, check list of MPs, check their birthday If today =1, Find his Twitter bio Wish him happy birthday 👏🏼👏🏼👏🏼",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81UUlPcjVIVmJJQVhCVEc0b1F4dnJsOFZNQ2hua0JrNk1uWC02Z1lMRmNRQm5sdTdBQmFTa1dMYVk3eDhuS3ZRZEVtcmg2b3BKSExjWU1zUGVLcHE0RVdldDQ3bw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-27T06:36:55Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "649e192072011e2d",
+      "title": "I made a small Claude Code mod: usage-band. It shows your 5h limit, weekly limit and context use as %, in one line above the prompt. Plus the time until each limit resets. https://t.co/UhLqPNu5Qm",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZlg4dUNjQjJndWwwS1FnaWZIdVFCNUU0eVJXME9VcmhzVmJ3ZkdoWVdxTU52QTJsSmw3MzBPZEtMRTR6d1hLRkpLWTU2Y1FGWExJbGE3MUlfREk?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-27T04:17:02Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "cec8b0b910192187",
+      "title": "anthropic researcher says everyone's unemployable by 2027. cool. i'd love to hear the plan for who pays the $200/mo claude max subscription",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ON0s5N3V0LVhVN0JqTkxLQlZJdjF5bHFkd01xTVBKYmxjdGRrcFRXaGR3ZGJ3bGpsYnlsQUY0TXFFWmhjRm9TLU94TW5tbzc4RXBUTWlQTXg1Y1o1TFFXR1otVHpTemZ6M0F3?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T22:17:31Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "8305903b3b22bfc9",
+      "title": "If you pay for a Gemini or Google AI subscription, you're sitting on a 96 GB RTX PRO 6000 Blackwell in Colab and probably haven't touched it. 1 script launches GLM-5.3-Flash Uncensored (321B) at 102…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VVkF1NGJOTU5iWXZzTFdWS2pKcnZldFJVY1hqY25IeG9xMWIzeUtrQXBjRGh6MFRiWXFfQlV3VDhWb0txRy1Td3VDbG4ycDM3YXR1ODNuVU1RU2VURlFrSEpn?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T17:54:26Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "cbbb672e9b32af5f",
+      "title": "Happy thanksgiving! Hope everyone is having a nice break with a good cup of coffee in hand :) Made this with my @antigravity quota reset in ThreeJS with Gemini 4 Neon",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQl9QVEV2S2l4dTA2MHNmeXJoQmhkcEdKUHIwZGVUOFlrUjg1U1F6cGxaYmxzTHgzNWg1THYyUDhULU12bGRqSWdjUl8tV3RJR2NLQk1UY0NuOGJzd1dB?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T15:44:45Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "bea2b484d9a049b2",
+      "title": "Gemini 额度快满了，趁谷歌大方，99 美元一年会员值得冲|Gemini 4 Neon|谷歌|Google AI Pro 会员_新浪新闻 - 手机新浪网",
+      "summary": "Gemini 额度快满了，趁谷歌大方，99 美元一年会员值得冲|Gemini 4 Neon|谷歌|Google AI Pro 会员_新浪新闻 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JNFBKcUVWT0IyTGxsdWVQaVRZb2VuX0JObGgtRkMxX1hpYWhoLVVDdzVZaGIxSDg2RnIyaGVrMHBjRWlBMzVSWm8ta1JTWG5KUGJWeW9WT0lKSDFuNE44QzVxMA?oc=5",
+      "source_type": "news",
+      "source_name": "手机新浪网",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T09:41:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "a5296a218f539e65",
+      "title": "德国一消费者保护中心起诉OpenAI，称ChatGPT订阅容易取消难 - Sohu",
+      "summary": "德国一消费者保护中心起诉OpenAI，称ChatGPT订阅容易取消难 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvMmdvZDIxbzVnbTRRMmU1b09BaWZyLUFPanI3a3RfT3ZsZm0zeW9BRXFSTVQ0ZGtKQVFlcE5hU2hkUzRzZjI0Tk1hX1pURmMwS3c?oc=5",
+      "source_type": "news",
+      "source_name": "Sohu",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T07:56:41Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "a844f52c0297bbf0",
+      "title": "OpenAI合并ChatGPT聊天与工作模式，用户担忧额度受限 - 新浪财经",
+      "summary": "OpenAI合并ChatGPT聊天与工作模式，用户担忧额度受限 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZi1ScURROXJUMkpWRFpmWUpZS1IzMm43cEZmbU9hOVBwS04xX1dhdnB2UjBQVm52amlkbzlxSnFuZjhCNldqcTFNYncyV19pQWVlNU81ejN6Z0tLYllGbTBWNUx2VHE2ZExKWVh1VTh0Vkd5UjB5N21Tem9tSjE5M3lNS1A?oc=5",
+      "source_type": "news",
+      "source_name": "新浪财经",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T07:53:04Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "0308508a362fea74",
+      "title": "🚨 Another Gemini quota reset in Antigravity! Google is really neon-maxing right now!",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UEtCbnNjeHA4MUtta21CR3JNVW9adWhQMnpuZXBibElwYkFBN1BkUUtnX1FoeEQyWFFaVFVTNkhnYXU1SzRmNG1weVBVeDB5bnFQbXJyTWRxUXZsV3k5a0RtLUtmdw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T07:46:03Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "7bcdcbbbbfa4c8eb",
+      "title": "GOOGLE 🔥: Gemini quota on Antigravity has been reset for all users as a Thanksgiving celebration. That’s a touché 👀",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1TGZwMERxZ0JScW90WlRScUlKdGl5VmFDNUU2RUVjWm91amJxS2YwVElGYm9BVlVBdVNnZ012T1B4ZWMyYXJVR2lHLThFTWkxRldtZnpWVmhiN1ZEeEFrLVFBN0JJZw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T07:24:57Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "c6f9188f5b65e191",
+      "title": "Resetting Gemini quota for all Antigravity users for Thanksgiving! We’re very thankful for all of our users ❤️ We’re growing very quickly and are working tirelessly to make sure you all have a great…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbUlnMG0xY0VqdlQxTk04S01semM4X1Byd2dVMm80ZUE1STNHV0pfbVViOFhEUzY3cUZIREtUMnFGSWZDN081ZlVUaEZ1WVFfYllGd1lRbExCaUVSX3oxTA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T07:19:24Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "4e8fce40f8242a91",
+      "title": "OpenAI合并ChatGPT聊天与工作模式，用户担忧额度受限 - Sohu",
+      "summary": "OpenAI合并ChatGPT聊天与工作模式，用户担忧额度受限 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXk4dDVRbzRhYnVlSlNrVTZyYXQwTmF0TTZNaGxKQlFkZ0NxS1Mxay1URU9yajluTW5mblNVV1lVdElzVmZ4QVAxOTFHay1VSXA4YW5DdlRlNDV2dzN4bW45d0FFMXh2bzN6Ql94d0NIZU01cjdtT3pPSk5vNXVpTEJCMUFHOF9RY2dSanllRGtzRFVtMElqYmI4ckdBUnRtekdJ?oc=5",
+      "source_type": "news",
+      "source_name": "Sohu",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T03:22:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "2c79b58e77c89633",
+      "title": "突发！ChatGPT额度爆砍接近一半？ - 智东西",
+      "summary": "突发！ChatGPT额度爆砍接近一半？ 智东西",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzOVI1ZjZjWkJWSmtGYmU0V3JNWUFqejlqeExUYUE0Q2pTSXFYaUdKTm4wTXAxYXZ0cU5NdFN1XzBybHk4bUVkVA?oc=5",
+      "source_type": "news",
+      "source_name": "智东西",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-26T03:04:36Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "6dd2dfe77a118704",
+      "title": "We are cooking at Google. In five days, Antigravity increased Gemini 4 Neon usage on the subscription by close to 75% just by caching and harness improvements. Let this sink in.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RQjNuaXFGS0pWN3JSRms0dXhOWG5CbFFNeWNTSEZHeVZ6THExODJkak5paUZjZzN6YkxOMk0xR0ZoWHNhdFgySEtvaXBoN2x6U1NmQ2tQVjFpM1VYVUdReml1Y2xTdw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-25T17:44:21Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "94d31e5cd41714c8",
+      "title": "Google AI Pro 值不值得买,对比 Ultra 和免费版 Gemini - Pasquale Pillitteri",
+      "summary": "Google AI Pro 值不值得买,对比 Ultra 和免费版 Gemini Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSW1NcFl0OWgxUl9rd18wRk95Ul9kUVlLV1AtRXVUdENuTFVValF6M2hpSlJTS3NoRXFFSzctNFZHREpCXzJVQS1IZWhuelg2ZG5lU1dnQXpsOFBVNk5hQVVLNktWdG5Ib0NRZEZvVFZza2NxWkNpdlFxejREdEllR2Rhd19xMTRpMG5EM3lvcW5LLTZrZlVfSGVraXV6QQ?oc=5",
+      "source_type": "news",
+      "source_name": "Pasquale Pillitteri",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-25T16:34:54Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "8281669b3886c2be",
+      "title": "This is a great example of how superior Antigravity is to Claude Code. In CC, when you run out of quota all your agents and your orchestrator just die in the middle of whatever they are doing. In Agy…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QdXJvaGJxZU0xLXFhQWRrNVFYelFJRFk3OFhSaUx3MnJPbEpfQklKU3UzbXVkZG95YVBQbGYwQkMwdHplQm16VjJjQUZqRlgwWmNUNmlmWUNEdlkwQzQ2VlFhS1pVRDQ?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-24T20:05:02Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "86c074a399c9a2a3",
+      "title": "devs with no cursor, no codex, no claude code, no AI subscription, no external monitor, no fancy setup. what are you building? 💀",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bk1ldG11OS1XMW9PdnJiQ2dQb1NFNXF6eWZfdFRBeW9NLTA5YnFOTEFvdjFrdGxHVG5LdXl3VmRfb2NUTURYU2k0STJfVm1vVTNQQzNhYlJ6akRrcy1YWkZQYTRaZw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-24T11:23:14Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "b4f7b72cb69502d8",
+      "title": "Google AI Pro 上的 Gemini 4 Carbon：仅限 Antigravity - OrcaRouter",
+      "summary": "Google AI Pro 上的 Gemini 4 Carbon：仅限 Antigravity OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qYnJpeUNNaWcwc2lXVGhRQUZyWUt3bG9ERDBKR0gxM0VQa0RoRG1ZdVZ4Q08xdmgwdjdUX2lBVnBCMFlQQjR5R2dGLXdVMHVrRkFTaldFZEhwNE5EQnUzN3duaFYzNDFiejZhNEFZOVNIMmtFYWNGX1ZhWQ?oc=5",
+      "source_type": "news",
+      "source_name": "OrcaRouter",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-24T03:01:22Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "d489f6b1fd7af51f",
+      "title": "#28717 [Bug]: Google AI Pro sign-in silently falls back to API key onboarding in v0.54.0",
+      "summary": "What happened? On Gemini CLI v0.54.0, selecting \"Sign in with Google\" and completing the browser flow with a personal Google account that has an active Google AI Pro subscription returns the CLI to the \"Enter Gemini API Key\" screen. The CLI silently changes its local authentication setting to: This is confusing because: - The current authentication documentation still recommen…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/28717",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "aarteagaa",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 14,
+      "tags": [
+        "priority/p2",
+        "area/security",
+        "Stale",
+        "status/bot-triaged",
+        "kind/bug"
+      ],
+      "published_at": "2026-11-24T01:36:34Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "4f942590069e3b41",
+      "title": "Seeing a lot of confusion so let's make this very clear: You can only use your Gemini subscription in Antigravity. T3 Code uses Antigravity. Other harnesses (i.e. Pi) do not use Antigravity, so they…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iVXZEVmhnQkRfeVl1SThLR0duekxuNlNkRS16dkZoelc5bTF6NjBOeHVBQ21hWkIxNW81S09oakpnUWE3OTBIc2JKS29hY3lHcmF4emp4NS0?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-23T08:00:00Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "e33895df11fe396c",
+      "title": "谷歌终于想通了？Gemini 订阅有望接入第三方 Agent，12 月 2 日！ - 新浪财经",
+      "summary": "谷歌终于想通了？Gemini 订阅有望接入第三方 Agent，12 月 2 日！ 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXNDR4OFVGRFNFM0tDU1g0UXdvVHNqU2ZQV0g2bTRPdzQzNzlRR25fSW9neWZXWjNaWHo2eG8wZWNhSXAwN0JlN25wWS1GTm5SVGwzTkxVdHBUcXhha0p1WFB4YUJhaFlIVXpHVEYxcEthRllaZDN2MUhfcGlNdTg?oc=5",
+      "source_type": "news",
+      "source_name": "新浪财经",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-23T00:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "e0a0fcc48e34b3f9",
+      "title": "You can now use your Claude subscription inside JetBrains IDEs. Air, the new agent workspace in JetBrains IDEs, runs Claude Code in its terminal view on your existing Claude Pro or Max plan. No JetBr…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80Wnhpbm11S1BtWkt2VVFVMWVQelk5VnNYMV9MQmNDd0k5VG9IOXF4QmdhT05VRU04UU1HUFVwNk9BU0RsRjQweEkyXzBjT3htZUE1a08xakNYZ1lfdndQQXJB?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-21T16:00:03Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "2cc63f61e933e917",
+      "title": "Reset everyone’s Gemini quota on Antigravity. The caching improvements have increased the amount you can get done in quota by 22%. Enjoy building with Neon over the weekend!",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVnlhSmo1Q0NrN3BtTWdIdkpVWEhHOTV2cEd1R1JkMDFlbXZWdEk2QmNJcElNV05CcXZTUmZISV9yX3JPX2drOFFNam95S19qcnltdXJPNjV6N0ZHeW5xWg?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-12-02T14:59:34Z"
+    },
+    {
+      "id": "656f1cba674043a2",
+      "title": "Gemini 4 Neon 包含在 19.99 美元的 Google AI Pro 方案中，而非 Ultra。 - OrcaRouter",
+      "summary": "Gemini 4 Neon 包含在 19.99 美元的 Google AI Pro 方案中，而非 Ultra。 OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mTjZaYnRqdXB1YVltZFE1VW55ZDJzNEpqcmQtdEhEdEVqX3F4R1dfTTJpeDJhSDE3WlQ4R3VpOXlyaFJacFNmVmxrNHpTZ1FkaGdBOHJhaTA0Vmw4S2pCVk1sOVpVMEVEU3EzZUl0cXNaRVZo?oc=5",
+      "source_type": "news",
+      "source_name": "OrcaRouter",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "99e55c8282278631",
+      "title": "谷歌预告12月2日迈出第一步：Gemini订阅有望接入第三方Agent - BlockBeats",
+      "summary": "谷歌预告12月2日迈出第一步：Gemini订阅有望接入第三方Agent BlockBeats",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJMlh3OWl4MVQ4Mkk2aVF0aVoxdXM0WUNiTm80NUUxQ3hSUk1EZDBvREk1N013U0xzTFZtWnBWUmd1Ym43dVpHSGMxVHJNdDE1d0FqQkZ3?oc=5",
+      "source_type": "news",
+      "source_name": "BlockBeats",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "28d500ecd0ce2f52",
+      "title": "ChatGPT 空间功能上线 Plus 套餐，怎么用 - Meteora Web",
+      "summary": "ChatGPT 空间功能上线 Plus 套餐，怎么用 Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVDI2TjE4UnhDVWpoMEZzMXZNblR0T2FFRjBLaWR6MWczcGN0dTNtUVVHZ2I1VThUdmRMOVJ1SzR2OFVQX1FxWWFDeTBIbFZuam9qZ2FKVXFhWFJFVUNnUGpTQ3FMdXJnQllrM3pVSFlLMWl1MkE1UFRQaDc1UE0zdklVNy1GLTlOM0ZSeG1FOFpBUnBrVVE?oc=5",
+      "source_type": "news",
+      "source_name": "Meteora Web",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-21T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "3bd7efca92e5fa76",
+      "title": "#29425 Code Assist Standard: QUOTA_EXHAUSTED despite 95.8% Flash / 100% Pro quota remaining",
+      "summary": "What happened? A Google Workspace user with an active Gemini Code Assist Standard subscription cannot use Gemini CLI even though the request-quota endpoint reports substantial remaining quota. On September 20, 2026 at 11:39 UTC: - loadCodeAssist returned paidTier.id = gcp-standard-tier and paidTier.name = Gemini Code Assist Standard. - retrieveUserQuota returned REQUESTS bucke…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/29425",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "zheizheiHuang",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "priority/p1",
+        "area/enterprise",
+        "Stale",
+        "status/bot-triaged",
+        "kind/bug"
+      ],
+      "published_at": "2026-11-21T01:36:29Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "3225f5e957506a51",
+      "title": "用TaskQuay桥接ChatGPT订阅与Codex CLI：省掉API账单的完整配置指南 - CSDN",
+      "summary": "用TaskQuay桥接ChatGPT订阅与Codex CLI：省掉API账单的完整配置指南 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0NkRfS3RNSDlicnJkWG9lWFJEZ1hzT0pfS3JocF9aYmFLel9zUC1BYlNweXZmclBESTlpT0cxU0I0b00tcVE3dHRLV3pld0FjWkpweWJjaWJKOFVwc0ZR?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-20T17:00:26Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "9c3f4fc812279427",
+      "title": "Leo at AI Engineer on Claude: \"The Claude Code subscription is a lot better. I have like five at this point.\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4c3RVZWNNczl3NFNrT0t5QmZucGpfOS1HRFlfMG1VeUp1WkZRMy1VM3pZaEZXclVnQ3VIZjZyYkFuZXdLazJBZkx3aDdqQlBPVFkteUJHbFJUeHdUWmp0cVdhNk5VWDg?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-20T16:03:20Z",
+      "collected_at": "2026-12-02T14:59:26Z"
+    },
+    {
+      "id": "209b5f19ffc0d02d",
+      "title": "OpenAI Dots 开始测试，ChatGPT Plus 订阅用户可体验 - Meteora Web",
+      "summary": "OpenAI Dots 开始测试，ChatGPT Plus 订阅用户可体验 Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjNsOHo5NU9keVZsWFAtbU1fUmEzZUZLdXpoWU95UDRJakNGdENfVFFGNk5WeUlBVTE5WEViNGJjSk5fRWgwQTF0UlBQalBhdWMyc252UGxFdUVTa2c4WGtid2Nxd194LS1JVzd6TkFheG9nWG9EQjljWG1VUC1sYTNMRmJzcm5nemVMbTlaSHlTZjhuZHc?oc=5",
+      "source_type": "news",
+      "source_name": "Meteora Web",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-20T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "260808e15dbcfc28",
+      "title": "ChatGPT Plus订阅与API按量付费：账号安全与成本排查 - CSDN",
+      "summary": "ChatGPT Plus订阅与API按量付费：账号安全与成本排查 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QRjZzUl9DdEdwalpzVU1lRVFHZW1rYi0wYlpmM1dwMkpIaS1qbU5FQmc2ZURGa24teHlZRGM5MEVaa0N4WFd0ZXo5ZmNvTWFWVUVDc3lMMXUyNDAwcEdV?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T08:36:46Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "9946fc8481c7d1c3",
+      "title": "#30254 [Feature Request] End-to-end Quota/Rate-Limit Transparency & Multi-MCP / Long-Context Latency Optimization",
+      "summary": "What would you like to be added? We would like to propose a cohesive set of observability and performance enhancements in @google/gemini-cli covering (1) Quota & Rate-Limit Transparency and (2) Interactive Multi-Tool (MCP) & Long-Context Latency Optimization. --- 1. Quota & Rate-Limit Transparency (Status Bar, /stats, JSON Output, and 429 Diagnostics) 1. Always-Available Tier…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30254",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "jyongchul",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "status/need-triage"
+      ],
+      "published_at": "2026-11-19T08:19:36Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "a4f90396b8032ce7",
+      "title": "actually incredible I can apply a Codex reset right in T3 code. kudos to ChatGPT team as well for exposing that to external apps. sadly no such functionality for Claude",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HZU81STZoS0wzZTdYWFV4STFGOW4zVUliUy15NEZua3g0VFV2UFFNdVNtZHh4U2VCcVBsSjFHczJjMFZyMHBqdUNBLUZ6cEtaT2Rnc0JKMlF5dzhUeXc?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-12-02T14:59:30Z"
+    },
+    {
+      "id": "6c0ac4dbff9d1add",
+      "title": "面向 Google AI Pro 订阅用户，Gemini 4 Neon 取代 Argon - Notebookcheck CN",
+      "summary": "面向 Google AI Pro 订阅用户，Gemini 4 Neon 取代 Argon Notebookcheck CN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWG04bE1kUEJvTFAtMEhXdnFtYjNmRVFiblZiNkdvR3JUWGZTcGpVa0tNRkp6ZXI4NXJ5ZWkxX0ZLd3gwYzFGOU5RQkVMMjdMSzF3dl8zbFBrWDJwdldFQ0NmWk1Sd1BpUlFXYmpaS0lMX1VqWFB2OXkxNHZldHJFbTRCUjI3eVpx?oc=5",
+      "source_type": "news",
+      "source_name": "Notebookcheck CN",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "2e75af2841e76400",
+      "title": "Codex额度用尽？用config.toml切换DeepSeek备用源 - CSDN",
+      "summary": "Codex额度用尽？用config.toml切换DeepSeek备用源 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80QkVuV0U0TWlPRkQ3QWczc3QwUEp1M1NhdGd5WDhTanlicmZJM20wTVhpaWk5cnFkY0lXRnpNek9nWGIzYTdhZzRqVW5CZm5IYU5rVVZTdU5zbnJ2NjA4?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T05:31:41Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "240c893f3af7a8c0",
+      "title": "Codex额度秒掉真相：会话超时与连接复用配置修复指南 - CSDN",
+      "summary": "Codex额度秒掉真相：会话超时与连接复用配置修复指南 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbkRLYXpOVXNwc3Y2c0hucnJaNEZaYlczcHBxTHNLNzNPVU13WHFJc1RLRURRTFF4YjNOUkFyVTk3QTg5TTlNbG1ZNGRCOU95N2hLMHMwRGdVbDZkQ3M0?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T04:33:46Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "b20a95c85b9e5c1b",
+      "title": "ChatGPT Pro 20X停订后如何过渡：Codex CLI配置与API迁移指南 - CSDN",
+      "summary": "ChatGPT Pro 20X停订后如何过渡：Codex CLI配置与API迁移指南 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENjRIbHh0UlRmQkxEQ1hTcmVzWDZwd2FfM0FUZHRocVo4SE9CMUxRQUo3ZGIwN3lERE82WVBtdTFRS25ldWpZR3hJdTE5ZTBuV3ZDSjNnUmtkNlowSVlZ?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T04:23:50Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "e6027be47410ea00",
+      "title": "Codex本地开发额度暴增真相：健康检查与预热配置陷阱 - CSDN",
+      "summary": "Codex本地开发额度暴增真相：健康检查与预热配置陷阱 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fc29wcEVSc3ZqQ1dDaXBtV19pSWFQX2R1Z3EzUTRjNEFHN1MwVFFuMHF1NmdvTHl0ZVhtZ3dhcmJpS0Z3aVhEMXVHRjJVMXRZSlNQb3J1RC11Rm5xVm1j?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T03:03:15Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "251af406deb1e54a",
+      "title": "DeepSeek新模型与ChatGPT Pro订阅：API计费与选型实测 - CSDN",
+      "summary": "DeepSeek新模型与ChatGPT Pro订阅：API计费与选型实测 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIVmNCalV5MlJwNWxFTzFXTERQa0VLRnZTcWU5NE56TTFPUkFzWVcwanA0RXRHVUtZNm9iMnRfSzlXZzkzQUtfSWpiQWZraW1uR1FOZHVsRzVPUTFwUGpV?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-19T02:45:33Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "a78db16f65da762d",
+      "title": "[Claude Status · resolved] Claude Meetings auto-join limited on the Team plan",
+      "summary": "Claude Meetings (beta) is joining calls normally. Enterprise and Team customers can add Claude to calls. Auto-join is available for all Enterprise customers and some Team customers. We'll continue rolling out auto-join to additional Team customers in the coming days.",
+      "url": "https://stspg.io/01qq3kzyyqzl",
+      "source_type": "status",
+      "source_name": "Claude Status",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "resolved",
+        "minor"
+      ],
+      "published_at": "2026-11-19T02:15:05Z",
+      "collected_at": "2026-12-02T14:59:53Z"
+    },
+    {
+      "id": "a4320b0738d85984",
+      "title": "ChatGPT Pro 20X停订：订阅制转用量制的成本与迁移指南 - CSDN",
+      "summary": "ChatGPT Pro 20X停订：订阅制转用量制的成本与迁移指南 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkS2RmOWU2NU9qOTF1d3drcDlUTFVMWHJ2NHIxUDliQTVpTFZ2d3FmSXpxN1paSi11dUhidXhlOThrbmRVaFhmUTlNMVV0WTJrNnh3WWp5dUdTSGY1aWZj?oc=5",
+      "source_type": "news",
+      "source_name": "CSDN",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-18T22:32:39Z",
+      "collected_at": "2026-12-02T15:00:11Z"
+    },
+    {
+      "id": "ce7eb29c86a53deb",
+      "title": "#30320 403 TOS_VIOLATION (account disabled) on Cloud Code content generation - loadCodeAssist/fetchAvailableModels return 200, only streamGenerateContent is refused",
+      "summary": "What happened? My Google account is rejected by the Cloud Code backend with a hard, account-level suspension. Every content-generation request returns: The error is returned by Google itself, with reason: TOS_VIOLATION, domain: cloudcode-pa.googleapis.com and an appeal link inside the error metadata: I have already submitted that appeal form (2026-11-16). Reporting it here wit…",
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30320",
+      "source_type": "github",
+      "source_name": "GitHub · google-gemini/gemini-cli",
+      "author": "dequevas20",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "status/need-triage"
+      ],
+      "published_at": "2026-11-17T20:45:57Z",
+      "collected_at": "2026-12-02T14:59:48Z"
+    },
+    {
+      "id": "ad7985bf84699ebe",
+      "title": "ChatGPT Pro vs Claude Max (and Ultra): Which $100 or $200 Plan to Buy - Fello AI",
+      "summary": "ChatGPT Pro vs Claude Max (and Ultra): Which $100 or $200 Plan to Buy Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMzRIS3RjRmFOek9ubVdBU0txZHpHWWloZmxiWlUwbUxDRXBVQ3E1T1hXaE03WXBHN1RCci0ycC0xbG1xTDBtdGpTdGpqX29jMnFxdnZMM2VxUQ?oc=5",
+      "source_type": "news",
+      "source_name": "Fello AI",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-17T08:00:00Z",
+      "collected_at": "2026-12-02T15:00:06Z"
+    }
+  ]
+}

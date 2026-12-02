@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大模型订阅与额度实时雷达 · Codex / Gemini / Claude</title>
+  <meta name="description" content="实时搜集 X.com、GitHub、官方状态页、Hacker News、V2EX 与科技媒体关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号资讯。" />
+  <link rel="alternate" type="application/rss+xml" title="大模型订阅与额度实时雷达 RSS" href="./feed.xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="pulse-ring"></span>
+          <span class="pulse-dot"></span>
+        </div>
+        <div>
+          <h1 class="brand-title">大模型订阅与额度实时雷达</h1>
+          <p class="brand-sub">Codex / ChatGPT · Gemini · Claude / Claude Code · 专注订阅套餐、重置额度、限额与计费实时动态</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="live-pill" id="livePill" title="浏览器直连实时 API + 仓库定时采集双引擎">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="liveLabel">实时同步中</span>
+          <span class="countdown" id="countdownText">60s</span>
+        </div>
+
+        <button class="btn btn-primary" id="refreshBtn" type="button" title="立即向实时源拉取最新情报">
+          <span class="btn-icon" id="refreshIcon">↻</span>
+          <span>立即刷新</span>
+        </button>
+
+        <button class="btn btn-ghost" id="notifyBtn" type="button" title="开启高危故障与订阅异常桌面通知">
+          <span>🔔 通知</span>
+        </button>
+
+        <button class="btn btn-ghost" id="settingsBtn" type="button" title="配置刷新频率、Edge Worker 实时代理与数据源状态">
+          <span>⚙ 实时配置</span>
+        </button>
+
+        <a class="btn btn-ghost" href="./feed.xml" target="_blank" rel="noopener" title="订阅 RSS">
+          <span>RSS</span>
+        </a>
+
+        <button class="btn btn-icon-only" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+          ☾
+        </button>
+      </div>
+    </header>
+
+    <!-- Live Status & KPI Strip -->
+    <section class="status-grid" aria-label="三大平台实时服务状态">
+      <article class="status-card" data-vendor="claude-code" id="status-claude-code">
+        <div class="status-card-head">
+          <span class="vendor-badge badge-claude">Claude / Claude Code</span>
+          <a class="status-link" href="https://status.claude.com" target="_blank" rel="noopener">status.claude.com ↗</a>
+        </div>
+        <div class="status-indicator-row">
+          <span class="status-light light-unknown" data-role="light"></span>
+          <span class="status-desc" data-role="desc">检测官方状态中...</span>
+        </div>
+        <div class="status-metrics">
+          <span>收录 <strong data-role="total">0</strong> 条</span>
+          <span>24h <strong data-role="recent">0</strong> 条</span>
+          <span>活动故障 <strong data-role="incidents">0</strong></span>
+        </div>
+      </article>
+
+      <article class="status-card" data-vendor="codex" id="status-codex">
+        <div class="status-card-head">
+          <span class="vendor-badge badge-codex">OpenAI / Codex</span>
+          <a class="status-link" href="https://status.openai.com" target="_blank" rel="noopener">status.openai.com ↗</a>
+        </div>
+        <div class="status-indicator-row">
+          <span class="status-light light-unknown" data-role="light"></span>
+          <span class="status-desc" data-role="desc">检测官方状态中...</span>
+        </div>
+        <div class="status-metrics">
+          <span>收录 <strong data-role="total">0</strong> 条</span>
+          <span>24h <strong data-role="recent">0</strong> 条</span>
+          <span>活动故障 <strong data-role="incidents">0</strong></span>
+        </div>
+      </article>
+
+      <article class="status-card" data-vendor="gemini" id="status-gemini">
+        <div class="status-card-head">
+          <span class="vendor-badge badge-gemini">Google / Gemini</span>
+          <a class="status-link" href="https://status.cloud.google.com" target="_blank" rel="noopener">status.cloud.google.com ↗</a>
+        </div>
+        <div class="status-indicator-row">
+          <span class="status-light light-unknown" data-role="light"></span>
+          <span class="status-desc" data-role="desc">检测官方状态中...</span>
+        </div>
+        <div class="status-metrics">
+          <span>收录 <strong data-role="total">0</strong> 条</span>
+          <span>24h <strong data-role="recent">0</strong> 条</span>
+          <span>活动故障 <strong data-role="incidents">0</strong></span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Live Sync Telemetry Bar -->
+    <section class="telemetry-bar" aria-label="实时通道遥测">
+      <div class="telemetry-left">
+        <span class="tele-item">浏览器直连: <strong id="directSyncTime">初始化...</strong></span>
+        <span class="tele-sep">·</span>
+        <span class="tele-item">云端全源快照: <strong id="snapshotSyncTime">--</strong></span>
+        <span class="tele-sep">·</span>
+        <span class="tele-item">当前展示: <strong id="visibleCount">0</strong> / <strong id="totalCount">0</strong> 条</span>
+      </div>
+      <div class="telemetry-right" id="channelBadges">
+        <span class="chan-chip chan-pending" data-chan="x">X.com</span>
+        <span class="chan-chip chan-pending" data-chan="github">GitHub 直连</span>
+        <span class="chan-chip chan-pending" data-chan="status">官方状态 直连</span>
+        <span class="chan-chip chan-pending" data-chan="hn">HN 直连</span>
+        <span class="chan-chip chan-pending" data-chan="news">新闻/V2EX</span>
+      </div>
+    </section>
+
+    <!-- Filter Controls -->
+    <section class="controls-panel" aria-label="筛选与搜索">
+      <div class="controls-row">
+        <div class="segmented" id="productFilter" role="tablist" aria-label="按产品筛选">
+          <button class="seg-btn active" data-product="all" type="button">全部 <span class="count-tag" data-count="all">0</span></button>
+          <button class="seg-btn" data-product="claude-code" type="button">Claude <span class="count-tag" data-count="claude-code">0</span></button>
+          <button class="seg-btn" data-product="codex" type="button">OpenAI / Codex <span class="count-tag" data-count="codex">0</span></button>
+          <button class="seg-btn" data-product="gemini" type="button">Gemini <span class="count-tag" data-count="gemini">0</span></button>
+        </div>
+
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="搜索 重置额度、quota、Pro、Max、封号... (/)"
+            autocomplete="off"
+          />
+        </div>
+
+        <select id="sortSelect" class="select-input" aria-label="排序方式">
+          <option value="time">按最新时间</option>
+          <option value="severity">按严重度优先</option>
+          <option value="engagement">按社区热度</option>
+        </select>
+      </div>
+
+      <div class="controls-row secondary-filters">
+        <div class="pill-group" id="sourceFilter" aria-label="按来源筛选">
+          <span class="group-label">来源</span>
+          <button class="pill active" data-source="all" type="button">全部</button>
+          <button class="pill" data-source="x" type="button">𝕏 X.com</button>
+          <button class="pill" data-source="github" type="button">GitHub Issues</button>
+          <button class="pill" data-source="status" type="button">官方状态页</button>
+          <button class="pill" data-source="hn" type="button">Hacker News</button>
+          <button class="pill" data-source="v2ex" type="button">V2EX</button>
+          <button class="pill" data-source="news" type="button">新闻资讯</button>
+        </div>
+
+        <div class="pill-group" id="categoryFilter" aria-label="按主题筛选">
+          <span class="group-label">主题</span>
+          <button class="pill active" data-category="all" type="button">全部</button>
+          <button class="pill" data-category="reset" type="button">重置额度</button>
+          <button class="pill" data-category="quota" type="button">限额/配额</button>
+          <button class="pill" data-category="subscription" type="button">订阅/套餐</button>
+          <button class="pill" data-category="billing" type="button">账单/扣费</button>
+          <button class="pill" data-category="account" type="button">封号/账号</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Items Toast -->
+    <div class="new-banner hidden" id="newBanner" role="status">
+      <span id="newBannerText">发现新情报</span>
+      <button class="btn btn-primary btn-sm" id="scrollTopBtn" type="button">查看最新</button>
+    </div>
+
+    <!-- Main Feed -->
+    <main class="feed-container" id="feedList" aria-live="polite">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>正在连接实时数据源 (X.com / GitHub / OpenAI Status / Claude Status / Google Cloud / HN)...</p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        专注追踪大模型订阅套餐、重置额度、限额规则、账单扣费与账号状态：浏览器定时直连 GitHub API、官方状态与 Hacker News，并自动合并 GitHub Actions 每 10 分钟采集的 X.com / V2EX / 中英文新闻快照。
+      </p>
+      <p class="footer-links">
+        <a href="https://github.com/Aleadhaidhai/Aleadhaidhai.github.io" target="_blank" rel="noopener">GitHub 仓库</a>
+        <span>·</span>
+        <a href="./data/feed.json" target="_blank" rel="noopener">原始 JSON API</a>
+        <span>·</span>
+        <a href="./feed.xml" target="_blank" rel="noopener">RSS 2.0 订阅</a>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Settings Modal -->
+  <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle">实时同步与数据源配置</h2>
+        <button class="btn btn-icon-only" id="closeSettingsBtn" type="button" aria-label="关闭">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="form-field">
+          <label for="intervalSelect">自动刷新间隔</label>
+          <select id="intervalSelect" class="select-input full">
+            <option value="30">每 30 秒 (高频实时)</option>
+            <option value="60" selected>每 60 秒 (推荐)</option>
+            <option value="120">每 2 分钟</option>
+            <option value="0">暂停自动刷新</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="workerUrlInput">Cloudflare Worker 实时代理地址 (可选)</label>
+          <input
+            type="url"
+            id="workerUrlInput"
+            class="text-input"
+            placeholder="例如 https://bug-radar-relay.yourname.workers.dev"
+          />
+          <p class="field-hint">
+            部署仓库中 <code>worker/worker.js</code> 后填入此处，浏览器将直接实时拉取 X.com、V2EX 与中英文新闻，实现全源秒级刷新。
+          </p>
+        </div>
+
+        <div class="form-field">
+          <label for="githubTokenInput">GitHub Personal Access Token (可选，仅保存在本地浏览器)</label>
+          <input
+            type="password"
+            id="githubTokenInput"
+            class="text-input"
+            placeholder="ghp_... (留空使用匿名 60 次/小时额度)"
+          />
+          <p class="field-hint">
+            仅当高频 30 秒刷新触发 GitHub 匿名限流时才需要填写，不会上传至任何服务器。
+          </p>
+        </div>
+
+        <div class="health-box">
+          <h3>当前数据源状态</h3>
+          <div id="healthList" class="health-list">加载中...</div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button class="btn btn-ghost" id="resetSettingsBtn" type="button">恢复默认</button>
+        <button class="btn btn-primary" id="saveSettingsBtn" type="button">保存并立即刷新</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
