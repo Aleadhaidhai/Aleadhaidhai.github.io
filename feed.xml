@@ -5,20 +5,55 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:22:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:29:23 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #97727 [BUG] Max subscriber: web/desktop login redirected to claude.ai/onboarding (&quot;create account&quot;) for existing account; mobile apps work — no human response for 7 days</title>
+      <link>https://github.com/anthropics/claude-code/issues/97727</link>
+      <guid isPermaLink="false">d011b5d0ecaf86ae</guid>
+      <pubDate>Wed, 02 Dec 2026 17:06:48 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Summary Since 2026-09-18, logging in to my existing Claude Max account from any Windows PC path (claude.ai in Chrome, Chrome incognito, VPN on/off, and the Claude desktop app for Windows) verifies my email successfully but then redirects to https://claude.ai/onboarding (&quot;Let&#x27;s create your account&quot;). The same email logs in normally on the iOS app (iPhone, iPad) and the Android…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65250 Repeated server_overloaded errors across Codex CLI, Desktop and ChatGPT Work despite 97% remaining weekly quota</title>
+      <link>https://github.com/openai/codex/issues/65250</link>
+      <guid isPermaLink="false">eac939c9bf42ca12</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:53 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.173.0 What subscription do you have? ChatGPT Pro Lite Which model were you using? Pro 100 What platform is your computer? Linux 6.1.0-31-amd64 x86_64 unknown What terminal emulator and version are you using (if applicable)? herdr Codex doctor report What issue are you seeing? What steps can reproduce the bug? Uploaded thread: 0…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
+      <link>https://github.com/openai/codex/issues/63861</link>
+      <guid isPermaLink="false">1f18941a8674c26b</guid>
+      <pubDate>Wed, 02 Dec 2026 16:58:19 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][V2EX · Claude] 开了 Claude pro，真的比 ChatGPT 强</title>
+      <link>https://www.v2ex.com/t/1261732</link>
+      <guid isPermaLink="false">36aefdd77784d51a</guid>
+      <pubDate>Wed, 02 Dec 2026 16:03:02 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 之前一直用 ChatGPT plus，但是最近降智太厉害，而且消耗太大太快。于是开了 Claude pro，用正规美国苹果礼品卡 iOS 订阅的，用新加坡自建的梯子，目前三天了没有出问题。用的中国护照做认证，地区选的是美国。 消耗量比 ChatGPT 耐用多了，而且回答和开发的质量高很多，一样的价钱，还是 Claude 更加值得。</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62730 Codex macOS: per-chat usage reports GPT-6 Astra while model picker shows GPT-6.2 Astra</title>
+      <link>https://github.com/openai/codex/issues/62730</link>
+      <guid isPermaLink="false">95e75f827b5a9a9e</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:51 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Environment Codex in the ChatGPT desktop app on macOS. Observed November 20, 2026. App build not verified. Observed In an active, long-running Codex chat, the composer showed GPT-6.2 Astra with High reasoning effort. In the usage analytics Most used chats breakdown, the row for that same chat showed GPT-6 Astra (100%) under Model and High (100%) under Reasoning. It did not sho…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] til every claude code subscription is the same deal. never underestimate the power of pricing and packaging</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hZU9CY3ZfRk5RNW9Meklwbi1CQTFKOFFaaEV5cnlZTG1Rd0NxVXRZRVBiLTExci1PMll2UWhKQXJRZU05WFp2TVFHUXNtOHpCS0NIUVRiTU53NWla?oc=5</link>
+      <guid isPermaLink="false">397d572459e1f262</guid>
+      <pubDate>Wed, 02 Dec 2026 15:50:01 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | til every claude code subscription is the same deal. never underestimate the power of pricing and packaging</description>
+    </item>
     <item>
       <title>[codex][www.arch-web.com.tw] OpenAI 正在让更多 ChatGPT 订阅者访问其点代理 - www.arch-web.com.tw</title>
       <link>https://news.google.com/rss/articles/CBMiuwJBVV95cUxNaW94MFg5bFc1UkZPMXVtVlF4RjlwNjZiUm1LY0dYVDFaNzFST3J2YngtalFHTmJrS1VMRkFRalpDM1pqMUE2QlhWSHF4dElPYUwyZkI4NTZfbHdoWVJPTXQzWTNic1VZN1Bwa1NaSEVmVHNhMlZ1RWdkdE1ONmZVdV9PM3R1MUJrckhZOXpJUE5hQ1phMkEtZUNTTHZMWl82Ny1sb1J3SEFob0tHOHVocG95WFFKcXRpMHBISDZEU1dOQW5yMDh5Ym9FdWljc2xLU0xDOWJaV0lRQkZKeW5lbHB3NE1haGUxaTNHendQTTdhMWJvc3N0QkJpcndjSUlEM1VtUHNxbVN3b2xaaHBrektHREdndG1uYWZWVDVraksyR25xSTJKbWhDZ1NTR2ZRZENMZGJ6WU1TTmM?oc=5</link>
       <guid isPermaLink="false">3d11985b835c7234</guid>
       <pubDate>Wed, 02 Dec 2026 15:10:07 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | OpenAI 正在让更多 ChatGPT 订阅者访问其点代理 www.arch-web.com.tw</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
-      <link>https://github.com/openai/codex/issues/63861</link>
-      <guid isPermaLink="false">1f18941a8674c26b</guid>
-      <pubDate>Wed, 02 Dec 2026 15:01:28 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!</title>
@@ -56,18 +91,18 @@
       <description>分类: subscription | 严重度: medium | 刚刚不在一起，结果 KYC 完，直接挂了。 这个号本来是 ios 订阅号，之前一直挺好，这次 KYC 完直接挂。</description>
     </item>
     <item>
+      <title>[codex][X.com] OPENAI EXPANDS ACCESS TO DOTS AGENT IN RIVALRY WITH META OPENAI ROLLS OUT DOTS AGENT TO CHATGPT PLUS USERS IN US, EUROPE</title>
+      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CbXY5MXZ6V0U1dFk1ZXRNRFBOYldQZS1uekJnaTBIZmVHUXpzcU01eUxuNk43NHJTUzNHN0ZyWk5ZX3B6dU0zR3ZLeXMzQjZXVTd3UE5BTk4zbDdfdlE?oc=5</link>
+      <guid isPermaLink="false">a1c6da25610260bb</guid>
+      <pubDate>Wed, 02 Dec 2026 14:31:41 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | OPENAI EXPANDS ACCESS TO DOTS AGENT IN RIVALRY WITH META OPENAI ROLLS OUT DOTS AGENT TO CHATGPT PLUS USERS IN US, EUROPE</description>
+    </item>
+    <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113534 You&#x27;ve hit your weekly limit · resets 6pm (Europe/Paris)</title>
       <link>https://github.com/anthropics/claude-code/issues/113534</link>
       <guid isPermaLink="false">b32ec3614cc28c71</guid>
       <pubDate>Wed, 02 Dec 2026 14:23:29 +0000</pubDate>
       <description>分类: reset,quota,subscription,billing | 严重度: high | Bug Description Subject: [Bug Report] Abnormal weekly quota burn (15–20% in under 1 hour) – Ultra Plan / Claude Code / Fable 5.2 Account / Plan: Ultra Plan Affected Product: Claude Code (Fable 5.2 model) Incident Date &amp; Time: December 2, 2026, between ~13:00 UTC and 14:04 UTC Weekly Billing Window: November 25, 2026 (17:00 UTC) – December 2, 2026 (17:00 UTC) Problem Descriptio…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65250 Repeated server_overloaded errors across Codex CLI, Desktop and ChatGPT Work despite 97% remaining weekly quota</title>
-      <link>https://github.com/openai/codex/issues/65250</link>
-      <guid isPermaLink="false">eac939c9bf42ca12</guid>
-      <pubDate>Wed, 02 Dec 2026 13:17:51 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.173.0 What subscription do you have? ChatGPT Pro Lite Which model were you using? Pro 100 What platform is your computer? Linux 6.1.0-31-amd64 x86_64 unknown What terminal emulator and version are you using (if applicable)? herdr Codex doctor report What issue are you seeing? What steps can reproduce the bug? Uploaded thread: 0…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65246 Display applicable usage and credit multipliers in the desktop speed picker</title>
@@ -110,6 +145,13 @@
       <guid isPermaLink="false">5f4ed567d7512a96</guid>
       <pubDate>Wed, 02 Dec 2026 12:17:03 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] Antigravity usage was absolutely goated Nov 21–23. Now the quota disappears instantly. Same product. Same coding work. Completely different economics. Here’s what I’m seeing: 1. The baseline drain ju…</title>
+      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE44NklvVU5LU3NmUkJWS1VmdTNvaERTSUR2QmxPM0x0TzB1Uy0wME0td3lKRFpld0ZIdDAwakpORjFLN01wSE9fYy00ZEY1ajhrV3JfSVpQWUtPb2NfTVBUdmItYnNyQQ?oc=5</link>
+      <guid isPermaLink="false">3290b3425601eee4</guid>
+      <pubDate>Wed, 02 Dec 2026 11:39:00 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Antigravity usage was absolutely goated Nov 21–23. Now the quota disappears instantly. Same product. Same coding work. Completely different economics. Here’s what I’m seeing: 1. The baseline drain ju…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65233 usage is disappearing in 5 min</title>
@@ -343,6 +385,13 @@
       <description>分类: billing | 严重度: high | Claude Code令牌遭窃取，用量账单由受害者承担 Pasquale Pillitteri</description>
     </item>
     <item>
+      <title>[codex][X.com] 🚨 ChatGPT Plus and Pro coders !! Starting today, December 1, ChatGPT and Codex pull from ONE shared usage pool. OpenAI says only the heaviest users will hit the wall sooner — right after raising GPT-…</title>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE04LVN4NkVjdEYzaU5vYUZGdVJVMnVucGtCdjhuQkI3QXRzS0hENVFsbnBKN2xMc0pCQ1JfM2tJQTg4MElzN0N4ajd0WncwbTIzdF9VOTNCQXFzdnpHVkh2dw?oc=5</link>
+      <guid isPermaLink="false">6e75573760ce4ea0</guid>
+      <pubDate>Tue, 01 Dec 2026 07:25:00 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 🚨 ChatGPT Plus and Pro coders !! Starting today, December 1, ChatGPT and Codex pull from ONE shared usage pool. OpenAI says only the heaviest users will hit the wall sooner — right after raising GPT-…</description>
+    </item>
+    <item>
       <title>[gemini][X.com] New Gemini Quota reset just landed for Antigravity users. Have fun with more of Gemini 4 Neon.</title>
       <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnTWNsSXUzUTNYT1pYMTBwQ05tazNkUmgxWGJQVHc1dUxzMlJTZWhGX0t1UVJONEo5UXMyOUVJYVdJcmdRcjNCNXpCczlnQ0RtMEd2dTZMcVJZbXlyYmZhX0JKclBXUQ?oc=5</link>
       <guid isPermaLink="false">63aa4db6942bcee6</guid>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">b47325452ab05069</guid>
       <pubDate>Mon, 30 Nov 2026 19:40:01 +0000</pubDate>
       <description>分类: reset | 严重度: high | Hey @thsottiaux @JustinBleuel why wont Codex let me use a reset? The reset is expiring in a few minutes, so I thought I would apply it even though I&#x27;ve got plenty of usage left. cc @btibor91</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn&#x27;t support subscription sign-in. /plugin install claude-security@cl…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMHhiV200OUpIdFI1OEp4aXFvS0NBeG5tcFRTYnloM0hiVlpEcjBRSlhxMngyekxDTTMzOTROUEJaS25BbG5CZmM4ZGd0YlJoN211TnlMd1BaZzlYQWhIcQ?oc=5</link>
-      <guid isPermaLink="false">3d88867d1835b804</guid>
-      <pubDate>Mon, 30 Nov 2026 19:37:45 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn&#x27;t support subscription sign-in. /plugin install claude-security@cl…</description>
-    </item>
-    <item>
-      <title>[codex][BlockBeats] Codex预告明早8点重置全体用户额度，刚好撞上7点多到期的重置卡 - BlockBeats</title>
-      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HMEM4NENlMlktV3RISEJJYnQ1WW1pQWdOc0ZrNGxHdHpYMGNGS3l6bHJSSE1ZMkdpMWxMMDRoMWVObE1GZzNpRkdMZXpIRGNOVzJMd0JB?oc=5</link>
-      <guid isPermaLink="false">c38ffa4c63c4e4f6</guid>
-      <pubDate>Mon, 30 Nov 2026 15:45:00 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Codex预告明早8点重置全体用户额度，刚好撞上7点多到期的重置卡 BlockBeats</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][X.com] Some months ago ​I canceled every Anthropic and OpenAI subscription I had and moved my workload to DeepSeek v4.1 flash and GLM running on a local inference cluster, backed up by Gemini Pro. Honestly,…</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qT0dseW1TVFJ1LUtOTnpWdWVBR29BeXBvUGxhbDNHR0Q5TWVGekNNNGVxdkxBR2puZjgtSkppYkx3UThsUkZKLUp5am9CblBSd0lsY3NkTzRkcHpWNlRtQlBxOA?oc=5</link>
-      <guid isPermaLink="false">a1526f79643f45b9</guid>
-      <pubDate>Mon, 30 Nov 2026 11:23:19 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Some months ago ​I canceled every Anthropic and OpenAI subscription I had and moved my workload to DeepSeek v4.1 flash and GLM running on a local inference cluster, backed up by Gemini Pro. Honestly,…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] From December, ChatGPT and Codex pull from one shared usage limit on Plus and Pro. OpenAI says only its heaviest users will hit the wall sooner. The heaviest users pay you the most. Those are the cus…</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZS0FMYkVMVzNkWnQyWDY0VlVmUktENGFGN1B6MnluVVlyMG0yNGRSV1ZOay10TXQ5ZGp1TlR4VXJWOU9VN2RCNVJoSUg5M3lhemRPUkFfREc3dEVEeEhxcUZmZVEyYWs?oc=5</link>
-      <guid isPermaLink="false">b5c0f04240958650</guid>
-      <pubDate>Mon, 30 Nov 2026 11:02:29 +0000</pubDate>
-      <description>分类: quota | 严重度: high | From December, ChatGPT and Codex pull from one shared usage limit on Plus and Pro. OpenAI says only its heaviest users will hit the wall sooner. The heaviest users pay you the most. Those are the cus…</description>
-    </item>
-    <item>
-      <title>[claude-code][Meteora Web] Anthropic Claude功能详解，能做什么与套餐介绍 - Meteora Web</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxONkExSVpRRGRaU2syR082MER6Qjd5YU1HdGRUZXVSd19zUjdWYjZSOWlSNFZRay1wald6UG1NVHJ3akZFMDFpeWNuQTN1TldCWVk0VmFKUEIxcFBuYmZlTUJZN3RDdWx0RmdIY1Q3dy02SXBWWkRmQk5aZzBTek1xQWp6ODlQbHBLcFJYX19LTGtkeFB2X1E4?oc=5</link>
-      <guid isPermaLink="false">53df26b3ad8691e2</guid>
-      <pubDate>Mon, 30 Nov 2026 10:13:10 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Anthropic Claude功能详解，能做什么与套餐介绍 Meteora Web</description>
-    </item>
-    <item>
-      <title>[codex][光通信Pro] ChatGPT要和Codex共用额度，免费重置时代结束了- 产业链 - 光通信Pro</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE45RlE0VXhNOTBFbVVVX21VNFd3WkJ5VVRuSFVFTHV4ZVdoSUxGenNiVzRINXZ0UkVVOVdIWHdER0RiOFJqaVZJWUVHVjlsVlphekJYbUtHTQ?oc=5</link>
-      <guid isPermaLink="false">267b907591c4b3e8</guid>
-      <pubDate>Mon, 30 Nov 2026 09:13:40 +0000</pubDate>
-      <description>分类: quota | 严重度: high | ChatGPT要和Codex共用额度，免费重置时代结束了- 产业链 光通信Pro</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] i switched from Claude Max to Google Ultra last week. my honest review: - Neon is faster - the quota lasts longer than I expected - Antigravity is really good - but I still went back to Claude every…</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kY2tqdGFEdG81YkhHd3lycHdxckxrUHlyRlFiUnNLQkNFVHF4TF9SMDd3SHJac3NEMHVzdXRYUUlSYk9YSDZSZjV1eDlRUDRiX1NzcHNnSTNFY1hubEE?oc=5</link>
-      <guid isPermaLink="false">de3d633ad43baba3</guid>
-      <pubDate>Mon, 30 Nov 2026 05:40:48 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | i switched from Claude Max to Google Ultra last week. my honest review: - Neon is faster - the quota lasts longer than I expected - Antigravity is really good - but I still went back to Claude every…</description>
     </item>
   </channel>
 </rss>
