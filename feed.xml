@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:29:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:28:23 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #56450 [Feature Request] Allow Capped Rollover of Unused 5-Hour Codex Quota</title>
+      <link>https://github.com/openai/codex/issues/56450</link>
+      <guid isPermaLink="false">39a99be19e0b9f59</guid>
+      <pubDate>Wed, 02 Dec 2026 18:50:02 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary Please allow unused included Codex usage from a 5-hour window to roll over into a small, capped balance, rather than expiring entirely when that window resets. This is a request for limited rollover, not unlimited banking or an increase to the overall weekly allowance. Problem Development work is often bursty. Some days I barely use Codex, while on others I need a long…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #34035 Make the temporary removal of the 5-hour usage limit permanent</title>
+      <link>https://github.com/openai/codex/issues/34035</link>
+      <guid isPermaLink="false">97ca345b7366e8a4</guid>
+      <pubDate>Wed, 02 Dec 2026 18:46:25 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Feature request Please make the current temporary removal of Codex&#x27;s 5-hour usage restriction permanent for Plus, Pro, and Business plans, while retaining the existing weekly usage allowance. Context On July 12, 2026, Tibo Sottiaux announced that OpenAI was temporarily removing the 5-hour usage-limit restriction while rolling out GPT-5.6 efficiency improvements: https://x.com/…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #97727 [BUG] Max subscriber: web/desktop login redirected to claude.ai/onboarding (&quot;create account&quot;) for existing account; mobile apps work — no human response for 7 days</title>
       <link>https://github.com/anthropics/claude-code/issues/97727</link>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">67f8a8613dca6c6d</guid>
       <pubDate>Tue, 01 Dec 2026 01:50:13 +0000</pubDate>
       <description>分类: quota | 严重度: high | OpenAI拟整合ChatGPT“聊天”和“工作”体验，Pro用户质疑额度合并影响对话体验 디지털투데이</description>
-    </item>
-    <item>
-      <title>[codex][X.com] My banked Codex reset was set to expire today. OpenAI blocked me from using it: &quot;Your usage does not need a reset right now.&quot; Policy says you have to burn over 20% of your quota first. I was at ~18%,…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PcFpkWTZzeG05R09KSkRWRkJBNEl3dFRnNGVpUVN3RjFlWmVTZk0zdVNzYWtHUUFLNjdmSFhabE5HTGMyVmQ3dDZxbzlUQXBXRkpJQVdMUzZZZzZMNHhqWA?oc=5</link>
-      <guid isPermaLink="false">f2db0b10b31effac</guid>
-      <pubDate>Mon, 30 Nov 2026 21:24:33 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | My banked Codex reset was set to expire today. OpenAI blocked me from using it: &quot;Your usage does not need a reset right now.&quot; Policy says you have to burn over 20% of your quota first. I was at ~18%,…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] Hey @thsottiaux @JustinBleuel why wont Codex let me use a reset? The reset is expiring in a few minutes, so I thought I would apply it even though I&#x27;ve got plenty of usage left. cc @btibor91</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE80MEE2TmVSM25RRU9fUDdRRUx1UDZvMzF0ek9xdXpSdG8zbUY3WG8tamRsWFNEZ3NsQVZGSmlWRWNGUzVFdXdsX2gtTEhodXFQUWVQc2tFUldmVGhJNU1CNzd6QXYxQQ?oc=5</link>
-      <guid isPermaLink="false">b47325452ab05069</guid>
-      <pubDate>Mon, 30 Nov 2026 19:40:01 +0000</pubDate>
-      <description>分类: reset | 严重度: high | Hey @thsottiaux @JustinBleuel why wont Codex let me use a reset? The reset is expiring in a few minutes, so I thought I would apply it even though I&#x27;ve got plenty of usage left. cc @btibor91</description>
     </item>
   </channel>
 </rss>
