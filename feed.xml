@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:22:43 +0000</lastBuildDate>
+    <item>
+      <title>[codex][www.arch-web.com.tw] OpenAI 正在让更多 ChatGPT 订阅者访问其点代理 - www.arch-web.com.tw</title>
+      <link>https://news.google.com/rss/articles/CBMiuwJBVV95cUxNaW94MFg5bFc1UkZPMXVtVlF4RjlwNjZiUm1LY0dYVDFaNzFST3J2YngtalFHTmJrS1VMRkFRalpDM1pqMUE2QlhWSHF4dElPYUwyZkI4NTZfbHdoWVJPTXQzWTNic1VZN1Bwa1NaSEVmVHNhMlZ1RWdkdE1ONmZVdV9PM3R1MUJrckhZOXpJUE5hQ1phMkEtZUNTTHZMWl82Ny1sb1J3SEFob0tHOHVocG95WFFKcXRpMHBISDZEU1dOQW5yMDh5Ym9FdWljc2xLU0xDOWJaV0lRQkZKeW5lbHB3NE1haGUxaTNHendQTTdhMWJvc3N0QkJpcndjSUlEM1VtUHNxbVN3b2xaaHBrektHREdndG1uYWZWVDVraksyR25xSTJKbWhDZ1NTR2ZRZENMZGJ6WU1TTmM?oc=5</link>
+      <guid isPermaLink="false">3d11985b835c7234</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:07 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | OpenAI 正在让更多 ChatGPT 订阅者访问其点代理 www.arch-web.com.tw</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
+      <link>https://github.com/openai/codex/issues/63861</link>
+      <guid isPermaLink="false">1f18941a8674c26b</guid>
+      <pubDate>Wed, 02 Dec 2026 15:01:28 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!</title>
       <link>https://github.com/openai/codex/issues/58742</link>
@@ -161,6 +175,20 @@
       <description>分类: quota | 严重度: high | @OpenAI @OpenAIDevs @thsottiaux Feature request: Configurable usage reserves for Codex CLI Goals. With the rollout of shared usage limits across ChatGPT and Codex, users need a simple way to preserve…</description>
     </item>
     <item>
+      <title>[claude-code][X.com] i used up claude code ultra usage in 5 days. time to use my last weekly reset, which expires in a few days anyway.</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iMzM0MWdmeFVDOTJLZ1pRX1Y0QUVsU1pJempLQjdXUUtuZU1PbUZMTUlnalk0QmdWbU1uR3RWSnRjLXd4anYySTZjMVl4Wllud2V3a1ludjlzbnRLU2l3?oc=5</link>
+      <guid isPermaLink="false">13299149863cf56e</guid>
+      <pubDate>Wed, 02 Dec 2026 09:47:37 +0000</pubDate>
+      <description>分类: reset | 严重度: high | i used up claude code ultra usage in 5 days. time to use my last weekly reset, which expires in a few days anyway.</description>
+    </item>
+    <item>
+      <title>[codex][UA.NEWS] OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch - UA.NEWS</title>
+      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHc0THlzVDlXWkl0bl9KUlV6aGhyNi1TZF9EUFE5WHM3YWd6Qms2VHI3akg5cEhzTlhMVWM0U2xteDBUcUlpdHJTNGNla3NLRFJmWG85NHRwM3ZteEZtSVpBbm5CbmxoTkRkdWVrMFJjOFJrRWVzOFd5ZDJJZXZPTEw1Mll2M05uOFlvMUhnbThTejEwMUVLMVR0WWYzamRYZ1hmeFpZd2tHQ011bFE?oc=5</link>
+      <guid isPermaLink="false">f0ab736c2ceaa5a9</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch UA.NEWS</description>
+    </item>
+    <item>
       <title>[codex][X.com] Tibo Confirmed the first global Codex quota RESET has just finished rolling out, and OpenAI is already giving everyone ANOTHER RESET TOMORROW EOD! Meanwhile, Google reset Gemini quotas for all Antigr…</title>
       <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ck82TThrVjl6ZUt4X0lOS3VsSGJ6U3JwQUJTamQ2ai1aamkxeWUyVXE5TUotbnNuOVhYUkh2VzN3MU1ROWxWTWJ6ZXVXWnRaMm1nNk9qbEFRYWk0bWln?oc=5</link>
       <guid isPermaLink="false">c8865c9a1ff19f9a</guid>
@@ -308,6 +336,13 @@
       <description>分类: reset | 严重度: high | GPT-6.5 Nova coming soon? Tibo&#x27;s &quot;We&#x27;re so back&quot; Codex reset lands around 4 PM PT today. We checked the viral chart and past resets: so far it&#x27;s a weak launch clue. https://t.co/RnNlDcCB70 #OpenAI #C…</description>
     </item>
     <item>
+      <title>[claude-code][Pasquale Pillitteri] Claude Code令牌遭窃取，用量账单由受害者承担 - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVlzcDdvSGxxYzAwdUItZEdkWmdpcmo3NEhMLVpMZ05Zb2ZtdzFGdC04TWk2NnVzbmRlOTJpd21HS2lqMGpOMDVGdUxFOVVaaVdBb2NsWEpaZThhaWp1UllhV19MMzFJSzl6MkdTVjZHYkwyc09kVmxJTnc3SmpnNmxrdTNpSUpS?oc=5</link>
+      <guid isPermaLink="false">b245f677987f83a9</guid>
+      <pubDate>Tue, 01 Dec 2026 07:57:36 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Claude Code令牌遭窃取，用量账单由受害者承担 Pasquale Pillitteri</description>
+    </item>
+    <item>
       <title>[gemini][X.com] New Gemini Quota reset just landed for Antigravity users. Have fun with more of Gemini 4 Neon.</title>
       <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnTWNsSXUzUTNYT1pYMTBwQ05tazNkUmgxWGJQVHc1dUxzMlJTZWhGX0t1UVJONEo5UXMyOUVJYVdJcmdRcjNCNXpCczlnQ0RtMEd2dTZMcVJZbXlyYmZhX0JKclBXUQ?oc=5</link>
       <guid isPermaLink="false">63aa4db6942bcee6</guid>
@@ -320,6 +355,13 @@
       <guid isPermaLink="false">fd882c8831988484</guid>
       <pubDate>Tue, 01 Dec 2026 06:19:52 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolida…</description>
+    </item>
+    <item>
+      <title>[codex][디지털투데이] OpenAI拟整合ChatGPT“聊天”和“工作”体验，Pro用户质疑额度合并影响对话体验 - 디지털투데이</title>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSERDaUV3MjhHOVVIX3NzU25TS3NONm53SW1fUGN3NXJlRTJFTXRjMUFqeHNIaXM0dDhSY2Z3c0Q3Ri0zcHdSMkJILV81SXVfaDdkYTRsOFYtUlFvWkdZelZaLXBTQjRvTlhSdnUxZHJ0blMxUk9XLUxiZDlNc3g2WVBhR0RIQ09nbW9ycnBTcEQtSktXeVhLNW5UOFFRN3BUV0wwNFJvdTcwazJYNUQ4SUlWc2h5MmZnamNEdm1iY0dJZmRYVmZHUw?oc=5</link>
+      <guid isPermaLink="false">67f8a8613dca6c6d</guid>
+      <pubDate>Tue, 01 Dec 2026 01:50:13 +0000</pubDate>
+      <description>分类: quota | 严重度: high | OpenAI拟整合ChatGPT“聊天”和“工作”体验，Pro用户质疑额度合并影响对话体验 디지털투데이</description>
     </item>
     <item>
       <title>[codex][X.com] My banked Codex reset was set to expire today. OpenAI blocked me from using it: &quot;Your usage does not need a reset right now.&quot; Policy says you have to burn over 20% of your quota first. I was at ~18%,…</title>
@@ -350,6 +392,13 @@
       <description>分类: reset,quota | 严重度: high | Codex预告明早8点重置全体用户额度，刚好撞上7点多到期的重置卡 BlockBeats</description>
     </item>
     <item>
+      <title>[claude-code,codex,gemini][X.com] Some months ago ​I canceled every Anthropic and OpenAI subscription I had and moved my workload to DeepSeek v4.1 flash and GLM running on a local inference cluster, backed up by Gemini Pro. Honestly,…</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qT0dseW1TVFJ1LUtOTnpWdWVBR29BeXBvUGxhbDNHR0Q5TWVGekNNNGVxdkxBR2puZjgtSkppYkx3UThsUkZKLUp5am9CblBSd0lsY3NkTzRkcHpWNlRtQlBxOA?oc=5</link>
+      <guid isPermaLink="false">a1526f79643f45b9</guid>
+      <pubDate>Mon, 30 Nov 2026 11:23:19 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Some months ago ​I canceled every Anthropic and OpenAI subscription I had and moved my workload to DeepSeek v4.1 flash and GLM running on a local inference cluster, backed up by Gemini Pro. Honestly,…</description>
+    </item>
+    <item>
       <title>[codex][X.com] From December, ChatGPT and Codex pull from one shared usage limit on Plus and Pro. OpenAI says only its heaviest users will hit the wall sooner. The heaviest users pay you the most. Those are the cus…</title>
       <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZS0FMYkVMVzNkWnQyWDY0VlVmUktENGFGN1B6MnluVVlyMG0yNGRSV1ZOay10TXQ5ZGp1TlR4VXJWOU9VN2RCNVJoSUg5M3lhemRPUkFfREc3dEVEeEhxcUZmZVEyYWs?oc=5</link>
       <guid isPermaLink="false">b5c0f04240958650</guid>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">de3d633ad43baba3</guid>
       <pubDate>Mon, 30 Nov 2026 05:40:48 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | i switched from Claude Max to Google Ultra last week. my honest review: - Neon is faster - the quota lasts longer than I expected - Antigravity is really good - but I still went back to Claude every…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] I dropped my Google Antigravity subscription immediately I don’t need this headache from their AI team when I’m trying to publish Android apps and run a YouTube channel</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ETEZFTGVQREY1WlFmbGd3RWZ6S1kxREp3eDVITVo5X3k0TThTV3hVUHhod1hDLWtfcnNjWEZKcU1FdGVLRENEOVNGZ3B1UUJjcmxIVkNfOVlNSmhrMUZMM3Rn?oc=5</link>
-      <guid isPermaLink="false">2550e351f4223ab3</guid>
-      <pubDate>Sun, 29 Nov 2026 20:21:56 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | I dropped my Google Antigravity subscription immediately I don’t need this headache from their AI team when I’m trying to publish Android apps and run a YouTube channel</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Something changed with Antigravity’s quota. Either Google cut the allowance or changed how usage is being counted and I’m seeing it even on Ultra 20x. Here’s what I’ve noticed: 1. The same workload s…</title>
-      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE1IVUc0VzhXanpxRnRXZE9ETHExNkdJQndOeHhnSzFKQmszRVpwQk4tQ3pSRzNKa3QtZFhSOEgxUWpzTjl6aWdqUXhBbER1NmxBY3N0czF6LUM0WkY3ZlBFVUpCUmdYRHpqY2ltNHppWm8?oc=5</link>
-      <guid isPermaLink="false">d235d140d166d367</guid>
-      <pubDate>Sun, 29 Nov 2026 19:39:57 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Something changed with Antigravity’s quota. Either Google cut the allowance or changed how usage is being counted and I’m seeing it even on Ultra 20x. Here’s what I’ve noticed: 1. The same workload s…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] Claude Code can now search X for you! Introducing the grok-bot mod for Claude Code. It uses your existing Grok Bot subscription to hand off any tasks via a webhook routine. This lets you use Grok Bot…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yNHNQb0pxclJyOFZEcWxEYjY4bmxJeEpmVEQzUUtjMGdqRzEtM2FUQWJZNTdvUUVEQ3lEWlBPMFZHTjNlZGNsNkk4SnA0ZXZDaU5rZHJMSzd3THhZNy1aRw?oc=5</link>
-      <guid isPermaLink="false">4e86f6834182e057</guid>
-      <pubDate>Sun, 29 Nov 2026 19:32:12 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude Code can now search X for you! Introducing the grok-bot mod for Claude Code. It uses your existing Grok Bot subscription to hand off any tasks via a webhook routine. This lets you use Grok Bot…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][X.com] Vibe coding tip: A cost-efficient Claude Code + Codex + Gemini agent team, orchestrated by Opus 5.5. Split by quota and cost. When Codex&#x27;s weekly quota runs low, Claude takes over review, and token-h…</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE50MGN5VDgzMmFjU29wQU5JRTVISnk0R0k1MWNxTDk3WU41QXE2OEY2MGhEakZweENYbG1WNEhqTUJDdUhMdUx6eUhaTFdNU1ZBN2VJelBmSVBtZGhvWlE?oc=5</link>
-      <guid isPermaLink="false">8fd230728aba55a0</guid>
-      <pubDate>Sun, 29 Nov 2026 15:00:03 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Vibe coding tip: A cost-efficient Claude Code + Codex + Gemini agent team, orchestrated by Opus 5.5. Split by quota and cost. When Codex&#x27;s weekly quota runs low, Claude takes over review, and token-h…</description>
-    </item>
-    <item>
-      <title>[gemini][GitHub · google-gemini/gemini-cli] #30531 [Bug] Disproportionately fast weekly usage limit exhaustion on Google AI Pro ($20/mo)</title>
-      <link>https://github.com/google-gemini/gemini-cli/issues/30531</link>
-      <guid isPermaLink="false">e19c69b4f8bf2f86</guid>
-      <pubDate>Sun, 29 Nov 2026 12:10:50 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary Disproportionately fast weekly usage limit exhaustion on Google AI Pro ($20/mo) in Antigravity compared to equivalent $20/mo plans. Description On the Google AI Pro ($20/month) subscription in Antigravity (macOS), I am hitting the weekly usage limit extremely fast (within 1–2 days), even when performing relatively simple tasks with fewer prompts and shorter context win…</description>
-    </item>
-    <item>
-      <title>[claude-code][CSDN] Claude Code永久提升标准周限额，AI编码工具迈向生产友好期 - CSDN</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XejlvdU9uX29QT1pyM2RNdVd5dkpCUkJiVFB4NzNwMFZ2V2NoWnJqd1FJMmVMaGtVOU8xUTd2WVhYZk1tcXp5MnBXd1pSZTBpU28zX193MUNwSC1iOTMw?oc=5</link>
-      <guid isPermaLink="false">924301712749e7b7</guid>
-      <pubDate>Sun, 29 Nov 2026 11:08:17 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Claude Code永久提升标准周限额，AI编码工具迈向生产友好期 CSDN</description>
-    </item>
-    <item>
-      <title>[claude-code][CSDN] Claude Code每周限额下调17%，开发者如何优化与应对？ - CSDN</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1POUFab1FDQlBmV2c4S0hVWXp3X1A5b09lQ1c0eVlsM3llRDdoZ3d5TGo0eFB3SUZ0U3RDTl9YUVRQVXNGeDR5c2dGTDE1bUtIWEZUZG82SjB2TUpDVkxZ?oc=5</link>
-      <guid isPermaLink="false">6ca976e882bc66a2</guid>
-      <pubDate>Sun, 29 Nov 2026 08:03:50 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Claude Code每周限额下调17%，开发者如何优化与应对？ CSDN</description>
     </item>
   </channel>
 </rss>
