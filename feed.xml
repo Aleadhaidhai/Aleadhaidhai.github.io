@@ -5,13 +5,55 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:34:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:33:36 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
+      <link>https://github.com/anthropics/claude-code/issues/111886</link>
+      <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
+      <pubDate>Wed, 02 Dec 2026 23:20:23 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Wed, 02 Dec 2026 23:08:43 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #105268 [Feature Request] Reduce memory footprint for concurrent sessions and enable subscription auth for third-party clients</title>
+      <link>https://github.com/anthropics/claude-code/issues/105268</link>
+      <guid isPermaLink="false">c41f234c43ceb3a6</guid>
+      <pubDate>Wed, 02 Dec 2026 22:12:30 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Feature request: lower memory footprint for concurrent sessions + subscription auth for third-party clients 1. Problem Running Claude Code as an agent swarm (~20 concurrent sessions) costs ~20GB of RAM. Every session is a full standalone process with its own copies of MCP servers and language servers, nothing shared. Memory scales linearly with session count, which makes swarm…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #34035 Make the temporary removal of the 5-hour usage limit permanent</title>
       <link>https://github.com/openai/codex/issues/34035</link>
       <guid isPermaLink="false">97ca345b7366e8a4</guid>
       <pubDate>Wed, 02 Dec 2026 20:47:43 +0000</pubDate>
       <description>分类: quota | 严重度: high | Feature request Please make the current temporary removal of Codex&#x27;s 5-hour usage restriction permanent for Plus, Pro, and Business plans, while retaining the existing weekly usage allowance. Context On July 12, 2026, Tibo Sottiaux announced that OpenAI was temporarily removing the 5-hour usage-limit restriction while rolling out GPT-5.6 efficiency improvements: https://x.com/…</description>
+    </item>
+    <item>
+      <title>[codex][新浪财经] 刚刚，ChatGPT Pro 额度官宣翻倍，但免费重置可能要没了 - 新浪财经</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNUG8wZG1BSmpfdjcyY0ZkemJFRGFuYjhZcGM2ZkZ3VjB0Y3dHcG8tU3c5ZTRnU2w4UXp6aWJEbWUwRzJwc1F2MEpsOERQSndmbkxFUzhhWU1EZEhQOEEzdkJiUlNDQm9FVlJqUlBXR2ZqYTlGbDFRV25Pc1pyQmg2MWppX3VjQTQ?oc=5</link>
+      <guid isPermaLink="false">e6bd9d8fefc999ca</guid>
+      <pubDate>Wed, 02 Dec 2026 19:52:47 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 刚刚，ChatGPT Pro 额度官宣翻倍，但免费重置可能要没了 新浪财经</description>
+    </item>
+    <item>
+      <title>[codex][X.com] 🚨 Why is OpenAI suddenly being So generous to Users again? 👀 Look at what&#x27;s happening since yesterday: → Two Codex resets back to back. → Dots expanding to Plus users. → Dots rolling out to Europe. →…</title>
+      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iaTl4YV91MTVZeTlHb0ZxT2dEWGZYVWlzVzJjRzgyaEtKVUt4cDlxemdadnhtUElqX0g0U1FQV2V5eFotQ0M5bEd4MjBlWXFKUG1oMUNqbzlZUHZRRm9GOEloRWlEOVU?oc=5</link>
+      <guid isPermaLink="false">af671a4236b8975e</guid>
+      <pubDate>Wed, 02 Dec 2026 19:48:25 +0000</pubDate>
+      <description>分类: reset,subscription | 严重度: high | 🚨 Why is OpenAI suddenly being So generous to Users again? 👀 Look at what&#x27;s happening since yesterday: → Two Codex resets back to back. → Dots expanding to Plus users. → Dots rolling out to Europe. →…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][news.lavx.hu] e2e 0.23 允许开发者通过自己的 Claude Code 或 Codex 订阅运行智能体测试 - news.lavx.hu</title>
+      <link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVcwSzFENkpEU3N6ZFFWR3pnUFRiX3phUGE1RC1oeG9qNTE0a0hQaGdQeEFkaWdpM3ZLTXN0a3ZRd1FCaGxmRTIwQ09aVldtTW1MTmI3WU9OMTF5c2FjbHJsRy0tY2JqMXhjZ3E3WXRyRk9OVWdTX3FmeHBBTUp4S0VETDNOQnBQY2dDZ0RKYzcyOGk3WlhEcEhCVmlBLXduYndpa0hwSnZHTlgzcEZ2dEI1V1hDMG56alpVRmtXVHhyTVZHSXdHMmg3MG92a1JrZzV4Zk1UYw?oc=5</link>
+      <guid isPermaLink="false">20e8e1f26dd2e3da</guid>
+      <pubDate>Wed, 02 Dec 2026 18:50:22 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | e2e 0.23 允许开发者通过自己的 Claude Code 或 Codex 订阅运行智能体测试 news.lavx.hu</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #56450 [Feature Request] Allow Capped Rollover of Unused 5-Hour Codex Quota</title>
@@ -84,13 +126,6 @@
       <description>分类: quota,subscription | 严重度: high | Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Wed, 02 Dec 2026 14:50:20 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #65266 Codex CLI with ChatGPT Plus persistently returns &quot;Selected model is at capacity&quot; across all GPT-6.x/GPT-5.6 models</title>
       <link>https://github.com/openai/codex/issues/65266</link>
       <guid isPermaLink="false">158e83d99ed7aeda</guid>
@@ -131,13 +166,6 @@
       <guid isPermaLink="false">5827d452171e83ab</guid>
       <pubDate>Wed, 02 Dec 2026 12:35:47 +0000</pubDate>
       <description>分类: subscription,billing | 严重度: high | What&#x27;s happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic&#x27;s own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
-      <link>https://github.com/anthropics/claude-code/issues/111886</link>
-      <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
-      <pubDate>Wed, 02 Dec 2026 12:35:08 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113513 [Bug] Single prompt spawns dozens of subagents unprompted, consuming &gt;60% of weekly limit</title>
@@ -257,6 +285,13 @@
       <guid isPermaLink="false">2d8f868317da2ba2</guid>
       <pubDate>Wed, 02 Dec 2026 06:53:04 +0000</pubDate>
       <description>分类: reset | 严重度: high | Codex just did a global usage reset. And another one tomorrow, &quot;by EOD&quot;. Half my timeline is celebrating like it&#x27;s payday :) It&#x27;s basicallyyyy a slot machine: - Limits got tighter a week ago - Then a…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] claude users, thank me later a step by step guide to get Claude PRO for free in 2026 no credit card. no subscription you&#x27;re welcome 🫶🏼</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tOUlCUTVqRUtEaUgtYWNNM0pjSWwycHBPWXFTRHVRQ3ZaOEVyTFVXNmg0REdJWFR5bHJFbmlrV2x6TUZCUXdKTTh4dE1zQUZLeWZRcGIxYjdSREtM?oc=5</link>
+      <guid isPermaLink="false">d41b7a05ad726883</guid>
+      <pubDate>Wed, 02 Dec 2026 05:42:37 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | claude users, thank me later a step by step guide to get Claude PRO for free in 2026 no credit card. no subscription you&#x27;re welcome 🫶🏼</description>
     </item>
     <item>
       <title>[claude-code][Claude Status] [Claude Status · resolved] Delays in the arrival of purchased Claude credits</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">9e08c316ad095d55</guid>
       <pubDate>Tue, 01 Dec 2026 08:07:16 +0000</pubDate>
       <description>分类: reset | 严重度: high | GPT-6.5 Nova coming soon? Tibo&#x27;s &quot;We&#x27;re so back&quot; Codex reset lands around 4 PM PT today. We checked the viral chart and past resets: so far it&#x27;s a weak launch clue. https://t.co/RnNlDcCB70 #OpenAI #C…</description>
-    </item>
-    <item>
-      <title>[claude-code][Pasquale Pillitteri] Claude Code令牌遭窃取，用量账单由受害者承担 - Pasquale Pillitteri</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVlzcDdvSGxxYzAwdUItZEdkWmdpcmo3NEhMLVpMZ05Zb2ZtdzFGdC04TWk2NnVzbmRlOTJpd21HS2lqMGpOMDVGdUxFOVVaaVdBb2NsWEpaZThhaWp1UllhV19MMzFJSzl6MkdTVjZHYkwyc09kVmxJTnc3SmpnNmxrdTNpSUpS?oc=5</link>
-      <guid isPermaLink="false">b245f677987f83a9</guid>
-      <pubDate>Tue, 01 Dec 2026 07:57:36 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Claude Code令牌遭窃取，用量账单由受害者承担 Pasquale Pillitteri</description>
-    </item>
-    <item>
-      <title>[codex][X.com] 🚨 ChatGPT Plus and Pro coders !! Starting today, December 1, ChatGPT and Codex pull from ONE shared usage pool. OpenAI says only the heaviest users will hit the wall sooner — right after raising GPT-…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE04LVN4NkVjdEYzaU5vYUZGdVJVMnVucGtCdjhuQkI3QXRzS0hENVFsbnBKN2xMc0pCQ1JfM2tJQTg4MElzN0N4ajd0WncwbTIzdF9VOTNCQXFzdnpHVkh2dw?oc=5</link>
-      <guid isPermaLink="false">6e75573760ce4ea0</guid>
-      <pubDate>Tue, 01 Dec 2026 07:25:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | 🚨 ChatGPT Plus and Pro coders !! Starting today, December 1, ChatGPT and Codex pull from ONE shared usage pool. OpenAI says only the heaviest users will hit the wall sooner — right after raising GPT-…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] New Gemini Quota reset just landed for Antigravity users. Have fun with more of Gemini 4 Neon.</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnTWNsSXUzUTNYT1pYMTBwQ05tazNkUmgxWGJQVHc1dUxzMlJTZWhGX0t1UVJONEo5UXMyOUVJYVdJcmdRcjNCNXpCczlnQ0RtMEd2dTZMcVJZbXlyYmZhX0JKclBXUQ?oc=5</link>
-      <guid isPermaLink="false">63aa4db6942bcee6</guid>
-      <pubDate>Tue, 01 Dec 2026 06:34:58 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | New Gemini Quota reset just landed for Antigravity users. Have fun with more of Gemini 4 Neon.</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolida…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tVERGQjlHVTdxQUhtNGNyeU83eS1Ma05VdjI0SGhVbFRuMjUzbjNvS3pLWHFRVzhTUlBidDFQblROdTh6RHROSTlScjM5ZW55bUNRLWM2djQ1VEFNQTdZQQ?oc=5</link>
-      <guid isPermaLink="false">fd882c8831988484</guid>
-      <pubDate>Tue, 01 Dec 2026 06:19:52 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolida…</description>
-    </item>
-    <item>
-      <title>[codex][디지털투데이] OpenAI拟整合ChatGPT“聊天”和“工作”体验，Pro用户质疑额度合并影响对话体验 - 디지털투데이</title>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSERDaUV3MjhHOVVIX3NzU25TS3NONm53SW1fUGN3NXJlRTJFTXRjMUFqeHNIaXM0dDhSY2Z3c0Q3Ri0zcHdSMkJILV81SXVfaDdkYTRsOFYtUlFvWkdZelZaLXBTQjRvTlhSdnUxZHJ0blMxUk9XLUxiZDlNc3g2WVBhR0RIQ09nbW9ycnBTcEQtSktXeVhLNW5UOFFRN3BUV0wwNFJvdTcwazJYNUQ4SUlWc2h5MmZnamNEdm1iY0dJZmRYVmZHUw?oc=5</link>
-      <guid isPermaLink="false">67f8a8613dca6c6d</guid>
-      <pubDate>Tue, 01 Dec 2026 01:50:13 +0000</pubDate>
-      <description>分类: quota | 严重度: high | OpenAI拟整合ChatGPT“聊天”和“工作”体验，Pro用户质疑额度合并影响对话体验 디지털투데이</description>
     </item>
   </channel>
 </rss>
