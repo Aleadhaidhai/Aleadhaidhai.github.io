@@ -5,13 +5,118 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:37:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:18:22 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
+      <link>https://github.com/openai/codex/issues/64986</link>
+      <guid isPermaLink="false">753f12271165ec12</guid>
+      <pubDate>Thu, 03 Dec 2026 04:13:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · OpenAI] Dots 全量给 Plus 了，上次灰度没刷到的可以去看看了</title>
+      <link>https://www.v2ex.com/t/1261863</link>
+      <guid isPermaLink="false">8918097d87401cd1</guid>
+      <pubDate>Thu, 03 Dec 2026 04:09:41 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 11 月那会儿 Plus 只是灰度 Dots，我当时还发帖问有没有人刷到。 昨晚 OpenAI 发了公告，Plus 全量开放了。 之前想用 Dots 基本只能上 Pro，一个月 100 刀。 现在 20 刀的 Plus 就能用，门槛低了一大截。 就是不知道临时额度收回去以后，Plus 的量够不够日常用。 已经用上的老哥，Plus 的额度大概能撑多久？ 跟 Pro 比，体验差得多吗？</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63055 ChatGPT Pro account</title>
+      <link>https://github.com/openai/codex/issues/63055</link>
+      <guid isPermaLink="false">2527282735e85cf8</guid>
+      <pubDate>Thu, 03 Dec 2026 04:07:04 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What version of Codex CLI is running? Codex CLI 0.171.0 (Windows). What subscription do you have? ChatGPT Pro account Which model were you using? gpt-6.2-astra and gpt-6-astra are rejected with: &quot;The &#x27;gpt-6.2-astra&#x27; model is not supported when using Codex with a ChatGPT account. What platform is your computer? The model list the server sends for my account (models_cache.json)…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] 「官转直连」12 月福袋领取 Newape.AI 中转站 低价｜稳定｜防封</title>
+      <link>https://www.v2ex.com/t/1261859</link>
+      <guid isPermaLink="false">101d3d717f2bdc5b</guid>
+      <pubDate>Thu, 03 Dec 2026 04:00:12 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 自建中转站，支持 OpenAI / Claude / Gemini .... 「更高效、更低成本地使用企业级 AI 」 一站式接入自由调度写作、思考、编程，或把 AI 接入你的应用。 「企业级稳定保障！ 企业级稳定保障」欢迎体验测试~，中转防封率遥遥领先支持开票对公。 大家好 👋 12 月活动 Token 已开放领取，新用户通道同步开启。 注册激活后在本帖回复你的账号 id （最低充 3💲激活）即可叠加获得福袋： 🎁 $5 体验 Token 之前已获得赠送订阅额度的账号，亦可重复参与体验，请关注后续活动。 欢迎大家试用体验，也欢迎提出建议和反馈。可加 Q 群交流：1134429751 活动截止 12 月 12 日 网站地址： https://newape.ai</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113689 [BUG] Desktop app (Code tab): stale &quot;usage limit reached&quot; UI made me use my limit reset twice</title>
+      <link>https://github.com/anthropics/claude-code/issues/113689</link>
+      <guid isPermaLink="false">9e6148ea063c608a</guid>
+      <pubDate>Thu, 03 Dec 2026 03:59:28 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | In the Claude desktop app (Code tab) on Windows, after reaching the usage limit, one part of the UI kept showing &quot;usage limit reached&quot; while another part already showed the limit as available. Because of this stale state I used the limit reset twice in a row. Both times almost the full limit was still unused, so the second reset was wasted and I lost my free reset. What Should…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 程序员] codex 额度今天重置，你蹬完了嘛？</title>
+      <link>https://www.v2ex.com/t/1261857</link>
+      <guid isPermaLink="false">07f7790cf89d195b</guid>
+      <pubDate>Thu, 03 Dec 2026 03:57:43 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | 12 月 3 日 16:00（下午 4:00） Tibo: 传播花了更长一段时间，但已经全部完成。明天，我们会再次重置。只会说会在 EOD 之前，而不是一个具体时间，以便多留一点灵活性。</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111743 Max plan: unexpired limit resets (which cover Claude Code usage) removed without redemption — 3+ accounts affected, no support path</title>
+      <link>https://github.com/anthropics/claude-code/issues/111743</link>
+      <guid isPermaLink="false">583a74fabe24def0</guid>
+      <pubDate>Thu, 03 Dec 2026 03:44:51 +0000</pubDate>
+      <description>分类: reset,subscription | 严重度: high | Limit resets apply across the whole account, including Claude Code usage. On my Max account they have disappeared before their expiry dates, and support cannot investigate. Opening this as a new issue because #110052 was auto-closed by the bot, and at least three Max users have now reported the same thing (see #110052 and the comment there from Nov 21). - Plan: Max, no downgra…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 推广] 智友社补库存啦，Gemini Ultra 稳定正规渠道直充（质保订阅），欢迎您的试用反馈！</title>
+      <link>https://www.v2ex.com/t/1261852</link>
+      <guid isPermaLink="false">16e497e8e7b2291d</guid>
+      <pubDate>Thu, 03 Dec 2026 03:43:53 +0000</pubDate>
+      <description>分类: subscription,account | 严重度: high | 智友社补库存啦： Gemini Ultra 稳定正规渠道直充 1（质保订阅，封号不质保，不支持提前续费），欢迎您的试用反馈！ Gemini Ultra 5X 链接： https://wzyp.cn/item/gnktxa ，价格调整到 398.88 元 Gemini Ultra 20X 链接： https://wzyp.cn/item/cfaa2v ，价格调整到 588.88 元 （支持支付宝、微信） 欢迎您加入： 我们的官方 QQ 开放交流 3 群：27078264 我们的官方 TG 开放交流群： https://t.me/+fzIWsUSbcq1kMDYx 我们的官方 店铺地址： https://wzyp.cn/shop/ai2you</description>
+    </item>
+    <item>
+      <title>[codex][X.com] OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</title>
+      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdWpOWFZBa1M2MGFJTVVvaTUwMDNtanY5R2RCMmVhejE2R2NMN3I0MGIyUUZkbzlUOW1vVzY1NXh0bnhiNFJDU0VVaGFzZERSZkFaV0dVNA?oc=5</link>
+      <guid isPermaLink="false">3b5c0da4ec343658</guid>
+      <pubDate>Thu, 03 Dec 2026 03:42:22 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Thu, 03 Dec 2026 03:11:37 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · Google] antigravtiy 终于显示订阅了，分享下过程</title>
+      <link>https://www.v2ex.com/t/1261831</link>
+      <guid isPermaLink="false">33a020448457e686</guid>
+      <pubDate>Thu, 03 Dec 2026 03:03:39 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 之前发帖问过 [订阅后 gemini 有 pro 标志， antigravity 没有怎么办？] https://www.v2ex.com/t/1257313 后来为订阅 claude 开通了 u 卡（moth 的 glow 卡）用 u 卡绑了 googleplay 变成美国地区 另外把 google 账号也换成美区（很容易，随便写个申请就通过了） 再次登录 pro 标志就被点亮了，但还是用不了最新模型。不过今天打开 antigravity 发现所有模型都可以用了（周 2 转的地区，周 4 可用）</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][V2EX · 程序员] Codex / Claude Code 周额度一天耗光？有开发者审计了本地日志，7 天累计 127 亿 Token</title>
+      <link>https://www.v2ex.com/t/1261820</link>
+      <guid isPermaLink="false">5c4f9d708b68b0b9</guid>
+      <pubDate>Thu, 03 Dec 2026 02:48:51 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 最近在 Reddit（r/codex、r/ClaudeCode、r/AI_Agents）刷到一个挺有意思的排查案例，顺手整理一下，给同样重度用 Coding Agent 的 V 友参考。 起因：周额度一天用完 12 月 1 日，有位同时重度使用 Codex、Claude Code 和本地模型的开发者发现，自己的周额度大概一天就见底了。 他没有继续猜是不是供应商偷偷削减额度，而是自己写了个 Python 脚本，把本机过去 7 天的 Session、Automation 和 Memory 日志全扫了一遍。 审计数据（单台电脑 · 7 天本地记录） - 累计总量：127 亿 Token - Codex：89.7 亿 Token（占 70.6%），平均每轮 193K - Claude Code：37.3 亿 Token（占 29.4%），平均每轮 270K…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63138 GPT-6.2 Astra usage quota suddenly draining at least ~5x faster under comparable workloads since November 22</title>
+      <link>https://github.com/openai/codex/issues/63138</link>
+      <guid isPermaLink="false">16d6989e331309b8</guid>
+      <pubDate>Thu, 03 Dec 2026 02:15:16 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.169.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Astra What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? PowerShell Codex doctor report What issue are you seeing? Starting on the morning of November 22, 202…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #30546 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/30546</link>
+      <guid isPermaLink="false">ccecf2106ff5a74b</guid>
+      <pubDate>Thu, 03 Dec 2026 02:06:36 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.623.61825 What subscription do you have? Plus What platform is your computer? Darwin 25.6.0 arm64 arm What issue are you seeing? The 5.5 High model cannot be used because every task immediately fails with the following error: &quot;Selected model is at capacity. Please try a different model.&quot; The is…</description>
+    </item>
     <item>
       <title>[gemini][V2EX · 程序员] 菊花一紧！千万别随便退登你的谷歌老号！</title>
       <link>https://www.v2ex.com/t/1261776</link>
       <guid isPermaLink="false">32fa9060c334ee57</guid>
       <pubDate>Thu, 03 Dec 2026 01:29:31 +0000</pubDate>
       <description>分类: quota | 严重度: high | 转： 千万别随便退登你的谷歌老号！！！谷歌最近把“反向发短信”风控拉满了，连绑了 Authenticator 的老号都不认，国内卡发不出去直接锁死！！！ 这几天技术论坛里已经炸锅了，好多人养了七八年的老号，就因为切了个节点、清了次缓存或者换台设备重新登录，直接被关在门外。 以前验证都是谷歌给你发验证码，现在一触发高级风控，页面压根不给你输 6 位 Authenticator 动态码的机会，直接甩一个二维码出来，逼你拿手机扫码、主动往海外短号（比如 244444、96831）发一条带随机串的国际短信。 问题就在这。国内三大运营商的手机卡，基本发不出去海外短代码，哪怕开了国际漫游也经常扣了费网页没反应，整个验证页直接死循环。 谷歌这么干的原因其实很直白，就是为了封杀只能收码、不能主动发信的接码平台，防脚本批量起号薅 Gemini 这些 AI 服务的额度…</description>
+    </item>
+    <item>
+      <title>[codex][X.com] OpenAI&#x27;s Nov 26 billing fix cut the value of every ChatGPT Pro tier on GPT-6.2 by 25-44%. Since launch, GPT-6.2 usage had been under-charged, in subscribers&#x27; favor. On Pro 200, a month of GPT-6.2 Sol…</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE56OUFqOFlmZlVkeWpjVS1RX29lYzVzV1pLMHlZcjN1b254UTE3NF83M091NzhMTm4zUDM2RWc3MUwtempfZEJXOFZrdldwNEdVMk56aWtEQnV2OVdza2F3SUlyNU8?oc=5</link>
+      <guid isPermaLink="false">2cd064f79415f353</guid>
+      <pubDate>Thu, 03 Dec 2026 01:04:21 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | OpenAI&#x27;s Nov 26 billing fix cut the value of every ChatGPT Pro tier on GPT-6.2 by 25-44%. Since launch, GPT-6.2 usage had been under-charged, in subscribers&#x27; favor. On Pro 200, a month of GPT-6.2 Sol…</description>
     </item>
     <item>
       <title>[codex][V2EX · Codex] 因为 codex 的两次连续重置，感觉自己仿佛是 AI 的人形生物电池</title>
@@ -33,6 +138,13 @@
       <guid isPermaLink="false">c41f234c43ceb3a6</guid>
       <pubDate>Thu, 03 Dec 2026 00:39:27 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | Feature request: lower memory footprint for concurrent sessions + subscription auth for third-party clients 1. Problem Running Claude Code as an agent swarm (~20 concurrent sessions) costs ~20GB of RAM. Every session is a full standalone process with its own copies of MCP servers and language servers, nothing shared. Memory scales linearly with session count, which makes swarm…</description>
+    </item>
+    <item>
+      <title>[gemini][CSDN] Gemini免费额度关停背后的模型服务架构重构 - CSDN</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3dERFREp3d0RRSldlc0hRSlpRcUhQVGhaOWFsYXBFSUlRVmpMMVdkZ3hwVG84cDVMNVRFTEdGa2lsMWd3UXZidldfV3ViRGdHVHJ4UUR5QnRUVkZXQTdJ?oc=5</link>
+      <guid isPermaLink="false">31f7fd3dcf5490e0</guid>
+      <pubDate>Thu, 03 Dec 2026 00:37:02 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Gemini免费额度关停背后的模型服务架构重构 CSDN</description>
     </item>
     <item>
       <title>[gemini][V2EX · 程序员] apple 土区订阅的 Gemini Ultra x5 被强制取消订阅了</title>
@@ -203,6 +315,13 @@
       <description>分类: reset,quota,subscription,billing | 严重度: high | Bug Description Subject: [Bug Report] Abnormal weekly quota burn (15–20% in under 1 hour) – Ultra Plan / Claude Code / Fable 5.2 Account / Plan: Ultra Plan Affected Product: Claude Code (Fable 5.2 model) Incident Date &amp; Time: December 2, 2026, between ~13:00 UTC and 14:04 UTC Weekly Billing Window: November 25, 2026 (17:00 UTC) – December 2, 2026 (17:00 UTC) Problem Descriptio…</description>
     </item>
     <item>
+      <title>[codex][X.com] Is it true OpenAI officially merging ChatGPT and Codex usage limits? Do you think a reset will save OpenAI without fixing their model first?</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oMlo3Z2Y3czcwUElHYlB5YXB0MDRkS1AzV0M5d1c5REZtZ2hZdlJsdDRHNHhkeVk0TUhRMVpVMHl6X0I4a2hkamp4Vjh6YVRZY0pmSTA1M1o3V2IwVWM1VW5Qaw?oc=5</link>
+      <guid isPermaLink="false">068dde2db48c1903</guid>
+      <pubDate>Wed, 02 Dec 2026 13:30:00 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Is it true OpenAI officially merging ChatGPT and Codex usage limits? Do you think a reset will save OpenAI without fixing their model first?</description>
+    </item>
+    <item>
       <title>[codex][GitHub · openai/codex] #65246 Display applicable usage and credit multipliers in the desktop speed picker</title>
       <link>https://github.com/openai/codex/issues/65246</link>
       <guid isPermaLink="false">1341f0952f21be03</guid>
@@ -280,13 +399,6 @@
       <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
     </item>
     <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111743 Max plan: unexpired limit resets (which cover Claude Code usage) removed without redemption — 3+ accounts affected, no support path</title>
-      <link>https://github.com/anthropics/claude-code/issues/111743</link>
-      <guid isPermaLink="false">583a74fabe24def0</guid>
-      <pubDate>Wed, 02 Dec 2026 10:53:30 +0000</pubDate>
-      <description>分类: reset,subscription | 严重度: high | Limit resets apply across the whole account, including Claude Code usage. On my Max account they have disappeared before their expiry dates, and support cannot investigate. Opening this as a new issue because #110052 was auto-closed by the bot, and at least three Max users have now reported the same thing (see #110052 and the comment there from Nov 21). - Plan: Max, no downgra…</description>
-    </item>
-    <item>
       <title>[gemini][V2EX · 程序员] 好几个 google 账号的 gemini ai pro 会员掉了。</title>
       <link>https://www.v2ex.com/t/1261673</link>
       <guid isPermaLink="false">83ec9bfbaf6dfe09</guid>
@@ -313,118 +425,6 @@
       <guid isPermaLink="false">875af3241e822b52</guid>
       <pubDate>Wed, 02 Dec 2026 09:54:14 +0000</pubDate>
       <description>分类: quota | 严重度: high | @OpenAI @OpenAIDevs @thsottiaux Feature request: Configurable usage reserves for Codex CLI Goals. With the rollout of shared usage limits across ChatGPT and Codex, users need a simple way to preserve…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] i used up claude code ultra usage in 5 days. time to use my last weekly reset, which expires in a few days anyway.</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iMzM0MWdmeFVDOTJLZ1pRX1Y0QUVsU1pJempLQjdXUUtuZU1PbUZMTUlnalk0QmdWbU1uR3RWSnRjLXd4anYySTZjMVl4Wllud2V3a1ludjlzbnRLU2l3?oc=5</link>
-      <guid isPermaLink="false">13299149863cf56e</guid>
-      <pubDate>Wed, 02 Dec 2026 09:47:37 +0000</pubDate>
-      <description>分类: reset | 严重度: high | i used up claude code ultra usage in 5 days. time to use my last weekly reset, which expires in a few days anyway.</description>
-    </item>
-    <item>
-      <title>[codex][UA.NEWS] OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch - UA.NEWS</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHc0THlzVDlXWkl0bl9KUlV6aGhyNi1TZF9EUFE5WHM3YWd6Qms2VHI3akg5cEhzTlhMVWM0U2xteDBUcUlpdHJTNGNla3NLRFJmWG85NHRwM3ZteEZtSVpBbm5CbmxoTkRkdWVrMFJjOFJrRWVzOFd5ZDJJZXZPTEw1Mll2M05uOFlvMUhnbThTejEwMUVLMVR0WWYzamRYZ1hmeFpZd2tHQ011bFE?oc=5</link>
-      <guid isPermaLink="false">f0ab736c2ceaa5a9</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch UA.NEWS</description>
-    </item>
-    <item>
-      <title>[codex][X.com] Tibo Confirmed the first global Codex quota RESET has just finished rolling out, and OpenAI is already giving everyone ANOTHER RESET TOMORROW EOD! Meanwhile, Google reset Gemini quotas for all Antigr…</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ck82TThrVjl6ZUt4X0lOS3VsSGJ6U3JwQUJTamQ2ai1aamkxeWUyVXE5TUotbnNuOVhYUkh2VzN3MU1ROWxWTWJ6ZXVXWnRaMm1nNk9qbEFRYWk0bWln?oc=5</link>
-      <guid isPermaLink="false">c8865c9a1ff19f9a</guid>
-      <pubDate>Wed, 02 Dec 2026 07:21:03 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Tibo Confirmed the first global Codex quota RESET has just finished rolling out, and OpenAI is already giving everyone ANOTHER RESET TOMORROW EOD! Meanwhile, Google reset Gemini quotas for all Antigr…</description>
-    </item>
-    <item>
-      <title>[codex,gemini][V2EX · 程序员] Gemini 的 Pro 用量情况怎么样？</title>
-      <link>https://www.v2ex.com/t/1261595</link>
-      <guid isPermaLink="false">cd838b9b059f7b72</guid>
-      <pubDate>Wed, 02 Dec 2026 07:04:10 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | GPT Plus 6.2 sol high 现在 5 小时大概有 40m-50m，查 bug 小改动就够用，要开始实现功能时就只能跑 2-3 个任务就拉闸了。现在都不敢让 sol 直接实现了，只能让他规划和出提示词，公司给的 deepseek flash 去实现，再丢回 codex review，哪怕这样 5h 额度也是 2 小时拉闸。 最近开发任务多了，可能要双持订阅才行，看下是不是开个 gemini pro。 gemini pro 的 neon 5h 能跑多少量呢？开了个 plus 只能用 hydrogen，周额度实现了一个功能就用完了，不过体感不错，160tokens 速度，写出来的东西也可以。更好奇 neon 的效果了。</description>
-    </item>
-    <item>
-      <title>[codex][X.com] Codex just did a global usage reset. And another one tomorrow, &quot;by EOD&quot;. Half my timeline is celebrating like it&#x27;s payday :) It&#x27;s basicallyyyy a slot machine: - Limits got tighter a week ago - Then a…</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FOWk0MTdNZUMxSDZYT0VzOTV2MDl4ZkwxLWlxQ0pKMU5ZZWFoQWd3ZXZLWjdaTGh5ajJOcFdfV09qVlhMbmpyM1ZXTUtod3JTNkdNZ2xJR21UQVE2ZlVya1dDQ0ROdw?oc=5</link>
-      <guid isPermaLink="false">2d8f868317da2ba2</guid>
-      <pubDate>Wed, 02 Dec 2026 06:53:04 +0000</pubDate>
-      <description>分类: reset | 严重度: high | Codex just did a global usage reset. And another one tomorrow, &quot;by EOD&quot;. Half my timeline is celebrating like it&#x27;s payday :) It&#x27;s basicallyyyy a slot machine: - Limits got tighter a week ago - Then a…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] claude users, thank me later a step by step guide to get Claude PRO for free in 2026 no credit card. no subscription you&#x27;re welcome 🫶🏼</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tOUlCUTVqRUtEaUgtYWNNM0pjSWwycHBPWXFTRHVRQ3ZaOEVyTFVXNmg0REdJWFR5bHJFbmlrV2x6TUZCUXdKTTh4dE1zQUZLeWZRcGIxYjdSREtM?oc=5</link>
-      <guid isPermaLink="false">d41b7a05ad726883</guid>
-      <pubDate>Wed, 02 Dec 2026 05:42:37 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | claude users, thank me later a step by step guide to get Claude PRO for free in 2026 no credit card. no subscription you&#x27;re welcome 🫶🏼</description>
-    </item>
-    <item>
-      <title>[claude-code][Claude Status] [Claude Status · resolved] Delays in the arrival of purchased Claude credits</title>
-      <link>https://stspg.io/k6j638b4nthq</link>
-      <guid isPermaLink="false">9e14ca58155d553a</guid>
-      <pubDate>Wed, 02 Dec 2026 05:10:19 +0000</pubDate>
-      <description>分类: billing | 严重度: high | The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.</description>
-    </item>
-    <item>
-      <title>[codex][X.com] Tibo the reset guy is SO back... Codex limits just reset and we&#x27;re getting another reset tomorrow. he also confirmed that the project he teased back in August that would make Codex seem primitive was…</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiZmY5bnMtY2htYmZOWHBLNEpkbTlfY182RzlEaHJiNURYMldxYmRRaEtXaFpnc1hYYlcxYl9ZR0RUenJOODJDd04yMXFtZGp4Q2N6dXRscW1NcVM3VDB5N0VB?oc=5</link>
-      <guid isPermaLink="false">2875915a901fe63d</guid>
-      <pubDate>Wed, 02 Dec 2026 04:53:55 +0000</pubDate>
-      <description>分类: reset | 严重度: high | Tibo the reset guy is SO back... Codex limits just reset and we&#x27;re getting another reset tomorrow. he also confirmed that the project he teased back in August that would make Codex seem primitive was…</description>
-    </item>
-    <item>
-      <title>[gemini][白鲸出海] 谷歌 Antigravity 重置 Gemini 额度，开放第三方框架调用 - 白鲸出海</title>
-      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE5udzJ1YWUtZWtuWGlEdHlWckhnMkJfLTJyeG5YRGdDeFFKVTAxTEp3c1ExSGZjUDVYeHZnOXdFNTQtTzZqZlV4UWdtWTY4cXJFblNvY0V5UWc?oc=5</link>
-      <guid isPermaLink="false">ebcea5f4493e88ec</guid>
-      <pubDate>Wed, 02 Dec 2026 01:53:00 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 谷歌 Antigravity 重置 Gemini 额度，开放第三方框架调用 白鲸出海</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 程序员] codex 额度要重置了</title>
-      <link>https://www.v2ex.com/t/1261433</link>
-      <guid isPermaLink="false">784340cd6d204207</guid>
-      <pubDate>Wed, 02 Dec 2026 00:56:38 +0000</pubDate>
-      <description>分类: reset,quota,billing | 严重度: high | 充值时间：(2026 年 12 月 3 日，周四)上午 8:00 Tibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。我们又回来了</description>
-    </item>
-    <item>
-      <title>[gemini][GitHub · google-gemini/gemini-cli] #30574 ACP: account quota is fetched on authenticate and after each response, but never reaches the client</title>
-      <link>https://github.com/google-gemini/gemini-cli/issues/30574</link>
-      <guid isPermaLink="false">06539b3f251c2c1d</guid>
-      <pubDate>Wed, 02 Dec 2026 00:44:29 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What would you like to be added? Pass the Code Assist account quota that Gemini CLI already fetches on to ACP clients, in _meta: - authenticate response: _meta.quota.buckets, from config.getLastRetrievedQuota(). - session/prompt response: the same buckets next to the existing token_count and model_usage in _meta.quota. buckets would be RetrieveUserQuotaResponse.buckets as Code…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][X.com] hit your usage limit again? you don&#x27;t have to stop coding! i built dl so you can run deepseek and kimi inside the agent you already use: claude code, opencode, codex, grok build (rip cursor 🥲) and mo…</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4VnZvZEFlYlBuR2xKUUV5R1dnWEVKNW1RV0pyOUpodjBSZThzVk5lenVUTmlPbjJGWTNaeVdiYXNtRmlKX3dpU0FRU05jUnhHbTVGcFEtb1ZGaTFfYkE?oc=5</link>
-      <guid isPermaLink="false">e0fb8489b2e38c81</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
-      <description>分类: quota | 严重度: high | hit your usage limit again? you don&#x27;t have to stop coding! i built dl so you can run deepseek and kimi inside the agent you already use: claude code, opencode, codex, grok build (rip cursor 🥲) and mo…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave https://t.co/NViYngk0Di by @technacity</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVWcwdG03N012a1FfeE8td0JnNC1EOXlUVE1MSFFWT1BXQ1lDWmc2T0xDUG02eTR1ay0wOVJIckJIcGNaTWk5ajUtNmxna0NfalBta1VnMnhLNG9uSlpqSA?oc=5</link>
-      <guid isPermaLink="false">ce752fb1979b790a</guid>
-      <pubDate>Tue, 01 Dec 2026 16:20:36 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave https://t.co/NViYngk0Di by @technacity</description>
-    </item>
-    <item>
-      <title>[gemini][CSDN] Gemini免费额度关停背后的模型服务架构重构 - CSDN</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3dERFREp3d0RRSldlc0hRSlpRcUhQVGhaOWFsYXBFSUlRVmpMMVdkZ3hwVG84cDVMNVRFTEdGa2lsMWd3UXZidldfV3ViRGdHVHJ4UUR5QnRUVkZXQTdJ?oc=5</link>
-      <guid isPermaLink="false">31f7fd3dcf5490e0</guid>
-      <pubDate>Tue, 01 Dec 2026 16:06:45 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Gemini免费额度关停背后的模型服务架构重构 CSDN</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] Paying for Claude Pro or Max? Check this before your next Claude Code session. If ANTHROPIC_API_KEY is set in your environment, Claude Code can use API billing instead of your subscription even if yo…</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iVG5uRW9ocDhSa1pfNDUyWG84aEFiZzVKY2JQWHJpaXRRcE16SnlVOVRMaE5jVzdDUk5pUmw5dTNBdjBCUUVONUFrZkg4NjBKNGxlb0lzTzBZSm1ESkIw?oc=5</link>
-      <guid isPermaLink="false">274b39df38ee1eba</guid>
-      <pubDate>Tue, 01 Dec 2026 15:45:34 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | Paying for Claude Pro or Max? Check this before your next Claude Code session. If ANTHROPIC_API_KEY is set in your environment, Claude Code can use API billing instead of your subscription even if yo…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] I got my Codex usage reset today in the morning, I got a banked reset expiring at midnight and there is a global reset just 1 hour after that. First part is covered, but now I&#x27;m looking for ideas how…</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1eDdmczNXcl9FeE1EY3o5dlQ3WW9ON1V1MUhmM2VMWjBVUE5PZ1g3NFJnRk5JUDZzWTFTY3FmWUZhYXI2SWRCRnNOSkh4UURVRWpsRDlHVVdsNURYT1E?oc=5</link>
-      <guid isPermaLink="false">bc7fa1af1fdfd627</guid>
-      <pubDate>Tue, 01 Dec 2026 13:38:29 +0000</pubDate>
-      <description>分类: reset | 严重度: high | I got my Codex usage reset today in the morning, I got a banked reset expiring at midnight and there is a global reset just 1 hour after that. First part is covered, but now I&#x27;m looking for ideas how…</description>
     </item>
   </channel>
 </rss>
