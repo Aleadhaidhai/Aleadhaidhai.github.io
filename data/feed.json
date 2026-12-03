@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:44:19Z",
+  "generated_at": "2026-12-03T18:44:29Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
-    "total": 249,
+    "total": 256,
     "last_24h": 89,
     "by_product": {
-      "claude-code": 85,
-      "codex": 129,
-      "gemini": 68
+      "claude-code": 87,
+      "codex": 135,
+      "gemini": 69
     },
     "by_source": {
-      "x": 95,
-      "github": 69,
+      "x": 98,
+      "github": 71,
       "status": 2,
       "hn": 0,
-      "v2ex": 25,
-      "news": 58
+      "v2ex": 26,
+      "news": 59
     },
     "by_category": {
-      "reset": 46,
-      "quota": 145,
-      "subscription": 145,
+      "reset": 47,
+      "quota": 146,
+      "subscription": 151,
       "billing": 17,
       "account": 6
     },
     "by_severity": {
       "critical": 0,
-      "high": 176,
-      "medium": 73,
+      "high": 177,
+      "medium": 79,
       "info": 0
     }
   },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-03T16:44:12Z",
+      "updated_at": "2026-12-03T18:44:22Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 69,
+      "count": 59,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 33,
+      "count": 39,
       "errors": []
     },
     "official_status": {
@@ -94,16 +94,364 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "errors": []
     },
     "tech_news": {
       "status": "ok",
-      "count": 32,
+      "count": 19,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "ec9f810d5ec8535a",
+      "title": "#65553 [Localization] \"Plan\" incorrectly translated as \"套餐\" in Codex Desktop (zh-CN)",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.92249 What subscription do you have? Pro 100 What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? In the Simplified Chinese localization of Codex Desktop, the input placeholder in Plan Mode incorrectly translates \"plan\" as \"套餐\", which refers to a subscription plan or…",
+      "url": "https://github.com/openai/codex/issues/65553",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "18601673727",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "app",
+        "plan"
+      ],
+      "published_at": "2026-12-03T18:42:13Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "8537068270feb03c",
+      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
+      "url": "https://github.com/openai/codex/issues/58530",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "HoshizoraArchive",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 396,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T18:23:45Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "897895224194d25c",
+      "title": "#41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker",
+      "summary": "Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user's prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…",
+      "url": "https://github.com/openai/codex/issues/41220",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "FromAriel",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 173,
+      "tags": [
+        "bug",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T18:17:40Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "c88604ee58a92468",
+      "title": "#62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs",
+      "summary": "Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…",
+      "url": "https://github.com/openai/codex/issues/62938",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "tapperwijn89",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 19,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T18:04:17Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "1f327ebc79947ef7",
+      "title": "Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！",
+      "summary": "https://antigravity.google/docs/faq?hl=zh-cn#what-is-google-antigravitys-geographical-availability 谷歌是支持一个人持有多个谷歌账户的。 找一个 esim 手机，就可以直接去办理 3hk 的 esim 套餐。 港卡只要落地香港，就可以办理 zabank 和几个在线银行。",
+      "url": "https://www.v2ex.com/t/1262030",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 分享发现",
+      "author": "DeWjjj",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-03T17:44:18Z",
+      "collected_at": "2026-12-03T18:44:25Z"
+    },
+    {
+      "id": "765facf680110589",
+      "title": "#76272 [FEATURE] Give users control over weekly limit reset timing (configurable reset day, or banked on-demand resets like Codex)",
+      "summary": "Problem Statement 1. The weekly limit reset anchor is assigned, permanent, and outside user control. Weekly usage limits reset \"at a fixed time each week that is assigned to your account\" (Claude Help Center). There is no setting, no command, and no documented process to change it. My account is anchored to a Saturday reset. My working week starts midweek, and I have wanted a…",
+      "url": "https://github.com/anthropics/claude-code/issues/76272",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "Raiy-TW",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 138,
+      "tags": [
+        "enhancement",
+        "area:cost"
+      ],
+      "published_at": "2026-12-03T17:31:33Z",
+      "collected_at": "2026-12-03T18:44:19Z"
+    },
+    {
+      "id": "e59c3efd5209fe64",
+      "title": "#65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust",
+      "summary": "What variant of Codex are you using? CLI What feature would you like to see? Introduction I am a long-standing ChatGPT Plus subscriber and a daily user of both ChatGPT and Codex. The announced introduction of a shared usage allowance between the two products, scheduled to begin in December 2026, is a matter of serious concern to me. This is not simply a complaint about the amo…",
+      "url": "https://github.com/openai/codex/issues/65453",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "brolabitalia",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "enhancement",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-03T17:20:09Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "30bf6bc58bc7b534",
+      "title": "#60835 Preserve Separate ChatGPT Reasoning and Codex Usage Limits for Paying Subscribers",
+      "summary": "Background: ChatGPT Business Standard subscriber I am an independent software developer currently paying for a ChatGPT Business Standard seat. Even with the current configuration, I already struggle to remain within Codex's usage limits during intensive development sessions. OpenAI has announced that, starting in December 2026, ChatGPT reasoning and Codex usage allowances will…",
+      "url": "https://github.com/openai/codex/issues/60835",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "giuliomarinelli",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:20:06Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "0febbc3844691c9f",
+      "title": "#58887 Plus users deserve better: please keep ChatGPT Chat and Codex/Work usage limits separate",
+      "summary": "I'm a ChatGPT Plus subscriber and use both Chat and Codex/Work regularly. Request 1. Do not merge Chat and Codex/Work usage limits. Keep them as separate allowances, as they are today. Combining them means heavy use of one directly eats into the other, which is effectively a reduction in value for the same price. 2. Give Plus users proper consideration. Plus is the plan most i…",
+      "url": "https://github.com/openai/codex/issues/58887",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "dreamqwq114-del",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:20:03Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "40a004130ebdc294",
+      "title": "#58765 Stop treating Plus subscribers like second-class users — keep ChatGPT and Codex quotas separate",
+      "summary": "This is extremely disappointing As a paying ChatGPT Plus subscriber, I am tired of watching Plus users get treated like second-class customers. Plus already feels like an afterthought whenever OpenAI decides who deserves meaningful access to advanced features. And now you are taking away the one remaining benefit that made this subscription feel meaningfully different: separat…",
+      "url": "https://github.com/openai/codex/issues/58765",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "ylt410",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:20:01Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "b32b3dcdc78892b7",
+      "title": "#58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!",
+      "summary": "I've been a Plus subscriber for a while, and I'm genuinely disappointed by this announcement. I use ChatGPT heavily throughout the day, both professionally and personally. Medium is my go-to for most tasks, and I regularly rely on Work for more demanding projects. Having to worry about one eating into the other's allowance would be incredibly frustrating. And no, unlimited Ins…",
+      "url": "https://github.com/openai/codex/issues/58742",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "mariereveron",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 30,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:19:59Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "30303d66113430b7",
+      "title": "#64022 Please keep ChatGPT reasoning and Codex usage limits separate for Plus subscribers",
+      "summary": "Feedback from a paying Plus subscriber and independent game developer I am developing OWIO, a mobile 3D MMORPG with a custom C++/OpenGL ES engine, an authoritative C++ game server, and a world editor. I use ChatGPT and Codex together every day as engineering tools, not as interchangeable products. My workflow is roughly as follows: - I use ChatGPT with higher reasoning effort…",
+      "url": "https://github.com/openai/codex/issues/64022",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "DotAntipro",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 9,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:17:54Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "f15f9e31434236b7",
+      "title": "#59079 [Feature Request] Preserve Codex Capacity During ChatGPT Quota Unification — A/B Testing Proposal",
+      "summary": "Summary OpenAI has announced the upcoming introduction of a shared usage allowance for ChatGPT and Codex. As a paying ChatGPT Plus subscriber who extensively uses Codex for complex software development and multi-agent workflows, I am concerned that this change will introduce unnecessary competition between fundamentally different workloads. My proposal is to preserve independe…",
+      "url": "https://github.com/openai/codex/issues/59079",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "bbj94",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:17:52Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "6d54633d8751b3d0",
+      "title": "#58655 [Feedback][Rate-Limits] Do NOT merge ChatGPT Web and Codex quotas in December—it breaks real technical workflows",
+      "summary": "Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory & Architecture (Web Chat): Deriving complex physics models, mathematical…",
+      "url": "https://github.com/openai/codex/issues/58655",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "xhu81380-star",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 34,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-03T17:17:50Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
     {
       "id": "1a303691fe9d932a",
       "title": "#113791 [BUG] App Store subscription paid but not activated (Order ID: MTK9H59W7W)",
@@ -124,8 +472,52 @@
       "tags": [
         "invalid"
       ],
-      "published_at": "2026-12-03T16:43:35Z",
-      "collected_at": "2026-12-03T16:44:09Z"
+      "published_at": "2026-12-03T16:58:58Z",
+      "collected_at": "2026-12-03T18:44:19Z"
+    },
+    {
+      "id": "0bc9fb7e02fbba40",
+      "title": "#58653 ChatGPT Plus 1-month free trial: UPI checkout always fails with \"Payment was not approved\" (₹0 authorization not supported by UPI); card succeeds",
+      "summary": "What issue are you seeing? Claiming the 1-month free trial in India is impossible with UPI. The trial checkout presents UPI as a payment method, but selecting it always fails with \"Payment was not approved\". Card works for the same trial. Two details that separate this from a generic decline: 1. Card succeeds, UPI never does. A card is accepted for the ₹0 trial authorization,…",
+      "url": "https://github.com/openai/codex/issues/58653",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Quantum-Quasar",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "bug"
+      ],
+      "published_at": "2026-12-03T16:54:40Z",
+      "collected_at": "2026-12-03T18:44:20Z"
+    },
+    {
+      "id": "8adaddad656de534",
+      "title": "WARNING for ChatGPT Pro $500 subscribers using Ultrafast mode! OpenAI confirms that Ultrafast consumes your included Codex and Work allowance at 8x the Standard rate. Once your included allowance run…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyblpZUzdkT1ktTFIzYmdEX0NtT09obF9WUGJqaDZwUlJDTFJvakNpcklxejQtYUJCeE1neEh3RVZvM0VEZjZZRkxsVlRSV3ZuT1gzWk5yb0tVSmRZY2dV?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-03T16:40:00Z",
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "90f30855bafada23",
@@ -152,57 +544,7 @@
         "app"
       ],
       "published_at": "2026-12-03T16:29:10Z",
-      "collected_at": "2026-12-03T16:44:10Z"
-    },
-    {
-      "id": "8537068270feb03c",
-      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
-      "url": "https://github.com/openai/codex/issues/58530",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "HoshizoraArchive",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 392,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T16:25:54Z",
-      "collected_at": "2026-12-03T16:44:10Z"
-    },
-    {
-      "id": "c88604ee58a92468",
-      "title": "#62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs",
-      "summary": "Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…",
-      "url": "https://github.com/openai/codex/issues/62938",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "tapperwijn89",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 17,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T16:25:52Z",
-      "collected_at": "2026-12-03T16:44:10Z"
+      "collected_at": "2026-12-03T18:44:20Z"
     },
     {
       "id": "f57b63e6dab8f885",
@@ -228,7 +570,7 @@
         "app"
       ],
       "published_at": "2026-12-03T16:23:38Z",
-      "collected_at": "2026-12-03T16:44:10Z"
+      "collected_at": "2026-12-03T18:44:20Z"
     },
     {
       "id": "29238b35bb111cbf",
@@ -255,7 +597,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-03T14:45:17Z",
-      "collected_at": "2026-12-03T16:44:08Z"
+      "collected_at": "2026-12-03T18:44:18Z"
     },
     {
       "id": "d4e149676aa23446",
@@ -274,10 +616,10 @@
       ],
       "severity": "medium",
       "is_subscription_related": true,
-      "engagement": 5,
+      "engagement": 6,
       "tags": [],
       "published_at": "2026-12-03T14:43:28Z",
-      "collected_at": "2026-12-03T16:44:14Z"
+      "collected_at": "2026-12-03T18:44:25Z"
     },
     {
       "id": "0f7e5f035f2a1be9",
@@ -325,7 +667,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T14:29:36Z",
-      "collected_at": "2026-12-03T16:44:14Z"
+      "collected_at": "2026-12-03T18:44:25Z"
     },
     {
       "id": "6855450b2e82e7f9",
@@ -351,7 +693,7 @@
         "area:auth"
       ],
       "published_at": "2026-12-03T14:17:13Z",
-      "collected_at": "2026-12-03T16:44:09Z"
+      "collected_at": "2026-12-03T18:44:19Z"
     },
     {
       "id": "1f18941a8674c26b",
@@ -397,10 +739,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 13,
+      "engagement": 15,
       "tags": [],
       "published_at": "2026-12-03T13:41:02Z",
-      "collected_at": "2026-12-03T16:44:14Z"
+      "collected_at": "2026-12-03T18:44:25Z"
     },
     {
       "id": "753f12271165ec12",
@@ -428,6 +770,28 @@
       ],
       "published_at": "2026-12-03T13:30:11Z",
       "collected_at": "2026-12-03T16:44:09Z"
+    },
+    {
+      "id": "0592160951579b13",
+      "title": "kinda huge... you can now use one browser with multiple Claude/Codex subscription 😬",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZ0p6WHppaC0xcnRlZGxQTkxZbldPUExCYlJRaFQ1VThMVmE4TTRGdzZWZW1SSThnUmc1YTZYZ09ZbnZ4cEtDUGM3NXFlUE5Yb0dZbWZDVVAzczN4R3RiNXBR?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-03T13:08:14Z",
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "d810db53a6eabae0",
@@ -480,7 +844,7 @@
         "user-experience"
       ],
       "published_at": "2026-12-03T12:57:08Z",
-      "collected_at": "2026-12-03T16:44:09Z"
+      "collected_at": "2026-12-03T18:44:19Z"
     },
     {
       "id": "9e6148ea063c608a",
@@ -506,7 +870,7 @@
         "area:desktop"
       ],
       "published_at": "2026-12-03T12:57:06Z",
-      "collected_at": "2026-12-03T16:44:08Z"
+      "collected_at": "2026-12-03T18:44:18Z"
     },
     {
       "id": "6ce7f1e7250bdc6b",
@@ -529,7 +893,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:58:57Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "5827d452171e83ab",
@@ -553,7 +917,7 @@
         "bug"
       ],
       "published_at": "2026-12-03T11:55:27Z",
-      "collected_at": "2026-12-03T16:44:09Z"
+      "collected_at": "2026-12-03T18:44:19Z"
     },
     {
       "id": "37949065c048b460",
@@ -635,7 +999,7 @@
         "area:statusline"
       ],
       "published_at": "2026-12-03T10:19:44Z",
-      "collected_at": "2026-12-03T16:44:08Z"
+      "collected_at": "2026-12-03T18:44:18Z"
     },
     {
       "id": "f4adc2ff4629f59b",
@@ -657,7 +1021,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-03T16:44:19Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -760,32 +1124,6 @@
       "collected_at": "2026-12-03T14:20:56Z"
     },
     {
-      "id": "e59c3efd5209fe64",
-      "title": "#65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust",
-      "summary": "What variant of Codex are you using? CLI What feature would you like to see? Introduction I am a long-standing ChatGPT Plus subscriber and a daily user of both ChatGPT and Codex. The announced introduction of a shared usage allowance between the two products, scheduled to begin in December 2026, is a matter of serious concern to me. This is not simply a complaint about the amo…",
-      "url": "https://github.com/openai/codex/issues/65453",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "brolabitalia",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "enhancement",
-        "rate-limits",
-        "CLI"
-      ],
-      "published_at": "2026-12-03T10:00:04Z",
-      "collected_at": "2026-12-03T14:20:52Z"
-    },
-    {
       "id": "1a6f693e70e9d68c",
       "title": "Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 - 凤凰网科技",
       "summary": "Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 凤凰网科技",
@@ -806,7 +1144,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -829,7 +1167,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "918fa9535570dbc7",
@@ -886,131 +1224,6 @@
       "collected_at": "2026-12-03T12:03:41Z"
     },
     {
-      "id": "30bf6bc58bc7b534",
-      "title": "#60835 Preserve Separate ChatGPT Reasoning and Codex Usage Limits for Paying Subscribers",
-      "summary": "Background: ChatGPT Business Standard subscriber I am an independent software developer currently paying for a ChatGPT Business Standard seat. Even with the current configuration, I already struggle to remain within Codex's usage limits during intensive development sessions. OpenAI has announced that, starting in December 2026, ChatGPT reasoning and Codex usage allowances will…",
-      "url": "https://github.com/openai/codex/issues/60835",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "giuliomarinelli",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 3,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:14Z",
-      "collected_at": "2026-12-03T12:03:41Z"
-    },
-    {
-      "id": "f15f9e31434236b7",
-      "title": "#59079 [Feature Request] Preserve Codex Capacity During ChatGPT Quota Unification — A/B Testing Proposal",
-      "summary": "Summary OpenAI has announced the upcoming introduction of a shared usage allowance for ChatGPT and Codex. As a paying ChatGPT Plus subscriber who extensively uses Codex for complex software development and multi-agent workflows, I am concerned that this change will introduce unnecessary competition between fundamentally different workloads. My proposal is to preserve independe…",
-      "url": "https://github.com/openai/codex/issues/59079",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "bbj94",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 4,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:13Z",
-      "collected_at": "2026-12-03T12:03:41Z"
-    },
-    {
-      "id": "b32b3dcdc78892b7",
-      "title": "#58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!",
-      "summary": "I've been a Plus subscriber for a while, and I'm genuinely disappointed by this announcement. I use ChatGPT heavily throughout the day, both professionally and personally. Medium is my go-to for most tasks, and I regularly rely on Work for more demanding projects. Having to worry about one eating into the other's allowance would be incredibly frustrating. And no, unlimited Ins…",
-      "url": "https://github.com/openai/codex/issues/58742",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "mariereveron",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 29,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:12Z",
-      "collected_at": "2026-12-03T12:03:41Z"
-    },
-    {
-      "id": "40a004130ebdc294",
-      "title": "#58765 Stop treating Plus subscribers like second-class users — keep ChatGPT and Codex quotas separate",
-      "summary": "This is extremely disappointing As a paying ChatGPT Plus subscriber, I am tired of watching Plus users get treated like second-class customers. Plus already feels like an afterthought whenever OpenAI decides who deserves meaningful access to advanced features. And now you are taking away the one remaining benefit that made this subscription feel meaningfully different: separat…",
-      "url": "https://github.com/openai/codex/issues/58765",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "ylt410",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 11,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:11Z",
-      "collected_at": "2026-12-03T09:42:23Z"
-    },
-    {
-      "id": "0febbc3844691c9f",
-      "title": "#58887 Plus users deserve better: please keep ChatGPT Chat and Codex/Work usage limits separate",
-      "summary": "I'm a ChatGPT Plus subscriber and use both Chat and Codex/Work regularly. Request 1. Do not merge Chat and Codex/Work usage limits. Keep them as separate allowances, as they are today. Combining them means heavy use of one directly eats into the other, which is effectively a reduction in value for the same price. 2. Give Plus users proper consideration. Plus is the plan most i…",
-      "url": "https://github.com/openai/codex/issues/58887",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "dreamqwq114-del",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:10Z",
-      "collected_at": "2026-12-03T09:42:23Z"
-    },
-    {
       "id": "6195556ab6b9a2b4",
       "title": "#58723 [Plus feedback] Pilot sustainable usage increases, preserve ChatGPT/Codex value, and make agent quota costs auditable",
       "summary": "Summary I am a ChatGPT Plus subscriber who uses both ChatGPT for learning/reasoning and Codex for actual software-development projects. I am posting this consolidated product feedback because recent promotional resets made higher usage possible, but did not resolve the long-term problems of predictability, workflow completion, and the value of the $20 Plus tier. Main proposal:…",
@@ -1036,55 +1249,6 @@
         "subagent"
       ],
       "published_at": "2026-12-03T08:47:09Z",
-      "collected_at": "2026-12-03T09:42:23Z"
-    },
-    {
-      "id": "6d54633d8751b3d0",
-      "title": "#58655 [Feedback][Rate-Limits] Do NOT merge ChatGPT Web and Codex quotas in December—it breaks real technical workflows",
-      "summary": "Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory & Architecture (Web Chat): Deriving complex physics models, mathematical…",
-      "url": "https://github.com/openai/codex/issues/58655",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "xhu81380-star",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 33,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:08Z",
-      "collected_at": "2026-12-03T09:42:23Z"
-    },
-    {
-      "id": "30303d66113430b7",
-      "title": "#64022 Please keep ChatGPT reasoning and Codex usage limits separate for Plus subscribers",
-      "summary": "Feedback from a paying Plus subscriber and independent game developer I am developing OWIO, a mobile 3D MMORPG with a custom C++/OpenGL ES engine, an authoritative C++ game server, and a world editor. I use ChatGPT and Codex together every day as engineering tools, not as interchangeable products. My workflow is roughly as follows: - I use ChatGPT with higher reasoning effort…",
-      "url": "https://github.com/openai/codex/issues/64022",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "DotAntipro",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 8,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T08:47:07Z",
       "collected_at": "2026-12-03T09:42:23Z"
     },
     {
@@ -1330,29 +1494,6 @@
       "collected_at": "2026-12-03T09:42:22Z"
     },
     {
-      "id": "0bc9fb7e02fbba40",
-      "title": "#58653 ChatGPT Plus 1-month free trial: UPI checkout always fails with \"Payment was not approved\" (₹0 authorization not supported by UPI); card succeeds",
-      "summary": "What issue are you seeing? Claiming the 1-month free trial in India is impossible with UPI. The trial checkout presents UPI as a payment method, but selecting it always fails with \"Payment was not approved\". Card works for the same trial. Two details that separate this from a generic decline: 1. Card succeeds, UPI never does. A card is accepted for the ₹0 trial authorization,…",
-      "url": "https://github.com/openai/codex/issues/58653",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Quantum-Quasar",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 3,
-      "tags": [
-        "bug"
-      ],
-      "published_at": "2026-12-03T06:39:23Z",
-      "collected_at": "2026-12-03T06:52:44Z"
-    },
-    {
       "id": "caa302469b3105cd",
       "title": "#65425 25% of 5 Hour usage GONE with 1st Prompt.",
       "summary": "What version of the Codex App are you using (From “About Codex” dialog)? No fucking clue What subscription do you have? Teams What platform is your computer? Business What issue are you seeing? 8 FUCKING PROMPTS AND OUT OF 5 HOUR USAGE? WHAT THE FUCK IS THIS SHIT Holy steal our fucking money and give us garbage in return. I hope this company burns to the ground. What a fucking…",
@@ -1403,32 +1544,6 @@
       ],
       "published_at": "2026-12-03T06:13:10Z",
       "collected_at": "2026-12-03T06:52:44Z"
-    },
-    {
-      "id": "897895224194d25c",
-      "title": "#41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker",
-      "summary": "Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user's prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…",
-      "url": "https://github.com/openai/codex/issues/41220",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "FromAriel",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 172,
-      "tags": [
-        "bug",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T05:07:18Z",
-      "collected_at": "2026-12-03T06:52:43Z"
     },
     {
       "id": "9da30f74b4baa1f6",
@@ -1505,7 +1620,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T04:16:48Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "8918097d87401cd1",
@@ -1783,7 +1898,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T02:03:00Z",
-      "collected_at": "2026-12-03T09:42:31Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "32fa9060c334ee57",
@@ -1801,10 +1916,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 79,
+      "engagement": 80,
       "tags": [],
       "published_at": "2026-12-03T01:29:31Z",
-      "collected_at": "2026-12-03T16:44:14Z"
+      "collected_at": "2026-12-03T18:44:25Z"
     },
     {
       "id": "2cd064f79415f353",
@@ -1826,7 +1941,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "4c1d5dd86ee38443",
@@ -1849,7 +1964,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "aa480d944cf0240f",
@@ -2015,7 +2130,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T23:35:18Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -2200,7 +2315,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T17:45:24Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "d011b5d0ecaf86ae",
@@ -2271,7 +2386,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T16:45:00Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "36aefdd77784d51a",
@@ -2339,7 +2454,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:50:01Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "c455172320330e26",
@@ -2360,7 +2475,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:17:00Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "2a6b4377d467ff0a",
@@ -2383,7 +2498,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:16:33Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "3d11985b835c7234",
@@ -2405,6 +2520,27 @@
       "tags": [],
       "published_at": "2026-12-02T15:10:07Z",
       "collected_at": "2026-12-02T15:22:43Z"
+    },
+    {
+      "id": "c3c2381d6c3092e5",
+      "title": "ChatGPT Dots 登陆 Plus 套餐，每月 20 美元，欧洲也能用 - Meteora Web",
+      "summary": "ChatGPT Dots 登陆 Plus 套餐，每月 20 美元，欧洲也能用 Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHJIMW5Mb3k2cXlTTVJnYXFNX2FLZEYxOXhSSTROTUp5MmZHZDM1cU1PLUF0TENpVTY2QkpMMTliRTFpT19ISElpTGFEN2VxeTNQclRtN040MnZDY3p0c003c0NTR1FwU0poVzNfOUNWTFBQTlBQUmZCaU5SYnNEa2FxSkxpNkE?oc=5",
+      "source_type": "news",
+      "source_name": "Meteora Web",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-02T14:46:41Z",
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "a20ff453aad15cda",
@@ -2514,7 +2650,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T13:30:00Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "1341f0952f21be03",
@@ -2640,7 +2776,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T12:15:00Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "3290b3425601eee4",
@@ -2810,7 +2946,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T10:05:28Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "875af3241e822b52",
@@ -2852,7 +2988,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T09:47:37Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "f0ab736c2ceaa5a9",
@@ -2895,7 +3031,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T07:21:03Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "cd838b9b059f7b72",
@@ -2939,7 +3075,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T06:53:04Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "2e57978da96acc63",
@@ -3005,7 +3141,7 @@
         "minor"
       ],
       "published_at": "2026-12-02T05:10:19Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "2875915a901fe63d",
@@ -3026,7 +3162,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T04:53:55Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "8c50a6e666d5e6d5",
@@ -3047,7 +3183,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T04:12:05Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "ebcea5f4493e88ec",
@@ -3068,7 +3204,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T01:53:00Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "784340cd6d204207",
@@ -3114,7 +3250,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-12-02T00:44:29Z",
-      "collected_at": "2026-12-03T16:44:11Z"
+      "collected_at": "2026-12-03T18:44:21Z"
     },
     {
       "id": "e0fb8489b2e38c81",
@@ -3136,7 +3272,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:00:00Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "ce752fb1979b790a",
@@ -3180,7 +3316,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T15:45:34Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "bc7fa1af1fdfd627",
@@ -3201,7 +3337,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T13:38:29Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "4ecd2d6415f7d450",
@@ -3222,7 +3358,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T11:46:43Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "3b9fd60a4438c50d",
@@ -3308,7 +3444,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:40:03Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "b215af2e97057de2",
@@ -3330,7 +3466,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:34:06Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "c8640c2b97decaeb",
@@ -3351,7 +3487,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:30:57Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "d6ed677248acb667",
@@ -3395,7 +3531,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:21:25Z",
-      "collected_at": "2026-12-03T14:20:49Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "9e08c316ad095d55",
@@ -3416,7 +3552,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:07:16Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "b245f677987f83a9",
@@ -3437,7 +3573,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T07:57:36Z",
-      "collected_at": "2026-12-03T16:44:19Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "6e75573760ce4ea0",
@@ -3546,7 +3682,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T21:24:33Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "c14f1b65e1bae22c",
@@ -3588,7 +3724,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T20:02:17Z",
-      "collected_at": "2026-12-03T14:20:45Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "b47325452ab05069",
@@ -3609,7 +3745,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T19:40:01Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "3d88867d1835b804",
@@ -3630,7 +3766,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T19:37:45Z",
-      "collected_at": "2026-12-03T14:20:45Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "4016c6b04e043792",
@@ -3715,7 +3851,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T12:39:59Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "a1526f79643f45b9",
@@ -3738,7 +3874,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T11:23:19Z",
-      "collected_at": "2026-12-03T14:20:49Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "b5c0f04240958650",
@@ -3759,7 +3895,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T11:02:29Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "53df26b3ad8691e2",
@@ -3780,7 +3916,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T10:13:10Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "267b907591c4b3e8",
@@ -3801,7 +3937,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T09:13:40Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "de3d633ad43baba3",
@@ -3823,7 +3959,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T05:40:48Z",
-      "collected_at": "2026-12-03T14:20:49Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "695e2234b6ad4a6b",
@@ -3867,7 +4003,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T00:00:33Z",
-      "collected_at": "2026-12-03T14:20:49Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "2550e351f4223ab3",
@@ -3930,7 +4066,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T19:32:12Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "8fd230728aba55a0",
@@ -3977,7 +4113,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-11-29T12:10:50Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "924301712749e7b7",
@@ -3998,7 +4134,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T11:08:17Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "766a3f9a9e36e2cd",
@@ -4062,7 +4198,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T03:06:52Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "fa0c72ecc3306a48",
@@ -4086,6 +4222,27 @@
       "collected_at": "2026-12-03T14:20:47Z"
     },
     {
+      "id": "86ee14caedfa843f",
+      "title": "I just cancelled my ChatGPT Plus ($20) subscription I've had on an auto-renewing payment since Nov. 11, 2023. I've stuck with OpenAI for more than 3 years now as my primary AI (I've tried many others…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvaDBWMVNGNGVpbzh0bXZ4a0lKTXRXbWVLQkg0TURlRHRoS0NLSXZZbzI3S0FEY2Z6ZGFYQmVyVjFyM1gxdmdzUXpJZnpXTEtmT3dDMGxCNmVNNy1qNU80?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-11-28T21:34:28Z",
+      "collected_at": "2026-12-03T18:44:15Z"
+    },
+    {
       "id": "0aed233b0295c102",
       "title": "An agent in your product isn't Claude Code. It's built with different techniques, and the risk is way higher: customer data, privacy, real transactions and your company's reputation. My Invoice Agent…",
       "summary": "",
@@ -4104,7 +4261,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T19:38:49Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "b0d7df8796f80f85",
@@ -4147,7 +4304,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T15:42:31Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "84567891bec4b9fe",
@@ -4169,7 +4326,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T15:34:00Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "24d38425ec27fafc",
@@ -4212,7 +4369,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T02:25:42Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "83ce39a95760aafb",
@@ -4237,7 +4394,7 @@
         "Stale"
       ],
       "published_at": "2026-11-28T01:36:46Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "e55ad1c101b08285",
@@ -4280,7 +4437,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T00:00:00Z",
-      "collected_at": "2026-12-03T14:21:01Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "e0a232092dc16af8",
@@ -4367,7 +4524,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-27T14:54:57Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "de6c5f27d620766f",
@@ -4432,7 +4589,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-27T06:36:55Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "649e192072011e2d",
@@ -4454,7 +4611,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-27T04:17:02Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "8d310569a8637684",
@@ -4496,7 +4653,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T22:17:31Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "8305903b3b22bfc9",
@@ -4582,7 +4739,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T12:38:10Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "848399a275cab33b",
@@ -4603,7 +4760,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T12:35:43Z",
-      "collected_at": "2026-12-03T16:44:19Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "6f3ef43a027df76f",
@@ -4625,7 +4782,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T11:21:09Z",
-      "collected_at": "2026-12-03T16:44:05Z"
+      "collected_at": "2026-12-03T18:44:15Z"
     },
     {
       "id": "bea2b484d9a049b2",
@@ -4754,7 +4911,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T07:24:57Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "568203296f621d77",
@@ -4798,7 +4955,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T07:19:24Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "4e8fce40f8242a91",
@@ -4840,7 +4997,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-26T03:04:36Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "6dd2dfe77a118704",
@@ -4968,7 +5125,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-24T11:23:14Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "b4f7b72cb69502d8",
@@ -5016,7 +5173,7 @@
         "kind/bug"
       ],
       "published_at": "2026-11-24T01:36:34Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "4f942590069e3b41",
@@ -5037,7 +5194,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-23T08:00:00Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "e33895df11fe396c",
@@ -5058,7 +5215,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-23T00:00:00Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "b2428d7c2d6274b3",
@@ -5122,7 +5279,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-21T16:00:03Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "2cc63f61e933e917",
@@ -5144,7 +5301,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-21T08:00:00Z",
-      "collected_at": "2026-12-03T16:44:07Z"
+      "collected_at": "2026-12-03T18:44:17Z"
     },
     {
       "id": "656f1cba674043a2",
@@ -5165,7 +5322,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-21T08:00:00Z",
-      "collected_at": "2026-12-03T16:44:18Z"
+      "collected_at": "2026-12-03T18:44:29Z"
     },
     {
       "id": "99e55c8282278631",
@@ -5256,7 +5413,7 @@
         "kind/bug"
       ],
       "published_at": "2026-11-21T01:36:29Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "3225f5e957506a51",
@@ -5362,7 +5519,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-20T08:00:00Z",
-      "collected_at": "2026-12-03T16:44:03Z"
+      "collected_at": "2026-12-03T18:44:13Z"
     },
     {
       "id": "260808e15dbcfc28",
@@ -5406,7 +5563,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-11-19T08:19:36Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "a4f90396b8032ce7",
@@ -5642,7 +5799,7 @@
         "minor"
       ],
       "published_at": "2026-11-19T02:15:05Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "3d849191c4fe787f",
@@ -5707,7 +5864,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-11-17T20:45:57Z",
-      "collected_at": "2026-12-03T16:44:12Z"
+      "collected_at": "2026-12-03T18:44:22Z"
     },
     {
       "id": "ad7985bf84699ebe",
