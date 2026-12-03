@@ -5,7 +5,56 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:52:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:40:16 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Thu, 03 Dec 2026 22:15:13 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
+      <link>https://github.com/openai/codex/issues/64986</link>
+      <guid isPermaLink="false">753f12271165ec12</guid>
+      <pubDate>Thu, 03 Dec 2026 22:14:30 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
+      <link>https://github.com/openai/codex/issues/65582</link>
+      <guid isPermaLink="false">0c9f777a19d1c979</guid>
+      <pubDate>Thu, 03 Dec 2026 22:10:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #107662 [BUG] Desktop: new Opus session stuck on &quot;Starting session&quot; after Fable limit reached, weekly limit at 89%</title>
+      <link>https://github.com/anthropics/claude-code/issues/107662</link>
+      <guid isPermaLink="false">4ef0e26b75440ce5</guid>
+      <pubDate>Thu, 03 Dec 2026 22:08:45 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | In the Claude desktop app&#x27;s Code tab, a new session on Opus 5.5 stays on the &quot;Starting session&quot; spinner and never starts. It had been stuck for at least 30 minutes when this was filed. The composer shows this banner at the same time: Fable limit reached. You ran out of usage credits · Limit resets Sat 8:00 AM But the session isn&#x27;t on Fable. The model picker shows Opus 5.5, Med…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
+      <link>https://github.com/anthropics/claude-code/issues/113856</link>
+      <guid isPermaLink="false">d66ee87867421af7</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:26 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] If I’d be a parent I’d advice my kids to take a Claude Max subscription I wish my parents pushed me more towards Claude Max (or Claude in general) when I didn’t know what to pick, I arrived here late…</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDWVJneHBrWHRYOG5FMS1RbW5uMGNITWNERGhYdllwSWUwNWRWY0NJSVAyTGdHc2ZLdGZ1em5KSVVIMlJxbk9DV2VuMTZRUkFTUENkOVNaWVVvQlBzWXJN?oc=5</link>
+      <guid isPermaLink="false">d308656dc919130e</guid>
+      <pubDate>Thu, 03 Dec 2026 21:04:34 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | If I’d be a parent I’d advice my kids to take a Claude Max subscription I wish my parents pushed me more towards Claude Max (or Claude in general) when I didn’t know what to pick, I arrived here late…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] Claude CVP + Mythos 5.2 / 5.1 Ultra</title>
+      <link>https://www.v2ex.com/t/1262033</link>
+      <guid isPermaLink="false">afc60802cee4fded</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:24 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 您将获得： — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 t.me/andeliexin</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65565 Codex subagent thresholds by subscription tier</title>
       <link>https://github.com/openai/codex/issues/65565</link>
@@ -33,6 +82,13 @@
       <guid isPermaLink="false">9380c3a2dd393884</guid>
       <pubDate>Thu, 03 Dec 2026 19:35:47 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Account A, on the Max (5x) plan, uses its usage limits about 3x faster than account B, an identical second Max (5x) account. Both run the same Claude Code on the web setup: the same instructions, plugins, connectors, model (Opus) and effort (medium). No scheduled tasks or other sessions are running on either account. On 03/12/2026, account A used 60% of its 5-hour limit and ov…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][X.com] According to you, which AI subscription is the Best right now? -&gt; Codex Plus $20 -&gt; Claude Pro $20 -&gt; Gemini Pro $20</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NNHNtcFNWTEpYUkNFVWQ1ZUtJSXN1blE5QUFjajNmSVRKSk1QM3lRa1dKVzM3U2lza1NobzBDbGg1WEpwYzRYaldsMVRMTVpqSWRVSkF1anJXTDU4bFM0VFhnQQ?oc=5</link>
+      <guid isPermaLink="false">f837747f2b4dd797</guid>
+      <pubDate>Thu, 03 Dec 2026 19:30:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | According to you, which AI subscription is the Best right now? -&gt; Codex Plus $20 -&gt; Claude Pro $20 -&gt; Gemini Pro $20</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65553 [Localization] &quot;Plan&quot; incorrectly translated as &quot;套餐&quot; in Codex Desktop (zh-CN)</title>
@@ -224,13 +280,6 @@
       <description>分类: quota | 严重度: high | 我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2 竟然跟 opus5.5 是同一等级的模型，在我的体验上完全是天壤之别啊！ 而在 chat 上，额度跟 agent 合并了不说，速度是真的很慢啊，回答一个问题，gemini 早就好了 gpt 还在那思考，经过我对比，给出的回答不比 neon 好多少，两者完全伯仲之间，但是 neo…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
-      <link>https://github.com/openai/codex/issues/64986</link>
-      <guid isPermaLink="false">753f12271165ec12</guid>
-      <pubDate>Thu, 03 Dec 2026 13:30:11 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
-    </item>
-    <item>
       <title>[claude-code,codex][X.com] kinda huge... you can now use one browser with multiple Claude/Codex subscription 😬</title>
       <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZ0p6WHppaC0xcnRlZGxQTkxZbldPUExCYlJRaFQ1VThMVmE4TTRGdzZWZW1SSThnUmc1YTZYZ09ZbnZ4cEtDUGM3NXFlUE5Yb0dZbWZDVVAzczN4R3RiNXBR?oc=5</link>
       <guid isPermaLink="false">0592160951579b13</guid>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">953052bd485f5029</guid>
       <pubDate>Thu, 03 Dec 2026 08:23:56 +0000</pubDate>
       <description>分类: quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? desktop What subscription do you have? plus What platform is your computer? _No response_ What issue are you seeing? Since the launch of Astra in September 2026, my paid ChatGPT Plus account has suffered persistent and severe performance degradation in both Codex and ChatGPT Work, despite having substanti…</description>
-    </item>
-    <item>
-      <title>[claude-code,gemini][V2EX · 程序员] antigravity 用不了 claude</title>
-      <link>https://www.v2ex.com/t/1261935</link>
-      <guid isPermaLink="false">c4fd9de937299e8e</guid>
-      <pubDate>Thu, 03 Dec 2026 08:10:38 +0000</pubDate>
-      <description>分类: quota | 严重度: high | macOS 的 antigravity 中 gemini 的模型正常使用，但是 Claude 的模型每次都报错：Unknown: Agent execution terminated due to error.不输出回答但是 Claude 的额度却消耗了。用的 shadowrocket 代理，开不开 tun 模式都没用。clashX.meta 开了 tun 模式也用不了 claude。请问大家怎么解决的？</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113534 You&#x27;ve hit your weekly limit · resets 6pm (Europe/Paris)</title>
-      <link>https://github.com/anthropics/claude-code/issues/113534</link>
-      <guid isPermaLink="false">b32ec3614cc28c71</guid>
-      <pubDate>Thu, 03 Dec 2026 08:04:00 +0000</pubDate>
-      <description>分类: reset,quota,subscription,billing | 严重度: high | Bug Description Subject: [Bug Report] Abnormal weekly quota burn (15–20% in under 1 hour) – Ultra Plan / Claude Code / Fable 5.2 Account / Plan: Ultra Plan Affected Product: Claude Code (Fable 5.2 model) Incident Date &amp; Time: December 2, 2026, between ~13:00 UTC and 14:04 UTC Weekly Billing Window: November 25, 2026 (17:00 UTC) – December 2, 2026 (17:00 UTC) Problem Descriptio…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 程序员] 不想用 chatgpt 了,想转战 gemini 或者 Claude</title>
-      <link>https://www.v2ex.com/t/1261926</link>
-      <guid isPermaLink="false">36e80075d5a2039a</guid>
-      <pubDate>Thu, 03 Dec 2026 07:54:10 +0000</pubDate>
-      <description>分类: account | 严重度: high | chatgpt 太拉了,最近买了 99 刀一年的 gemini 用了下,真香! 我觉得 chatgpt chrome 插件挺好用的,吊打 playwright 和 chrome tools. 现在有两个问题待解决,浏览器插件和 Claude 封号问题. 麻烦大佬推荐好用的浏览器插件. 有常用 Claude 的大佬推荐安全的教程</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享创造] 拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？</title>
-      <link>https://www.v2ex.com/t/1261917</link>
-      <guid isPermaLink="false">5acfb5238693befa</guid>
-      <pubDate>Thu, 03 Dec 2026 07:41:03 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 最近都在说 Antigravity 额度砍了，我拉了自己近三周的本地使用数据，拿 Ultra 5X 主号和备用 Pro 号对了一遍账。 核心结论 1. 每周额度（Gemini）：确实少了约 20%～29%。至少在主力用 Neon / Hydrogen 的情况下，最晚在 11-26 新周期开始时就已经砍了，并不是 12 月 1 日才突然砍。（不少人觉得 12 月后变少，除了 12-01 集中重置才感知到之外，Carbon / Argon 的官方推广半价正好在 11-30 到期、12 月起单价直接翻倍也是重要原因。） 2. 12 月 1 日的异动：当天下午官方把 Gemini 周额度统一提前重置了一次，但重置后对 Neon / Hydrogen 的扣减力度和 11 月底基本持平，没有继续再砍。 3. 5 小时额度（Gemini）：11-26 至今实测稳…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] claude 最近不封号了吗？</title>
-      <link>https://www.v2ex.com/t/1261915</link>
-      <guid isPermaLink="false">415bf00b380c5ce7</guid>
-      <pubDate>Thu, 03 Dec 2026 07:39:48 +0000</pubDate>
-      <description>分类: account | 严重度: high | 一个同事最近用 claude 已经一多月了，用的好好的，之前我被封禁了 3 个号，听他说了我我又有点想尝试了，又不太敢，大家最近都不封号了吗？</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] 就因为绑定了全币种 VISA 卡，我的 Gemini Pro 就给我取消了？我的 JioJio</title>
-      <link>https://www.v2ex.com/t/1261914</link>
-      <guid isPermaLink="false">3c0f1af597bf6dc4</guid>
-      <pubDate>Thu, 03 Dec 2026 07:35:43 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Your Google AI Pro subscription has ended 。 脑瓜子嗡嗡的。</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Thu, 03 Dec 2026 07:31:41 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
     </item>
   </channel>
 </rss>
