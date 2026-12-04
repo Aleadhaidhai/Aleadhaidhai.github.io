@@ -5,7 +5,56 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:55:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:18:40 +0000</lastBuildDate>
+    <item>
+      <title>[codex,gemini][V2EX · 问与答] gemini 与 gpt 对比问题</title>
+      <link>https://www.v2ex.com/t/1262296</link>
+      <guid isPermaLink="false">8acbf464c01751eb</guid>
+      <pubDate>Fri, 04 Dec 2026 13:55:45 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 当下在用 chatgpt pro 200，日区订阅在 1200+，看到 gemini JP¥29,000/年,差不多与一个月的 chatgpt 价格类似，但 gemini 是一年的，心动 想请教下有用于 gpt 和 gemini 的大佬， 1、gemini 的智商与当下 gpt 6.2astra 相比如何（主要用于编码开发上） 2、两者的 token 产出工作相比怎么样，目前 gpt 一周的用量在第 4-5 天就用光了</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
+      <link>https://github.com/openai/codex/issues/65529</link>
+      <guid isPermaLink="false">90f30855bafada23</guid>
+      <pubDate>Fri, 04 Dec 2026 13:50:30 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #51088 Codex quota drains abnormally fast even on trivial cached prompts</title>
+      <link>https://github.com/openai/codex/issues/51088</link>
+      <guid isPermaLink="false">6976d8834d740b41</guid>
+      <pubDate>Fri, 04 Dec 2026 13:39:34 +0000</pubDate>
+      <description>分类: quota | 严重度: high | For roughly the last month, my Codex 5-hour usage limit has been draining dramatically faster than before, to the point where I can now complete only a small fraction of the coding work I used to be able to do within the same allowance. This does not appear to be caused by a specific model, repository, VS Code extension, or coding workload. I can reproduce it in the standalone…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65693 [Bug] Codex unusable for approximately one week on ChatGPT Pro — persistent capacity error and cloud environment unavailable</title>
+      <link>https://github.com/openai/codex/issues/65693</link>
+      <guid isPermaLink="false">3fed589d3d9adc29</guid>
+      <pubDate>Fri, 04 Dec 2026 13:32:35 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? For approximately one week, up to December 4, 2026, I have been unable to use Codex normally on my ChatGPT Pro subscription. There are two persistent problems: 1. Codex repeatedly returns the following error, making model usage effectively unavailable: Selected model is at capacity. Please try a different model. 2. The Codex cloud environment is also…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
+      <link>https://github.com/openai/codex/issues/65696</link>
+      <guid isPermaLink="false">79f1a815d7c86956</guid>
+      <pubDate>Fri, 04 Dec 2026 13:31:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65228 Pro 500: Codex throughput halved since Nov 29, not restored after weekly reset; Fast/Ultrafast served as service_tier &quot;default&quot;</title>
+      <link>https://github.com/openai/codex/issues/65228</link>
+      <guid isPermaLink="false">fad8ac22a95b5775</guid>
+      <pubDate>Fri, 04 Dec 2026 13:21:03 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | What version of Codex CLI is running? 0.169.0 when measured (0.173.0 installed now) What subscription do you have? ChatGPT Pro 500 ($500/month) Which model were you using? gpt-6.2-astra, gpt-6.2-sol What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 (CLI); comparison scripts ran from WSL Ubuntu on the same machine What terminal emulator and version are you u…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] Claude 也会封海外（非大陆）用户</title>
+      <link>https://www.v2ex.com/t/1262287</link>
+      <guid isPermaLink="false">f766dfa5e70ae5fa</guid>
+      <pubDate>Fri, 04 Dec 2026 13:07:27 +0000</pubDate>
+      <description>分类: account | 严重度: high | 我们团队台湾本部的同事，人在台湾搞科研，和大陆部门用的不同 ip，同一个 Team。结果大陆部门同仁用好几个月没事，人在台湾的那位触发封号了。离谱</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113832 [BUG] Max plan account consumes usage limits ~3x faster than an identical second Max account</title>
       <link>https://github.com/anthropics/claude-code/issues/113832</link>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">022fccf3c63f673d</guid>
       <pubDate>Thu, 03 Dec 2026 23:30:08 +0000</pubDate>
       <description>分类: quota | 严重度: high | Summary In the new ChatGPT Windows desktop app, the Chat / Work toggle is completely missing under ChatGPT. The app opens the Work experience directly. When the Codex/Work quota is exhausted, this blocks use of the desktop app even though normal Chat works correctly on chatgpt.com with the same Plus account. Under ChatGPT, the top toggle should show: - Chat - Work Normal Chat…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
-      <link>https://github.com/openai/codex/issues/65529</link>
-      <guid isPermaLink="false">90f30855bafada23</guid>
-      <pubDate>Thu, 03 Dec 2026 23:29:25 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] since Claude Code started compacting at 400K instead of 1M is your weekly limit actually lasting longer or nah?</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tVWtXUlFJbXIteDZldmtrTmRUcXlyU3hLRTRQQk9UQS15VVRTT29ZNmtTdlppMTRjYy0teWFqQmhCM2FOZ1B6RndocnFoOTM2MW41T2M5cVpOQzlW?oc=5</link>
-      <guid isPermaLink="false">d902c00de2a77245</guid>
-      <pubDate>Thu, 03 Dec 2026 22:30:00 +0000</pubDate>
-      <description>分类: quota | 严重度: high | since Claude Code started compacting at 400K instead of 1M is your weekly limit actually lasting longer or nah?</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #107662 [BUG] Desktop: new Opus session stuck on &quot;Starting session&quot; after Fable limit reached, weekly limit at 89%</title>
-      <link>https://github.com/anthropics/claude-code/issues/107662</link>
-      <guid isPermaLink="false">4ef0e26b75440ce5</guid>
-      <pubDate>Thu, 03 Dec 2026 22:08:45 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | In the Claude desktop app&#x27;s Code tab, a new session on Opus 5.5 stays on the &quot;Starting session&quot; spinner and never starts. It had been stuck for at least 30 minutes when this was filed. The composer shows this banner at the same time: Fable limit reached. You ran out of usage credits · Limit resets Sat 8:00 AM But the session isn&#x27;t on Fable. The model picker shows Opus 5.5, Med…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
-      <link>https://github.com/anthropics/claude-code/issues/113856</link>
-      <guid isPermaLink="false">d66ee87867421af7</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:26 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] If I’d be a parent I’d advice my kids to take a Claude Max subscription I wish my parents pushed me more towards Claude Max (or Claude in general) when I didn’t know what to pick, I arrived here late…</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDWVJneHBrWHRYOG5FMS1RbW5uMGNITWNERGhYdllwSWUwNWRWY0NJSVAyTGdHc2ZLdGZ1em5KSVVIMlJxbk9DV2VuMTZRUkFTUENkOVNaWVVvQlBzWXJN?oc=5</link>
-      <guid isPermaLink="false">d308656dc919130e</guid>
-      <pubDate>Thu, 03 Dec 2026 21:04:34 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | If I’d be a parent I’d advice my kids to take a Claude Max subscription I wish my parents pushed me more towards Claude Max (or Claude in general) when I didn’t know what to pick, I arrived here late…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] Claude CVP + Mythos 5.2 / 5.1 Ultra</title>
-      <link>https://www.v2ex.com/t/1262033</link>
-      <guid isPermaLink="false">afc60802cee4fded</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:24 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 您将获得： — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 t.me/andeliexin</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65565 Codex subagent thresholds by subscription tier</title>
-      <link>https://github.com/openai/codex/issues/65565</link>
-      <guid isPermaLink="false">1307fe28bde4ca37</guid>
-      <pubDate>Thu, 03 Dec 2026 20:01:46 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? Desktop app (Windows) What feature would you like to see? Dear OpenAI team, As a ChatGPT Plus subscriber and Codex user, I propose including a limited number of simultaneous subagents without additional quota consumption. Predictable quota use could encourage more developers to use multi-agent workflows and make it easier for companies to a…</description>
     </item>
   </channel>
 </rss>
