@@ -5,12 +5,33 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:38:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:42:11 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65743 [macOS] Show the next automatic weekly reset in the Codex usage popover</title>
+      <link>https://github.com/openai/codex/issues/65743</link>
+      <guid isPermaLink="false">bbd1ca3f15ea9553</guid>
+      <pubDate>Fri, 04 Dec 2026 18:18:59 +0000</pubDate>
+      <description>分类: reset,quota,subscription,billing | 严重度: high | What variant of Codex are you using? Codex / Work desktop app on macOS, with a ChatGPT Pro plan. What feature would you like to see? Show when the weekly allowance next resets automatically, directly under the Weekly limit row in the compact sidebar usage popover. Today the popover shows the weekly percentage remaining and the credits balance, but I have to click Manage usage…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65741 Does steering an active GPT-6 Pro response consume an additional weekly Pro message?</title>
+      <link>https://github.com/openai/codex/issues/65741</link>
+      <guid isPermaLink="false">f9f9385fed156d15</guid>
+      <pubDate>Fri, 04 Dec 2026 18:06:27 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Question In ChatGPT, when GPT-6 Pro is still thinking, users can submit a follow-up instruction to steer the ongoing response without waiting for it to finish. How does this interaction count toward the weekly Pro message allowance? For example: 1. Start a GPT-6 Pro response with an initial prompt. 2. While it is still thinking, submit two follow-up instructions using the in-p…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
+      <link>https://github.com/anthropics/claude-code/issues/113856</link>
+      <guid isPermaLink="false">d66ee87867421af7</guid>
+      <pubDate>Fri, 04 Dec 2026 17:49:29 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114039 [MODEL] Claude repeatedly ignored explicit instructions across one session (4 failed attempts at the same deliverable, wasted Max plan usage)</title>
       <link>https://github.com/anthropics/claude-code/issues/114039</link>
       <guid isPermaLink="false">e0e5a5c8cf00f021</guid>
-      <pubDate>Fri, 04 Dec 2026 17:37:08 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:43:07 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do Session: https://claude.ai/code/session_01XtDPb5C8uFFreAAuFSNQZE (Claude Code on the web / claude.ai, Max plan; models switched between Opus 5.5, Sonnet 5.5, Fable 5.2). 1. Review my workbench-authoring SKILL.md, compare it against an existing workbench artifact, read another mod…</description>
     </item>
     <item>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">3b5c0da4ec343658</guid>
       <pubDate>Fri, 04 Dec 2026 04:34:53 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113935 [BUG] Remote Control: web returns 429 on session events and WS subscribe for every session, while mobile app works on same account and IP</title>
-      <link>https://github.com/anthropics/claude-code/issues/113935</link>
-      <guid isPermaLink="false">6b2db327291f327d</guid>
-      <pubDate>Fri, 04 Dec 2026 04:20:55 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Preflight - I searched existing issues and found no report of this (searched: &quot;remote control 429&quot;, &quot;WebSocket handshake 429 subscribe&quot;, &quot;sessions events 429&quot;). - This is a single bug report. - Claude Code version is 2.1.336. I have not verified that this is the newest release. On claude.ai/code (web), no Remote Control session can be opened. Every session shows: Connection lo…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 朋友搞了 100 台 mac mini 到越南，远程稳定跑 Claude Code</title>
-      <link>https://www.v2ex.com/t/1262124</link>
-      <guid isPermaLink="false">979f65c945c75edf</guid>
-      <pubDate>Fri, 04 Dec 2026 04:12:06 +0000</pubDate>
-      <description>分类: account | 严重度: high | 先说身份，这个服务是我一加拿大留子朋友做的，我在帮他推广，我自己目前也稳定用上了 Claude，也分享一下自己几个月来各种 首先不得不说，我是一个对 Claude code 的绝对依赖的忠实用户。 六月那波封号我在里面，这几个月我自己也试了各种办法，先跟大家简单分享一波： 最早还是直连。白天没事，一到晚上就开始抽。验证码一晚上弹七八次，任务跑到一半断掉。断一次我就得从头看一遍日志，看是哪一步没跑完。受不了。 然后试了中转站。一个月几十块，便宜得过分。用了不到一周吧，同一个 prompt 问三遍，三遍答案质量差一大截，明显被换了模型。你说去找他理论？他本来就不该在这，你找谁去。 中间还犯了个挺蠢的错。去淘宝买成品号。买了三次，封了三次，钱一分没回来。这一段我不写细的，写细了等于教你，我不想。就一句：别买。那玩意儿用的是别人的身份，出了事你连个说理的地…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 把 AI 接口站的 24h 可用率和 P50 首字都公开出来了，送 20 份 ¥10 请 V 友实测提建议</title>
-      <link>https://www.v2ex.com/t/1262115</link>
-      <guid isPermaLink="false">8389abf3e671bf4e</guid>
-      <pubDate>Fri, 04 Dec 2026 03:53:40 +0000</pubDate>
-      <description>分类: billing | 严重度: high | 平时写代码用第三方接口，最闹心的往往是写到一半卡死、延迟飘忽，或者上游稳不稳全靠猜。自己维护的接口站（https://gogoapi.dev）一直把重心放在透明度和可用率监控上，这次发帖主要想请真写代码的朋友帮着测测、提点改进建议。 状态页公开在 https://gogoapi.dev/status ，混合了每小时主动探测和真实流式请求遥测，每 5 分钟刷一次；显示逻辑故意做了向下取整，不把 99.9% 凑成 100%。今天看 31 个模型近 24 小时加权可用率 99.0%（近 7 天也是 99.0%），常用编码模型真实流式 P50 首字在 1.1s 到 2.7s 左右（比如 DeepSeek 1.8s / 165 tok/s、Claude Sonnet 2.7s / 142 tok/s），失败请求直接不扣费。 配套搓了个本地桌面端 GogoSt…</description>
     </item>
   </channel>
 </rss>
