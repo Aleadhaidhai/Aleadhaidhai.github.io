@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:55:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:50:20 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Fri, 04 Dec 2026 20:41:57 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
+      <link>https://github.com/openai/codex/issues/65768</link>
+      <guid isPermaLink="false">40a013098d84368d</guid>
+      <pubDate>Fri, 04 Dec 2026 20:27:48 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65765 [IDE Extension] Restore the status bar icon with quick access to usage limits</title>
+      <link>https://github.com/openai/codex/issues/65765</link>
+      <guid isPermaLink="false">0d959f04f0f5643c</guid>
+      <pubDate>Fri, 04 Dec 2026 20:26:01 +0000</pubDate>
+      <description>分类: quota | 严重度: high | What variant of Codex are you using? VS Code 1.149.0 + Codex OpenAI’s coding agent 26.51123.101703 What feature would you like to see? Please restore the Codex status bar icon and its quick menu in the VS Code extension, at least as an optional setting. Previously, the status bar provided convenient access to usage limits. Now this information is hidden inside the “Work locall…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65766 GPT-6 Luna MAX unexpectedly spawns three GPT-6.2 Astra HIGH subagents, exhausting 5-hour allowance in 4 minutes</title>
+      <link>https://github.com/openai/codex/issues/65766</link>
+      <guid isPermaLink="false">1b9e916fc9e8a334</guid>
+      <pubDate>Fri, 04 Dec 2026 20:21:26 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 What subscription do you have? ChatGPT Plus Which model were you using? gpt-6-luna (MAX reasoning) All three delegated subagents unexpectedly used gpt-6.2-astra (HIGH reasoning). What platform is your computer? Linux 6.12.10-76061203-generic x86_64 x86_64 Pop!_OS 22.04 LTS, 64-bit What terminal emulator and version are yo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Fri, 04 Dec 2026 20:15:24 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114084 [BUG] Remote Control refused on an individual Max plan with no organization — Desktop and CLI both cite managed setting disableRemoteControl, which is set in no settings tier (follow-up to #8…</title>
       <link>https://github.com/anthropics/claude-code/issues/114084</link>
@@ -210,20 +245,6 @@
       <description>分类: account | 严重度: high | ~/.claude目录里面一半是自己写的配置，一半是会被自动清掉的会话记录，不做操作的话可能就丢了。 要点顺序： 1. 延长会话记录保存时间，避免被自动清理。会话记录在 ~/.claude/projects/ /*.jsonl，默认 cleanupPeriodDays 30 天，后台静默删除，删完 /resume 里就没了。在 settings.json 里写 &quot;cleanupPeriodDays&quot;: 365（数字，不加引号，最小 1）。 2. ~/.claude 里的东西分两类。一类是你自己写的配置和记录，换凭据、换机器都要带着；另一类跟旧登录绑定，换成 Key 以后用不上。 | 位置 | 是什么 | 怎么处理 | | --- | --- | --- | | ~/.claude/CLAUDE.md、rules/ | 全局指令 | 带着 | | ~…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Fri, 04 Dec 2026 11:20:03 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Fri, 04 Dec 2026 11:15:09 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust</title>
       <link>https://github.com/openai/codex/issues/65453</link>
       <guid isPermaLink="false">e59c3efd5209fe64</guid>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">0c9f777a19d1c979</guid>
       <pubDate>Fri, 04 Dec 2026 06:41:21 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 人工智能] 现在 Gemini 订阅最便宜的渠道是什么？</title>
-      <link>https://www.v2ex.com/t/1262169</link>
-      <guid isPermaLink="false">cb762342535789e9</guid>
-      <pubDate>Fri, 04 Dec 2026 06:39:49 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 好像黑五赶不上了，现在在哪儿订阅又方便又便宜呢？</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · Google Gemini] 有人操作过 gemini pro 升级 ultra 吗？</title>
-      <link>https://www.v2ex.com/t/1262158</link>
-      <guid isPermaLink="false">dadbe5c045ee6ee4</guid>
-      <pubDate>Fri, 04 Dec 2026 06:21:27 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 我的是美区 招行万事达开的 pro， 现在不太够用， 想升级 ultra。 不知道 gemini 对于我的 pro 是怎么退费啊？ 有人操作过吗？</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Google please do Antigravity weekly limit reset plz!! Just 16% is left 🫠</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zQTJ1Ym9Va2NJakZ3MGxUb3V4VWNDblFfV040MXoxZ0NQdEd2eElxV2taSnhzNzNDaS1uM1BMT3c0RjNzLVR2NjlXWFpFazVZQXVqcUlyM1ZqeC0ySlZ2ZTdVaw?oc=5</link>
-      <guid isPermaLink="false">d38b1f256df110d5</guid>
-      <pubDate>Fri, 04 Dec 2026 05:28:26 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Google please do Antigravity weekly limit reset plz!! Just 16% is left 🫠</description>
     </item>
   </channel>
 </rss>
