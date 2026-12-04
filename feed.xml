@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:44:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:55:41 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113832 [BUG] Max plan account consumes usage limits ~3x faster than an identical second Max account</title>
+      <link>https://github.com/anthropics/claude-code/issues/113832</link>
+      <guid isPermaLink="false">9380c3a2dd393884</guid>
+      <pubDate>Fri, 04 Dec 2026 12:25:36 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Account A, on the Max (5x) plan, uses its usage limits about 3x faster than account B, an identical second Max (5x) account. Both run the same Claude Code on the web setup: the same instructions, plugins, connectors, model (Opus) and effort (medium). No scheduled tasks or other sessions are running on either account. On 03/12/2026, account A used 60% of its 5-hour limit and ov…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] claude code 封号之后换用 API，怎么避免记录和配置丢失</title>
+      <link>https://www.v2ex.com/t/1262278</link>
+      <guid isPermaLink="false">ceacbcf795d4de38</guid>
+      <pubDate>Fri, 04 Dec 2026 12:21:55 +0000</pubDate>
+      <description>分类: account | 严重度: high | ~/.claude目录里面一半是自己写的配置，一半是会被自动清掉的会话记录，不做操作的话可能就丢了。 要点顺序： 1. 延长会话记录保存时间，避免被自动清理。会话记录在 ~/.claude/projects/ /*.jsonl，默认 cleanupPeriodDays 30 天，后台静默删除，删完 /resume 里就没了。在 settings.json 里写 &quot;cleanupPeriodDays&quot;: 365（数字，不加引号，最小 1）。 2. ~/.claude 里的东西分两类。一类是你自己写的配置和记录，换凭据、换机器都要带着；另一类跟旧登录绑定，换成 Key 以后用不上。 | 位置 | 是什么 | 怎么处理 | | --- | --- | --- | | ~/.claude/CLAUDE.md、rules/ | 全局指令 | 带着 | | ~…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65683 Codex Desktop: Persistent model capacity errors, 300+ second retries, and account-specific performance issues on Ubuntu 26.04</title>
+      <link>https://github.com/openai/codex/issues/65683</link>
+      <guid isPermaLink="false">0f06b9a70d409957</guid>
+      <pubDate>Fri, 04 Dec 2026 12:16:15 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am experiencing persistent performance issues with Codex Desktop on Ubuntu Linux. I have two ChatGPT Plus accounts. One account works normally, while the other frequently gets stuck in Thinking mode for several minutes, even when both accounts use the same device, network, model, and reasoning effort. After extensive troubleshooting and inspecting the local Codex…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">1307fe28bde4ca37</guid>
       <pubDate>Thu, 03 Dec 2026 20:01:46 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? Desktop app (Windows) What feature would you like to see? Dear OpenAI team, As a ChatGPT Plus subscriber and Codex user, I propose including a limited number of simultaneous subagents without additional quota consumption. Predictable quota use could encourage more developers to use multi-agent workflows and make it easier for companies to a…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #33685 Weekly limit is draining like the old 5-hour limit</title>
-      <link>https://github.com/openai/codex/issues/33685</link>
-      <guid isPermaLink="false">677dd497780ab839</guid>
-      <pubDate>Thu, 03 Dec 2026 19:52:39 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What issue are you seeing? Since the 5-hour limit disappeared, the weekly limit is dropping at about the same speed as the old 5-hour limit did. I am using the same normal setup as before, GPT-5.5 High. I am not using Sol or any unusual heavy mode. Before this change, a normal work session mainly reduced the 5-hour limit and the weekly limit lasted much longer. Now the weekly…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113832 [BUG] Max plan account consumes usage limits ~3x faster than an identical second Max account</title>
-      <link>https://github.com/anthropics/claude-code/issues/113832</link>
-      <guid isPermaLink="false">9380c3a2dd393884</guid>
-      <pubDate>Thu, 03 Dec 2026 19:35:47 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Account A, on the Max (5x) plan, uses its usage limits about 3x faster than account B, an identical second Max (5x) account. Both run the same Claude Code on the web setup: the same instructions, plugins, connectors, model (Opus) and effort (medium). No scheduled tasks or other sessions are running on either account. On 03/12/2026, account A used 60% of its 5-hour limit and ov…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][X.com] According to you, which AI subscription is the Best right now? -&gt; Codex Plus $20 -&gt; Claude Pro $20 -&gt; Gemini Pro $20</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NNHNtcFNWTEpYUkNFVWQ1ZUtJSXN1blE5QUFjajNmSVRKSk1QM3lRa1dKVzM3U2lza1NobzBDbGg1WEpwYzRYaldsMVRMTVpqSWRVSkF1anJXTDU4bFM0VFhnQQ?oc=5</link>
-      <guid isPermaLink="false">f837747f2b4dd797</guid>
-      <pubDate>Thu, 03 Dec 2026 19:30:00 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | According to you, which AI subscription is the Best right now? -&gt; Codex Plus $20 -&gt; Claude Pro $20 -&gt; Gemini Pro $20</description>
     </item>
   </channel>
 </rss>
