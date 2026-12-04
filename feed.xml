@@ -5,7 +5,98 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:38:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:40:23 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Fri, 04 Dec 2026 10:39:46 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust</title>
+      <link>https://github.com/openai/codex/issues/65453</link>
+      <guid isPermaLink="false">e59c3efd5209fe64</guid>
+      <pubDate>Fri, 04 Dec 2026 10:27:27 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? CLI What feature would you like to see? Introduction I am a long-standing ChatGPT Plus subscriber and a daily user of both ChatGPT and Codex. The announced introduction of a shared usage allowance between the two products, scheduled to begin in December 2026, is a matter of serious concern to me. This is not simply a complaint about the amo…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] 海外 MAC MINI 出租，Claude Team 席位出售</title>
+      <link>https://www.v2ex.com/t/1262263</link>
+      <guid isPermaLink="false">6c8221c0b23cd5d3</guid>
+      <pubDate>Fri, 04 Dec 2026 10:26:17 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 人在印尼雅加达工作了一段时间，手上有一些本地的电信运营商资源，就准备了一批 mac mini 用于出租。 感谢各位支持。 1.个人独享整台 MAC MINI 设备，不共享。 2.有大量的家宽 IP 资源， 每台可配置 1 个静态 IP。 3.认识一些本地印尼人，可以联系本地人来认证。包括提供本地手机号，支付等 4.可提供 claude team, claude max 账号等。 4.实测 claude, openai, gork，google gemini 都可正常使用。 为感谢 V 友支持，使用优惠码，赠送 UU 远程 SVIP 会员（买一赠一）。 使用 claude 手搓了一个网站，考虑不周的地方，请各位见谅。 网址：https://minord.cloud 优惠码：v2ex_special 联系客服人员领取优惠</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] [周末福利] 免费白嫖 claude-opus-5-5、gpt-6.2-sol、grok-4.7、deepseek-v4.1-flash（注册即送 5 刀试用额度）</title>
+      <link>https://www.v2ex.com/t/1262259</link>
+      <guid isPermaLink="false">55d4f9dbf2bc45e3</guid>
+      <pubDate>Fri, 04 Dec 2026 10:12:15 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | 各位 V 友好，Midalo 中转站 第五弹周末福利来啦。 无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。 不废话，直接上福利 Midalo 站点注册地址：https://midalo.ai/sign-up?aff=AG0W 一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋） - 注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。 - Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息） - Midalo 官方客服 QQ：3809674723 （添加备注来意） - 微信联系方式：wjn168178 （B 端老板可加） --- Midalo 站点支持模型 - Claude （满血爽吃…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Fri, 04 Dec 2026 10:11:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
+      <link>https://github.com/openai/codex/issues/62442</link>
+      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
+      <pubDate>Fri, 04 Dec 2026 10:09:32 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111267 Credit balance is too low</title>
+      <link>https://github.com/anthropics/claude-code/issues/111267</link>
+      <guid isPermaLink="false">b93b06b30686aa53</guid>
+      <pubDate>Fri, 04 Dec 2026 10:08:24 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Bug Description helg with hermes zu in cli zu programieren und mit agenten stack Environment Info - Platform: win32 - Terminal: xterm-256color - Version: 2.1.216 - Feedback ID: 17a2d326-8e9a-49a3-a63a-29f9f1c1dee9 Errors</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #108822 [BUG] Redeeming one Fable usage reset consumed both available resets (single click)</title>
+      <link>https://github.com/anthropics/claude-code/issues/108822</link>
+      <guid isPermaLink="false">38b454e0c030da54</guid>
+      <pubDate>Fri, 04 Dec 2026 10:08:12 +0000</pubDate>
+      <description>分类: reset | 严重度: high | Summary My account had 2 unused Fable usage resets. I clicked the reset button once to redeem one of them. Afterwards both resets were gone: the available count went from 2 to 0 instead of 1. Environment - OS: macOS - Date/time: 2026-11-10, around 15:00 UTC - The resets had been granted shortly before. 1. Have an account with 2 unused Fable usage resets. 2. Click the Fable usa…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111237 [BUG] subscribe_pr_activity fails with &quot;Could not subscribe to this PR&quot; in sessions started by a scheduled task</title>
+      <link>https://github.com/anthropics/claude-code/issues/111237</link>
+      <guid isPermaLink="false">b3c323d0799e0d20</guid>
+      <pubDate>Fri, 04 Dec 2026 10:07:48 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Summary In a Claude Code cloud session that was started by a scheduled task, subscribing to GitHub pull request activity fails every time with &quot;Could not subscribe to this PR.&quot; A normal interactive cloud session on the same account subscribes to the same PR without error. Where - Product: Claude Code on the web (cloud session) - How the session started: scheduled task that cre…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 程序员] Claude ultra 被封了，Codex 和反重力哪个更能平替啊</title>
+      <link>https://www.v2ex.com/t/1262254</link>
+      <guid isPermaLink="false">9efe476a9bb1b744</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:13 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。 听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] Gemini 4 Neon 项目实战体验</title>
+      <link>https://www.v2ex.com/t/1262249</link>
+      <guid isPermaLink="false">7f1929a3d61a000a</guid>
+      <pubDate>Fri, 04 Dec 2026 09:46:22 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 首先我不是做大模型相关训练的同学，只作为模型调用方谈一下自己的感受。 1. 线上项目: 我的场景有的时候需要长上下文的注入，在上下文这一方面，我的感受是碾压级别的存在。 比如大海捞针的场景，多跳约束的场景极其精准，注意力稀释控制的非常优秀，可以说是碾压，有的时候坐井观天真的容易感觉是常态。 之前一直使用 xx 等一类(不多说，你懂的)，给我的感觉是工程需要不停的兜底，回测，还是有一定额外工程成本的，还是比较痛苦的，以为这就是常态，不试用不知道呀，一试吓一跳，还是有差距的，千万别小看谷歌的模型。 我感觉还是这种端到端全链路的公司有太大优势了，从底层芯片到模型全链路可控，全链路优化。 2. AI 辅助编程场景 方案指定一绝，沟通顺畅（这还挺关键的，毕竟如果一个 AI 返回的结果给你造成困惑，整个变成效率会降低非常多）， 我是 Ultra 订阅 20x…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113768 [BUG] Claude Team appeal page says access was restored, but workspace is still blocked and review cannot be submitted</title>
+      <link>https://github.com/anthropics/claude-code/issues/113768</link>
+      <guid isPermaLink="false">0232918a668c87b4</guid>
+      <pubDate>Fri, 04 Dec 2026 09:44:28 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | My Claude Team workspace is still inaccessible. When I open the appeal page at https://claude.ai/restricted, it displays two conflicting messages: - The page heading says, “An organization you belong to is on hold.” - The workspace card says, “Access to this organization has been restored.” I still cannot access the workspace, and the page does not show a button or form to req…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] [AI 中转站] Claude Code 全系列模型 1.37 折，满血不掺水，人民币计费制，计费透明</title>
+      <link>https://www.v2ex.com/t/1262247</link>
+      <guid isPermaLink="false">656cb5ad4c016fea</guid>
+      <pubDate>Fri, 04 Dec 2026 09:40:16 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 给大家推荐一家海外朋友做的中转站 Meow API，现已支持 Claude、ChatGPT、Gemini、Deepseek 全家桶。 链接：https://www.meowapi.dev/sign-up?aff=CeGe 注册填写邀请码 [CeGe] 即可获得额外 11 元体验额度，欢迎测试。欢迎 V 友们留言回复真实使用感受。 亮点： 1. 高性价比：Claude 全系列模型 1.37 折起，全站模型定价详见 https://www.meowapi.dev/pricing 2. 零掺水，不降智 3. 人民币计费，不玩套路，计费颗粒透明 4. 填写邀请码 [CeGe] 即可获得 11 元体验额度，满意后再付款</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65639</link>
@@ -98,13 +189,6 @@
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? Plus What platform is your computer? Windows 11 x64 What issue are you seeing? Codex Desktop repeatedly stops my tasks with this error: Selected model is at capacity. Please try a different model. Clicking Retry does not help. Switching to other models fails w…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Fri, 04 Dec 2026 07:14:29 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
-    </item>
-    <item>
       <title>[gemini][禁闻网] 谷歌搜索开始在全球向订阅用户推送 Gemini 4 Neon12 月 4 日，谷歌宣布在搜索的 - 禁闻网</title>
       <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1heldNck5HM09wMGFnbnRidXpzS01FeU9wY1BsTmkwUm9fSzBBNlhwMkNuT0RhdGRYZUVVLU1sU1VzYk5OOFpoMzY1WjQtb2pPNmltX0pBN2JQNlFrZXQ0OHAxQkFqNVM4ODBHUXlB0gFzQVVfeXFMTzV2cGd0MW16Znc1YzlvdEJUUE50VU9RVEFKTDBLMzZMZWZTZV8wX0hod28zMXBmMXdxYVl5UTBwcUNCM1JHa01GT25OSEhlM0F5dlh3c0ZTZk1zZ0tfd09ZS0ltTGpmWjdueE9xM1gyNnhnNA?oc=5</link>
       <guid isPermaLink="false">5bb8157394a5e08a</guid>
@@ -161,13 +245,6 @@
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? Exact CLI and desktop app versions have not yet been verified; I can supplement this information. What subscription do you have? $100 ChatGPT Pro subscription. The affected account was reported as prolite in an isolated CLI environment, with 21% of its weekly allowance used at the time of testing. Which model were you using? Multiple model…</description>
     </item>
     <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113768 [BUG] Claude Team appeal page says access was restored, but workspace is still blocked and review cannot be submitted</title>
-      <link>https://github.com/anthropics/claude-code/issues/113768</link>
-      <guid isPermaLink="false">0232918a668c87b4</guid>
-      <pubDate>Fri, 04 Dec 2026 04:54:24 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | My Claude Team workspace is still inaccessible. When I open the appeal page at https://claude.ai/restricted, it displays two conflicting messages: - The page heading says, “An organization you belong to is on hold.” - The workspace card says, “Access to this organization has been restored.” I still cannot access the workspace, and the page does not show a button or form to req…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #45908 Monthly Codex allowance can remain unreachable because of weekly caps, even after full resets</title>
       <link>https://github.com/openai/codex/issues/45908</link>
       <guid isPermaLink="false">e02ee083a8dabf62</guid>
@@ -222,13 +299,6 @@
       <guid isPermaLink="false">d047d16a9cb7c456</guid>
       <pubDate>Fri, 04 Dec 2026 02:50:09 +0000</pubDate>
       <description>分类: quota | 严重度: high | 我们是直接买方，长期大量采购 Claude、OpenAI GPT、Gemini、AWS Bedrock 和 Azure OpenAI 的官方 API 额度，按实际用量结算。能稳定供给的渠道，我们愿意谈更高报价。 有授权供货的朋友，欢迎私聊 @menglliyu，带上平台、模型、可供额度和报价。 We buy official API capacity directly and in volume for Claude, OpenAI GPT, Gemini, AWS Bedrock, and Azure OpenAI. We settle based on actual usage and can offer higher rates for reliable supply. If you’re an authorized supplier, DM…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
-      <link>https://github.com/openai/codex/issues/62442</link>
-      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
-      <pubDate>Fri, 04 Dec 2026 02:48:52 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
     </item>
     <item>
       <title>[gemini][X.com] We support your Antigravity subscription or API key. Learn more and see what else is new: https://t.co/JXSDyOOKbW</title>
@@ -355,76 +425,6 @@
       <guid isPermaLink="false">7438c62e69a294f6</guid>
       <pubDate>Thu, 03 Dec 2026 18:56:57 +0000</pubDate>
       <description>分类: subscription,account | 严重度: high | My Claude Max $100 subscription expired earlier this week. Should I</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65553 [Localization] &quot;Plan&quot; incorrectly translated as &quot;套餐&quot; in Codex Desktop (zh-CN)</title>
-      <link>https://github.com/openai/codex/issues/65553</link>
-      <guid isPermaLink="false">ec9f810d5ec8535a</guid>
-      <pubDate>Thu, 03 Dec 2026 18:42:13 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.92249 What subscription do you have? Pro 100 What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? In the Simplified Chinese localization of Codex Desktop, the input placeholder in Plan Mode incorrectly translates &quot;plan&quot; as &quot;套餐&quot;, which refers to a subscription plan or…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Thu, 03 Dec 2026 18:23:45 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker</title>
-      <link>https://github.com/openai/codex/issues/41220</link>
-      <guid isPermaLink="false">897895224194d25c</guid>
-      <pubDate>Thu, 03 Dec 2026 18:17:40 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs</title>
-      <link>https://github.com/openai/codex/issues/62938</link>
-      <guid isPermaLink="false">c88604ee58a92468</guid>
-      <pubDate>Thu, 03 Dec 2026 18:04:17 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] Codex usage limits are reset</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE13S0JNX05GVTh5SC1EV3l2ekp6YjRJYzhEd2hDQmNfLXBCOWF1NC1pQ3NTYXlvZk5Mc1JNdTRiUGpXdUhVR09uWW1SenJicV9nQjZ1X21nVVNGaWlQUXIxbm1kREs?oc=5</link>
-      <guid isPermaLink="false">55b0319b9554790b</guid>
-      <pubDate>Thu, 03 Dec 2026 17:58:14 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Codex usage limits are reset</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享发现] Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！</title>
-      <link>https://www.v2ex.com/t/1262030</link>
-      <guid isPermaLink="false">1f327ebc79947ef7</guid>
-      <pubDate>Thu, 03 Dec 2026 17:44:18 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | https://antigravity.google/docs/faq?hl=zh-cn#what-is-google-antigravitys-geographical-availability 谷歌是支持一个人持有多个谷歌账户的。 找一个 esim 手机，就可以直接去办理 3hk 的 esim 套餐。 港卡只要落地香港，就可以办理 zabank 和几个在线银行。</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][GitHub · anthropics/claude-code] #76272 [FEATURE] Give users control over weekly limit reset timing (configurable reset day, or banked on-demand resets like Codex)</title>
-      <link>https://github.com/anthropics/claude-code/issues/76272</link>
-      <guid isPermaLink="false">765facf680110589</guid>
-      <pubDate>Thu, 03 Dec 2026 17:31:33 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Problem Statement 1. The weekly limit reset anchor is assigned, permanent, and outside user control. Weekly usage limits reset &quot;at a fixed time each week that is assigned to your account&quot; (Claude Help Center). There is no setting, no command, and no documented process to change it. My account is anchored to a Saturday reset. My working week starts midweek, and I have wanted a…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust</title>
-      <link>https://github.com/openai/codex/issues/65453</link>
-      <guid isPermaLink="false">e59c3efd5209fe64</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:09 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? CLI What feature would you like to see? Introduction I am a long-standing ChatGPT Plus subscriber and a daily user of both ChatGPT and Codex. The announced introduction of a shared usage allowance between the two products, scheduled to begin in December 2026, is a matter of serious concern to me. This is not simply a complaint about the amo…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #60835 Preserve Separate ChatGPT Reasoning and Codex Usage Limits for Paying Subscribers</title>
-      <link>https://github.com/openai/codex/issues/60835</link>
-      <guid isPermaLink="false">30bf6bc58bc7b534</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:06 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Background: ChatGPT Business Standard subscriber I am an independent software developer currently paying for a ChatGPT Business Standard seat. Even with the current configuration, I already struggle to remain within Codex&#x27;s usage limits during intensive development sessions. OpenAI has announced that, starting in December 2026, ChatGPT reasoning and Codex usage allowances will…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58887 Plus users deserve better: please keep ChatGPT Chat and Codex/Work usage limits separate</title>
-      <link>https://github.com/openai/codex/issues/58887</link>
-      <guid isPermaLink="false">0febbc3844691c9f</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:03 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | I&#x27;m a ChatGPT Plus subscriber and use both Chat and Codex/Work regularly. Request 1. Do not merge Chat and Codex/Work usage limits. Keep them as separate allowances, as they are today. Combining them means heavy use of one directly eats into the other, which is effectively a reduction in value for the same price. 2. Give Plus users proper consideration. Plus is the plan most i…</description>
     </item>
   </channel>
 </rss>
