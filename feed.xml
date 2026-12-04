@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:43:11 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
+      <link>https://github.com/openai/codex/issues/65794</link>
+      <guid isPermaLink="false">57d5d334d5fa3734</guid>
+      <pubDate>Fri, 04 Dec 2026 23:14:07 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration</title>
+      <link>https://github.com/openai/codex/issues/64133</link>
+      <guid isPermaLink="false">7e57315a8fe97dc0</guid>
+      <pubDate>Fri, 04 Dec 2026 23:04:15 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: &quot;…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65793 Feature Request: Continuous Codex Availability Through Adaptive Compute Throttling Instead of Hard Usage Limits</title>
+      <link>https://github.com/openai/codex/issues/65793</link>
+      <guid isPermaLink="false">936a333a79d1207c</guid>
+      <pubDate>Fri, 04 Dec 2026 23:03:07 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? Codex App — Windows Desktop, ChatGPT Plus, GPT-6.2 Sol (Light reasoning) What feature would you like to see? Continuous Development Through Adaptive Compute Allocation I propose an alternative to hard usage limits, modeled after unlimited cellular data plans that reduce service priority during periods of network congestion. Proposed functio…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #103648 [BUG] Expired subscription login silently falls back to ant CLI Console credentials, billing per-token</title>
+      <link>https://github.com/anthropics/claude-code/issues/103648</link>
+      <guid isPermaLink="false">abb26d73a055ef2a</guid>
+      <pubDate>Fri, 04 Dec 2026 23:01:36 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | When the subscription (/login) token expires, Claude Code CLI silently falls back to the ant CLI&#x27;s Console OAuth credentials in ~/.config/anthropic/credentials/default.json instead of asking the user to log in again. From that moment, all usage is billed per token to the Console org, not the Max subscription. Nothing in the UI says so. Evidence, claude auth status --text: With…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
+      <link>https://github.com/openai/codex/issues/64701</link>
+      <guid isPermaLink="false">211756cd0c08d2be</guid>
+      <pubDate>Fri, 04 Dec 2026 22:47:17 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #43375 Multiple GPT-5 / GPT-6 models return &quot;Selected model is at capacity&quot;</title>
       <link>https://github.com/openai/codex/issues/43375</link>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">38b454e0c030da54</guid>
       <pubDate>Fri, 04 Dec 2026 10:08:12 +0000</pubDate>
       <description>分类: reset | 严重度: high | Summary My account had 2 unused Fable usage resets. I clicked the reset button once to redeem one of them. Afterwards both resets were gone: the available count went from 2 to 0 instead of 1. Environment - OS: macOS - Date/time: 2026-11-10, around 15:00 UTC - The resets had been granted shortly before. 1. Have an account with 2 unused Fable usage resets. 2. Click the Fable usa…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111237 [BUG] subscribe_pr_activity fails with &quot;Could not subscribe to this PR&quot; in sessions started by a scheduled task</title>
-      <link>https://github.com/anthropics/claude-code/issues/111237</link>
-      <guid isPermaLink="false">b3c323d0799e0d20</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:48 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Summary In a Claude Code cloud session that was started by a scheduled task, subscribing to GitHub pull request activity fails every time with &quot;Could not subscribe to this PR.&quot; A normal interactive cloud session on the same account subscribes to the same PR without error. Where - Product: Claude Code on the web (cloud session) - How the session started: scheduled task that cre…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 程序员] Claude ultra 被封了，Codex 和反重力哪个更能平替啊</title>
-      <link>https://www.v2ex.com/t/1262254</link>
-      <guid isPermaLink="false">9efe476a9bb1b744</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:13 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。 听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] Gemini 4 Neon 项目实战体验</title>
-      <link>https://www.v2ex.com/t/1262249</link>
-      <guid isPermaLink="false">7f1929a3d61a000a</guid>
-      <pubDate>Fri, 04 Dec 2026 09:46:22 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 首先我不是做大模型相关训练的同学，只作为模型调用方谈一下自己的感受。 1. 线上项目: 我的场景有的时候需要长上下文的注入，在上下文这一方面，我的感受是碾压级别的存在。 比如大海捞针的场景，多跳约束的场景极其精准，注意力稀释控制的非常优秀，可以说是碾压，有的时候坐井观天真的容易感觉是常态。 之前一直使用 xx 等一类(不多说，你懂的)，给我的感觉是工程需要不停的兜底，回测，还是有一定额外工程成本的，还是比较痛苦的，以为这就是常态，不试用不知道呀，一试吓一跳，还是有差距的，千万别小看谷歌的模型。 我感觉还是这种端到端全链路的公司有太大优势了，从底层芯片到模型全链路可控，全链路优化。 2. AI 辅助编程场景 方案指定一绝，沟通顺畅（这还挺关键的，毕竟如果一个 AI 返回的结果给你造成困惑，整个变成效率会降低非常多）， 我是 Ultra 订阅 20x…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113768 [BUG] Claude Team appeal page says access was restored, but workspace is still blocked and review cannot be submitted</title>
-      <link>https://github.com/anthropics/claude-code/issues/113768</link>
-      <guid isPermaLink="false">0232918a668c87b4</guid>
-      <pubDate>Fri, 04 Dec 2026 09:44:28 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | My Claude Team workspace is still inaccessible. When I open the appeal page at https://claude.ai/restricted, it displays two conflicting messages: - The page heading says, “An organization you belong to is on hold.” - The workspace card says, “Access to this organization has been restored.” I still cannot access the workspace, and the page does not show a button or form to req…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 推广] [AI 中转站] Claude Code 全系列模型 1.37 折，满血不掺水，人民币计费制，计费透明</title>
-      <link>https://www.v2ex.com/t/1262247</link>
-      <guid isPermaLink="false">656cb5ad4c016fea</guid>
-      <pubDate>Fri, 04 Dec 2026 09:40:16 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 给大家推荐一家海外朋友做的中转站 Meow API，现已支持 Claude、ChatGPT、Gemini、Deepseek 全家桶。 链接：https://www.meowapi.dev/sign-up?aff=CeGe 注册填写邀请码 [CeGe] 即可获得额外 11 元体验额度，欢迎测试。欢迎 V 友们留言回复真实使用感受。 亮点： 1. 高性价比：Claude 全系列模型 1.37 折起，全站模型定价详见 https://www.meowapi.dev/pricing 2. 零掺水，不降智 3. 人民币计费，不玩套路，计费颗粒透明 4. 填写邀请码 [CeGe] 即可获得 11 元体验额度，满意后再付款</description>
     </item>
   </channel>
 </rss>
