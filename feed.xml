@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:42:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:55:18 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114084 [BUG] Remote Control refused on an individual Max plan with no organization — Desktop and CLI both cite managed setting disableRemoteControl, which is set in no settings tier (follow-up to #8…</title>
+      <link>https://github.com/anthropics/claude-code/issues/114084</link>
+      <guid isPermaLink="false">3c650efa47ada540</guid>
+      <pubDate>Fri, 04 Dec 2026 19:47:12 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Follow-up to #89298, which was auto-locked with instructions to file a new issue referencing it. Summary On an individual Max 5x plan with no real organization, Remote Control fails terminally with: disableRemoteControl is not set in any settings tier on the machine, no managed settings were ever fetched, and claude doctor states in the same report that organization policy doe…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114069 I SWEAR TO GOD I AM ABOUT TO CANCEL MY CLAUDE SUBSCRIPTION BECAUSE OF YOUR GOD …</title>
+      <link>https://github.com/anthropics/claude-code/issues/114069</link>
+      <guid isPermaLink="false">39850f8637bde636</guid>
+      <pubDate>Fri, 04 Dec 2026 19:25:46 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What happened I SWEAR TO GOD I AM ABOUT TO CANCEL MY CLAUDE SUBSCRIPTION BECAUSE OF YOUR GOD DAMN SAFETY CHECKS WHY THE FUCK CANT I TURN ON BYPASS PERMISSIONS I SWEAR TO GOD I AM IN CONTORL OF MY OWN COMPUTER I SWEAR TO GOD THIS IS DRIVING ME ABSOLUTELY BATSHIT INSANE THIS IS UNUSABLE AND YOURE ABOUT TO LOSE A DIEHARD CLAUDE FAN Environment - Filed from: Report a problem in Cl…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
+      <link>https://github.com/openai/codex/issues/65529</link>
+      <guid isPermaLink="false">90f30855bafada23</guid>
+      <pubDate>Fri, 04 Dec 2026 19:10:41 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 推广] Muse AI 账号购买：10 亿/310 亿 Token 成品号与 300 亿邀请助力 memai.vip</title>
+      <link>https://www.v2ex.com/t/1262325</link>
+      <guid isPermaLink="false">b496976be84a5f65</guid>
+      <pubDate>Fri, 04 Dec 2026 19:06:02 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 最近 Muse AI 风控比较严，自己注册容易卡验证，市面上的批量机器号也经常首登就封。这边做真人环境注册，目前已出千余单，质保期内非违规异常直接换新。 在售规格（24h 自动发卡）批发价 - Muse 10 亿 Token 体验号：¥2，仅保首登，适合临时尝鲜 - Muse 10 亿 Token 稳定号：¥5，质保 3 天 - Muse 310 亿 Token 成品号：¥21，质保 5 天 - Muse 310 亿 Token VISA 过验号：¥40，质保 30 天，适合长期主力用 - Muse 300 亿 Token 邀请助力：¥20，发邀请码 10 分钟极速处理 - ChatGPT Plus 个人独享成品号：¥55.62，质保 30 天 全系均为独立独享账号、一号一卖（不拼车不回收），站内自带在线客服，售后随时找得到人。 🛒👉 自助下单：h…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #105162 [BUG] Weekly usage limit not recalculated after Max 5x → Max 20x upgrade (Oct 15, 2026) — measured cap lower than old tier</title>
+      <link>https://github.com/anthropics/claude-code/issues/105162</link>
+      <guid isPermaLink="false">707fd340ea03240d</guid>
+      <pubDate>Fri, 04 Dec 2026 18:59:54 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | Environment - Platform: Claude Code (CLI) on macOS, consumer claude.ai account - Plan: Max 20x (upgraded from Max 5x on October 15, 2026 — prorated invoice billed and paid, renewal Nov 15; billing page and usage page both display &quot;Max (20x)&quot;) After upgrading from Max 5x to Max 20x mid-cycle, the weekly usage limit was never recalculated. The 5-hour session limit updated correc…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65743 [macOS] Show the next automatic weekly reset in the Codex usage popover</title>
       <link>https://github.com/openai/codex/issues/65743</link>
@@ -117,13 +152,6 @@
       <guid isPermaLink="false">8acbf464c01751eb</guid>
       <pubDate>Fri, 04 Dec 2026 13:55:45 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 当下在用 chatgpt pro 200，日区订阅在 1200+，看到 gemini JP¥29,000/年,差不多与一个月的 chatgpt 价格类似，但 gemini 是一年的，心动 想请教下有用于 gpt 和 gemini 的大佬， 1、gemini 的智商与当下 gpt 6.2astra 相比如何（主要用于编码开发上） 2、两者的 token 产出工作相比怎么样，目前 gpt 一周的用量在第 4-5 天就用光了</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
-      <link>https://github.com/openai/codex/issues/65529</link>
-      <guid isPermaLink="false">90f30855bafada23</guid>
-      <pubDate>Fri, 04 Dec 2026 13:50:30 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #51088 Codex quota drains abnormally fast even on trivial cached prompts</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">d38b1f256df110d5</guid>
       <pubDate>Fri, 04 Dec 2026 05:28:26 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | Google please do Antigravity weekly limit reset plz!! Just 16% is left 🫠</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 分享创造] 做了两个互相打通的 AI 开发者工具：全网大模型/渠道比价站（aiplans.dev）+ 支持表格/双栏/OCR 的文档转 Markdown MCP 服务（toolkit.fun）</title>
-      <link>https://www.v2ex.com/t/1262137</link>
-      <guid isPermaLink="false">329044c46c5ef5fe</guid>
-      <pubDate>Fri, 04 Dec 2026 05:19:10 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | 最近半年自己在做 Agent 和 RAG 开发，遇到三个特别烦的日常痛点： 1. 比价太分裂：同一个模型（比如 DeepSeek / Claude / Gemini / GLM / Qwen），官方 API、OpenRouter、火山方舟、阿里云百炼、硅基流动的价格、币种、缓存折扣和国内支付方式全散在几十个网页里，经常还混着 per 1k / batch 陷阱。 2. 订阅套餐值不值全靠猜：Claude Pro、Codex、国产 Coding Plan 每月花几十到几百块，到底能跑出多少等值 API 额度没人实测。 3. 复杂 PDF / 网页喂大模型太废 Token：自己维护 MinerU / Docling / Playwright 环境折腾半天，普通解析遇到双栏论文、合并表格、扫描件直接乱码，不预处理又白烧 40%+ 输入 Token。 于是…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64434 Persistent account-dependent Codex capacity failures on $100 Pro plan — Request for engineering investigation</title>
-      <link>https://github.com/openai/codex/issues/64434</link>
-      <guid isPermaLink="false">02b2e0cf225fb406</guid>
-      <pubDate>Fri, 04 Dec 2026 05:08:44 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? Exact CLI and desktop app versions have not yet been verified; I can supplement this information. What subscription do you have? $100 ChatGPT Pro subscription. The affected account was reported as prolite in an isolated CLI environment, with 21% of its weekly allowance used at the time of testing. Which model were you using? Multiple model…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #45908 Monthly Codex allowance can remain unreachable because of weekly caps, even after full resets</title>
-      <link>https://github.com/openai/codex/issues/45908</link>
-      <guid isPermaLink="false">e02ee083a8dabf62</guid>
-      <pubDate>Fri, 04 Dec 2026 04:40:01 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | What feature would you like to see? I would like the Codex usage limits to be aligned so that the monthly allowance can realistically be consumed within the monthly period. My current Usage dashboard shows the following example (Sep 16, 2026): - Monthly usage: 31 / 100 used (69% remaining), resets Oct 1 - 5-hour usage: 56% remaining - Weekly usage: 55% remaining, resets Sep 22…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</title>
-      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdWpOWFZBa1M2MGFJTVVvaTUwMDNtanY5R2RCMmVhejE2R2NMN3I0MGIyUUZkbzlUOW1vVzY1NXh0bnhiNFJDU0VVaGFzZERSZkFaV0dVNA?oc=5</link>
-      <guid isPermaLink="false">3b5c0da4ec343658</guid>
-      <pubDate>Fri, 04 Dec 2026 04:34:53 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</description>
     </item>
   </channel>
 </rss>
