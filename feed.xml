@@ -5,13 +5,48 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:31:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:53:29 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] 长期直采官方 AI API 额度｜稳定供给可谈高价 | Buying Official AI API Capacity in Bulk</title>
+      <link>https://www.v2ex.com/t/1262090</link>
+      <guid isPermaLink="false">d047d16a9cb7c456</guid>
+      <pubDate>Fri, 04 Dec 2026 02:50:09 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 我们是直接买方，长期大量采购 Claude、OpenAI GPT、Gemini、AWS Bedrock 和 Azure OpenAI 的官方 API 额度，按实际用量结算。能稳定供给的渠道，我们愿意谈更高报价。 有授权供货的朋友，欢迎私聊 @menglliyu，带上平台、模型、可供额度和报价。 We buy official API capacity directly and in volume for Claude, OpenAI GPT, Gemini, AWS Bedrock, and Azure OpenAI. We settle based on actual usage and can offer higher rates for reliable supply. If you’re an authorized supplier, DM…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
+      <link>https://github.com/openai/codex/issues/62442</link>
+      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
+      <pubDate>Fri, 04 Dec 2026 02:48:52 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65616 Persistent &quot;Selected model is at capacity&quot; Error in Codex</title>
+      <link>https://github.com/openai/codex/issues/65616</link>
+      <guid isPermaLink="false">e1129369c0eb97cc</guid>
+      <pubDate>Fri, 04 Dec 2026 02:40:13 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? least What subscription do you have? Persistent &quot;Selected model is at capacity&quot; Error in Codex What platform is your computer? mac m4 pro What issue are you seeing? Hello Codex Team, I&#x27;m experiencing persistent capacity errors when using Codex. The error message is: Selected model is at capacity. Please t…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume</title>
+      <link>https://github.com/anthropics/claude-code/issues/113511</link>
+      <guid isPermaLink="false">f49c738dfef59dcd</guid>
+      <pubDate>Fri, 04 Dec 2026 02:22:46 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
       <link>https://github.com/openai/codex/issues/65582</link>
       <guid isPermaLink="false">0c9f777a19d1c979</guid>
-      <pubDate>Thu, 03 Dec 2026 23:46:40 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 02:04:56 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] Claude Max people: on reset day do you go all in right away or actually pace the week?</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMlMweHlBMjFSVWVvaVcycFloRXJSVGxNM0xKZG5aTlJKM2UwOERVTU9kWnFwbnJqU2pLeXRHM1BpRTJhdGpUQUoyZlY1UVdwUm9ic1k5T1FxQmJO?oc=5</link>
+      <guid isPermaLink="false">1303f9986a36083e</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude Max people: on reset day do you go all in right away or actually pace the week?</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113834 [FEATURE] request: support multiple subscriptions in Claude Desktop with combined usage, or a higher-tier plan</title>
@@ -131,6 +166,13 @@
       <guid isPermaLink="false">c88604ee58a92468</guid>
       <pubDate>Thu, 03 Dec 2026 18:04:17 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…</description>
+    </item>
+    <item>
+      <title>[codex][X.com] Codex usage limits are reset</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE13S0JNX05GVTh5SC1EV3l2ekp6YjRJYzhEd2hDQmNfLXBCOWF1NC1pQ3NTYXlvZk5Mc1JNdTRiUGpXdUhVR09uWW1SenJicV9nQjZ1X21nVVNGaWlQUXIxbm1kREs?oc=5</link>
+      <guid isPermaLink="false">55b0319b9554790b</guid>
+      <pubDate>Thu, 03 Dec 2026 17:58:14 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Codex usage limits are reset</description>
     </item>
     <item>
       <title>[gemini][V2EX · 分享发现] Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！</title>
@@ -329,6 +371,13 @@
       <description>分类: subscription,billing | 严重度: high | What&#x27;s happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic&#x27;s own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…</description>
     </item>
     <item>
+      <title>[gemini][Sohu] 谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 - Sohu</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0JrNXkxWkRrSUVjNVRmN3R5OWZRVHJ6MjhRU3BpWW50VjN2SkI1QlJOelZrU3FtLVRuZlVDd2V4Mm40Ulg2bnJRZW8taXh6SndMV0xTUVFBdDNXNk5iTVdlYno2eHQ0QnlkLUFpSmJVeURsRzVNcXd1aVdTQTRNT1FEYmp2bXROdFlVXw?oc=5</link>
+      <guid isPermaLink="false">28ec33b4b521bca5</guid>
+      <pubDate>Thu, 03 Dec 2026 11:19:30 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 Sohu</description>
+    </item>
+    <item>
       <title>[codex][GitHub · openai/codex] #39699 Codex weekly quota is being consumed far faster than expected during normal app development workflows</title>
       <link>https://github.com/openai/codex/issues/39699</link>
       <guid isPermaLink="false">37949065c048b460</guid>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">24b0d9dc31824c6e</guid>
       <pubDate>Thu, 03 Dec 2026 10:09:18 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | 最近一直在蹬 Antigravity，codex 的额度都用不完，pro 会员送的 100$ 的 API 额度还没时间用，大家有推荐的用途吗？</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · Google Gemini] 谷歌旗下 AI 编程平台 Antigravity（AGY）今天正式面向中国香港及澳门地区开放了</title>
-      <link>https://www.v2ex.com/t/1261969</link>
-      <guid isPermaLink="false">b3f1a8224671e14a</guid>
-      <pubDate>Thu, 03 Dec 2026 10:03:01 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 我的香港订阅有救了，棒啊 。</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][凤凰网科技] Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 - 凤凰网科技</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tYVh6OWk5ZEJMMTVqSHBENE8zSnB3RDlub2NuZVp0Z3hmdkw0UWxBa20tTzNIbnJKNmxoVVlVSUU1UExtU2NYMlhDdXQ?oc=5</link>
-      <guid isPermaLink="false">1a6f693e70e9d68c</guid>
-      <pubDate>Thu, 03 Dec 2026 09:56:45 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 凤凰网科技</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][Sohu] Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 - Sohu</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeDVHYW9JOG5rM0J2RTZGYk1nd05vckRLMmdCOFhWVWtobHpUZlJWbENUeWFzVE0tY2FQdEN0TTJFOUVzajF3YUFEdjZCOFkzNGMxUWh4SXZhenhOT1RKQlRxNVg2NEtvdGJiajhfMy1JN1hYd1h0TkZ1Q01tdEtoT2ZaQ0x4UmxO?oc=5</link>
-      <guid isPermaLink="false">2cb687a11bbcc352</guid>
-      <pubDate>Thu, 03 Dec 2026 09:46:52 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Claude和谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上 Sohu</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:01 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65003 Persistent &quot;Selected model is at capacity&quot; on $500/mo Pro account across 2 machines ($200 Pro works fine on same PC/network)</title>
-      <link>https://github.com/openai/codex/issues/65003</link>
-      <guid isPermaLink="false">eac83a6334a9a75f</guid>
-      <pubDate>Thu, 03 Dec 2026 09:22:20 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop App (macOS) What subscription do you have? Pro ($500/mo) What platform is your computer? macOS 15.6.1 (arm64) What issue are you seeing? Feedback ID (confirmed uploaded): 01a23079-0d72-73d1-a0bc-0f0e7c03f2ec Model: GPT-6.2 Astra (Extra High) Hi team, this has been really frustrating and dish…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] OpenAI just pushed another surprise Codex reset. Great if you were about to hit the wall, useless if you’d only burned 30% of your limit. The annoying part is you don’t know when the reset is coming,…</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1N0R6RWVmLWRWd3JQNEJpclpDSk15VkxMQ2o2YkxldWRjMXBQMmNmU2lHSXVneWJJRm05a3JXNkJCbVdnc2J5WEVyNDYxckZ3MzFvc3V2YjU2cmxNa1E?oc=5</link>
-      <guid isPermaLink="false">3f302a4f77395317</guid>
-      <pubDate>Thu, 03 Dec 2026 09:07:15 +0000</pubDate>
-      <description>分类: reset | 严重度: high | OpenAI just pushed another surprise Codex reset. Great if you were about to hit the wall, useless if you’d only burned 30% of your limit. The annoying part is you don’t know when the reset is coming,…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58723 [Plus feedback] Pilot sustainable usage increases, preserve ChatGPT/Codex value, and make agent quota costs auditable</title>
-      <link>https://github.com/openai/codex/issues/58723</link>
-      <guid isPermaLink="false">6195556ab6b9a2b4</guid>
-      <pubDate>Thu, 03 Dec 2026 08:47:09 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Summary I am a ChatGPT Plus subscriber who uses both ChatGPT for learning/reasoning and Codex for actual software-development projects. I am posting this consolidated product feedback because recent promotional resets made higher usage possible, but did not resolve the long-term problems of predictability, workflow completion, and the value of the $20 Plus tier. Main proposal:…</description>
     </item>
   </channel>
 </rss>
