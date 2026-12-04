@@ -5,13 +5,20 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:40:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:44:33 +0000</lastBuildDate>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
       <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Fri, 04 Dec 2026 10:39:46 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 11:20:03 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Fri, 04 Dec 2026 11:15:09 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65453 Shared ChatGPT–Codex Usage Allowance: Concrete Risks to Reasoning Quality, Safety, and User Trust</title>
@@ -33,13 +40,6 @@
       <guid isPermaLink="false">55d4f9dbf2bc45e3</guid>
       <pubDate>Fri, 04 Dec 2026 10:12:15 +0000</pubDate>
       <description>分类: quota,billing | 严重度: high | 各位 V 友好，Midalo 中转站 第五弹周末福利来啦。 无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。 不废话，直接上福利 Midalo 站点注册地址：https://midalo.ai/sign-up?aff=AG0W 一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋） - 注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。 - Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息） - Midalo 官方客服 QQ：3809674723 （添加备注来意） - 微信联系方式：wjn168178 （B 端老板可加） --- Midalo 站点支持模型 - Claude （满血爽吃…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Fri, 04 Dec 2026 10:11:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
@@ -194,6 +194,13 @@
       <guid isPermaLink="false">5bb8157394a5e08a</guid>
       <pubDate>Fri, 04 Dec 2026 06:59:00 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 谷歌搜索开始在全球向订阅用户推送 Gemini 4 Neon12 月 4 日，谷歌宣布在搜索的 禁闻网</description>
+    </item>
+    <item>
+      <title>[gemini][CSDN] Gemini免费额度关停背后的模型服务架构重构 - CSDN</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3dERFREp3d0RRSldlc0hRSlpRcUhQVGhaOWFsYXBFSUlRVmpMMVdkZ3hwVG84cDVMNVRFTEdGa2lsMWd3UXZidldfV3ViRGdHVHJ4UUR5QnRUVkZXQTdJ?oc=5</link>
+      <guid isPermaLink="false">31f7fd3dcf5490e0</guid>
+      <pubDate>Fri, 04 Dec 2026 06:43:45 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Gemini免费额度关停背后的模型服务架构重构 CSDN</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65626 Codex keeps showing “Selected model is at capacity. Please try a different model.”</title>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">f837747f2b4dd797</guid>
       <pubDate>Thu, 03 Dec 2026 19:30:00 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | According to you, which AI subscription is the Best right now? -&gt; Codex Plus $20 -&gt; Claude Pro $20 -&gt; Gemini Pro $20</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] My Claude Max $100 subscription expired earlier this week. Should I</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HUnJMSUt4dGI0aHBaZ3pwODlXZC02SThMRzhOOXpKeXYydTJUWFBzWnpYSk1GSGFzWFlpZlAtNXQ0QnBFNDAtWDNVU3JkUUJTUTJRWDFvalFWUmFmOWpN?oc=5</link>
-      <guid isPermaLink="false">7438c62e69a294f6</guid>
-      <pubDate>Thu, 03 Dec 2026 18:56:57 +0000</pubDate>
-      <description>分类: subscription,account | 严重度: high | My Claude Max $100 subscription expired earlier this week. Should I</description>
     </item>
   </channel>
 </rss>
