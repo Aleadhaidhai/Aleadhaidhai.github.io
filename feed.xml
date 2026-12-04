@@ -5,7 +5,70 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:42:16 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43375 Multiple GPT-5 / GPT-6 models return &quot;Selected model is at capacity&quot;</title>
+      <link>https://github.com/openai/codex/issues/43375</link>
+      <guid isPermaLink="false">1691001cda4913d0</guid>
+      <pubDate>Fri, 04 Dec 2026 22:14:17 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Description Codex repeatedly returns the following error across multiple models: This does not appear to be limited to a single model. I observed the issue when switching between multiple GPT-5 and GPT-6 models, including GPT-6 Astra and GPT-5.6 variants. Requests fail with: Switching between available GPT-5 / GPT-6 models often results in the same error. Retrying does not rel…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #28507 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/28507</link>
+      <guid isPermaLink="false">73856e251a5de40f</guid>
+      <pubDate>Fri, 04 Dec 2026 22:10:54 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.609.71450 What subscription do you have? Pro 5x What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? I am writing to report a persistent issue with the Codex GPT-5.5 model. Over the past hour, I have received the error message &#x27;Selected model is at capacity.…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111362 [BUG] Desktop app (Code tab) reports plan as &quot;Pro&quot; on an Ultra subscription</title>
+      <link>https://github.com/anthropics/claude-code/issues/111362</link>
+      <guid isPermaLink="false">eb316360274ddfc9</guid>
+      <pubDate>Fri, 04 Dec 2026 22:07:44 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What happens In the Claude desktop app (Code tab), the plan usage data reports the plan as &quot;Pro&quot;, but the account is on Ultra. It shows &quot;Pro&quot; every time, not just once. The value comes from the same data as the app&#x27;s usage card, as returned by the session&#x27;s usage tool: - plan: &quot;Pro&quot; - windows: &quot;Weekly · all models&quot;, &quot;Weekly · Fable&quot; Expected The plan should be shown as &quot;Ultra&quot;…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #110959 [Billing] $4,349.73 in 5 auto-recharges in 26 minutes; Anthropic flagged keys as unauthorized, usage shows $22; $1 spend limit ignored</title>
+      <link>https://github.com/anthropics/claude-code/issues/110959</link>
+      <guid isPermaLink="false">2b4ae01b6d0cf95d</guid>
+      <pubDate>Fri, 04 Dec 2026 22:06:11 +0000</pubDate>
+      <description>分类: billing | 严重度: high | On Nov 18, 2026 my API Console organization was charged $4,349.73 in five &quot;Auto-recharge credits&quot; invoices within 26 minutes (6:48 to 7:14 AM ET): $492.46, $735.05, $818.01, $729.76, $1,574.45. At 7:14 AM Anthropic emailed that two API keys in the org (prefix sk-ant-usr) &quot;may have been exposed or used without your authorization&quot; and disabled them. At 7:22 AM it emailed that my…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64103 Severe Codex Desktop Performance Degradation and Repeated Capacity Errors Despite No Account Rate Limits</title>
+      <link>https://github.com/openai/codex/issues/64103</link>
+      <guid isPermaLink="false">3dfaec4584bd53fc</guid>
+      <pubDate>Fri, 04 Dec 2026 22:02:29 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.11515 What subscription do you have? ChatGPT Plus What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Since November 24, 2026, I have been experiencing severe and persistent performance degradation when using GPT-6.2-sol in Codex within the ChatGPT desk…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #108851 Non-interactive way to list and redeem usage-limit resets (-p / SDK / control protocol)</title>
+      <link>https://github.com/anthropics/claude-code/issues/108851</link>
+      <guid isPermaLink="false">ea2976378edf69f1</guid>
+      <pubDate>Fri, 04 Dec 2026 21:59:36 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Feature request A non-interactive way to read and redeem usage-limit resets, for programs that run Claude Code headless (claude -p, the Agent SDK, or the stream-json control protocol). Why Hosts that run Claude Code on a person&#x27;s machine through -p or the SDK (for example OAR, an open-source adapter that several agent hosts use) can show the person their usage limits, but cann…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #56346 [bug] Persistent server_is_overloaded (HTTP 200, in-stream) on Codex official channel — Plus plan, ~30% of requests, all models</title>
+      <link>https://github.com/openai/codex/issues/56346</link>
+      <guid isPermaLink="false">c1ab05e335092b21</guid>
+      <pubDate>Fri, 04 Dec 2026 21:57:47 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What happened Since 2026-10-21, the official Codex channel (https://chatgpt.com/backend-api/codex/responses) intermittently rejects requests with server_is_overloaded, surfaced in the desktop app as the misleading message &quot;Selected model is at capacity. Please try a different model.&quot; The rejection happens inside the SSE body — HTTP status is always 200. Raw in-stream error: En…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
+      <link>https://github.com/openai/codex/issues/65529</link>
+      <guid isPermaLink="false">90f30855bafada23</guid>
+      <pubDate>Fri, 04 Dec 2026 21:52:45 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #52894 Codex Desktop: All models report &quot;Selected model is at capacity&quot; on one Pro account, while another account works on the same Mac</title>
+      <link>https://github.com/openai/codex/issues/52894</link>
+      <guid isPermaLink="false">f1a99f20109a3555</guid>
+      <pubDate>Fri, 04 Dec 2026 21:49:14 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1007.21159 What subscription do you have? ChatGPT Pro 20x What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Description Codex Desktop consistently reports the following error across all available models on my personal ChatGPT Pro account: Selected model is at capacity.…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #64719 Windows Codex Desktop &amp; Web: Account-specific &quot;Selected model is at capacity&quot; (300-370s retries) across all models on ChatGPT Pro ($100/mo)</title>
       <link>https://github.com/openai/codex/issues/64719</link>
@@ -117,13 +180,6 @@
       <guid isPermaLink="false">39850f8637bde636</guid>
       <pubDate>Fri, 04 Dec 2026 19:25:46 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | What happened I SWEAR TO GOD I AM ABOUT TO CANCEL MY CLAUDE SUBSCRIPTION BECAUSE OF YOUR GOD DAMN SAFETY CHECKS WHY THE FUCK CANT I TURN ON BYPASS PERMISSIONS I SWEAR TO GOD I AM IN CONTORL OF MY OWN COMPUTER I SWEAR TO GOD THIS IS DRIVING ME ABSOLUTELY BATSHIT INSANE THIS IS UNUSABLE AND YOURE ABOUT TO LOSE A DIEHARD CLAUDE FAN Environment - Filed from: Report a problem in Cl…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
-      <link>https://github.com/openai/codex/issues/65529</link>
-      <guid isPermaLink="false">90f30855bafada23</guid>
-      <pubDate>Fri, 04 Dec 2026 19:10:41 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
     </item>
     <item>
       <title>[codex][V2EX · 推广] Muse AI 账号购买：10 亿/310 亿 Token 成品号与 300 亿邀请助力 memai.vip</title>
@@ -369,62 +425,6 @@
       <guid isPermaLink="false">656cb5ad4c016fea</guid>
       <pubDate>Fri, 04 Dec 2026 09:40:16 +0000</pubDate>
       <description>分类: quota | 严重度: high | 给大家推荐一家海外朋友做的中转站 Meow API，现已支持 Claude、ChatGPT、Gemini、Deepseek 全家桶。 链接：https://www.meowapi.dev/sign-up?aff=CeGe 注册填写邀请码 [CeGe] 即可获得额外 11 元体验额度，欢迎测试。欢迎 V 友们留言回复真实使用感受。 亮点： 1. 高性价比：Claude 全系列模型 1.37 折起，全站模型定价详见 https://www.meowapi.dev/pricing 2. 零掺水，不降智 3. 人民币计费，不玩套路，计费颗粒透明 4. 填写邀请码 [CeGe] 即可获得 11 元体验额度，满意后再付款</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65639</link>
-      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
-      <pubDate>Fri, 04 Dec 2026 09:30:43 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 需要多模型 API 的 V 友分享个链接</title>
-      <link>https://www.v2ex.com/t/1262244</link>
-      <guid isPermaLink="false">588c8d0be51d6ee9</guid>
-      <pubDate>Fri, 04 Dec 2026 09:27:02 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 目前支持 GPT、Claude、DeepSeek、豆包、智谱 GLM 和 Kimi。 新用户注册时填 [邀请码]，可以领 $7 API 体验额度，30 天有效。你首次调用成功后，我也会收到 $3 邀请奖励。 https://www.tokensgrid.com/auth/login?ref=TG103A368A</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume</title>
-      <link>https://github.com/anthropics/claude-code/issues/113511</link>
-      <guid isPermaLink="false">f49c738dfef59dcd</guid>
-      <pubDate>Fri, 04 Dec 2026 09:01:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65660 Supported App Server access for a local, read-only Codex quota display on Windows</title>
-      <link>https://github.com/openai/codex/issues/65660</link>
-      <guid isPermaLink="false">b77d80b5d45d7a9b</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:41 +0000</pubDate>
-      <description>分类: quota | 严重度: high | We’re building AI Token Bar, a free, open-source Windows app that displays the current Codex quota windows. The app would keep only validated percentages, window durations, and reset times in memory. All sign-in would take place in the official Codex client. The app would handle no credentials or account identifiers and would start no model turns. 1. Is a new third-party app s…</description>
-    </item>
-    <item>
-      <title>[codex,gemini][V2EX · 人工智能] 从 Deep research 看 Gemini 和 GPT 的差别</title>
-      <link>https://www.v2ex.com/t/1262233</link>
-      <guid isPermaLink="false">d8b8b5dcc03a8699</guid>
-      <pubDate>Fri, 04 Dec 2026 08:48:07 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 有一个产品技术方案，想让 AI 评估一下，分别用了两家的 deep research。 Gemini，Pro 订阅，网页端开 Neon extra high. GPT,Plus 订阅，网页端开 6.2 high. 提供的材料和指令都是相同的。 Gemini 调查了 671 个网站，干了 40 分钟，做了全链路调研，给了一份非常全面有深度的报告。 GPT 干了 2 分钟，引用了 19 个来源，就事论事，写了一堆“我还是建议”“不能够直接”“同样不能宣称”的废话，把我给打发了。 曾经在 GPT4 的时代也用过 deep research，那时候质量还是反超首先推出这个功能的 Gemini，是真的 deep，何曾想现在变成这种糊弄人的东西了。 现在用 codex 整天就是血压升高器。 最后哈吉米还有情绪价值，这看了都还有点小感动。</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享创造] 写了一个 AntigravityHUD，可用额度实时悬浮在 Antigravity 的窗口右上角</title>
-      <link>https://www.v2ex.com/t/1262232</link>
-      <guid isPermaLink="false">76f1114043c094f6</guid>
-      <pubDate>Fri, 04 Dec 2026 08:44:51 +0000</pubDate>
-      <description>分类: quota | 严重度: high | https://github.com/nickcxm/AntigravityHUD</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65657 Pro $100 weekly allowance exhausted after approximately 11 hours of GPT-6.2 Astra High usage</title>
-      <link>https://github.com/openai/codex/issues/65657</link>
-      <guid isPermaLink="false">8992922ce5d977ed</guid>
-      <pubDate>Fri, 04 Dec 2026 08:44:07 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? 01a23ef4-c84b-7cb3-9124-2d434d739b4d I am a ChatGPT Pro ($100/month) subscriber who uses Work/Codex for academic research and software development. On December 3, 2026, my remaining weekly allowance was exhausted after approximately 11 hours of active execution using GPT-6.2 Astra at High reasoning effort and Standard speed, not Max, Ultra, or Fast.…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #89171 [BUG] Stale Apple subscription state blocks web billing after cancellation — account shows Free but backend shows active Pro</title>
-      <link>https://github.com/anthropics/claude-code/issues/89171</link>
-      <guid isPermaLink="false">5827d452171e83ab</guid>
-      <pubDate>Fri, 04 Dec 2026 08:40:03 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | What&#x27;s happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic&#x27;s own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…</description>
     </item>
   </channel>
 </rss>
