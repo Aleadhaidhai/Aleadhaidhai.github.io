@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:18:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:30:03 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65710 Feature request: Persistent auto-resume across quota resets and app restarts</title>
+      <link>https://github.com/openai/codex/issues/65710</link>
+      <guid isPermaLink="false">a4c11ba77ae80180</guid>
+      <pubDate>Fri, 04 Dec 2026 15:21:55 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | What variant of Codex are you using? Codex desktop app (with potential applicability to the CLI). What feature would you like to see? I&#x27;d like Codex to offer a native, opt-in automatic continuation mode for active tasks, including regular agent sessions and /goal workflows, across two common interruptions: - Usage limit exhaustion: Pause the task when the 5-hour or weekly usag…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 问与答] 老铁们 Google Gemini Ultra 5x 土耳其不到 300 元 可以入手吗？</title>
+      <link>https://www.v2ex.com/t/1262308</link>
+      <guid isPermaLink="false">c66ea61291c7ceb1</guid>
+      <pubDate>Fri, 04 Dec 2026 15:10:34 +0000</pubDate>
+      <description>分类: subscription,account | 严重度: high | 土耳其的价格是 bug 价格吗？ 会被封号吗？</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #59690 GPT-6.1 Terra: each call uses ~15× more of the Codex limit since 5 Nov; cached input looks billed at full price</title>
+      <link>https://github.com/openai/codex/issues/59690</link>
+      <guid isPermaLink="false">24c6fe9ac7d03d4f</guid>
+      <pubDate>Fri, 04 Dec 2026 15:03:36 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 (codex app-server, installed 31 Oct 2026, unchanged since). Driven by T3 Code, a desktop client for the app-server. The client&#x27;s model, effort and service-tier settings were the same before and after the change (details below). What subscription do you have? ChatGPT Business (plan_type: &quot;team&quot; in the rate_limits events) W…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #59088 Codex returns &quot;Selected model is at capacity&quot; across all models despite available Pro 200 quota</title>
+      <link>https://github.com/openai/codex/issues/59088</link>
+      <guid isPermaLink="false">8a07a136c7103b1e</guid>
+      <pubDate>Fri, 04 Dec 2026 14:39:39 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? All available model families and models, including GPT-6.1 Sol, GPT-5.6 Terra, and other available models across different model families. What platform is your computer? Linux 5.4.250.bsk.9-amd64 x86_64 unknown What terminal emulator and version a…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65706 Unexpected GPT-6 Astra usage during GPT-6.1 Terra Codex Goal</title>
+      <link>https://github.com/openai/codex/issues/65706</link>
+      <guid isPermaLink="false">8162259d94293921</guid>
+      <pubDate>Fri, 04 Dec 2026 14:34:08 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Plus subscriber using Codex Desktop on Windows 10 x64 (build 19045.6466). Since December 3, 2026, my Codex allowance has been draining unusually quickly while executing a development Goal configured to use GPT-6.1 Terra Medium. The usage analytics attribute a significant proportion of my daily consumption to GPT-6 Astra, despite my not…</description>
+    </item>
     <item>
       <title>[codex,gemini][V2EX · 问与答] gemini 与 gpt 对比问题</title>
       <link>https://www.v2ex.com/t/1262296</link>
@@ -54,6 +89,13 @@
       <guid isPermaLink="false">f766dfa5e70ae5fa</guid>
       <pubDate>Fri, 04 Dec 2026 13:07:27 +0000</pubDate>
       <description>分类: account | 严重度: high | 我们团队台湾本部的同事，人在台湾搞科研，和大陆部门用的不同 ip，同一个 Team。结果大陆部门同仁用好几个月没事，人在台湾的那位触发封号了。离谱</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] my claude pro subscription ends tomorrow. is it still worth buying it again or is neon better?</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0cGRHREFhTVo2VldoRTdaYnVCRDhjQ3I3X3RwaFE5SVdvMlI4QWtLazBLTUluOHRZeHhXcVJVR0dsMGhwazBrTEp5YjhEZDVHZzdGekQ1SzFXNVNCdzltQ2RXbw?oc=5</link>
+      <guid isPermaLink="false">95d4cbc6345e06f8</guid>
+      <pubDate>Fri, 04 Dec 2026 12:27:25 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | my claude pro subscription ends tomorrow. is it still worth buying it again or is neon better?</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113832 [BUG] Max plan account consumes usage limits ~3x faster than an identical second Max account</title>
@@ -383,48 +425,6 @@
       <guid isPermaLink="false">d1decf5d7750d48d</guid>
       <pubDate>Fri, 04 Dec 2026 02:47:38 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | We support your Antigravity subscription or API key. Learn more and see what else is new: https://t.co/JXSDyOOKbW</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65616 Persistent &quot;Selected model is at capacity&quot; Error in Codex</title>
-      <link>https://github.com/openai/codex/issues/65616</link>
-      <guid isPermaLink="false">e1129369c0eb97cc</guid>
-      <pubDate>Fri, 04 Dec 2026 02:40:13 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? least What subscription do you have? Persistent &quot;Selected model is at capacity&quot; Error in Codex What platform is your computer? mac m4 pro What issue are you seeing? Hello Codex Team, I&#x27;m experiencing persistent capacity errors when using Codex. The error message is: Selected model is at capacity. Please t…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…</title>
-      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5</link>
-      <guid isPermaLink="false">be7b5640644250a2</guid>
-      <pubDate>Fri, 04 Dec 2026 02:06:55 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] Claude Max people: on reset day do you go all in right away or actually pace the week?</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMlMweHlBMjFSVWVvaVcycFloRXJSVGxNM0xKZG5aTlJKM2UwOERVTU9kWnFwbnJqU2pLeXRHM1BpRTJhdGpUQUoyZlY1UVdwUm9ic1k5T1FxQmJO?oc=5</link>
-      <guid isPermaLink="false">1303f9986a36083e</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude Max people: on reset day do you go all in right away or actually pace the week?</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Gemini 4 Neon is rolling out in Search! Neon is a *really* incredible model – excited to bring it to all Google AI Pro &amp; Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – p…</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aNWdwX0p2cEp4NGlQaEZCb2NoX3pDdTRBcVY3S3pSVXAxWkhYRC11RGotLVJ5QjdyMHc2U0RZdkFNc2xGSGp1MGdPLTBITGNDVkFQblM5OFFTQmJ3?oc=5</link>
-      <guid isPermaLink="false">09c4c5ba2aba9ee7</guid>
-      <pubDate>Fri, 04 Dec 2026 01:55:26 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Gemini 4 Neon is rolling out in Search! Neon is a *really* incredible model – excited to bring it to all Google AI Pro &amp; Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – p…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113834 [FEATURE] request: support multiple subscriptions in Claude Desktop with combined usage, or a higher-tier plan</title>
-      <link>https://github.com/anthropics/claude-code/issues/113834</link>
-      <guid isPermaLink="false">7b94a3fd98ad1a20</guid>
-      <pubDate>Thu, 03 Dec 2026 23:33:22 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What happened Is it possible to connect multiple subscriptions to the same Claude desktop app and have usage counted across all of them? Or to offer a larger plan? I&#x27;d like to centralize all my AI spending in Claude, but my current usage limits don&#x27;t cover my needs. Environment - Filed from: Claude Code in the Claude desktop app - Feedback ID: 4ac3d6e3-4de1-438b-b3ac-90521c290…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #48700 Windows desktop app: Chat / Work toggle missing, app opens Work only</title>
-      <link>https://github.com/openai/codex/issues/48700</link>
-      <guid isPermaLink="false">022fccf3c63f673d</guid>
-      <pubDate>Thu, 03 Dec 2026 23:30:08 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary In the new ChatGPT Windows desktop app, the Chat / Work toggle is completely missing under ChatGPT. The app opens the Work experience directly. When the Codex/Work quota is exhausted, this blocks use of the desktop app even though normal Chat works correctly on chatgpt.com with the same Plus account. Under ChatGPT, the top toggle should show: - Chat - Work Normal Chat…</description>
     </item>
   </channel>
 </rss>
