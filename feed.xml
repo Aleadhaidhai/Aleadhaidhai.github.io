@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:30:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:35:25 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
+      <link>https://github.com/openai/codex/issues/62442</link>
+      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
+      <pubDate>Fri, 04 Dec 2026 16:33:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114039 [MODEL] Claude repeatedly ignored explicit instructions across one session (4 failed attempts at the same deliverable, wasted Max plan usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/114039</link>
+      <guid isPermaLink="false">e0e5a5c8cf00f021</guid>
+      <pubDate>Fri, 04 Dec 2026 16:16:43 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do Session: https://claude.ai/code/session_01XtDPb5C8uFFreAAuFSNQZE (Claude Code on the web / claude.ai, Max plan; models switched between Opus 5.5, Sonnet 5.5, Fable 5.2). 1. Review my workbench-authoring SKILL.md, compare it against an existing workbench artifact, read another mod…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
+      <link>https://github.com/openai/codex/issues/65717</link>
+      <guid isPermaLink="false">7961a480872375bf</guid>
+      <pubDate>Fri, 04 Dec 2026 15:47:43 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #59690 GPT-6.1 Terra: each call uses ~15× more of the Codex limit since 5 Nov; cached input looks billed at full price</title>
+      <link>https://github.com/openai/codex/issues/59690</link>
+      <guid isPermaLink="false">24c6fe9ac7d03d4f</guid>
+      <pubDate>Fri, 04 Dec 2026 15:38:11 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 (codex app-server, installed 31 Oct 2026, unchanged since). Driven by T3 Code, a desktop client for the app-server. The client&#x27;s model, effort and service-tier settings were the same before and after the change (details below). What subscription do you have? ChatGPT Business (plan_type: &quot;team&quot; in the rate_limits events) W…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65710 Feature request: Persistent auto-resume across quota resets and app restarts</title>
       <link>https://github.com/openai/codex/issues/65710</link>
@@ -19,13 +47,6 @@
       <guid isPermaLink="false">c66ea61291c7ceb1</guid>
       <pubDate>Fri, 04 Dec 2026 15:10:34 +0000</pubDate>
       <description>分类: subscription,account | 严重度: high | 土耳其的价格是 bug 价格吗？ 会被封号吗？</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59690 GPT-6.1 Terra: each call uses ~15× more of the Codex limit since 5 Nov; cached input looks billed at full price</title>
-      <link>https://github.com/openai/codex/issues/59690</link>
-      <guid isPermaLink="false">24c6fe9ac7d03d4f</guid>
-      <pubDate>Fri, 04 Dec 2026 15:03:36 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 (codex app-server, installed 31 Oct 2026, unchanged since). Driven by T3 Code, a desktop client for the app-server. The client&#x27;s model, effort and service-tier settings were the same before and after the change (details below). What subscription do you have? ChatGPT Business (plan_type: &quot;team&quot; in the rate_limits events) W…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #59088 Codex returns &quot;Selected model is at capacity&quot; across all models despite available Pro 200 quota</title>
@@ -152,13 +173,6 @@
       <guid isPermaLink="false">55d4f9dbf2bc45e3</guid>
       <pubDate>Fri, 04 Dec 2026 10:12:15 +0000</pubDate>
       <description>分类: quota,billing | 严重度: high | 各位 V 友好，Midalo 中转站 第五弹周末福利来啦。 无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。 不废话，直接上福利 Midalo 站点注册地址：https://midalo.ai/sign-up?aff=AG0W 一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋） - 注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。 - Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息） - Midalo 官方客服 QQ：3809674723 （添加备注来意） - 微信联系方式：wjn168178 （B 端老板可加） --- Midalo 站点支持模型 - Claude （满血爽吃…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
-      <link>https://github.com/openai/codex/issues/62442</link>
-      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
-      <pubDate>Fri, 04 Dec 2026 10:09:32 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #111267 Credit balance is too low</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">c1c2967b303074bf</guid>
       <pubDate>Fri, 04 Dec 2026 03:17:12 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 前情提要 之前一直用 macsfancontrol 和 istatsmenus@6 管风扇，前者要存多套预设得付费（穷～），也没法画多点曲线；istatsmenus 切策略又时灵时不灵的，一跑编译或者高负载，定死转速压不住，老得手动切来切去给我搞烦到了... 借着土区 bug 价订阅的谷歌 one，用 neon 按自己的需求手搓了一个风扇温控管理器，叫 MacFanCurve。目前 1.0 版本（刚修完几个小细节发到 v1.0.2）算是成型了，完全免费开源，发出来给有同样需求的朋友使用。 功能特点 软件是纯原生 SwiftUI 写的，兼容 macOS 15.7+，界面完全跟着系统走，个人觉得挺清爽的，macOS 26+ 上也有原生的液态玻璃效果。仅适配 Apple M 系列芯片，不支持 Intel 芯片（狗头～） 核心特点是支持自定义多点温控曲线，…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 推广] 长期直采官方 AI API 额度｜稳定供给可谈高价 | Buying Official AI API Capacity in Bulk</title>
-      <link>https://www.v2ex.com/t/1262090</link>
-      <guid isPermaLink="false">d047d16a9cb7c456</guid>
-      <pubDate>Fri, 04 Dec 2026 02:50:09 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 我们是直接买方，长期大量采购 Claude、OpenAI GPT、Gemini、AWS Bedrock 和 Azure OpenAI 的官方 API 额度，按实际用量结算。能稳定供给的渠道，我们愿意谈更高报价。 有授权供货的朋友，欢迎私聊 @menglliyu，带上平台、模型、可供额度和报价。 We buy official API capacity directly and in volume for Claude, OpenAI GPT, Gemini, AWS Bedrock, and Azure OpenAI. We settle based on actual usage and can offer higher rates for reliable supply. If you’re an authorized supplier, DM…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] We support your Antigravity subscription or API key. Learn more and see what else is new: https://t.co/JXSDyOOKbW</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wUEU4SWFUV1FWc2FrSEJzM2xhVkxBZkc3encxOHVqekppTEFHWl9SeDVnQ0MtT3NyUG1ISy1uUjRBbVRkWjZJeG5aR1ZKN0Z5emh5VXRTRHJvakJKZUpKci10VQ?oc=5</link>
-      <guid isPermaLink="false">d1decf5d7750d48d</guid>
-      <pubDate>Fri, 04 Dec 2026 02:47:38 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | We support your Antigravity subscription or API key. Learn more and see what else is new: https://t.co/JXSDyOOKbW</description>
     </item>
   </channel>
 </rss>
