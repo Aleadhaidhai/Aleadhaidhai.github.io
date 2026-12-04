@@ -5,13 +5,76 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:12:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:38:07 +0000</lastBuildDate>
     <item>
       <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65639</link>
       <guid isPermaLink="false">43ca4ec5dcac5059</guid>
-      <pubDate>Fri, 04 Dec 2026 08:12:37 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 09:30:43 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] 需要多模型 API 的 V 友分享个链接</title>
+      <link>https://www.v2ex.com/t/1262244</link>
+      <guid isPermaLink="false">588c8d0be51d6ee9</guid>
+      <pubDate>Fri, 04 Dec 2026 09:27:02 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 目前支持 GPT、Claude、DeepSeek、豆包、智谱 GLM 和 Kimi。 新用户注册时填 [邀请码]，可以领 $7 API 体验额度，30 天有效。你首次调用成功后，我也会收到 $3 邀请奖励。 https://www.tokensgrid.com/auth/login?ref=TG103A368A</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
+      <link>https://github.com/openai/codex/issues/64986</link>
+      <guid isPermaLink="false">753f12271165ec12</guid>
+      <pubDate>Fri, 04 Dec 2026 09:22:40 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume</title>
+      <link>https://github.com/anthropics/claude-code/issues/113511</link>
+      <guid isPermaLink="false">f49c738dfef59dcd</guid>
+      <pubDate>Fri, 04 Dec 2026 09:01:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65660 Supported App Server access for a local, read-only Codex quota display on Windows</title>
+      <link>https://github.com/openai/codex/issues/65660</link>
+      <guid isPermaLink="false">b77d80b5d45d7a9b</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:41 +0000</pubDate>
+      <description>分类: quota | 严重度: high | We’re building AI Token Bar, a free, open-source Windows app that displays the current Codex quota windows. The app would keep only validated percentages, window durations, and reset times in memory. All sign-in would take place in the official Codex client. The app would handle no credentials or account identifiers and would start no model turns. 1. Is a new third-party app s…</description>
+    </item>
+    <item>
+      <title>[codex,gemini][V2EX · 人工智能] 从 Deep research 看 Gemini 和 GPT 的差别</title>
+      <link>https://www.v2ex.com/t/1262233</link>
+      <guid isPermaLink="false">d8b8b5dcc03a8699</guid>
+      <pubDate>Fri, 04 Dec 2026 08:48:07 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 有一个产品技术方案，想让 AI 评估一下，分别用了两家的 deep research。 Gemini，Pro 订阅，网页端开 Neon extra high. GPT,Plus 订阅，网页端开 6.2 high. 提供的材料和指令都是相同的。 Gemini 调查了 671 个网站，干了 40 分钟，做了全链路调研，给了一份非常全面有深度的报告。 GPT 干了 2 分钟，引用了 19 个来源，就事论事，写了一堆“我还是建议”“不能够直接”“同样不能宣称”的废话，把我给打发了。 曾经在 GPT4 的时代也用过 deep research，那时候质量还是反超首先推出这个功能的 Gemini，是真的 deep，何曾想现在变成这种糊弄人的东西了。 现在用 codex 整天就是血压升高器。 最后哈吉米还有情绪价值，这看了都还有点小感动。</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 分享创造] 写了一个 AntigravityHUD，可用额度实时悬浮在 Antigravity 的窗口右上角</title>
+      <link>https://www.v2ex.com/t/1262232</link>
+      <guid isPermaLink="false">76f1114043c094f6</guid>
+      <pubDate>Fri, 04 Dec 2026 08:44:51 +0000</pubDate>
+      <description>分类: quota | 严重度: high | https://github.com/nickcxm/AntigravityHUD</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65657 Pro $100 weekly allowance exhausted after approximately 11 hours of GPT-6.2 Astra High usage</title>
+      <link>https://github.com/openai/codex/issues/65657</link>
+      <guid isPermaLink="false">8992922ce5d977ed</guid>
+      <pubDate>Fri, 04 Dec 2026 08:44:07 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? 01a23ef4-c84b-7cb3-9124-2d434d739b4d I am a ChatGPT Pro ($100/month) subscriber who uses Work/Codex for academic research and software development. On December 3, 2026, my remaining weekly allowance was exhausted after approximately 11 hours of active execution using GPT-6.2 Astra at High reasoning effort and Standard speed, not Max, Ultra, or Fast.…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #89171 [BUG] Stale Apple subscription state blocks web billing after cancellation — account shows Free but backend shows active Pro</title>
+      <link>https://github.com/anthropics/claude-code/issues/89171</link>
+      <guid isPermaLink="false">5827d452171e83ab</guid>
+      <pubDate>Fri, 04 Dec 2026 08:40:03 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | What&#x27;s happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic&#x27;s own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65643 Codex — Unsustainable Usage Limits, Engineering Inefficiency and Directive Compliance</title>
+      <link>https://github.com/openai/codex/issues/65643</link>
+      <guid isPermaLink="false">f3f0ff7e6ca327cd</guid>
+      <pubDate>Fri, 04 Dec 2026 08:17:55 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Product Performance and Engineering Productivity Feedback Background I am a paying subscriber, an enthusiastic supporter of AI technology and a regular contributor of constructive feedback and product suggestions. I regularly collaborate with ChatGPT and Codex on technical projects involving: - Configuration management - Database management and data mining - Software developme…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113466 [BUG] [BILLING] Claude Pro paid (NT$630) but account shows Free plan – Fin AI cannot escalate to a human</title>
@@ -42,11 +105,11 @@
       <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65643 Codex — Unsustainable Usage Limits, Engineering Inefficiency and Directive Compliance</title>
-      <link>https://github.com/openai/codex/issues/65643</link>
-      <guid isPermaLink="false">f3f0ff7e6ca327cd</guid>
-      <pubDate>Fri, 04 Dec 2026 06:54:47 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Product Performance and Engineering Productivity Feedback Background I am a paying subscriber, an enthusiastic supporter of AI technology and a regular contributor of constructive feedback and product suggestions. I regularly collaborate with ChatGPT and Codex on technical projects involving: - Configuration management - Database management and data mining - Software developme…</description>
+      <title>[gemini][禁闻网] 谷歌搜索开始在全球向订阅用户推送 Gemini 4 Neon12 月 4 日，谷歌宣布在搜索的 - 禁闻网</title>
+      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1heldNck5HM09wMGFnbnRidXpzS01FeU9wY1BsTmkwUm9fSzBBNlhwMkNuT0RhdGRYZUVVLU1sU1VzYk5OOFpoMzY1WjQtb2pPNmltX0pBN2JQNlFrZXQ0OHAxQkFqNVM4ODBHUXlB0gFzQVVfeXFMTzV2cGd0MW16Znc1YzlvdEJUUE50VU9RVEFKTDBLMzZMZWZTZV8wX0hod28zMXBmMXdxYVl5UTBwcUNCM1JHa01GT25OSEhlM0F5dlh3c0ZTZk1zZ0tfd09ZS0ltTGpmWjdueE9xM1gyNnhnNA?oc=5</link>
+      <guid isPermaLink="false">5bb8157394a5e08a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:59:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 谷歌搜索开始在全球向订阅用户推送 Gemini 4 Neon12 月 4 日，谷歌宣布在搜索的 禁闻网</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65626 Codex keeps showing “Selected model is at capacity. Please try a different model.”</title>
@@ -75,6 +138,13 @@
       <guid isPermaLink="false">dadbe5c045ee6ee4</guid>
       <pubDate>Fri, 04 Dec 2026 06:21:27 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 我的是美区 招行万事达开的 pro， 现在不太够用， 想升级 ultra。 不知道 gemini 对于我的 pro 是怎么退费啊？ 有人操作过吗？</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] Google please do Antigravity weekly limit reset plz!! Just 16% is left 🫠</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zQTJ1Ym9Va2NJakZ3MGxUb3V4VWNDblFfV040MXoxZ0NQdEd2eElxV2taSnhzNzNDaS1uM1BMT3c0RjNzLVR2NjlXWFpFazVZQXVqcUlyM1ZqeC0ySlZ2ZTdVaw?oc=5</link>
+      <guid isPermaLink="false">d38b1f256df110d5</guid>
+      <pubDate>Fri, 04 Dec 2026 05:28:26 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Google please do Antigravity weekly limit reset plz!! Just 16% is left 🫠</description>
     </item>
     <item>
       <title>[claude-code,codex,gemini][V2EX · 分享创造] 做了两个互相打通的 AI 开发者工具：全网大模型/渠道比价站（aiplans.dev）+ 支持表格/双栏/OCR 的文档转 Markdown MCP 服务（toolkit.fun）</title>
@@ -133,13 +203,6 @@
       <description>分类: billing | 严重度: high | 平时写代码用第三方接口，最闹心的往往是写到一半卡死、延迟飘忽，或者上游稳不稳全靠猜。自己维护的接口站（https://gogoapi.dev）一直把重心放在透明度和可用率监控上，这次发帖主要想请真写代码的朋友帮着测测、提点改进建议。 状态页公开在 https://gogoapi.dev/status ，混合了每小时主动探测和真实流式请求遥测，每 5 分钟刷一次；显示逻辑故意做了向下取整，不把 99.9% 凑成 100%。今天看 31 个模型近 24 小时加权可用率 99.0%（近 7 天也是 99.0%），常用编码模型真实流式 P50 首字在 1.1s 到 2.7s 左右（比如 DeepSeek 1.8s / 165 tok/s、Claude Sonnet 2.7s / 142 tok/s），失败请求直接不扣费。 配套搓了个本地桌面端 GogoSt…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
-      <link>https://github.com/openai/codex/issues/64986</link>
-      <guid isPermaLink="false">753f12271165ec12</guid>
-      <pubDate>Fri, 04 Dec 2026 03:48:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
-    </item>
-    <item>
       <title>[claude-code][V2EX · 推广] Token 滞销，领福利啦！</title>
       <link>https://www.v2ex.com/t/1262104</link>
       <guid isPermaLink="false">b0fab8d599a5af7f</guid>
@@ -180,13 +243,6 @@
       <guid isPermaLink="false">e1129369c0eb97cc</guid>
       <pubDate>Fri, 04 Dec 2026 02:40:13 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? least What subscription do you have? Persistent &quot;Selected model is at capacity&quot; Error in Codex What platform is your computer? mac m4 pro What issue are you seeing? Hello Codex Team, I&#x27;m experiencing persistent capacity errors when using Codex. The error message is: Selected model is at capacity. Please t…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume</title>
-      <link>https://github.com/anthropics/claude-code/issues/113511</link>
-      <guid isPermaLink="false">f49c738dfef59dcd</guid>
-      <pubDate>Fri, 04 Dec 2026 02:22:46 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…</description>
     </item>
     <item>
       <title>[gemini][X.com] Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…</title>
@@ -369,62 +425,6 @@
       <guid isPermaLink="false">0febbc3844691c9f</guid>
       <pubDate>Thu, 03 Dec 2026 17:20:03 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | I&#x27;m a ChatGPT Plus subscriber and use both Chat and Codex/Work regularly. Request 1. Do not merge Chat and Codex/Work usage limits. Keep them as separate allowances, as they are today. Combining them means heavy use of one directly eats into the other, which is effectively a reduction in value for the same price. 2. Give Plus users proper consideration. Plus is the plan most i…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58765 Stop treating Plus subscribers like second-class users — keep ChatGPT and Codex quotas separate</title>
-      <link>https://github.com/openai/codex/issues/58765</link>
-      <guid isPermaLink="false">40a004130ebdc294</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:01 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | This is extremely disappointing As a paying ChatGPT Plus subscriber, I am tired of watching Plus users get treated like second-class customers. Plus already feels like an afterthought whenever OpenAI decides who deserves meaningful access to advanced features. And now you are taking away the one remaining benefit that made this subscription feel meaningfully different: separat…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!</title>
-      <link>https://github.com/openai/codex/issues/58742</link>
-      <guid isPermaLink="false">b32b3dcdc78892b7</guid>
-      <pubDate>Thu, 03 Dec 2026 17:19:59 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | I&#x27;ve been a Plus subscriber for a while, and I&#x27;m genuinely disappointed by this announcement. I use ChatGPT heavily throughout the day, both professionally and personally. Medium is my go-to for most tasks, and I regularly rely on Work for more demanding projects. Having to worry about one eating into the other&#x27;s allowance would be incredibly frustrating. And no, unlimited Ins…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64022 Please keep ChatGPT reasoning and Codex usage limits separate for Plus subscribers</title>
-      <link>https://github.com/openai/codex/issues/64022</link>
-      <guid isPermaLink="false">30303d66113430b7</guid>
-      <pubDate>Thu, 03 Dec 2026 17:17:54 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Feedback from a paying Plus subscriber and independent game developer I am developing OWIO, a mobile 3D MMORPG with a custom C++/OpenGL ES engine, an authoritative C++ game server, and a world editor. I use ChatGPT and Codex together every day as engineering tools, not as interchangeable products. My workflow is roughly as follows: - I use ChatGPT with higher reasoning effort…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59079 [Feature Request] Preserve Codex Capacity During ChatGPT Quota Unification — A/B Testing Proposal</title>
-      <link>https://github.com/openai/codex/issues/59079</link>
-      <guid isPermaLink="false">f15f9e31434236b7</guid>
-      <pubDate>Thu, 03 Dec 2026 17:17:52 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary OpenAI has announced the upcoming introduction of a shared usage allowance for ChatGPT and Codex. As a paying ChatGPT Plus subscriber who extensively uses Codex for complex software development and multi-agent workflows, I am concerned that this change will introduce unnecessary competition between fundamentally different workloads. My proposal is to preserve independe…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58655 [Feedback][Rate-Limits] Do NOT merge ChatGPT Web and Codex quotas in December—it breaks real technical workflows</title>
-      <link>https://github.com/openai/codex/issues/58655</link>
-      <guid isPermaLink="false">6d54633d8751b3d0</guid>
-      <pubDate>Thu, 03 Dec 2026 17:17:50 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory &amp; Architecture (Web Chat): Deriving complex physics models, mathematical…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113791 [BUG] App Store subscription paid but not activated (Order ID: MTK9H59W7W)</title>
-      <link>https://github.com/anthropics/claude-code/issues/113791</link>
-      <guid isPermaLink="false">1a303691fe9d932a</guid>
-      <pubDate>Thu, 03 Dec 2026 16:58:58 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | I paid for Claude Max via the Apple App Store using Store Credit (Gift Cards). The payment was successful (Order ID: MTK9H59W7W), but the subscription is not activated on my account (onepurpose800@gmail.com). The account still shows the &quot;Free&quot; plan. The &quot;Restore Purchases&quot; button gives an error. I contacted Anthropic support, and the AI bot confirmed that the payment exists bu…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58653 ChatGPT Plus 1-month free trial: UPI checkout always fails with &quot;Payment was not approved&quot; (₹0 authorization not supported by UPI); card succeeds</title>
-      <link>https://github.com/openai/codex/issues/58653</link>
-      <guid isPermaLink="false">0bc9fb7e02fbba40</guid>
-      <pubDate>Thu, 03 Dec 2026 16:54:40 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What issue are you seeing? Claiming the 1-month free trial in India is impossible with UPI. The trial checkout presents UPI as a payment method, but selecting it always fails with &quot;Payment was not approved&quot;. Card works for the same trial. Two details that separate this from a generic decline: 1. Card succeeds, UPI never does. A card is accepted for the ₹0 trial authorization,…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] WARNING for ChatGPT Pro $500 subscribers using Ultrafast mode! OpenAI confirms that Ultrafast consumes your included Codex and Work allowance at 8x the Standard rate. Once your included allowance run…</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyblpZUzdkT1ktTFIzYmdEX0NtT09obF9WUGJqaDZwUlJDTFJvakNpcklxejQtYUJCeE1neEh3RVZvM0VEZjZZRkxsVlRSV3ZuT1gzWk5yb0tVSmRZY2dV?oc=5</link>
-      <guid isPermaLink="false">8adaddad656de534</guid>
-      <pubDate>Thu, 03 Dec 2026 16:40:00 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | WARNING for ChatGPT Pro $500 subscribers using Ultrafast mode! OpenAI confirms that Ultrafast consumes your included Codex and Work allowance at 8x the Standard rate. Once your included allowance run…</description>
     </item>
   </channel>
 </rss>
