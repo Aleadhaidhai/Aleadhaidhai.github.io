@@ -5,20 +5,48 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:35:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:38:50 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114039 [MODEL] Claude repeatedly ignored explicit instructions across one session (4 failed attempts at the same deliverable, wasted Max plan usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/114039</link>
+      <guid isPermaLink="false">e0e5a5c8cf00f021</guid>
+      <pubDate>Fri, 04 Dec 2026 17:37:08 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do Session: https://claude.ai/code/session_01XtDPb5C8uFFreAAuFSNQZE (Claude Code on the web / claude.ai, Max plan; models switched between Opus 5.5, Sonnet 5.5, Fable 5.2). 1. Review my workbench-authoring SKILL.md, compare it against an existing workbench artifact, read another mod…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
+      <link>https://github.com/openai/codex/issues/64986</link>
+      <guid isPermaLink="false">753f12271165ec12</guid>
+      <pubDate>Fri, 04 Dec 2026 17:31:05 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #49757 Astra reasoning-token usage differs between ChatGPT Enterprise–authenticated Codex and public Responses API at the same effort</title>
+      <link>https://github.com/openai/codex/issues/49757</link>
+      <guid isPermaLink="false">d9c36d36061d1f50</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:32 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Summary A synthetic, tool-free comparison found substantially higher reported reasoning-token usage through the public Responses API than through the Codex backend authenticated with ChatGPT Enterprise sign-in, at medium and high effort. The Codex arm used an Enterprise workspace—not an individual Free, Plus, or Pro plan. We are calling this out because plan-specific product d…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114045 [FEATURE] [FEATURE] Free Claude Code tier with daily or weekly usage limits</title>
+      <link>https://github.com/anthropics/claude-code/issues/114045</link>
+      <guid isPermaLink="false">2cfe41a054ec9151</guid>
+      <pubDate>Fri, 04 Dec 2026 16:51:56 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Problem Statement Students, beginners, and independent developers who cannot afford a paid subscription currently lack a free way to try or use Claude Code with bounded usage limits. While paid plans exist, having no free entry tier with daily or weekly caps makes it harder for learners and budget-constrained developers to build familiarity with Claude Code&#x27;s workflow. Propose…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65683 Codex Desktop: Persistent model capacity errors, 300+ second retries, and account-specific performance issues on Ubuntu 26.04</title>
+      <link>https://github.com/openai/codex/issues/65683</link>
+      <guid isPermaLink="false">0f06b9a70d409957</guid>
+      <pubDate>Fri, 04 Dec 2026 16:39:56 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am experiencing persistent performance issues with Codex Desktop on Ubuntu Linux. I have two ChatGPT Plus accounts. One account works normally, while the other frequently gets stuck in Thinking mode for several minutes, even when both accounts use the same device, network, model, and reasoning effort. After extensive troubleshooting and inspecting the local Codex…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
       <link>https://github.com/openai/codex/issues/62442</link>
       <guid isPermaLink="false">a9ec53ff2e464f19</guid>
       <pubDate>Fri, 04 Dec 2026 16:33:58 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114039 [MODEL] Claude repeatedly ignored explicit instructions across one session (4 failed attempts at the same deliverable, wasted Max plan usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/114039</link>
-      <guid isPermaLink="false">e0e5a5c8cf00f021</guid>
-      <pubDate>Fri, 04 Dec 2026 16:16:43 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do Session: https://claude.ai/code/session_01XtDPb5C8uFFreAAuFSNQZE (Claude Code on the web / claude.ai, Max plan; models switched between Opus 5.5, Sonnet 5.5, Fable 5.2). 1. Review my workbench-authoring SKILL.md, compare it against an existing workbench artifact, read another mod…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
@@ -133,13 +161,6 @@
       <description>分类: account | 严重度: high | ~/.claude目录里面一半是自己写的配置，一半是会被自动清掉的会话记录，不做操作的话可能就丢了。 要点顺序： 1. 延长会话记录保存时间，避免被自动清理。会话记录在 ~/.claude/projects/ /*.jsonl，默认 cleanupPeriodDays 30 天，后台静默删除，删完 /resume 里就没了。在 settings.json 里写 &quot;cleanupPeriodDays&quot;: 365（数字，不加引号，最小 1）。 2. ~/.claude 里的东西分两类。一类是你自己写的配置和记录，换凭据、换机器都要带着；另一类跟旧登录绑定，换成 Key 以后用不上。 | 位置 | 是什么 | 怎么处理 | | --- | --- | --- | | ~/.claude/CLAUDE.md、rules/ | 全局指令 | 带着 | | ~…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65683 Codex Desktop: Persistent model capacity errors, 300+ second retries, and account-specific performance issues on Ubuntu 26.04</title>
-      <link>https://github.com/openai/codex/issues/65683</link>
-      <guid isPermaLink="false">0f06b9a70d409957</guid>
-      <pubDate>Fri, 04 Dec 2026 12:16:15 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description I am experiencing persistent performance issues with Codex Desktop on Ubuntu Linux. I have two ChatGPT Plus accounts. One account works normally, while the other frequently gets stuck in Thinking mode for several minutes, even when both accounts use the same device, network, model, and reasoning effort. After extensive troubleshooting and inspecting the local Codex…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
       <guid isPermaLink="false">8537068270feb03c</guid>
@@ -236,13 +257,6 @@
       <guid isPermaLink="false">588c8d0be51d6ee9</guid>
       <pubDate>Fri, 04 Dec 2026 09:27:02 +0000</pubDate>
       <description>分类: quota | 严重度: high | 目前支持 GPT、Claude、DeepSeek、豆包、智谱 GLM 和 Kimi。 新用户注册时填 [邀请码]，可以领 $7 API 体验额度，30 天有效。你首次调用成功后，我也会收到 $3 邀请奖励。 https://www.tokensgrid.com/auth/login?ref=TG103A368A</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
-      <link>https://github.com/openai/codex/issues/64986</link>
-      <guid isPermaLink="false">753f12271165ec12</guid>
-      <pubDate>Fri, 04 Dec 2026 09:22:40 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 (x64) - Subscription: ChatGPT Plus - Codex Desktop: 26.1120.50957 - MSIX package: 26.1120.6357.0 - Bundled Codex core (CLI): codex-cli 0.171.0-alpha.13.2 - Sampling transport: responses_websocket (wire_api = &quot;responses&quot;) - Network: system proxy client in TUN mode (tested both TUN and explicit HTTP proxy, HK and JP exit nodes) - Service tier: defaul…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113511 [BUG] Server-side quota metering drains Claude Max weekly limit 7x faster with identical token volume</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">8389abf3e671bf4e</guid>
       <pubDate>Fri, 04 Dec 2026 03:53:40 +0000</pubDate>
       <description>分类: billing | 严重度: high | 平时写代码用第三方接口，最闹心的往往是写到一半卡死、延迟飘忽，或者上游稳不稳全靠猜。自己维护的接口站（https://gogoapi.dev）一直把重心放在透明度和可用率监控上，这次发帖主要想请真写代码的朋友帮着测测、提点改进建议。 状态页公开在 https://gogoapi.dev/status ，混合了每小时主动探测和真实流式请求遥测，每 5 分钟刷一次；显示逻辑故意做了向下取整，不把 99.9% 凑成 100%。今天看 31 个模型近 24 小时加权可用率 99.0%（近 7 天也是 99.0%），常用编码模型真实流式 P50 首字在 1.1s 到 2.7s 左右（比如 DeepSeek 1.8s / 165 tok/s、Claude Sonnet 2.7s / 142 tok/s），失败请求直接不扣费。 配套搓了个本地桌面端 GogoSt…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] Token 滞销，领福利啦！</title>
-      <link>https://www.v2ex.com/t/1262104</link>
-      <guid isPermaLink="false">b0fab8d599a5af7f</guid>
-      <pubDate>Fri, 04 Dec 2026 03:27:43 +0000</pubDate>
-      <description>分类: quota | 严重度: high | ✨ 站点亮点 - ✅ Grok 倍率低至 0.02x - ✅ GPT 倍率低至 0.04x - ✅ Claude 倍率低至 0.06x - ✅ DeepSeek 倍率低至 0.05x - ✅ 内置生图模型：gpt-image-2 / gpt-image-2.5 / gpt-image-2.6，0.03/张 - ✅ 每日签到、幸运抽奖，白嫖额度 - ✅ 邀请返利：10% 永久返利，好友消费你拿分成 - ✅ 智商检测：每天定时检测模型智商，及时维护 --- ✏️ 简单说明 稳定中转，接口兼容 OpenAI 格式，支持全部主流大模型，可直接对接各类客户端。支持流式输出，TTFT 低延迟，适合日常开发、绘图、调试使用。评论区发 ID，领取测试福利。 --- 🔗 访问链接 https://hello-code.cn</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享创造] [开源] 用 gemini neon 搓了个苹果电脑的风扇温控曲线工具 MacFanCurve（纯原生 SwiftUI）</title>
-      <link>https://www.v2ex.com/t/1262100</link>
-      <guid isPermaLink="false">c1c2967b303074bf</guid>
-      <pubDate>Fri, 04 Dec 2026 03:17:12 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 前情提要 之前一直用 macsfancontrol 和 istatsmenus@6 管风扇，前者要存多套预设得付费（穷～），也没法画多点曲线；istatsmenus 切策略又时灵时不灵的，一跑编译或者高负载，定死转速压不住，老得手动切来切去给我搞烦到了... 借着土区 bug 价订阅的谷歌 one，用 neon 按自己的需求手搓了一个风扇温控管理器，叫 MacFanCurve。目前 1.0 版本（刚修完几个小细节发到 v1.0.2）算是成型了，完全免费开源，发出来给有同样需求的朋友使用。 功能特点 软件是纯原生 SwiftUI 写的，兼容 macOS 15.7+，界面完全跟着系统走，个人觉得挺清爽的，macOS 26+ 上也有原生的液态玻璃效果。仅适配 Apple M 系列芯片，不支持 Intel 芯片（狗头～） 核心特点是支持自定义多点温控曲线，…</description>
     </item>
   </channel>
 </rss>
