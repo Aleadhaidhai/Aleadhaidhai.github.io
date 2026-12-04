@@ -5,7 +5,56 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:33:51 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 分享创造] 做了两个互相打通的 AI 开发者工具：全网大模型/渠道比价站（aiplans.dev）+ 支持表格/双栏/OCR 的文档转 Markdown MCP 服务（toolkit.fun）</title>
+      <link>https://www.v2ex.com/t/1262137</link>
+      <guid isPermaLink="false">329044c46c5ef5fe</guid>
+      <pubDate>Fri, 04 Dec 2026 05:19:10 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 最近半年自己在做 Agent 和 RAG 开发，遇到三个特别烦的日常痛点： 1. 比价太分裂：同一个模型（比如 DeepSeek / Claude / Gemini / GLM / Qwen），官方 API、OpenRouter、火山方舟、阿里云百炼、硅基流动的价格、币种、缓存折扣和国内支付方式全散在几十个网页里，经常还混着 per 1k / batch 陷阱。 2. 订阅套餐值不值全靠猜：Claude Pro、Codex、国产 Coding Plan 每月花几十到几百块，到底能跑出多少等值 API 额度没人实测。 3. 复杂 PDF / 网页喂大模型太废 Token：自己维护 MinerU / Docling / Playwright 环境折腾半天，普通解析遇到双栏论文、合并表格、扫描件直接乱码，不预处理又白烧 40%+ 输入 Token。 于是…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64434 Persistent account-dependent Codex capacity failures on $100 Pro plan — Request for engineering investigation</title>
+      <link>https://github.com/openai/codex/issues/64434</link>
+      <guid isPermaLink="false">02b2e0cf225fb406</guid>
+      <pubDate>Fri, 04 Dec 2026 05:08:44 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? Exact CLI and desktop app versions have not yet been verified; I can supplement this information. What subscription do you have? $100 ChatGPT Pro subscription. The affected account was reported as prolite in an isolated CLI environment, with 21% of its weekly allowance used at the time of testing. Which model were you using? Multiple model…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113768 [BUG] Claude Team appeal page says access was restored, but workspace is still blocked and review cannot be submitted</title>
+      <link>https://github.com/anthropics/claude-code/issues/113768</link>
+      <guid isPermaLink="false">0232918a668c87b4</guid>
+      <pubDate>Fri, 04 Dec 2026 04:54:24 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | My Claude Team workspace is still inaccessible. When I open the appeal page at https://claude.ai/restricted, it displays two conflicting messages: - The page heading says, “An organization you belong to is on hold.” - The workspace card says, “Access to this organization has been restored.” I still cannot access the workspace, and the page does not show a button or form to req…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #45908 Monthly Codex allowance can remain unreachable because of weekly caps, even after full resets</title>
+      <link>https://github.com/openai/codex/issues/45908</link>
+      <guid isPermaLink="false">e02ee083a8dabf62</guid>
+      <pubDate>Fri, 04 Dec 2026 04:40:01 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | What feature would you like to see? I would like the Codex usage limits to be aligned so that the monthly allowance can realistically be consumed within the monthly period. My current Usage dashboard shows the following example (Sep 16, 2026): - Monthly usage: 31 / 100 used (69% remaining), resets Oct 1 - 5-hour usage: 56% remaining - Weekly usage: 55% remaining, resets Sep 22…</description>
+    </item>
+    <item>
+      <title>[codex][X.com] OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</title>
+      <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdWpOWFZBa1M2MGFJTVVvaTUwMDNtanY5R2RCMmVhejE2R2NMN3I0MGIyUUZkbzlUOW1vVzY1NXh0bnhiNFJDU0VVaGFzZERSZkFaV0dVNA?oc=5</link>
+      <guid isPermaLink="false">3b5c0da4ec343658</guid>
+      <pubDate>Fri, 04 Dec 2026 04:34:53 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | OpenAI Merges ChatGPT and Codex Usage Limits for Subscribers</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65626 Codex keeps showing “Selected model is at capacity. Please try a different model.”</title>
+      <link>https://github.com/openai/codex/issues/65626</link>
+      <guid isPermaLink="false">022d9601727444f6</guid>
+      <pubDate>Fri, 04 Dec 2026 04:23:35 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 最新版的codex应用 What subscription do you have? plus What platform is your computer? Windows What issue are you seeing? 我的codex最近一周每次使用时都出现了“Selected model is at capacity. Please try a different model.”问题，换窗口换模型都没有用，每次发出一个问题都出现了Selected model is at capacity. Please try a different model.的内容，一个任务从早上10点发布，到晚上19点…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113935 [BUG] Remote Control: web returns 429 on session events and WS subscribe for every session, while mobile app works on same account and IP</title>
+      <link>https://github.com/anthropics/claude-code/issues/113935</link>
+      <guid isPermaLink="false">6b2db327291f327d</guid>
+      <pubDate>Fri, 04 Dec 2026 04:20:55 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Preflight - I searched existing issues and found no report of this (searched: &quot;remote control 429&quot;, &quot;WebSocket handshake 429 subscribe&quot;, &quot;sessions events 429&quot;). - This is a single bug report. - Claude Code version is 2.1.336. I have not verified that this is the newest release. On claude.ai/code (web), no Remote Control session can be opened. Every session shows: Connection lo…</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · 推广] 朋友搞了 100 台 mac mini 到越南，远程稳定跑 Claude Code</title>
       <link>https://www.v2ex.com/t/1262124</link>
@@ -68,6 +117,13 @@
       <guid isPermaLink="false">f49c738dfef59dcd</guid>
       <pubDate>Fri, 04 Dec 2026 02:22:46 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Server-side quota metering regression on Claude Max: identical daily token consumption (~550M tokens/day on opus-5-5 / fable-5-2) drains weekly and 5-hour quotas ~7x faster since Nov 29 compared to Nov 1–19. Local ccusage logs confirm daily token volume and model usage did not increase. What Should Happen? Server-side quota deduction should remain proportional to actual token…</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5</link>
+      <guid isPermaLink="false">be7b5640644250a2</guid>
+      <pubDate>Fri, 04 Dec 2026 02:06:55 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
@@ -369,62 +425,6 @@
       <guid isPermaLink="false">ec8609ea6b583aab</guid>
       <pubDate>Thu, 03 Dec 2026 13:41:02 +0000</pubDate>
       <description>分类: quota | 严重度: high | 我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2 竟然跟 opus5.5 是同一等级的模型，在我的体验上完全是天壤之别啊！ 而在 chat 上，额度跟 agent 合并了不说，速度是真的很慢啊，回答一个问题，gemini 早就好了 gpt 还在那思考，经过我对比，给出的回答不比 neon 好多少，两者完全伯仲之间，但是 neo…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][X.com] kinda huge... you can now use one browser with multiple Claude/Codex subscription 😬</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZ0p6WHppaC0xcnRlZGxQTkxZbldPUExCYlJRaFQ1VThMVmE4TTRGdzZWZW1SSThnUmc1YTZYZ09ZbnZ4cEtDUGM3NXFlUE5Yb0dZbWZDVVAzczN4R3RiNXBR?oc=5</link>
-      <guid isPermaLink="false">0592160951579b13</guid>
-      <pubDate>Thu, 03 Dec 2026 13:08:14 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | kinda huge... you can now use one browser with multiple Claude/Codex subscription 😬</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65481 Wrong business usage</title>
-      <link>https://github.com/openai/codex/issues/65481</link>
-      <guid isPermaLink="false">d810db53a6eabae0</guid>
-      <pubDate>Thu, 03 Dec 2026 13:06:55 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? Business Standard What platform is your computer? _No response_ What issue are you seeing? I noticed that, despite the &quot;double usage&quot; promotion, the consumption of my usage quota is the same for both my Business Standard account and my personal Plus subscripti…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113725 [UX] Usage reset doesn&#x27;t say which limit it resets (5-hour vs weekly) – no confirmation, can&#x27;t be undone</title>
-      <link>https://github.com/anthropics/claude-code/issues/113725</link>
-      <guid isPermaLink="false">e73509c624817886</guid>
-      <pubDate>Thu, 03 Dec 2026 12:57:08 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Problem Statement The free usage reset doesn&#x27;t clearly say which limit it resets. On 3 Dec 2026 I used it believing it would reset my 5-hour session limit. It reset my weekly usage instead. There was no confirmation step and no way to undo it. Support confirmed a used reset can&#x27;t be restored, so one misclick cost me my reset for the week, one day after renewing my Pro plan. A…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113689 [BUG] Desktop app (Code tab): stale &quot;usage limit reached&quot; UI made me use my limit reset twice</title>
-      <link>https://github.com/anthropics/claude-code/issues/113689</link>
-      <guid isPermaLink="false">9e6148ea063c608a</guid>
-      <pubDate>Thu, 03 Dec 2026 12:57:06 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | In the Claude desktop app (Code tab) on Windows, after reaching the usage limit, one part of the UI kept showing &quot;usage limit reached&quot; while another part already showed the limit as available. Because of this stale state I used the limit reset twice in a row. Both times almost the full limit was still unused, so the second reset was wasted and I lost my free reset. What Should…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] ChatGPT Plus just got the AI agent that used to need a $100 Pro plan Higher usage limits are temporary, and Enterprise billing begins January 14, 2027 https://t.co/IIPfNZH9N1</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaFcyQlNqdXk4ZVZSd1BISkpwdXlNWGRidXRGZ0F2WEJBRDhteG1xQlE4dU1Qc0s1UGE1XzRjcnZPWk5oanJVZmsydTN1ZkNGaFN6cTFROHM0emRGRVFuNkN6QnI?oc=5</link>
-      <guid isPermaLink="false">6ce7f1e7250bdc6b</guid>
-      <pubDate>Thu, 03 Dec 2026 11:58:57 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | ChatGPT Plus just got the AI agent that used to need a $100 Pro plan Higher usage limits are temporary, and Enterprise billing begins January 14, 2027 https://t.co/IIPfNZH9N1</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #89171 [BUG] Stale Apple subscription state blocks web billing after cancellation — account shows Free but backend shows active Pro</title>
-      <link>https://github.com/anthropics/claude-code/issues/89171</link>
-      <guid isPermaLink="false">5827d452171e83ab</guid>
-      <pubDate>Thu, 03 Dec 2026 11:55:27 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | What&#x27;s happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic&#x27;s own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…</description>
-    </item>
-    <item>
-      <title>[gemini][Sohu] 谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 - Sohu</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0JrNXkxWkRrSUVjNVRmN3R5OWZRVHJ6MjhRU3BpWW50VjN2SkI1QlJOelZrU3FtLVRuZlVDd2V4Mm40Ulg2bnJRZW8taXh6SndMV0xTUVFBdDNXNk5iTVdlYno2eHQ0QnlkLUFpSmJVeURsRzVNcXd1aVdTQTRNT1FEYmp2bXROdFlVXw?oc=5</link>
-      <guid isPermaLink="false">28ec33b4b521bca5</guid>
-      <pubDate>Thu, 03 Dec 2026 11:19:30 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 Sohu</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #39699 Codex weekly quota is being consumed far faster than expected during normal app development workflows</title>
-      <link>https://github.com/openai/codex/issues/39699</link>
-      <guid isPermaLink="false">37949065c048b460</guid>
-      <pubDate>Thu, 03 Dec 2026 11:02:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 5.6 Sol What subscription do you have? ChatGPT Plus What platform is your computer? Windows 11 What issue are you seeing? Summary My Codex weekly allowance is being consumed dramatically faster than it was in earlier sessions, even though my recent work has been comparable or smaller in scope. This does n…</description>
     </item>
   </channel>
 </rss>
