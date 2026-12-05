@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T09:00:02Z",
+  "generated_at": "2026-12-05T09:56:54Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 87,
+    "last_24h": 83,
     "by_product": {
       "claude-code": 118,
-      "codex": 182,
-      "gemini": 69
+      "codex": 183,
+      "gemini": 68
     },
     "by_source": {
-      "x": 93,
+      "x": 92,
       "github": 135,
       "status": 1,
       "hn": 0,
-      "v2ex": 56,
+      "v2ex": 57,
       "news": 35
     },
     "by_category": {
-      "reset": 55,
+      "reset": 54,
       "quota": 193,
       "subscription": 193,
       "billing": 27,
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-05T08:59:56Z",
+      "updated_at": "2026-12-05T09:56:48Z",
       "active_incidents": 0
     }
   },
@@ -94,7 +94,7 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 8,
+      "count": 6,
       "errors": []
     },
     "tech_news": {
@@ -104,6 +104,138 @@
     }
   },
   "items": [
+    {
+      "id": "d84f05fae7d740a5",
+      "title": "想知道 google 5x ultra 和 chatgpt 5X 用量相差多少",
+      "summary": "chatgpt 5X 没有 5 小时限额，奈何太磨叽了，干活也不行了最近。 google 5x ultra 难受的是 5 小时限额。目前是 pro 感觉用不了几下就限额了，而且周额度也就是 3 个 5 小时限额的样子。",
+      "url": "https://www.v2ex.com/t/1262421",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "jiuzhougege",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-05T09:54:32Z",
+      "collected_at": "2026-12-05T09:56:49Z"
+    },
+    {
+      "id": "7961a480872375bf",
+      "title": "#65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit",
+      "summary": "What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…",
+      "url": "https://github.com/openai/codex/issues/65717",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "al-hub",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI",
+        "context",
+        "session"
+      ],
+      "published_at": "2026-12-05T09:27:56Z",
+      "collected_at": "2026-12-05T09:56:46Z"
+    },
+    {
+      "id": "431bd43db4d78172",
+      "title": "#65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes",
+      "summary": "What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…",
+      "url": "https://github.com/openai/codex/issues/65826",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "rjsghcjsgk6-tech",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-05T09:27:55Z",
+      "collected_at": "2026-12-05T09:56:46Z"
+    },
+    {
+      "id": "451d2c7dd2c9ea0f",
+      "title": "#114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning",
+      "summary": "On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I'm logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…",
+      "url": "https://github.com/anthropics/claude-code/issues/114168",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "bilols",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "has repro",
+        "platform:windows",
+        "area:cost",
+        "area:auth"
+      ],
+      "published_at": "2026-12-05T09:27:53Z",
+      "collected_at": "2026-12-05T09:56:44Z"
+    },
+    {
+      "id": "fc2f62ddc0f13bfa",
+      "title": "#111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage",
+      "summary": "Summary Since Nov 23, 2026 (after the \"Elevated errors for multiple models\" incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven't changed, and I'm using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…",
+      "url": "https://github.com/anthropics/claude-code/issues/111886",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "Deadline1996",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "bug",
+        "has repro",
+        "platform:windows",
+        "area:cost",
+        "platform:vscode"
+      ],
+      "published_at": "2026-12-05T09:08:10Z",
+      "collected_at": "2026-12-05T09:56:44Z"
+    },
     {
       "id": "8537068270feb03c",
       "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
@@ -127,35 +259,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-05T08:29:21Z",
-      "collected_at": "2026-12-05T08:59:54Z"
-    },
-    {
-      "id": "451d2c7dd2c9ea0f",
-      "title": "#114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning",
-      "summary": "On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I'm logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…",
-      "url": "https://github.com/anthropics/claude-code/issues/114168",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "bilols",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "bug",
-        "has repro",
-        "platform:windows",
-        "area:cost",
-        "area:auth"
-      ],
-      "published_at": "2026-12-05T08:24:54Z",
-      "collected_at": "2026-12-05T08:59:52Z"
+      "collected_at": "2026-12-05T09:56:46Z"
     },
     {
       "id": "d1ebe7de94dbd176",
@@ -173,10 +277,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 2,
+      "engagement": 3,
       "tags": [],
       "published_at": "2026-12-05T07:43:48Z",
-      "collected_at": "2026-12-05T08:59:57Z"
+      "collected_at": "2026-12-05T09:56:49Z"
     },
     {
       "id": "43ca4ec5dcac5059",
@@ -203,7 +307,7 @@
         "performance"
       ],
       "published_at": "2026-12-05T07:14:02Z",
-      "collected_at": "2026-12-05T08:59:54Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "63c5e401cfdb1a3d",
@@ -224,7 +328,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T06:52:30Z",
-      "collected_at": "2026-12-05T08:59:57Z"
+      "collected_at": "2026-12-05T09:56:49Z"
     },
     {
       "id": "b49730b11f6dff8c",
@@ -249,7 +353,7 @@
         "area:plugins"
       ],
       "published_at": "2026-12-05T06:47:40Z",
-      "collected_at": "2026-12-05T08:59:52Z"
+      "collected_at": "2026-12-05T09:56:44Z"
     },
     {
       "id": "b43be274ae3672ef",
@@ -270,7 +374,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-05T06:43:05Z",
-      "collected_at": "2026-12-05T08:59:57Z"
+      "collected_at": "2026-12-05T09:56:49Z"
     },
     {
       "id": "918fa9535570dbc7",
@@ -297,7 +401,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-05T06:36:27Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "146198142d5c8fce",
@@ -323,7 +427,7 @@
         "app"
       ],
       "published_at": "2026-12-05T06:18:03Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "0d28512c2cb68d91",
@@ -376,34 +480,7 @@
         "app"
       ],
       "published_at": "2026-12-05T06:04:25Z",
-      "collected_at": "2026-12-05T08:59:53Z"
-    },
-    {
-      "id": "431bd43db4d78172",
-      "title": "#65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes",
-      "summary": "What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…",
-      "url": "https://github.com/openai/codex/issues/65826",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "rjsghcjsgk6-tech",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "CLI"
-      ],
-      "published_at": "2026-12-05T05:52:38Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -430,7 +507,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-05T05:47:50Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "40a013098d84368d",
@@ -448,14 +525,14 @@
       ],
       "severity": "medium",
       "is_subscription_related": true,
-      "engagement": 2,
+      "engagement": 4,
       "tags": [
         "bug",
         "app",
         "safety-check"
       ],
       "published_at": "2026-12-05T05:28:31Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "b646874a3398beec",
@@ -481,7 +558,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-05T05:28:28Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "7e57315a8fe97dc0",
@@ -510,7 +587,7 @@
         "subagent"
       ],
       "published_at": "2026-12-05T04:55:54Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "238da9c5fb3bcfd6",
@@ -581,7 +658,7 @@
         "CLI"
       ],
       "published_at": "2026-12-05T04:15:16Z",
-      "collected_at": "2026-12-05T08:59:53Z"
+      "collected_at": "2026-12-05T09:56:45Z"
     },
     {
       "id": "38611cbfd2e24329",
@@ -657,7 +734,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T02:52:00Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "47eb978462a08923",
@@ -776,7 +853,7 @@
       "engagement": 25,
       "tags": [],
       "published_at": "2026-12-05T01:03:36Z",
-      "collected_at": "2026-12-05T08:59:57Z"
+      "collected_at": "2026-12-05T09:56:49Z"
     },
     {
       "id": "295353ef05ff91a3",
@@ -850,7 +927,7 @@
         "area:auth"
       ],
       "published_at": "2026-12-04T23:01:36Z",
-      "collected_at": "2026-12-05T08:59:52Z"
+      "collected_at": "2026-12-05T09:56:44Z"
     },
     {
       "id": "1691001cda4913d0",
@@ -1609,34 +1686,6 @@
       "collected_at": "2026-12-04T17:38:43Z"
     },
     {
-      "id": "7961a480872375bf",
-      "title": "#65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit",
-      "summary": "What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…",
-      "url": "https://github.com/openai/codex/issues/65717",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "al-hub",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "CLI",
-        "context",
-        "session"
-      ],
-      "published_at": "2026-12-04T15:47:43Z",
-      "collected_at": "2026-12-04T20:50:11Z"
-    },
-    {
       "id": "24c6fe9ac7d03d4f",
       "title": "#59690 GPT-6.1 Terra: each call uses ~15× more of the Codex limit since 5 Nov; cached input looks billed at full price",
       "summary": "What version of Codex CLI is running? codex-cli 0.166.0 (codex app-server, installed 31 Oct 2026, unchanged since). Driven by T3 Code, a desktop client for the app-server. The client's model, effort and service-tier settings were the same before and after the change (details below). What subscription do you have? ChatGPT Business (plan_type: \"team\" in the rate_limits events) W…",
@@ -2151,7 +2200,7 @@
       "engagement": 19,
       "tags": [],
       "published_at": "2026-12-04T10:00:13Z",
-      "collected_at": "2026-12-05T08:59:57Z"
+      "collected_at": "2026-12-05T09:56:49Z"
     },
     {
       "id": "7f1929a3d61a000a",
@@ -2531,7 +2580,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "022d9601727444f6",
@@ -2847,7 +2896,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -3012,7 +3061,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -3033,7 +3082,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -3081,7 +3130,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "afc60802cee4fded",
@@ -3297,7 +3346,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -3970,7 +4019,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "37949065c048b460",
@@ -4197,7 +4246,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "bc1c0e482450566a",
@@ -4243,7 +4292,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -4935,7 +4984,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "2785de39052cfc44",
@@ -4979,7 +5028,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "aff345c38419aae4",
@@ -5147,34 +5196,6 @@
       "collected_at": "2026-12-04T22:42:01Z"
     },
     {
-      "id": "fc2f62ddc0f13bfa",
-      "title": "#111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage",
-      "summary": "Summary Since Nov 23, 2026 (after the \"Elevated errors for multiple models\" incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven't changed, and I'm using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…",
-      "url": "https://github.com/anthropics/claude-code/issues/111886",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "Deadline1996",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 11,
-      "tags": [
-        "bug",
-        "has repro",
-        "platform:windows",
-        "area:cost",
-        "platform:vscode"
-      ],
-      "published_at": "2026-12-02T23:20:23Z",
-      "collected_at": "2026-12-03T06:52:41Z"
-    },
-    {
       "id": "cd0b83b41e68dd15",
       "title": "A complete list of my cloud subscriptions - Gemini AI Ultra ($100) - ChatGPT PRO ($20) - X Premium ($30) Monthly total = $150 I have no Spotify or any other music service subscription. YouTube Music…",
       "summary": "",
@@ -5284,7 +5305,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T19:04:26Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "20e8e1f26dd2e3da",
@@ -5444,7 +5465,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T16:45:00Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "36aefdd77784d51a",
@@ -5512,7 +5533,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:50:01Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "d445d6b6fbb27799",
@@ -5619,7 +5640,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T14:46:41Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "a20ff453aad15cda",
@@ -5729,7 +5750,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T13:30:00Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "1341f0952f21be03",
@@ -5828,7 +5849,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T12:15:00Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "3290b3425601eee4",
@@ -5970,7 +5991,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T10:05:28Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "875af3241e822b52",
@@ -6012,7 +6033,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T09:47:37Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "f0ab736c2ceaa5a9",
@@ -6033,7 +6054,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T09:00:00Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "c8865c9a1ff19f9a",
@@ -6099,7 +6120,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T06:53:04Z",
-      "collected_at": "2026-12-05T08:04:00Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "2e57978da96acc63",
@@ -6120,7 +6141,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T05:53:00Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "d41b7a05ad726883",
@@ -6165,7 +6186,7 @@
         "minor"
       ],
       "published_at": "2026-12-02T05:10:19Z",
-      "collected_at": "2026-12-05T08:59:56Z"
+      "collected_at": "2026-12-05T09:56:48Z"
     },
     {
       "id": "2875915a901fe63d",
@@ -6228,7 +6249,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T04:12:05Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "ebcea5f4493e88ec",
@@ -6249,7 +6270,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T01:53:00Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "784340cd6d204207",
@@ -6295,7 +6316,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-12-02T00:44:29Z",
-      "collected_at": "2026-12-05T08:59:55Z"
+      "collected_at": "2026-12-05T09:56:47Z"
     },
     {
       "id": "2d60ea9b156155f2",
@@ -6318,7 +6339,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T23:11:55Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "f519bb763cbc69bf",
@@ -6339,7 +6360,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:40:19Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "b63967c1df0bf5cc",
@@ -6360,7 +6381,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:32:24Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "e0fb8489b2e38c81",
@@ -6382,13 +6403,13 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:00:00Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "ce752fb1979b790a",
       "title": "Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave https://t.co/NViYngk0Di by @technacity",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVWcwdG03N012a1FfeE8td0JnNC1EOXlUVE1MSFFWT1BXQ1lDWmc2T0xDUG02eTR1ay0wOVJIckJIcGNaTWk5ajUtNmxna0NfalBta1VnMnhLNG9uSlpqSA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hR2w3OE9GWFRGN2xIc0k2Z281VGxkVFViNUNQN05IOTYwLXV6SEstbm9nQ1B3M2VRSV9saFNmYmdpMXVGWS1EM3JKNVhNTUhwQ1BVZXFTdkpZNUhtZUJyWmVjYjRwckU2UnpJ?oc=5",
       "source_type": "x",
       "source_name": "X.com",
       "author": "",
@@ -6404,7 +6425,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T16:20:36Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "274b39df38ee1eba",
@@ -6426,7 +6447,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T15:45:34Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "bc7fa1af1fdfd627",
@@ -6447,7 +6468,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T13:38:29Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "4ecd2d6415f7d450",
@@ -6468,7 +6489,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T11:46:43Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "b0fbc8cd10f99e84",
@@ -6510,7 +6531,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T11:05:29Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "8cb181673d2c787d",
@@ -6531,7 +6552,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T10:36:07Z",
-      "collected_at": "2026-12-05T09:00:00Z"
+      "collected_at": "2026-12-05T09:56:52Z"
     },
     {
       "id": "225d7d5b02b543b0",
@@ -6553,7 +6574,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T10:19:54Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "f0f17a6508b16b42",
@@ -6575,7 +6596,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:40:03Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "b215af2e97057de2",
@@ -6597,7 +6618,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:34:06Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "c8640c2b97decaeb",
@@ -6618,7 +6639,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:30:57Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "d6ed677248acb667",
@@ -6662,7 +6683,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:21:25Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "9e08c316ad095d55",
@@ -6683,7 +6704,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:07:16Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "b245f677987f83a9",
@@ -6704,7 +6725,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T07:57:36Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "6e75573760ce4ea0",
@@ -6770,7 +6791,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T06:34:58Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "fd882c8831988484",
@@ -6792,7 +6813,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T06:19:52Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "67f8a8613dca6c6d",
@@ -6835,7 +6856,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T21:24:33Z",
-      "collected_at": "2026-12-05T08:59:49Z"
+      "collected_at": "2026-12-05T09:56:41Z"
     },
     {
       "id": "c14f1b65e1bae22c",
@@ -6898,7 +6919,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T20:02:17Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "b47325452ab05069",
@@ -6940,7 +6961,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T19:37:45Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "4016c6b04e043792",
@@ -7025,7 +7046,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T12:39:59Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "a1526f79643f45b9",
@@ -7090,7 +7111,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T10:35:16Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "53df26b3ad8691e2",
@@ -7111,7 +7132,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T10:13:10Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "267b907591c4b3e8",
@@ -7153,7 +7174,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T08:03:18Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "de3d633ad43baba3",
@@ -7175,7 +7196,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T05:40:48Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "695e2234b6ad4a6b",
@@ -7219,7 +7240,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T00:00:33Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "2550e351f4223ab3",
@@ -7303,7 +7324,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T19:32:12Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "8fd230728aba55a0",
@@ -7326,7 +7347,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T15:00:03Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "e19c69b4f8bf2f86",
@@ -7350,7 +7371,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-11-29T12:10:50Z",
-      "collected_at": "2026-12-05T08:59:55Z"
+      "collected_at": "2026-12-05T09:56:47Z"
     },
     {
       "id": "924301712749e7b7",
@@ -7393,7 +7414,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T10:13:10Z",
-      "collected_at": "2026-12-05T09:00:02Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     },
     {
       "id": "6ca976e882bc66a2",
@@ -7435,7 +7456,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T03:06:52Z",
-      "collected_at": "2026-12-05T08:59:51Z"
+      "collected_at": "2026-12-05T09:56:43Z"
     },
     {
       "id": "fa0c72ecc3306a48",
@@ -7498,7 +7519,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T19:38:49Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "2a42dd6d00fb4b20",
@@ -7584,7 +7605,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T15:34:00Z",
-      "collected_at": "2026-12-05T08:59:46Z"
+      "collected_at": "2026-12-05T09:56:38Z"
     },
     {
       "id": "bd07e268f9d42e87",
@@ -7606,29 +7627,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T12:10:00Z",
-      "collected_at": "2026-12-05T09:00:02Z"
-    },
-    {
-      "id": "24d38425ec27fafc",
-      "title": "Hi @antigravity reset the quota again please? i dont know what to do on my weekend if im losing my limit early, maybe just movies or series marathon 🤣 One you could think about why you should resetti…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxOGF3a1Iyc3FDVlN3OHdBa2IxbDdrcS1yNEd0Um1DTnZIdmxjd2FISUJPUUxRaE9jTXlUdWZLdkVUdGl0ZEQtRTRkaG9WYzlsUmtEcXRnLUNXX1hYVU5IR1BLdWQ0dEdMM3NyOA?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-11-28T04:14:39Z",
-      "collected_at": "2026-12-04T16:35:13Z"
+      "collected_at": "2026-12-05T09:56:54Z"
     }
   ]
 }

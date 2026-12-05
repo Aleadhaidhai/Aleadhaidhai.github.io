@@ -5,20 +5,48 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:56:54 +0000</lastBuildDate>
+    <item>
+      <title>[codex][V2EX · 程序员] 想知道 google 5x ultra 和 chatgpt 5X 用量相差多少</title>
+      <link>https://www.v2ex.com/t/1262421</link>
+      <guid isPermaLink="false">d84f05fae7d740a5</guid>
+      <pubDate>Sat, 05 Dec 2026 09:54:32 +0000</pubDate>
+      <description>分类: quota | 严重度: high | chatgpt 5X 没有 5 小时限额，奈何太磨叽了，干活也不行了最近。 google 5x ultra 难受的是 5 小时限额。目前是 pro 感觉用不了几下就限额了，而且周额度也就是 3 个 5 小时限额的样子。</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
+      <link>https://github.com/openai/codex/issues/65717</link>
+      <guid isPermaLink="false">7961a480872375bf</guid>
+      <pubDate>Sat, 05 Dec 2026 09:27:56 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes</title>
+      <link>https://github.com/openai/codex/issues/65826</link>
+      <guid isPermaLink="false">431bd43db4d78172</guid>
+      <pubDate>Sat, 05 Dec 2026 09:27:55 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
+      <link>https://github.com/anthropics/claude-code/issues/114168</link>
+      <guid isPermaLink="false">451d2c7dd2c9ea0f</guid>
+      <pubDate>Sat, 05 Dec 2026 09:27:53 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I&#x27;m logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
+      <link>https://github.com/anthropics/claude-code/issues/111886</link>
+      <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
+      <pubDate>Sat, 05 Dec 2026 09:08:10 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
       <guid isPermaLink="false">8537068270feb03c</guid>
       <pubDate>Sat, 05 Dec 2026 08:29:21 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
-      <link>https://github.com/anthropics/claude-code/issues/114168</link>
-      <guid isPermaLink="false">451d2c7dd2c9ea0f</guid>
-      <pubDate>Sat, 05 Dec 2026 08:24:54 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I&#x27;m logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…</description>
     </item>
     <item>
       <title>[gemini][V2EX · 程序员] 亲测有效！Antigravity 无需短信与刷脸的替代方案实测</title>
@@ -82,13 +110,6 @@
       <guid isPermaLink="false">211756cd0c08d2be</guid>
       <pubDate>Sat, 05 Dec 2026 06:04:25 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes</title>
-      <link>https://github.com/openai/codex/issues/65826</link>
-      <guid isPermaLink="false">431bd43db4d78172</guid>
-      <pubDate>Sat, 05 Dec 2026 05:52:38 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">d9c36d36061d1f50</guid>
       <pubDate>Fri, 04 Dec 2026 17:00:32 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Summary A synthetic, tool-free comparison found substantially higher reported reasoning-token usage through the public Responses API than through the Codex backend authenticated with ChatGPT Enterprise sign-in, at medium and high effort. The Codex arm used an Enterprise workspace—not an individual Free, Plus, or Pro plan. We are calling this out because plan-specific product d…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114045 [FEATURE] [FEATURE] Free Claude Code tier with daily or weekly usage limits</title>
-      <link>https://github.com/anthropics/claude-code/issues/114045</link>
-      <guid isPermaLink="false">2cfe41a054ec9151</guid>
-      <pubDate>Fri, 04 Dec 2026 16:51:56 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Problem Statement Students, beginners, and independent developers who cannot afford a paid subscription currently lack a free way to try or use Claude Code with bounded usage limits. While paid plans exist, having no free entry tier with daily or weekly caps makes it harder for learners and budget-constrained developers to build familiarity with Claude Code&#x27;s workflow. Propose…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65683 Codex Desktop: Persistent model capacity errors, 300+ second retries, and account-specific performance issues on Ubuntu 26.04</title>
-      <link>https://github.com/openai/codex/issues/65683</link>
-      <guid isPermaLink="false">0f06b9a70d409957</guid>
-      <pubDate>Fri, 04 Dec 2026 16:39:56 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description I am experiencing persistent performance issues with Codex Desktop on Ubuntu Linux. I have two ChatGPT Plus accounts. One account works normally, while the other frequently gets stuck in Thinking mode for several minutes, even when both accounts use the same device, network, model, and reasoning effort. After extensive troubleshooting and inspecting the local Codex…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
-      <link>https://github.com/openai/codex/issues/65717</link>
-      <guid isPermaLink="false">7961a480872375bf</guid>
-      <pubDate>Fri, 04 Dec 2026 15:47:43 +0000</pubDate>
-      <description>分类: quota,billing | 严重度: high | What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…</description>
     </item>
   </channel>
 </rss>
