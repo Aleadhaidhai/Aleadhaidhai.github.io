@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:23:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:37:47 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #44235 [Windows][Plus][multi-account] Weekly quota/reset window switches after logging out and signing into another account</title>
+      <link>https://github.com/openai/codex/issues/44235</link>
+      <guid isPermaLink="false">38611cbfd2e24329</guid>
+      <pubDate>Sat, 05 Dec 2026 03:36:56 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using? Codex Desktop on Windows. The affected rollout reports: - originator: Codex Desktop - bundled/client cli_version: 0.153.4 - source: vscode in session metadata (the user did not use VS Code; this appears to be an internal source label) The exact Desktop UI build number was not captured. What subscription do you have? Two separate Cha…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
+      <link>https://github.com/openai/codex/issues/65582</link>
+      <guid isPermaLink="false">0c9f777a19d1c979</guid>
+      <pubDate>Sat, 05 Dec 2026 02:54:28 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] [LinkAGI] GPT / Codex 倍率 0.08 起，新用户领 5 元，消费抽奖最高 100 元</title>
+      <link>https://www.v2ex.com/t/1262349</link>
+      <guid isPermaLink="false">47eb978462a08923</guid>
+      <pubDate>Sat, 05 Dec 2026 02:47:21 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | 各位 V 友好，我是 LinkAGI 站长，来给自己的中转站打个广告。 主营 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率： | 分组 | 倍率 | | --- | ---: | | Sale | 0.08 | | Plus | 0.15 | | Pro | 0.25 | | Pro+ | 0.35 | 🎁 新用户 5 元体验额度 注册后加入交流群，并在本帖留言，可领取 5 元站内 API 体验额度，客服核对后发放。 🎲 消费累计抽奖，最高 100 元 每消费满 20 元，可获得 1 次抽奖机会，在控制台「钱包」里抽，奖品是站内额度。 充值比例 1:1，支持支付宝、微信。未消费实充余额支持退款，退还 90%；支持开具发票，50 元起开。 官网：https://api.linktoa…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65766 GPT-6 Luna MAX unexpectedly spawns three GPT-6.2 Astra HIGH subagents, exhausting 5-hour allowance in 4 minutes</title>
       <link>https://github.com/openai/codex/issues/65766</link>
@@ -180,13 +201,6 @@
       <guid isPermaLink="false">eac83a6334a9a75f</guid>
       <pubDate>Fri, 04 Dec 2026 21:10:12 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop App (macOS) What subscription do you have? Pro ($500/mo) What platform is your computer? macOS 15.6.1 (arm64) What issue are you seeing? Feedback ID (confirmed uploaded): 01a23079-0d72-73d1-a0bc-0f0e7c03f2ec Model: GPT-6.2 Astra (Extra High) Hi team, this has been really frustrating and dish…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
-      <link>https://github.com/openai/codex/issues/65582</link>
-      <guid isPermaLink="false">0c9f777a19d1c979</guid>
-      <pubDate>Fri, 04 Dec 2026 21:02:50 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #41790 Repeated &quot;Selected model is at capacity&quot; errors interrupting Codex tasks on ChatGPT Pro</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">e59c3efd5209fe64</guid>
       <pubDate>Fri, 04 Dec 2026 10:27:27 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? CLI What feature would you like to see? Introduction I am a long-standing ChatGPT Plus subscriber and a daily user of both ChatGPT and Codex. The announced introduction of a shared usage allowance between the two products, scheduled to begin in December 2026, is a matter of serious concern to me. This is not simply a complaint about the amo…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 推广] 海外 MAC MINI 出租，Claude Team 席位出售</title>
-      <link>https://www.v2ex.com/t/1262263</link>
-      <guid isPermaLink="false">6c8221c0b23cd5d3</guid>
-      <pubDate>Fri, 04 Dec 2026 10:26:17 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 人在印尼雅加达工作了一段时间，手上有一些本地的电信运营商资源，就准备了一批 mac mini 用于出租。 感谢各位支持。 1.个人独享整台 MAC MINI 设备，不共享。 2.有大量的家宽 IP 资源， 每台可配置 1 个静态 IP。 3.认识一些本地印尼人，可以联系本地人来认证。包括提供本地手机号，支付等 4.可提供 claude team, claude max 账号等。 4.实测 claude, openai, gork，google gemini 都可正常使用。 为感谢 V 友支持，使用优惠码，赠送 UU 远程 SVIP 会员（买一赠一）。 使用 claude 手搓了一个网站，考虑不周的地方，请各位见谅。 网址：https://minord.cloud 优惠码：v2ex_special 联系客服人员领取优惠</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] [周末福利] 免费白嫖 claude-opus-5-5、gpt-6.2-sol、grok-4.7、deepseek-v4.1-flash（注册即送 5 刀试用额度）</title>
-      <link>https://www.v2ex.com/t/1262259</link>
-      <guid isPermaLink="false">55d4f9dbf2bc45e3</guid>
-      <pubDate>Fri, 04 Dec 2026 10:12:15 +0000</pubDate>
-      <description>分类: quota,billing | 严重度: high | 各位 V 友好，Midalo 中转站 第五弹周末福利来啦。 无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。 不废话，直接上福利 Midalo 站点注册地址：https://midalo.ai/sign-up?aff=AG0W 一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋） - 注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。 - Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息） - Midalo 官方客服 QQ：3809674723 （添加备注来意） - 微信联系方式：wjn168178 （B 端老板可加） --- Midalo 站点支持模型 - Claude （满血爽吃…</description>
     </item>
   </channel>
 </rss>
