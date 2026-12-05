@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:49:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:23:22 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65766 GPT-6 Luna MAX unexpectedly spawns three GPT-6.2 Astra HIGH subagents, exhausting 5-hour allowance in 4 minutes</title>
+      <link>https://github.com/openai/codex/issues/65766</link>
+      <guid isPermaLink="false">1b9e916fc9e8a334</guid>
+      <pubDate>Sat, 05 Dec 2026 01:39:07 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 What subscription do you have? ChatGPT Plus Which model were you using? gpt-6-luna (MAX reasoning) All three delegated subagents unexpectedly used gpt-6.2-astra (HIGH reasoning). What platform is your computer? Linux 6.12.10-76061203-generic x86_64 x86_64 Pop!_OS 22.04 LTS, 64-bit What terminal emulator and version are yo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
+      <link>https://github.com/openai/codex/issues/62442</link>
+      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
+      <pubDate>Sat, 05 Dec 2026 01:23:26 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] 这是被封了吗？You can find the next step in the Anthropic Verification Portal:</title>
+      <link>https://www.v2ex.com/t/1262332</link>
+      <guid isPermaLink="false">fe1cf566e35d14cf</guid>
+      <pubDate>Sat, 05 Dec 2026 01:03:36 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can&#x27;t receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal: 各位知道怎么办吗？</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · Claude] 关于 iOS App Store 取消订阅后，重新订阅是否还能恢复原账号的问题</title>
       <link>https://www.v2ex.com/t/1262330</link>
@@ -196,13 +217,6 @@
       <description>分类: quota | 严重度: high | What variant of Codex are you using? VS Code 1.149.0 + Codex OpenAI’s coding agent 26.51123.101703 What feature would you like to see? Please restore the Codex status bar icon and its quick menu in the VS Code extension, at least as an optional setting. Previously, the status bar provided convenient access to usage limits. Now this information is hidden inside the “Work locall…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65766 GPT-6 Luna MAX unexpectedly spawns three GPT-6.2 Astra HIGH subagents, exhausting 5-hour allowance in 4 minutes</title>
-      <link>https://github.com/openai/codex/issues/65766</link>
-      <guid isPermaLink="false">1b9e916fc9e8a334</guid>
-      <pubDate>Fri, 04 Dec 2026 20:21:26 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 What subscription do you have? ChatGPT Plus Which model were you using? gpt-6-luna (MAX reasoning) All three delegated subagents unexpectedly used gpt-6.2-astra (HIGH reasoning). What platform is your computer? Linux 6.12.10-76061203-generic x86_64 x86_64 Pop!_OS 22.04 LTS, 64-bit What terminal emulator and version are yo…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
       <guid isPermaLink="false">8537068270feb03c</guid>
@@ -287,13 +301,6 @@
       <description>分类: quota,subscription | 严重度: high | Description I am experiencing persistent performance issues with Codex Desktop on Ubuntu Linux. I have two ChatGPT Plus accounts. One account works normally, while the other frequently gets stuck in Thinking mode for several minutes, even when both accounts use the same device, network, model, and reasoning effort. After extensive troubleshooting and inspecting the local Codex…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
-      <link>https://github.com/openai/codex/issues/62442</link>
-      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
-      <pubDate>Fri, 04 Dec 2026 16:33:58 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
       <link>https://github.com/openai/codex/issues/65717</link>
       <guid isPermaLink="false">7961a480872375bf</guid>
@@ -315,7 +322,7 @@
       <description>分类: reset,quota | 严重度: high | What variant of Codex are you using? Codex desktop app (with potential applicability to the CLI). What feature would you like to see? I&#x27;d like Codex to offer a native, opt-in automatic continuation mode for active tasks, including regular agent sessions and /goal workflows, across two common interruptions: - Usage limit exhaustion: Pause the task when the 5-hour or weekly usag…</description>
     </item>
     <item>
-      <title>[gemini][V2EX · 问与答] 老铁们 Google Gemini Ultra 5x 土耳其不到 300 元 可以入手吗？</title>
+      <title>[gemini][V2EX · Google Gemini] 老铁们 Google Gemini Ultra 5x 土耳其不到 300 元 可以入手吗？</title>
       <link>https://www.v2ex.com/t/1262308</link>
       <guid isPermaLink="false">c66ea61291c7ceb1</guid>
       <pubDate>Fri, 04 Dec 2026 15:10:34 +0000</pubDate>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">55d4f9dbf2bc45e3</guid>
       <pubDate>Fri, 04 Dec 2026 10:12:15 +0000</pubDate>
       <description>分类: quota,billing | 严重度: high | 各位 V 友好，Midalo 中转站 第五弹周末福利来啦。 无论是写代码、分析报错、总结资料，还是测试不同模型的回答效果，都可以先用试用额度跑一跑，看看是否符合自己的需求。 不废话，直接上福利 Midalo 站点注册地址：https://midalo.ai/sign-up?aff=AG0W 一定要用这个地址注册，不然看不到注册 ID，防止后面领不到鸡蛋） - 注册后在 QQ 群留下你的站内用户 ID 或用户名，群管理会手动发送 5 刀到钱包余额，发完会在楼内回复告知。 - Midalo API 官方 QQ 群：1030748124 （进群备注好进群信息） - Midalo 官方客服 QQ：3809674723 （添加备注来意） - 微信联系方式：wjn168178 （B 端老板可加） --- Midalo 站点支持模型 - Claude （满血爽吃…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111267 Credit balance is too low</title>
-      <link>https://github.com/anthropics/claude-code/issues/111267</link>
-      <guid isPermaLink="false">b93b06b30686aa53</guid>
-      <pubDate>Fri, 04 Dec 2026 10:08:24 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Bug Description helg with hermes zu in cli zu programieren und mit agenten stack Environment Info - Platform: win32 - Terminal: xterm-256color - Version: 2.1.216 - Feedback ID: 17a2d326-8e9a-49a3-a63a-29f9f1c1dee9 Errors</description>
     </item>
   </channel>
 </rss>
