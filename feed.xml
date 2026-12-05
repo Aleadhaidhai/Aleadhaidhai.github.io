@@ -5,13 +5,48 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:46:21 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sat, 05 Dec 2026 15:37:52 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65901 Account-specific &quot;Selected model is at capacity&quot; (~300-374s backoff) on Codex Desktop/CLI (ChatGPT Pro, 0% quota used)</title>
+      <link>https://github.com/openai/codex/issues/65901</link>
+      <guid isPermaLink="false">ed747f730564a19a</guid>
+      <pubDate>Sat, 05 Dec 2026 15:24:39 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.41126 (bundled CLI 0.174.0-alpha.17) What subscription do you have? ChatGPT Pro (weekly quota 0% used, ordinaryUsageAllowed=true, active credits balance) What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? My account persistently receives Selected model…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Sat, 05 Dec 2026 15:24:24 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113534 You&#x27;ve hit your weekly limit · resets 6pm (Europe/Paris)</title>
+      <link>https://github.com/anthropics/claude-code/issues/113534</link>
+      <guid isPermaLink="false">b32ec3614cc28c71</guid>
+      <pubDate>Sat, 05 Dec 2026 15:05:26 +0000</pubDate>
+      <description>分类: reset,quota,subscription,billing | 严重度: high | Bug Description Subject: [Bug Report] Abnormal weekly quota burn (15–20% in under 1 hour) – Ultra Plan / Claude Code / Fable 5.2 Account / Plan: Ultra Plan Affected Product: Claude Code (Fable 5.2 model) Incident Date &amp; Time: December 2, 2026, between ~13:00 UTC and 14:04 UTC Weekly Billing Window: November 25, 2026 (17:00 UTC) – December 2, 2026 (17:00 UTC) Problem Descriptio…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #81703 [BUG] July 17 mass billing incident: usage credits charged despite plan allowance; $604.71 automatic recharges disputed</title>
       <link>https://github.com/anthropics/claude-code/issues/81703</link>
       <guid isPermaLink="false">083fcf2a3bdf8058</guid>
-      <pubDate>Sat, 05 Dec 2026 14:56:26 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 14:57:15 +0000</pubDate>
       <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65860</link>
+      <guid isPermaLink="false">4719f07c18a671be</guid>
+      <pubDate>Sat, 05 Dec 2026 14:56:47 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? Pro 200 (x20) What platform is your computer? Windows 10 (x64) What issue are you seeing? My account patrycksarabeth4957@outlook.com hasn&#x27;t worked properly since I purchased a subscription on November 25th-26th. Even the simplest request on any model takes fore…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
@@ -70,13 +105,6 @@
       <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? cli What feature would you like to see? Problem I&#x27;d like to leave long-running goals unattended while keeping some of my subscription quota available for other work. Codex supports pausing and resuming goals and setting token budgets, but I haven&#x27;t found a way to pause a goal automatically when my plan usage reaches a chosen percentage. My…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65860</link>
-      <guid isPermaLink="false">4719f07c18a671be</guid>
-      <pubDate>Sat, 05 Dec 2026 12:56:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? Pro 200 (x20) What platform is your computer? Windows 10 (x64) What issue are you seeing? My account patrycksarabeth4957@outlook.com hasn&#x27;t worked properly since I purchased a subscription on November 25th-26th. Even the simplest request on any model takes fore…</description>
-    </item>
-    <item>
       <title>[claude-code,gemini][V2EX · Claude] claude pro 被封过程记录，帮排坑</title>
       <link>https://www.v2ex.com/t/1262442</link>
       <guid isPermaLink="false">19636ac8a71e7c85</guid>
@@ -119,25 +147,11 @@
       <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Sat, 05 Dec 2026 12:14:20 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
-    </item>
-    <item>
       <title>[gemini][V2EX · Google] Gemini 网页版免费额度实在是太少了，而且对不登录用户也没做到一视同仁</title>
       <link>https://www.v2ex.com/t/1262436</link>
       <guid isPermaLink="false">d5546f0f65b48f8a</guid>
       <pubDate>Sat, 05 Dec 2026 12:07:23 +0000</pubDate>
       <description>分类: reset,quota,subscription | 严重度: high | 现在免费版每 5 小时额度，随便问十几次就耗尽。我在公司时，不登录却可以一直问。本来网页版就当个搜索引擎用下，现在这么搞就是在逼有名有姓的用户付费，不然就别登录了。 对比去年谷歌的慷慨，感慨下现在真的太抠了，隔壁 OpenAI 都没这么抠。。。</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sat, 05 Dec 2026 11:18:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">c1ab05e335092b21</guid>
       <pubDate>Fri, 04 Dec 2026 21:57:47 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | What happened Since 2026-10-21, the official Codex channel (https://chatgpt.com/backend-api/codex/responses) intermittently rejects requests with server_is_overloaded, surfaced in the desktop app as the misleading message &quot;Selected model is at capacity. Please try a different model.&quot; The rejection happens inside the SSE body — HTTP status is always 200. Raw in-stream error: En…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured</title>
-      <link>https://github.com/openai/codex/issues/65529</link>
-      <guid isPermaLink="false">90f30855bafada23</guid>
-      <pubDate>Fri, 04 Dec 2026 21:52:45 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #52894 Codex Desktop: All models report &quot;Selected model is at capacity&quot; on one Pro account, while another account works on the same Mac</title>
-      <link>https://github.com/openai/codex/issues/52894</link>
-      <guid isPermaLink="false">f1a99f20109a3555</guid>
-      <pubDate>Fri, 04 Dec 2026 21:49:14 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1007.21159 What subscription do you have? ChatGPT Pro 20x What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Description Codex Desktop consistently reports the following error across all available models on my personal ChatGPT Pro account: Selected model is at capacity.…</description>
     </item>
   </channel>
 </rss>
