@@ -5,13 +5,76 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:57:45 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65860</link>
+      <guid isPermaLink="false">4719f07c18a671be</guid>
+      <pubDate>Sat, 05 Dec 2026 12:56:00 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? Pro 200 (x20) What platform is your computer? Windows 10 (x64) What issue are you seeing? My account patrycksarabeth4957@outlook.com hasn&#x27;t worked properly since I purchased a subscription on November 25th-26th. Even the simplest request on any model takes fore…</description>
+    </item>
+    <item>
+      <title>[claude-code,gemini][V2EX · Claude] claude pro 被封过程记录，帮排坑</title>
+      <link>https://www.v2ex.com/t/1262442</link>
+      <guid isPermaLink="false">19636ac8a71e7c85</guid>
+      <pubDate>Sat, 05 Dec 2026 12:52:28 +0000</pubDate>
+      <description>分类: subscription,billing,account | 严重度: high | 估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清 我有如下订阅 - gpt 200 美元订阅 x2 - gemini 200 美元订阅 x1 - claude 200 美元订阅 x2 + team premium x1 - deepseek 官方余额 10000+ - grok 30 美元订阅 x1 - command code goat 10 美元订阅 x1 市面上几乎每个提得上名字的模型我都会去使用和测试 我会详细评估每个模型以及 Harness 在我的工作里面适合什么，要用多少 我有充分的理由在部分场景选择 claude，即使面临封号风险，它仍有不可替代性 --- 回归正题：记录 claude pro 账号的被封经历 这个账号于 2026 年 11 月 13 日注册，并立即开通 pro 全程无 kyc 和手机验证 注册环境为…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113510 Single prompt spawns dozens of subagents unprompted and burns &gt;60% of weekly limit</title>
+      <link>https://github.com/anthropics/claude-code/issues/113510</link>
+      <guid isPermaLink="false">5f4ed567d7512a96</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:59 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/38335</link>
+      <guid isPermaLink="false">7c9ff281dca05536</guid>
+      <pubDate>Sat, 05 Dec 2026 12:49:34 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
+    </item>
+    <item>
+      <title>[codex,gemini][V2EX · 开源软件] 分享一个自己写的 Antigravity 插件：codex-worker-mcp。</title>
+      <link>https://www.v2ex.com/t/1262441</link>
+      <guid isPermaLink="false">9fa44f60a3f99e8a</guid>
+      <pubDate>Sat, 05 Dec 2026 12:40:32 +0000</pubDate>
+      <description>分类: account | 严重度: high | 分享一个自己写的 Antigravity 插件：codex-worker-mcp。 平时用 Antigravity，Gemini 的沟通、规划和编排体验很好，但重度编码和后端实现我更习惯 Codex。为了不脱离官方 IDE 去折腾第三方框架，也不走反代避免风控，就按标准 MCP 写了这个本地插件： - Antigravity 负责规划和编排，本机 Codex CLI 负责执行，纯官方环境，无封号风险 - 直接调用本机已登录的 codex exec，无需打开 Codex App，也不影响原有对话窗口 - 纯 Python 零依赖，支持单任务异步派发、最多 100 项并发批处理、共享验收命令，以及 worker / explorer / reviewer 三角色分流 本机装有 Python 3.11+ 和 Codex CLI 的话，把下面这句话发给 A…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #37394 [BUG] Claude Code Usage for Max Plan hitting limits extremely fast</title>
+      <link>https://github.com/anthropics/claude-code/issues/37394</link>
+      <guid isPermaLink="false">a53fd65b31a623b1</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:57 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | I have a Max subscription plan and all of a sudden hit the 5 hour usage limit in under 30 minute (Opus 4.6 high). When literally 2 days ago I was never hitting them in the 5 hour window and would have 2-3 hour long sessions of agents just running. I just updated to the latest claude code (2.1.81) and then it started happening. I don&#x27;t recall what the previous version was, I wa…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #19215 Limit hit very early in GPT 5.5</title>
+      <link>https://github.com/openai/codex/issues/19215</link>
+      <guid isPermaLink="false">727fabf40da25eac</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:01 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? v0.124.0 What subscription do you have? Bussiness Which model were you using? gpt 5.5 What platform is your computer? _No response_ What terminal emulator and version are you using (if applicable)? _No response_ What issue are you seeing? I&#x27;m hitting limits very early in gpt 5.5 usage, even though /status shows that much of my limits remai…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
+      <link>https://github.com/openai/codex/issues/65875</link>
+      <guid isPermaLink="false">436180b0dcbe606e</guid>
+      <pubDate>Sat, 05 Dec 2026 12:20:37 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
       <link>https://github.com/openai/codex/issues/64598</link>
       <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Sat, 05 Dec 2026 11:35:28 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:14:20 +0000</pubDate>
       <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · Google] Gemini 网页版免费额度实在是太少了，而且对不登录用户也没做到一视同仁</title>
+      <link>https://www.v2ex.com/t/1262436</link>
+      <guid isPermaLink="false">d5546f0f65b48f8a</guid>
+      <pubDate>Sat, 05 Dec 2026 12:07:23 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | 现在免费版每 5 小时额度，随便问十几次就耗尽。我在公司时，不登录却可以一直问。本来网页版就当个搜索引擎用下，现在这么搞就是在逼有名有姓的用户付费，不然就别登录了。 对比去年谷歌的慷慨，感慨下现在真的太抠了，隔壁 OpenAI 都没这么抠。。。</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
@@ -19,13 +82,6 @@
       <guid isPermaLink="false">8537068270feb03c</guid>
       <pubDate>Sat, 05 Dec 2026 11:18:02 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65860</link>
-      <guid isPermaLink="false">4719f07c18a671be</guid>
-      <pubDate>Sat, 05 Dec 2026 10:41:32 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? Pro 200 (x20) What platform is your computer? Windows 10 (x64) What issue are you seeing? My account patrycksarabeth4957@outlook.com hasn&#x27;t worked properly since I purchased a subscription on November 25th-26th. Even the simplest request on any model takes fore…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
@@ -369,62 +425,6 @@
       <guid isPermaLink="false">c856b09a976a9c29</guid>
       <pubDate>Fri, 04 Dec 2026 20:54:59 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Pro user using the latest Codex app. Starting today, August 31, 2026, Codex has repeatedly shown the following error: &quot;Selected model is at capacity. Please try a different model.&quot; This is happening very frequently during normal agent tasks even though I still have plenty of usage remaining. In one single task lasting about 15 minutes,…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Fri, 04 Dec 2026 20:41:57 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65765 [IDE Extension] Restore the status bar icon with quick access to usage limits</title>
-      <link>https://github.com/openai/codex/issues/65765</link>
-      <guid isPermaLink="false">0d959f04f0f5643c</guid>
-      <pubDate>Fri, 04 Dec 2026 20:26:01 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What variant of Codex are you using? VS Code 1.149.0 + Codex OpenAI’s coding agent 26.51123.101703 What feature would you like to see? Please restore the Codex status bar icon and its quick menu in the VS Code extension, at least as an optional setting. Previously, the status bar provided convenient access to usage limits. Now this information is hidden inside the “Work locall…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114084 [BUG] Remote Control refused on an individual Max plan with no organization — Desktop and CLI both cite managed setting disableRemoteControl, which is set in no settings tier (follow-up to #8…</title>
-      <link>https://github.com/anthropics/claude-code/issues/114084</link>
-      <guid isPermaLink="false">3c650efa47ada540</guid>
-      <pubDate>Fri, 04 Dec 2026 19:47:12 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Follow-up to #89298, which was auto-locked with instructions to file a new issue referencing it. Summary On an individual Max 5x plan with no real organization, Remote Control fails terminally with: disableRemoteControl is not set in any settings tier on the machine, no managed settings were ever fetched, and claude doctor states in the same report that organization policy doe…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114069 I SWEAR TO GOD I AM ABOUT TO CANCEL MY CLAUDE SUBSCRIPTION BECAUSE OF YOUR GOD …</title>
-      <link>https://github.com/anthropics/claude-code/issues/114069</link>
-      <guid isPermaLink="false">39850f8637bde636</guid>
-      <pubDate>Fri, 04 Dec 2026 19:25:46 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What happened I SWEAR TO GOD I AM ABOUT TO CANCEL MY CLAUDE SUBSCRIPTION BECAUSE OF YOUR GOD DAMN SAFETY CHECKS WHY THE FUCK CANT I TURN ON BYPASS PERMISSIONS I SWEAR TO GOD I AM IN CONTORL OF MY OWN COMPUTER I SWEAR TO GOD THIS IS DRIVING ME ABSOLUTELY BATSHIT INSANE THIS IS UNUSABLE AND YOURE ABOUT TO LOSE A DIEHARD CLAUDE FAN Environment - Filed from: Report a problem in Cl…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 推广] Muse AI 账号购买：10 亿/310 亿 Token 成品号与 300 亿邀请助力 memai.vip</title>
-      <link>https://www.v2ex.com/t/1262325</link>
-      <guid isPermaLink="false">b496976be84a5f65</guid>
-      <pubDate>Fri, 04 Dec 2026 19:06:02 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 最近 Muse AI 风控比较严，自己注册容易卡验证，市面上的批量机器号也经常首登就封。这边做真人环境注册，目前已出千余单，质保期内非违规异常直接换新。 在售规格（24h 自动发卡）批发价 - Muse 10 亿 Token 体验号：¥2，仅保首登，适合临时尝鲜 - Muse 10 亿 Token 稳定号：¥5，质保 3 天 - Muse 310 亿 Token 成品号：¥21，质保 5 天 - Muse 310 亿 Token VISA 过验号：¥40，质保 30 天，适合长期主力用 - Muse 300 亿 Token 邀请助力：¥20，发邀请码 10 分钟极速处理 - ChatGPT Plus 个人独享成品号：¥55.62，质保 30 天 全系均为独立独享账号、一号一卖（不拼车不回收），站内自带在线客服，售后随时找得到人。 🛒👉 自助下单：h…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #105162 [BUG] Weekly usage limit not recalculated after Max 5x → Max 20x upgrade (Oct 15, 2026) — measured cap lower than old tier</title>
-      <link>https://github.com/anthropics/claude-code/issues/105162</link>
-      <guid isPermaLink="false">707fd340ea03240d</guid>
-      <pubDate>Fri, 04 Dec 2026 18:59:54 +0000</pubDate>
-      <description>分类: quota,billing | 严重度: high | Environment - Platform: Claude Code (CLI) on macOS, consumer claude.ai account - Plan: Max 20x (upgraded from Max 5x on October 15, 2026 — prorated invoice billed and paid, renewal Nov 15; billing page and usage page both display &quot;Max (20x)&quot;) After upgrading from Max 5x to Max 20x mid-cycle, the weekly usage limit was never recalculated. The 5-hour session limit updated correc…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65743 [macOS] Show the next automatic weekly reset in the Codex usage popover</title>
-      <link>https://github.com/openai/codex/issues/65743</link>
-      <guid isPermaLink="false">bbd1ca3f15ea9553</guid>
-      <pubDate>Fri, 04 Dec 2026 18:18:59 +0000</pubDate>
-      <description>分类: reset,quota,subscription,billing | 严重度: high | What variant of Codex are you using? Codex / Work desktop app on macOS, with a ChatGPT Pro plan. What feature would you like to see? Show when the weekly allowance next resets automatically, directly under the Weekly limit row in the compact sidebar usage popover. Today the popover shows the weekly percentage remaining and the credits balance, but I have to click Manage usage…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65741 Does steering an active GPT-6 Pro response consume an additional weekly Pro message?</title>
-      <link>https://github.com/openai/codex/issues/65741</link>
-      <guid isPermaLink="false">f9f9385fed156d15</guid>
-      <pubDate>Fri, 04 Dec 2026 18:06:27 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Question In ChatGPT, when GPT-6 Pro is still thinking, users can submit a follow-up instruction to steer the ongoing response without waiting for it to finish. How does this interaction count toward the weekly Pro message allowance? For example: 1. Start a GPT-6 Pro response with an initial prompt. 2. While it is still thinking, submit two follow-up instructions using the in-p…</description>
     </item>
   </channel>
 </rss>
