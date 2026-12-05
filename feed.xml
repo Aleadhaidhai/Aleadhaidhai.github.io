@@ -5,12 +5,19 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:26:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:21:18 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #103648 [BUG] Expired subscription login silently falls back to ant CLI Console credentials, billing per-token</title>
+      <link>https://github.com/anthropics/claude-code/issues/103648</link>
+      <guid isPermaLink="false">abb26d73a055ef2a</guid>
+      <pubDate>Sat, 05 Dec 2026 21:04:23 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | When the subscription (/login) token expires, Claude Code CLI silently falls back to the ant CLI&#x27;s Console OAuth credentials in ~/.config/anthropic/credentials/default.json instead of asking the user to log in again. From that moment, all usage is billed per token to the Console org, not the Max subscription. Nothing in the UI says so. Evidence, claude auth status --text: With…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58653 ChatGPT Plus 1-month free trial: UPI checkout always fails with &quot;Payment was not approved&quot; (₹0 authorization not supported by UPI); card succeeds</title>
       <link>https://github.com/openai/codex/issues/58653</link>
       <guid isPermaLink="false">0bc9fb7e02fbba40</guid>
-      <pubDate>Sat, 05 Dec 2026 20:23:35 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 20:49:44 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | What issue are you seeing? Claiming the 1-month free trial in India is impossible with UPI. The trial checkout presents UPI as a payment method, but selecting it always fails with &quot;Payment was not approved&quot;. Card works for the same trial. Two details that separate this from a generic decline: 1. Card succeeds, UPI never does. A card is accepted for the ₹0 trial authorization,…</description>
     </item>
     <item>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">0c9f777a19d1c979</guid>
       <pubDate>Sat, 05 Dec 2026 02:54:28 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
-    </item>
-    <item>
-      <title>[gemini][www.itsdw.cn] 皮查伊称Gemini 4 Neon用量达历史峰值 Ultra订阅翻倍 - www.itsdw.cn</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UZ211RlRWMnEtV3dZcEh3SjkyaGcwOW1lOXVUR2ZYUllOaE02akRRbnNucUFuX0E0ZnJyZEc1S2lDSER3X3dpa0l1LUg?oc=5</link>
-      <guid isPermaLink="false">ec8afde9564b5625</guid>
-      <pubDate>Sat, 05 Dec 2026 02:52:00 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 皮查伊称Gemini 4 Neon用量达历史峰值 Ultra订阅翻倍 www.itsdw.cn</description>
     </item>
   </channel>
 </rss>
