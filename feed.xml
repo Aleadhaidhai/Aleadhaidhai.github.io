@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:57:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:08:49 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #93911 Background subagents burn the weekly quota with no cost visibility, and a rate-limited subagent leaves half-finished work behind</title>
+      <link>https://github.com/anthropics/claude-code/issues/93911</link>
+      <guid isPermaLink="false">b8822a998ff10d4e</guid>
+      <pubDate>Sat, 05 Dec 2026 13:50:08 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Reporting on behalf of my own usage, with numbers taken from Claude Code&#x27;s own subagent completion notifications (duration, tokens, tool calls). No estimates. Environment: Claude Code desktop app, one multi-repo project, one session, 11–13 September 2026. The actual impact: my work stopped This is the part that matters most to me. The weekly limit ran out on work I did not ask…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/38335</link>
+      <guid isPermaLink="false">7c9ff281dca05536</guid>
+      <pubDate>Sat, 05 Dec 2026 13:44:57 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #51976 Feature Request: Automatically pause goals at configurable plan usage thresholds (5-hour / weekly)</title>
+      <link>https://github.com/openai/codex/issues/51976</link>
+      <guid isPermaLink="false">a268ec0344f415f2</guid>
+      <pubDate>Sat, 05 Dec 2026 13:43:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? cli What feature would you like to see? Problem I&#x27;d like to leave long-running goals unattended while keeping some of my subscription quota available for other work. Codex supports pausing and resuming goals and setting token budgets, but I haven&#x27;t found a way to pause a goal automatically when my plan usage reaches a chosen percentage. My…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65860</link>
@@ -26,13 +47,6 @@
       <guid isPermaLink="false">5f4ed567d7512a96</guid>
       <pubDate>Sat, 05 Dec 2026 12:51:59 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Sat, 05 Dec 2026 12:49:34 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
     </item>
     <item>
       <title>[codex,gemini][V2EX · 开源软件] 分享一个自己写的 Antigravity 插件：codex-worker-mcp。</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">02b2e0cf225fb406</guid>
       <pubDate>Fri, 04 Dec 2026 21:17:35 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? Exact CLI and desktop app versions have not yet been verified; I can supplement this information. What subscription do you have? $100 ChatGPT Pro subscription. The affected account was reported as prolite in an isolated CLI environment, with 21% of its weekly allowance used at the time of testing. Which model were you using? Multiple model…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65003 Persistent &quot;Selected model is at capacity&quot; on $500/mo Pro account across 2 machines ($200 Pro works fine on same PC/network)</title>
-      <link>https://github.com/openai/codex/issues/65003</link>
-      <guid isPermaLink="false">eac83a6334a9a75f</guid>
-      <pubDate>Fri, 04 Dec 2026 21:10:12 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop App (macOS) What subscription do you have? Pro ($500/mo) What platform is your computer? macOS 15.6.1 (arm64) What issue are you seeing? Feedback ID (confirmed uploaded): 01a23079-0d72-73d1-a0bc-0f0e7c03f2ec Model: GPT-6.2 Astra (Extra High) Hi team, this has been really frustrating and dish…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #41790 Repeated &quot;Selected model is at capacity&quot; errors interrupting Codex tasks on ChatGPT Pro</title>
-      <link>https://github.com/openai/codex/issues/41790</link>
-      <guid isPermaLink="false">c856b09a976a9c29</guid>
-      <pubDate>Fri, 04 Dec 2026 20:54:59 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Pro user using the latest Codex app. Starting today, August 31, 2026, Codex has repeatedly shown the following error: &quot;Selected model is at capacity. Please try a different model.&quot; This is happening very frequently during normal agent tasks even though I still have plenty of usage remaining. In one single task lasting about 15 minutes,…</description>
     </item>
   </channel>
 </rss>
