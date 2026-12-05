@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:56:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:55:20 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65860</link>
+      <guid isPermaLink="false">4719f07c18a671be</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:32 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? Pro 200 (x20) What platform is your computer? Windows 10 (x64) What issue are you seeing? My account patrycksarabeth4957@outlook.com hasn&#x27;t worked properly since I purchased a subscription on November 25th-26th. Even the simplest request on any model takes fore…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
+      <link>https://github.com/anthropics/claude-code/issues/114168</link>
+      <guid isPermaLink="false">451d2c7dd2c9ea0f</guid>
+      <pubDate>Sat, 05 Dec 2026 10:37:23 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I&#x27;m logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #82113 [Bug] Opus 5 and Fable 5 depletes usage limits at the same rate. Usage limits decreased to 1/3 of previous limits on 20x max plan without code changes</title>
+      <link>https://github.com/anthropics/claude-code/issues/82113</link>
+      <guid isPermaLink="false">c66db31dbbbf5bc6</guid>
+      <pubDate>Sat, 05 Dec 2026 10:09:53 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Effective usage on the 20x Max plan dropped to roughly one third this week, with no change on my side — same model, same thinking and effort settings, same type of work. Comparing the two rate-limit windows reported by /usage: | | 5-hour window consumed | Corresponding weekly window consumed | |---|---|---| | Previously | ~10% | 1% | | Now | ~3% | 1% | In other words, the week…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #81703 [BUG] July 17 mass billing incident: usage credits charged despite plan allowance; $604.71 automatic recharges disputed</title>
+      <link>https://github.com/anthropics/claude-code/issues/81703</link>
+      <guid isPermaLink="false">083fcf2a3bdf8058</guid>
+      <pubDate>Sat, 05 Dec 2026 10:09:27 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
+    </item>
     <item>
       <title>[codex][V2EX · 程序员] 想知道 google 5x ultra 和 chatgpt 5X 用量相差多少</title>
       <link>https://www.v2ex.com/t/1262421</link>
@@ -26,13 +54,6 @@
       <guid isPermaLink="false">431bd43db4d78172</guid>
       <pubDate>Sat, 05 Dec 2026 09:27:55 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114168 [BUG] claude -p silently bills ANTHROPIC_API_KEY instead of the logged-in Max subscription: $101.86 consumed unattended, no billing warning</title>
-      <link>https://github.com/anthropics/claude-code/issues/114168</link>
-      <guid isPermaLink="false">451d2c7dd2c9ea0f</guid>
-      <pubDate>Sat, 05 Dec 2026 09:27:53 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | On December 4, 2026, a batch script ran claude -p ten times on my Windows PC, unattended, from 6:31 PM to 10:13 PM Pacific. I&#x27;m logged in to Claude Code with a Max subscription. An ANTHROPIC_API_KEY environment variable was set on the machine for an unrelated tool. All ten sessions were billed to the API key at API rates instead of my subscription. There was no prompt and no b…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">f9f9385fed156d15</guid>
       <pubDate>Fri, 04 Dec 2026 18:06:27 +0000</pubDate>
       <description>分类: quota | 严重度: high | Question In ChatGPT, when GPT-6 Pro is still thinking, users can submit a follow-up instruction to steer the ongoing response without waiting for it to finish. How does this interaction count toward the weekly Pro message allowance? For example: 1. Start a GPT-6 Pro response with an initial prompt. 2. While it is still thinking, submit two follow-up instructions using the in-p…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
-      <link>https://github.com/anthropics/claude-code/issues/113856</link>
-      <guid isPermaLink="false">d66ee87867421af7</guid>
-      <pubDate>Fri, 04 Dec 2026 17:49:29 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114039 [MODEL] Claude repeatedly ignored explicit instructions across one session (4 failed attempts at the same deliverable, wasted Max plan usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/114039</link>
-      <guid isPermaLink="false">e0e5a5c8cf00f021</guid>
-      <pubDate>Fri, 04 Dec 2026 17:43:07 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do Session: https://claude.ai/code/session_01XtDPb5C8uFFreAAuFSNQZE (Claude Code on the web / claude.ai, Max plan; models switched between Opus 5.5, Sonnet 5.5, Fable 5.2). 1. Review my workbench-authoring SKILL.md, compare it against an existing workbench artifact, read another mod…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #49757 Astra reasoning-token usage differs between ChatGPT Enterprise–authenticated Codex and public Responses API at the same effort</title>
-      <link>https://github.com/openai/codex/issues/49757</link>
-      <guid isPermaLink="false">d9c36d36061d1f50</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:32 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary A synthetic, tool-free comparison found substantially higher reported reasoning-token usage through the public Responses API than through the Codex backend authenticated with ChatGPT Enterprise sign-in, at medium and high effort. The Codex arm used an Enterprise workspace—not an individual Free, Plus, or Pro plan. We are calling this out because plan-specific product d…</description>
     </item>
   </channel>
 </rss>
