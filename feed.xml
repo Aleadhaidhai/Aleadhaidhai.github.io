@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:40:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:45:28 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
+      <link>https://github.com/openai/codex/issues/65768</link>
+      <guid isPermaLink="false">40a013098d84368d</guid>
+      <pubDate>Sat, 05 Dec 2026 05:28:31 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65823</link>
+      <guid isPermaLink="false">b646874a3398beec</guid>
+      <pubDate>Sat, 05 Dec 2026 05:28:28 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration</title>
+      <link>https://github.com/openai/codex/issues/64133</link>
+      <guid isPermaLink="false">7e57315a8fe97dc0</guid>
+      <pubDate>Sat, 05 Dec 2026 04:55:54 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: &quot;…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] 日本 BIGLOBE 真家宽 VPS，独立 IPv6 /64，$14.9/月起</title>
+      <link>https://www.v2ex.com/t/1262369</link>
+      <guid isPermaLink="false">238da9c5fb3bcfd6</guid>
+      <pubDate>Sat, 05 Dec 2026 04:48:05 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 在日本家里放了台小主机，拉的 BIGLOBE 光纤，干脆做成 VPS 分给大家用，叫 Kumo。 几个卖点： - 真家宽出口：AS2518 BIGLOBE，不是机房段。MaxMind 判住宅宽带，风险 0.01 - 每台独立 IPv6 /64：家宽段，直接入站，不用抢端口 - AI 直接用：ChatGPT、Claude、Gemini 实测正常 - 流媒体日本原生：Netflix、Disney+、YouTube、Prime Video、TikTok - 移动 CMI 直连回国：北京 60 ms 左右 - 带宽 300M 到 2G - USDT 付款 1 分钟左右自动开通，也支持支付宝 价格 | 套餐 | 配置 | 带宽 | 月流量 | 月付 | |:--|:--|:--|:--|--:| | Lite | 1C / 512M / 10G | 300…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65639</link>
@@ -89,13 +117,6 @@
       <guid isPermaLink="false">57d5d334d5fa3734</guid>
       <pubDate>Fri, 04 Dec 2026 23:14:07 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration</title>
-      <link>https://github.com/openai/codex/issues/64133</link>
-      <guid isPermaLink="false">7e57315a8fe97dc0</guid>
-      <pubDate>Fri, 04 Dec 2026 23:04:15 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: &quot;…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65793 Feature Request: Continuous Codex Availability Through Adaptive Compute Throttling Instead of Hard Usage Limits</title>
@@ -243,13 +264,6 @@
       <guid isPermaLink="false">9da30f74b4baa1f6</guid>
       <pubDate>Fri, 04 Dec 2026 20:41:57 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
-      <link>https://github.com/openai/codex/issues/65768</link>
-      <guid isPermaLink="false">40a013098d84368d</guid>
-      <pubDate>Fri, 04 Dec 2026 20:27:48 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65765 [IDE Extension] Restore the status bar icon with quick access to usage limits</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">79f1a815d7c86956</guid>
       <pubDate>Fri, 04 Dec 2026 13:31:58 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65228 Pro 500: Codex throughput halved since Nov 29, not restored after weekly reset; Fast/Ultrafast served as service_tier &quot;default&quot;</title>
-      <link>https://github.com/openai/codex/issues/65228</link>
-      <guid isPermaLink="false">fad8ac22a95b5775</guid>
-      <pubDate>Fri, 04 Dec 2026 13:21:03 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | What version of Codex CLI is running? 0.169.0 when measured (0.173.0 installed now) What subscription do you have? ChatGPT Pro 500 ($500/month) Which model were you using? gpt-6.2-astra, gpt-6.2-sol What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 (CLI); comparison scripts ran from WSL Ubuntu on the same machine What terminal emulator and version are you u…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] Claude 也会封海外（非大陆）用户</title>
-      <link>https://www.v2ex.com/t/1262287</link>
-      <guid isPermaLink="false">f766dfa5e70ae5fa</guid>
-      <pubDate>Fri, 04 Dec 2026 13:07:27 +0000</pubDate>
-      <description>分类: account | 严重度: high | 我们团队台湾本部的同事，人在台湾搞科研，和大陆部门用的不同 ip，同一个 Team。结果大陆部门同仁用好几个月没事，人在台湾的那位触发封号了。离谱</description>
     </item>
   </channel>
 </rss>

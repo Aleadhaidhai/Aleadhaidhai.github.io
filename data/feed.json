@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:40:34Z",
+  "generated_at": "2026-12-05T05:45:28Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
@@ -8,28 +8,28 @@
     "last_24h": 91,
     "by_product": {
       "claude-code": 120,
-      "codex": 178,
-      "gemini": 70
+      "codex": 179,
+      "gemini": 71
     },
     "by_source": {
-      "x": 103,
-      "github": 130,
+      "x": 101,
+      "github": 131,
       "status": 1,
       "hn": 0,
-      "v2ex": 52,
+      "v2ex": 53,
       "news": 34
     },
     "by_category": {
-      "reset": 56,
-      "quota": 193,
-      "subscription": 192,
+      "reset": 55,
+      "quota": 192,
+      "subscription": 194,
       "billing": 25,
       "account": 12
     },
     "by_severity": {
       "critical": 1,
-      "high": 235,
-      "medium": 84,
+      "high": 234,
+      "medium": 85,
       "info": 0
     }
   },
@@ -47,7 +47,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.claude.com",
-      "updated_at": "2026-12-05T01:24:16.955Z",
+      "updated_at": "2026-12-05T05:29:50.235Z",
       "active_incidents": 0
     },
     "gemini": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-05T04:40:28Z",
+      "updated_at": "2026-12-05T05:45:21Z",
       "active_incidents": 0
     }
   },
@@ -79,7 +79,7 @@
     },
     "github_issues": {
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "errors": []
     },
     "official_status": {
@@ -94,7 +94,7 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "errors": []
     },
     "tech_news": {
@@ -104,6 +104,109 @@
     }
   },
   "items": [
+    {
+      "id": "40a013098d84368d",
+      "title": "#65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex & OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…",
+      "url": "https://github.com/openai/codex/issues/65768",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Ivan-Trivus",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "app",
+        "safety-check"
+      ],
+      "published_at": "2026-12-05T05:28:31Z",
+      "collected_at": "2026-12-05T05:45:19Z"
+    },
+    {
+      "id": "b646874a3398beec",
+      "title": "#65823 Selected model is at capacity. Please try a different model.",
+      "summary": "What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…",
+      "url": "https://github.com/openai/codex/issues/65823",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Perxenic-Acid",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "extension",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-05T05:28:28Z",
+      "collected_at": "2026-12-05T05:45:19Z"
+    },
+    {
+      "id": "7e57315a8fe97dc0",
+      "title": "#64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration",
+      "summary": "Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: \"…",
+      "url": "https://github.com/openai/codex/issues/64133",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Subcision",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 6,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "context",
+        "app",
+        "subagent"
+      ],
+      "published_at": "2026-12-05T04:55:54Z",
+      "collected_at": "2026-12-05T05:45:18Z"
+    },
+    {
+      "id": "238da9c5fb3bcfd6",
+      "title": "日本 BIGLOBE 真家宽 VPS，独立 IPv6 /64，$14.9/月起",
+      "summary": "在日本家里放了台小主机，拉的 BIGLOBE 光纤，干脆做成 VPS 分给大家用，叫 Kumo。 几个卖点： - 真家宽出口：AS2518 BIGLOBE，不是机房段。MaxMind 判住宅宽带，风险 0.01 - 每台独立 IPv6 /64：家宽段，直接入站，不用抢端口 - AI 直接用：ChatGPT、Claude、Gemini 实测正常 - 流媒体日本原生：Netflix、Disney+、YouTube、Prime Video、TikTok - 移动 CMI 直连回国：北京 60 ms 左右 - 带宽 300M 到 2G - USDT 付款 1 分钟左右自动开通，也支持支付宝 价格 | 套餐 | 配置 | 带宽 | 月流量 | 月付 | |:--|:--|:--|:--|--:| | Lite | 1C / 512M / 10G | 300…",
+      "url": "https://www.v2ex.com/t/1262369",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "milkman155",
+      "products": [
+        "claude-code",
+        "codex",
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-05T04:48:05Z",
+      "collected_at": "2026-12-05T05:45:23Z"
+    },
     {
       "id": "43ca4ec5dcac5059",
       "title": "#65639 Selected model is at capacity. Please try a different model.",
@@ -129,7 +232,7 @@
         "performance"
       ],
       "published_at": "2026-12-05T04:37:56Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:19Z"
     },
     {
       "id": "3425fcf6c9712352",
@@ -150,7 +253,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T04:34:50Z",
-      "collected_at": "2026-12-05T04:40:29Z"
+      "collected_at": "2026-12-05T05:45:23Z"
     },
     {
       "id": "50740093f2cb4f00",
@@ -177,7 +280,7 @@
         "CLI"
       ],
       "published_at": "2026-12-05T04:15:16Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:19Z"
     },
     {
       "id": "38611cbfd2e24329",
@@ -205,7 +308,7 @@
         "app"
       ],
       "published_at": "2026-12-05T03:36:56Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:19Z"
     },
     {
       "id": "0c9f777a19d1c979",
@@ -232,7 +335,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-05T02:54:28Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:19Z"
     },
     {
       "id": "47eb978462a08923",
@@ -256,7 +359,7 @@
       "engagement": 2,
       "tags": [],
       "published_at": "2026-12-05T02:47:21Z",
-      "collected_at": "2026-12-05T04:40:29Z"
+      "collected_at": "2026-12-05T05:45:23Z"
     },
     {
       "id": "1b9e916fc9e8a334",
@@ -283,7 +386,7 @@
         "subagent"
       ],
       "published_at": "2026-12-05T01:39:07Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "0be86f22c5f61754",
@@ -304,7 +407,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -330,7 +433,7 @@
         "app"
       ],
       "published_at": "2026-12-05T01:23:26Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -348,10 +451,10 @@
       ],
       "severity": "medium",
       "is_subscription_related": true,
-      "engagement": 12,
+      "engagement": 16,
       "tags": [],
       "published_at": "2026-12-05T01:03:36Z",
-      "collected_at": "2026-12-05T04:40:29Z"
+      "collected_at": "2026-12-05T05:45:23Z"
     },
     {
       "id": "295353ef05ff91a3",
@@ -372,7 +475,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-05T00:20:18Z",
-      "collected_at": "2026-12-05T04:40:29Z"
+      "collected_at": "2026-12-05T05:45:23Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -399,36 +502,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-04T23:14:07Z",
-      "collected_at": "2026-12-05T04:40:25Z"
-    },
-    {
-      "id": "7e57315a8fe97dc0",
-      "title": "#64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration",
-      "summary": "Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: \"…",
-      "url": "https://github.com/openai/codex/issues/64133",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Subcision",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "reset",
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 5,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "context",
-        "app",
-        "subagent"
-      ],
-      "published_at": "2026-12-04T23:04:15Z",
-      "collected_at": "2026-12-05T04:40:25Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "936a333a79d1207c",
@@ -454,7 +528,7 @@
         "app"
       ],
       "published_at": "2026-12-04T23:03:07Z",
-      "collected_at": "2026-12-05T04:40:25Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "abb26d73a055ef2a",
@@ -481,7 +555,7 @@
         "area:auth"
       ],
       "published_at": "2026-12-04T23:01:36Z",
-      "collected_at": "2026-12-05T04:40:24Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "211756cd0c08d2be",
@@ -585,7 +659,7 @@
         "stale"
       ],
       "published_at": "2026-12-04T22:07:44Z",
-      "collected_at": "2026-12-05T04:40:24Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "2b4ae01b6d0cf95d",
@@ -611,7 +685,7 @@
         "stale"
       ],
       "published_at": "2026-12-04T22:06:11Z",
-      "collected_at": "2026-12-05T04:40:24Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "3dfaec4584bd53fc",
@@ -666,7 +740,7 @@
         "area:cli"
       ],
       "published_at": "2026-12-04T21:59:36Z",
-      "collected_at": "2026-12-05T04:40:24Z"
+      "collected_at": "2026-12-05T05:45:18Z"
     },
     {
       "id": "c1ab05e335092b21",
@@ -990,31 +1064,6 @@
       "collected_at": "2026-12-04T21:42:32Z"
     },
     {
-      "id": "40a013098d84368d",
-      "title": "#65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex & OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…",
-      "url": "https://github.com/openai/codex/issues/65768",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Ivan-Trivus",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "app",
-        "safety-check"
-      ],
-      "published_at": "2026-12-04T20:27:48Z",
-      "collected_at": "2026-12-04T21:42:32Z"
-    },
-    {
       "id": "0d959f04f0f5643c",
       "title": "#65765 [IDE Extension] Restore the status bar icon with quick access to usage limits",
       "summary": "What variant of Codex are you using? VS Code 1.149.0 + Codex OpenAI’s coding agent 26.51123.101703 What feature would you like to see? Please restore the Codex status bar icon and its quick menu in the VS Code extension, at least as an optional setting. Previously, the status bar provided convenient access to usage limits. Now this information is hidden inside the “Work locall…",
@@ -1131,7 +1180,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:06:02Z",
-      "collected_at": "2026-12-05T04:40:29Z"
+      "collected_at": "2026-12-05T05:45:23Z"
     },
     {
       "id": "707fd340ea03240d",
@@ -2266,7 +2315,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "022d9601727444f6",
@@ -2582,7 +2631,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-05T03:37:37Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -2747,7 +2796,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -2768,7 +2817,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -2816,7 +2865,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "afc60802cee4fded",
@@ -3032,7 +3081,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -3705,7 +3754,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "37949065c048b460",
@@ -3809,7 +3858,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -3932,7 +3981,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -3955,7 +4004,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -4647,7 +4696,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "2785de39052cfc44",
@@ -4691,7 +4740,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "aff345c38419aae4",
@@ -4996,7 +5045,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T19:04:26Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "20e8e1f26dd2e3da",
@@ -5156,7 +5205,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T16:45:00Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "36aefdd77784d51a",
@@ -5224,7 +5273,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:50:01Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "d445d6b6fbb27799",
@@ -5266,7 +5315,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:17:00Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "2a6b4377d467ff0a",
@@ -5331,7 +5380,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T14:46:41Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "a20ff453aad15cda",
@@ -5441,7 +5490,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T13:30:00Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "1341f0952f21be03",
@@ -5540,7 +5589,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T12:15:00Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "3290b3425601eee4",
@@ -5682,7 +5731,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T10:05:28Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "875af3241e822b52",
@@ -5724,7 +5773,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T09:47:37Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "f0ab736c2ceaa5a9",
@@ -5745,7 +5794,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T09:00:00Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "c8865c9a1ff19f9a",
@@ -5811,7 +5860,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T06:53:04Z",
-      "collected_at": "2026-12-05T02:23:08Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "2e57978da96acc63",
@@ -5832,7 +5881,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T05:53:00Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "d41b7a05ad726883",
@@ -5877,7 +5926,7 @@
         "minor"
       ],
       "published_at": "2026-12-02T05:10:19Z",
-      "collected_at": "2026-12-05T04:40:28Z"
+      "collected_at": "2026-12-05T05:45:21Z"
     },
     {
       "id": "2875915a901fe63d",
@@ -5940,7 +5989,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T04:12:05Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "ebcea5f4493e88ec",
@@ -5961,7 +6010,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T01:53:00Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "784340cd6d204207",
@@ -6007,7 +6056,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-12-02T00:44:29Z",
-      "collected_at": "2026-12-05T04:40:26Z"
+      "collected_at": "2026-12-05T05:45:20Z"
     },
     {
       "id": "2d60ea9b156155f2",
@@ -6030,7 +6079,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T23:11:55Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "b63967c1df0bf5cc",
@@ -6051,7 +6100,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:32:24Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "e0fb8489b2e38c81",
@@ -6073,7 +6122,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T17:00:00Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "ce752fb1979b790a",
@@ -6117,7 +6166,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T15:45:34Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "bc7fa1af1fdfd627",
@@ -6138,7 +6187,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T13:38:29Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "4ecd2d6415f7d450",
@@ -6159,7 +6208,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T11:46:43Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "b0fbc8cd10f99e84",
@@ -6201,7 +6250,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T11:05:29Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "8cb181673d2c787d",
@@ -6222,7 +6271,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T10:36:07Z",
-      "collected_at": "2026-12-05T04:40:32Z"
+      "collected_at": "2026-12-05T05:45:26Z"
     },
     {
       "id": "225d7d5b02b543b0",
@@ -6244,7 +6293,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T10:19:54Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "f0f17a6508b16b42",
@@ -6266,7 +6315,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:40:03Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "b215af2e97057de2",
@@ -6288,7 +6337,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:34:06Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "c8640c2b97decaeb",
@@ -6309,7 +6358,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T09:30:57Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "d6ed677248acb667",
@@ -6353,7 +6402,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:21:25Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "9e08c316ad095d55",
@@ -6374,7 +6423,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T08:07:16Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "b245f677987f83a9",
@@ -6395,7 +6444,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T07:57:36Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "6e75573760ce4ea0",
@@ -6461,7 +6510,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T06:34:58Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "fd882c8831988484",
@@ -6483,7 +6532,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-01T06:19:52Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "67f8a8613dca6c6d",
@@ -6526,7 +6575,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T21:24:33Z",
-      "collected_at": "2026-12-05T04:40:19Z"
+      "collected_at": "2026-12-05T05:45:14Z"
     },
     {
       "id": "c14f1b65e1bae22c",
@@ -6589,7 +6638,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T20:02:17Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "b47325452ab05069",
@@ -6631,7 +6680,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T19:37:45Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "4016c6b04e043792",
@@ -6716,7 +6765,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T12:39:59Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "a1526f79643f45b9",
@@ -6781,7 +6830,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T10:35:16Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "53df26b3ad8691e2",
@@ -6802,7 +6851,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T10:13:10Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "267b907591c4b3e8",
@@ -6866,7 +6915,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T05:40:48Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "695e2234b6ad4a6b",
@@ -6910,7 +6959,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-30T00:00:33Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "2550e351f4223ab3",
@@ -6994,7 +7043,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T19:32:12Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "8fd230728aba55a0",
@@ -7017,7 +7066,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T15:00:03Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "e19c69b4f8bf2f86",
@@ -7041,7 +7090,7 @@
         "status/need-triage"
       ],
       "published_at": "2026-11-29T12:10:50Z",
-      "collected_at": "2026-12-05T04:40:27Z"
+      "collected_at": "2026-12-05T05:45:20Z"
     },
     {
       "id": "924301712749e7b7",
@@ -7084,7 +7133,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T10:13:10Z",
-      "collected_at": "2026-12-05T04:40:34Z"
+      "collected_at": "2026-12-05T05:45:28Z"
     },
     {
       "id": "6ca976e882bc66a2",
@@ -7126,7 +7175,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-29T03:06:52Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "fa0c72ecc3306a48",
@@ -7189,7 +7238,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-28T19:38:49Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "2a42dd6d00fb4b20",
@@ -7343,7 +7392,7 @@
         "Stale"
       ],
       "published_at": "2026-11-28T01:36:46Z",
-      "collected_at": "2026-12-05T04:40:27Z"
+      "collected_at": "2026-12-05T05:45:20Z"
     },
     {
       "id": "e55ad1c101b08285",
@@ -7473,7 +7522,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-27T14:54:57Z",
-      "collected_at": "2026-12-05T04:40:17Z"
+      "collected_at": "2026-12-05T05:45:12Z"
     },
     {
       "id": "cecfe4d6f3eae2a9",
@@ -7516,7 +7565,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-11-27T08:54:08Z",
-      "collected_at": "2026-12-05T04:40:22Z"
+      "collected_at": "2026-12-05T05:45:16Z"
     },
     {
       "id": "4febc7eb75dfc37e",
@@ -7560,49 +7609,6 @@
       "tags": [],
       "published_at": "2026-11-27T06:36:55Z",
       "collected_at": "2026-12-04T10:40:05Z"
-    },
-    {
-      "id": "649e192072011e2d",
-      "title": "I made a small Claude Code mod: usage-band. It shows your 5h limit, weekly limit and context use as %, in one line above the prompt. Plus the time until each limit resets. https://t.co/UhLqPNu5Qm",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZlg4dUNjQjJndWwwS1FnaWZIdVFCNUU0eVJXME9VcmhzVmJ3ZkdoWVdxTU52QTJsSmw3MzBPZEtMRTR6d1hLRkpLWTU2Y1FGWExJbGE3MUlfREk?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-11-27T04:17:02Z",
-      "collected_at": "2026-12-05T02:23:06Z"
-    },
-    {
-      "id": "a4d6ba946f61a2cc",
-      "title": "OpenAI’s week in 44 seconds 👀 > 948 Linux kernel bugs validated > Codex helped spot possible new planets > Astra hits usage limits 40% faster > The apology: one banked reset At least this video won’t…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81VFVKcDlIYi1qVnBwVUlXVUF6aXZkNE56QXlsTnVaVWdVcmtxNHVlWXRvRTNpaDMzLU5OaWI0bnRrbG9lMXZTVVZzWlVlNEhtWnVHLVhrMkUtUHR1bzdfdF9JQVQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-11-27T03:52:13Z",
-      "collected_at": "2026-12-04T00:29:10Z"
     }
   ]
 }
