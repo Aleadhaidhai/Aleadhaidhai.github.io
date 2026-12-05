@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:45:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:04:12 +0000</lastBuildDate>
+    <item>
+      <title>[gemini][V2EX · 程序员] 亲测有效！Antigravity 无需短信与刷脸的替代方案实测</title>
+      <link>https://www.v2ex.com/t/1262398</link>
+      <guid isPermaLink="false">d1ebe7de94dbd176</guid>
+      <pubDate>Sat, 05 Dec 2026 07:43:48 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Antigravity 更新后需要进行认证。以下是我在认证过程中遇到的情况： 账号 1（Windows） - 在 Windows 上登录账号 1，通过手机 A 刷脸完成认证。 账号 2（Mac） - 第二天在 Mac 上登录另一个账号 2 的 Antigravity。 - 在浏览器中选择刷脸进入页面时，提示服务器错误。 尝试短信认证 - 改用手机 B 扫码发短信，使用日本节点时，获取到的收信号码是日本国内的短码地址，短信无法发送。 - 换成香港节点后，收件号码变为香港号码，短信发送成功且已扣费，但谷歌没有任何反应。 换回手机 A - 换用手机 A 扫码重新发短信，扫码成功后并未发送短信，而是直接跳转到认证成功页面。 看来只要使用已认证过的设备，无需扫码和刷脸即可通过，谷歌只是在验证是否为机器人。</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65639</link>
+      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
+      <pubDate>Sat, 05 Dec 2026 07:14:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 分享发现] 把 B 站观看历史每天发到 Gmail，再让 AI 分析，感觉打开了一种新的玩法</title>
+      <link>https://www.v2ex.com/t/1262386</link>
+      <guid isPermaLink="false">63c5e401cfdb1a3d</guid>
+      <pubDate>Sat, 05 Dec 2026 06:52:30 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 最近买了 google ai pro 想要充分榨干 gemini 于是找到了自己使用时间最多的 app bilibili 把我每天的历史记录都通过 email 发给 gmail 然后让 gemini 分析 这些数据能分析出一些习惯 比如中午会看红警 08 的视频下饭 以及自己关注的一些东西,是不是可以通过这些数据开发一些针对自己的个性化推荐内容呢 目前想到的是每天根据我的历史内容 对我发问 询问我真正感兴趣的东西 然后给我推荐内容,而不是被现在的短视频算法所控制</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #101847 Plugin API: session.usage().rateLimits omits the per-model weekly window that /usage shows</title>
+      <link>https://github.com/anthropics/claude-code/issues/101847</link>
+      <guid isPermaLink="false">b49730b11f6dff8c</guid>
+      <pubDate>Sat, 05 Dec 2026 06:47:40 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary /usage reports a per-model weekly window (e.g. Current week (Fable): 77% used) alongside the 5-hour and 7-day all-models windows, but the plugin hooks API&#x27;s session.usage() returns only five_hour, seven_day and the gateway spend_limit in rateLimits. A plugin that draws rate-limit bars (mine: a docked side panel, https://github.com/wesleystagg/claude-sidebar) therefore…</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · Claude] Claude Pro 用了不到 2 天遇到门户验证~ 凉凉了~</title>
       <link>https://www.v2ex.com/t/1262385</link>
@@ -84,13 +112,6 @@
       <description>分类: subscription | 严重度: medium | 在日本家里放了台小主机，拉的 BIGLOBE 光纤，干脆做成 VPS 分给大家用，叫 Kumo。 几个卖点： - 真家宽出口：AS2518 BIGLOBE，不是机房段。MaxMind 判住宅宽带，风险 0.01 - 每台独立 IPv6 /64：家宽段，直接入站，不用抢端口 - AI 直接用：ChatGPT、Claude、Gemini 实测正常 - 流媒体日本原生：Netflix、Disney+、YouTube、Prime Video、TikTok - 移动 CMI 直连回国：北京 60 ms 左右 - 带宽 300M 到 2G - USDT 付款 1 分钟左右自动开通，也支持支付宝 价格 | 套餐 | 配置 | 带宽 | 月流量 | 月付 | |:--|:--|:--|:--|--:| | Lite | 1C / 512M / 10G | 300…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65639</link>
-      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
-      <pubDate>Sat, 05 Dec 2026 04:37:56 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
-    </item>
-    <item>
       <title>[claude-code][V2EX · 推广] 全网最稳定的，claude code max 官方渠道，ccmax 纯血零注支持 fb5.2，源头倍率 1.5，全网质量最高，接受任何一切测试，吉吉 api www.jiji.cc 欢迎各大中转大佬和企业来对接。</title>
       <link>https://www.v2ex.com/t/1262366</link>
       <guid isPermaLink="false">3425fcf6c9712352</guid>
@@ -117,6 +138,13 @@
       <guid isPermaLink="false">0c9f777a19d1c979</guid>
       <pubDate>Sat, 05 Dec 2026 02:54:28 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
+    </item>
+    <item>
+      <title>[gemini][www.itsdw.cn] 皮查伊称Gemini 4 Neon用量达历史峰值 Ultra订阅翻倍 - www.itsdw.cn</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UZ211RlRWMnEtV3dZcEh3SjkyaGcwOW1lOXVUR2ZYUllOaE02akRRbnNucUFuX0E0ZnJyZEc1S2lDSER3X3dpa0l1LUg?oc=5</link>
+      <guid isPermaLink="false">ec8afde9564b5625</guid>
+      <pubDate>Sat, 05 Dec 2026 02:52:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 皮查伊称Gemini 4 Neon用量达历史峰值 Ultra订阅翻倍 www.itsdw.cn</description>
     </item>
     <item>
       <title>[claude-code,codex,gemini][V2EX · 推广] [LinkAGI] GPT / Codex 倍率 0.08 起，新用户领 5 元，消费抽奖最高 100 元</title>
@@ -151,7 +179,7 @@
       <link>https://www.v2ex.com/t/1262332</link>
       <guid isPermaLink="false">fe1cf566e35d14cf</guid>
       <pubDate>Sat, 05 Dec 2026 01:03:36 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can&#x27;t receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal: 各位知道怎么办吗？</description>
+      <description>分类: subscription | 严重度: high | iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can&#x27;t receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal: 各位知道怎么办吗？</description>
     </item>
     <item>
       <title>[claude-code][V2EX · Claude] 关于 iOS App Store 取消订阅后，重新订阅是否还能恢复原账号的问题</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">24c6fe9ac7d03d4f</guid>
       <pubDate>Fri, 04 Dec 2026 15:38:11 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 (codex app-server, installed 31 Oct 2026, unchanged since). Driven by T3 Code, a desktop client for the app-server. The client&#x27;s model, effort and service-tier settings were the same before and after the change (details below). What subscription do you have? ChatGPT Business (plan_type: &quot;team&quot; in the rate_limits events) W…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65710 Feature request: Persistent auto-resume across quota resets and app restarts</title>
-      <link>https://github.com/openai/codex/issues/65710</link>
-      <guid isPermaLink="false">a4c11ba77ae80180</guid>
-      <pubDate>Fri, 04 Dec 2026 15:21:55 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | What variant of Codex are you using? Codex desktop app (with potential applicability to the CLI). What feature would you like to see? I&#x27;d like Codex to offer a native, opt-in automatic continuation mode for active tasks, including regular agent sessions and /goal workflows, across two common interruptions: - Usage limit exhaustion: Pause the task when the 5-hour or weekly usag…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · Google Gemini] 老铁们 Google Gemini Ultra 5x 土耳其不到 300 元 可以入手吗？</title>
-      <link>https://www.v2ex.com/t/1262308</link>
-      <guid isPermaLink="false">c66ea61291c7ceb1</guid>
-      <pubDate>Fri, 04 Dec 2026 15:10:34 +0000</pubDate>
-      <description>分类: subscription,account | 严重度: high | 土耳其的价格是 bug 价格吗？ 会被封号吗？</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59088 Codex returns &quot;Selected model is at capacity&quot; across all models despite available Pro 200 quota</title>
-      <link>https://github.com/openai/codex/issues/59088</link>
-      <guid isPermaLink="false">8a07a136c7103b1e</guid>
-      <pubDate>Fri, 04 Dec 2026 14:39:39 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? All available model families and models, including GPT-6.1 Sol, GPT-5.6 Terra, and other available models across different model families. What platform is your computer? Linux 5.4.250.bsk.9-amd64 x86_64 unknown What terminal emulator and version a…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65706 Unexpected GPT-6 Astra usage during GPT-6.1 Terra Codex Goal</title>
-      <link>https://github.com/openai/codex/issues/65706</link>
-      <guid isPermaLink="false">8162259d94293921</guid>
-      <pubDate>Fri, 04 Dec 2026 14:34:08 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Plus subscriber using Codex Desktop on Windows 10 x64 (build 19045.6466). Since December 3, 2026, my Codex allowance has been draining unusually quickly while executing a development Goal configured to use GPT-6.1 Terra Medium. The usage analytics attribute a significant proportion of my daily consumption to GPT-6 Astra, despite my not…</description>
     </item>
   </channel>
 </rss>
