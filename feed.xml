@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:21:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:18:17 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #97581 You&#x27;ve hit your session limit · resets 6:40pm (Asia/Kuala_Lumpur)</title>
+      <link>https://github.com/anthropics/claude-code/issues/97581</link>
+      <guid isPermaLink="false">fd09ed3e316041e9</guid>
+      <pubDate>Sat, 05 Dec 2026 22:09:22 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | Bug Description Claude Pro, macOS, Claude Code 2.1.283. Current 5-hour session is 100% used, weekly usage is only 36%. Usage credits are disabled. /limit-reset returns “A session-limit reset isn’t available right now.” /low-priority returns “Lower-priority mode isn’t available right now.” Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.283 - Feedb…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #83062 [Billing][Bug] $995.67 in two Individual-plan auto-recharges after included limits reset</title>
+      <link>https://github.com/anthropics/claude-code/issues/83062</link>
+      <guid isPermaLink="false">02d8e3fd94ad8c6e</guid>
+      <pubDate>Sat, 05 Dec 2026 22:06:52 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #82829 [BUG] Usage-limit-terminated subagent is recorded as status: completed and rendered as &quot;Done&quot;</title>
+      <link>https://github.com/anthropics/claude-code/issues/82829</link>
+      <guid isPermaLink="false">4b293c90fa564eea</guid>
+      <pubDate>Sat, 05 Dec 2026 22:06:47 +0000</pubDate>
+      <description>分类: quota | 严重度: high | When a session usage limit terminates a foreground subagent, the Agent tool returns a successful tool result. The transcript records toolUseResult.status: &quot;completed&quot; and omits is_error, so the UI renders the killed agent as &quot;Done&quot; alongside its tool-use and token counts. This contradicts the documented behavior in sub-agents.md: Foreground: if a rate limit, overload, or serve…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65943 Pro 500: &quot;Selected model is at capacity&quot; in HTTP 200 streams with 301 to 374 s waits at 38% usage</title>
+      <link>https://github.com/openai/codex/issues/65943</link>
+      <guid isPermaLink="false">b9453191c88f1a7f</guid>
+      <pubDate>Sat, 05 Dec 2026 21:47:50 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #103648 [BUG] Expired subscription login silently falls back to ant CLI Console credentials, billing per-token</title>
       <link>https://github.com/anthropics/claude-code/issues/103648</link>
@@ -82,6 +110,13 @@
       <guid isPermaLink="false">ddd6dddac95157cb</guid>
       <pubDate>Sat, 05 Dec 2026 18:39:07 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Environment Codex Desktop version: 26.1201.41126 macOS version: 27.2.1 (26B131) Subscription: ChatGPT Plus Account type: Personal workspace Usage allowance: Remaining quota available Session Information Failed Local Session ID: 01a24768-aace-73c0-b7c5-c685ed0ce379 Uploaded feedback thread ID: 019c0d37-d2b6-74c0-918f-0e64af9b6e14 Issue Description Codex Desktop consistently fai…</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] 🚨 Careful before pasting a Gemini API key into Antigravity 2.38 !! A Google AI Developers Forum user reports it INSTANTLY puts every local chat on API billing. Your $19.99/mo Pro or $199.99/mo Ultra…</title>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTWWJvbGVNWDBsYkwwZTcwYXZKM0N2Y0JFU0VhaVRRa2JDb2Z0aGhmM0xYeFAtVno3NW9BUUpuZ2gyWWZjM2pqSzNyS281T2d2LVNjU2hCSG1qUEtxSTRHQw?oc=5</link>
+      <guid isPermaLink="false">99721aecf48ce810</guid>
+      <pubDate>Sat, 05 Dec 2026 18:33:35 +0000</pubDate>
+      <description>分类: billing | 严重度: high | 🚨 Careful before pasting a Gemini API key into Antigravity 2.38 !! A Google AI Developers Forum user reports it INSTANTLY puts every local chat on API billing. Your $19.99/mo Pro or $199.99/mo Ultra…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65923 Stop pushing new features. Start prioritizing stability.</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">7e57315a8fe97dc0</guid>
       <pubDate>Sat, 05 Dec 2026 04:55:54 +0000</pubDate>
       <description>分类: reset,quota,subscription | 严重度: high | Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: &quot;…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 推广] 日本 BIGLOBE 真家宽 VPS，独立 IPv6 /64，$14.9/月起</title>
-      <link>https://www.v2ex.com/t/1262369</link>
-      <guid isPermaLink="false">238da9c5fb3bcfd6</guid>
-      <pubDate>Sat, 05 Dec 2026 04:48:05 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 在日本家里放了台小主机，拉的 BIGLOBE 光纤，干脆做成 VPS 分给大家用，叫 Kumo。 几个卖点： - 真家宽出口：AS2518 BIGLOBE，不是机房段。MaxMind 判住宅宽带，风险 0.01 - 每台独立 IPv6 /64：家宽段，直接入站，不用抢端口 - AI 直接用：ChatGPT、Claude、Gemini 实测正常 - 流媒体日本原生：Netflix、Disney+、YouTube、Prime Video、TikTok - 移动 CMI 直连回国：北京 60 ms 左右 - 带宽 300M 到 2G - USDT 付款 1 分钟左右自动开通，也支持支付宝 价格 | 套餐 | 配置 | 带宽 | 月流量 | 月付 | |:--|:--|:--|:--|--:| | Lite | 1C / 512M / 10G | 300…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 全网最稳定的，claude code max 官方渠道，ccmax 纯血零注支持 fb5.2，源头倍率 1.5，全网质量最高，接受任何一切测试，吉吉 api www.jiji.cc 欢迎各大中转大佬和企业来对接。</title>
-      <link>https://www.v2ex.com/t/1262366</link>
-      <guid isPermaLink="false">3425fcf6c9712352</guid>
-      <pubDate>Sat, 05 Dec 2026 04:34:50 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 这几天我发现大家满天的找 ccmax 渠道，而我们之前备的号够足，claude code max 绝对的官方渠道，零注纯血，缓存打满 99，我们的用户用过的没有说不好的，价格源头倍率 1.5，支持 fb5.5。 ccmax 最稳定的渠道中转站 https://www.jiji.cc 欢迎各位大佬来测试，回复送测试额度。</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64609 Codex CLI still rate-limited after reset with 100% weekly usage remaining</title>
-      <link>https://github.com/openai/codex/issues/64609</link>
-      <guid isPermaLink="false">50740093f2cb4f00</guid>
-      <pubDate>Sat, 05 Dec 2026 04:15:16 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? gpt-6.2-sol What platform is your computer? _No response_ What terminal emulator and version are you using (if applicable)? iTerm2 Codex doctor report What issue are you seeing? I reset my usage on November 29, 2026. After the reset, /status in Cod…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #44235 [Windows][Plus][multi-account] Weekly quota/reset window switches after logging out and signing into another account</title>
-      <link>https://github.com/openai/codex/issues/44235</link>
-      <guid isPermaLink="false">38611cbfd2e24329</guid>
-      <pubDate>Sat, 05 Dec 2026 03:36:56 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using? Codex Desktop on Windows. The affected rollout reports: - originator: Codex Desktop - bundled/client cli_version: 0.153.4 - source: vscode in session metadata (the user did not use VS Code; this appears to be an internal source label) The exact Desktop UI build number was not captured. What subscription do you have? Two separate Cha…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65582 Keep getting &quot;Selected model is at capacity. Please try a different model&quot; even though usage is still available.</title>
-      <link>https://github.com/openai/codex/issues/65582</link>
-      <guid isPermaLink="false">0c9f777a19d1c979</guid>
-      <pubDate>Sat, 05 Dec 2026 02:54:28 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1123.101703 What subscription do you have? Pro 200 What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? I have not been able to use Codex at all - every turn takes 5-6 minutes and keeps stopping due to it saying the model is at capacity. What steps can reproduce th…</description>
     </item>
   </channel>
 </rss>
