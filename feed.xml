@@ -5,7 +5,56 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:45:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:45:57 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][V2EX · Claude] Claude Pro 用了不到 2 天遇到门户验证~ 凉凉了~</title>
+      <link>https://www.v2ex.com/t/1262385</link>
+      <guid isPermaLink="false">b43be274ae3672ef</guid>
+      <pubDate>Sat, 05 Dec 2026 06:43:05 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 第一次验证 注册完 claude 账号，付费购买 Pro 订阅 第二次验证 刚刚显示，需要门户验证 --- 非本人账户和套餐 现在 Pro 都要风控了吗？还是有大厂在用 pro 的套餐进行蒸馏？</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Sat, 05 Dec 2026 06:36:27 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #55798 Selected model is at capacity on every model with 98% of weekly quota remaining (Plus, Codex desktop 26.1013.4894.0)</title>
+      <link>https://github.com/openai/codex/issues/55798</link>
+      <guid isPermaLink="false">146198142d5c8fce</guid>
+      <pubDate>Sat, 05 Dec 2026 06:18:03 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From &quot;About Codex&quot; dialog)? 26.1013.4894.0 (Windows 11) What subscription do you have? ChatGPT Plus (USD 20/month) What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex repeatedly fails at the tool-execution stage with: The agent runs a command or edits a file, and instead of returnin…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #56373 [Critical Bug] Codex Unusable Across Two Separate Accounts – All Models Return &quot;Selected model is at capacity&quot;</title>
+      <link>https://github.com/openai/codex/issues/56373</link>
+      <guid isPermaLink="false">0d28512c2cb68d91</guid>
+      <pubDate>Sat, 05 Dec 2026 06:17:17 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 0.164.0 What subscription do you have? Plus What platform is your computer? Windows What issue are you seeing? Critical: Codex Is Unusable Across Two Separate Accounts I am experiencing a severe and persistent service failure in the Codex desktop application. Both of my separate ChatGPT accounts are affec…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
+      <link>https://github.com/openai/codex/issues/64701</link>
+      <guid isPermaLink="false">211756cd0c08d2be</guid>
+      <pubDate>Sat, 05 Dec 2026 06:04:25 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes</title>
+      <link>https://github.com/openai/codex/issues/65826</link>
+      <guid isPermaLink="false">431bd43db4d78172</guid>
+      <pubDate>Sat, 05 Dec 2026 05:52:38 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
+      <link>https://github.com/openai/codex/issues/65794</link>
+      <guid isPermaLink="false">57d5d334d5fa3734</guid>
+      <pubDate>Sat, 05 Dec 2026 05:47:50 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
       <link>https://github.com/openai/codex/issues/65768</link>
@@ -112,13 +161,6 @@
       <description>分类: subscription | 严重度: medium | 想请教一下有实际经验的朋友。 我之前通过美区 Apple ID，在 iOS App Store 内订阅了 Claude Pro（月度订阅）。 假设以下情况： 1. 第一个月正常订阅 Claude Pro。 2. 在订阅周期结束前，提前取消自动续订。 3. 当前订阅到期后，Claude 账号恢复为免费版。 4. 中间间隔一个月、两个月，甚至更长时间。 5. 之后使用同一个美区 Apple ID，点续定 想了解几个问题： - 重新订阅后，Claude 是否会自动恢复原来账号的 Pro 权益？ - 是否还会自动关联之前购买时使用的 Claude 账号？ - 是否需要重新登录 Claude，或者在 App 内手动恢复购买（Restore Purchases）？ - 苹果的订阅记录与 Claude 账号之间的绑定关系，会不会因为中间停订而失效？ - 这个绑定…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
-      <link>https://github.com/openai/codex/issues/65794</link>
-      <guid isPermaLink="false">57d5d334d5fa3734</guid>
-      <pubDate>Fri, 04 Dec 2026 23:14:07 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #65793 Feature Request: Continuous Codex Availability Through Adaptive Compute Throttling Instead of Hard Usage Limits</title>
       <link>https://github.com/openai/codex/issues/65793</link>
       <guid isPermaLink="false">936a333a79d1207c</guid>
@@ -131,13 +173,6 @@
       <guid isPermaLink="false">abb26d73a055ef2a</guid>
       <pubDate>Fri, 04 Dec 2026 23:01:36 +0000</pubDate>
       <description>分类: subscription,billing | 严重度: high | When the subscription (/login) token expires, Claude Code CLI silently falls back to the ant CLI&#x27;s Console OAuth credentials in ~/.config/anthropic/credentials/default.json instead of asking the user to log in again. From that moment, all usage is billed per token to the Console org, not the Max subscription. Nothing in the UI says so. Evidence, claude auth status --text: With…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
-      <link>https://github.com/openai/codex/issues/64701</link>
-      <guid isPermaLink="false">211756cd0c08d2be</guid>
-      <pubDate>Fri, 04 Dec 2026 22:47:17 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #43375 Multiple GPT-5 / GPT-6 models return &quot;Selected model is at capacity&quot;</title>
@@ -222,13 +257,6 @@
       <guid isPermaLink="false">f2809b652893634f</guid>
       <pubDate>Fri, 04 Dec 2026 21:28:51 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 x64 - Subscription: ChatGPT Plus - Codex Desktop version: 26.1120.50957 - Windows package version: 26.1120.6357.0 - Desktop embedded Codex core: 0.171.0-alpha.13.2 - Standalone Codex CLI: 0.164.0 - Affected models: gpt-6.2-sol (High reasoning), gpt-6-luna (Low and Medium reasoning) - Service tier: Default - Authentication: ChatGPT subscription - Ne…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Fri, 04 Dec 2026 21:24:20 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #64986 [Windows][Codex Desktop] Account-specific &quot;Selected model is at capacity&quot; with 303-372 s directed retries while Plus quota is at 5%</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">8162259d94293921</guid>
       <pubDate>Fri, 04 Dec 2026 14:34:08 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Plus subscriber using Codex Desktop on Windows 10 x64 (build 19045.6466). Since December 3, 2026, my Codex allowance has been draining unusually quickly while executing a development Goal configured to use GPT-6.1 Terra Medium. The usage analytics attribute a significant proportion of my daily consumption to GPT-6 Astra, despite my not…</description>
-    </item>
-    <item>
-      <title>[codex,gemini][V2EX · 问与答] gemini 与 gpt 对比问题</title>
-      <link>https://www.v2ex.com/t/1262296</link>
-      <guid isPermaLink="false">8acbf464c01751eb</guid>
-      <pubDate>Fri, 04 Dec 2026 13:55:45 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 当下在用 chatgpt pro 200，日区订阅在 1200+，看到 gemini JP¥29,000/年,差不多与一个月的 chatgpt 价格类似，但 gemini 是一年的，心动 想请教下有用于 gpt 和 gemini 的大佬， 1、gemini 的智商与当下 gpt 6.2astra 相比如何（主要用于编码开发上） 2、两者的 token 产出工作相比怎么样，目前 gpt 一周的用量在第 4-5 天就用光了</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #51088 Codex quota drains abnormally fast even on trivial cached prompts</title>
-      <link>https://github.com/openai/codex/issues/51088</link>
-      <guid isPermaLink="false">6976d8834d740b41</guid>
-      <pubDate>Fri, 04 Dec 2026 13:39:34 +0000</pubDate>
-      <description>分类: quota | 严重度: high | For roughly the last month, my Codex 5-hour usage limit has been draining dramatically faster than before, to the point where I can now complete only a small fraction of the coding work I used to be able to do within the same allowance. This does not appear to be caused by a specific model, repository, VS Code extension, or coding workload. I can reproduce it in the standalone…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65693 [Bug] Codex unusable for approximately one week on ChatGPT Pro — persistent capacity error and cloud environment unavailable</title>
-      <link>https://github.com/openai/codex/issues/65693</link>
-      <guid isPermaLink="false">3fed589d3d9adc29</guid>
-      <pubDate>Fri, 04 Dec 2026 13:32:35 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? For approximately one week, up to December 4, 2026, I have been unable to use Codex normally on my ChatGPT Pro subscription. There are two persistent problems: 1. Codex repeatedly returns the following error, making model usage effectively unavailable: Selected model is at capacity. Please try a different model. 2. The Codex cloud environment is also…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
-      <link>https://github.com/openai/codex/issues/65696</link>
-      <guid isPermaLink="false">79f1a815d7c86956</guid>
-      <pubDate>Fri, 04 Dec 2026 13:31:58 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
     </item>
   </channel>
 </rss>
