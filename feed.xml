@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:07:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:53:32 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65954 Request to Restore Separate ChatGPT and Codex Usage Limits — The New Shared Usage Policy Is Unacceptable for Professional Users</title>
+      <link>https://github.com/openai/codex/issues/65954</link>
+      <guid isPermaLink="false">555551834c115432</guid>
+      <pubDate>Sat, 05 Dec 2026 23:43:41 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | I am writing to express my serious dissatisfaction with OpenAI&#x27;s recent changes to the usage limit system, particularly the decision to combine ChatGPT and Codex into a shared usage allowance. As a business owner and a paying ChatGPT Plus subscriber, I have integrated OpenAI&#x27;s products deeply into my company&#x27;s daily operations. ChatGPT and Codex are not simply experimental too…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sat, 05 Dec 2026 23:41:33 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114296 Credit balance is too low</title>
+      <link>https://github.com/anthropics/claude-code/issues/114296</link>
+      <guid isPermaLink="false">c3ac971f803e3260</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:01 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Bug Description /doctor output Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.160 - Feedback ID: 85f9de8e-bee6-4d3b-9ff4-6b78b72f0d08 Errors</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114293 Fast mode turns itself off after every task on an Ultra plan</title>
       <link>https://github.com/anthropics/claude-code/issues/114293</link>
@@ -187,13 +208,6 @@
       <guid isPermaLink="false">897895224194d25c</guid>
       <pubDate>Sat, 05 Dec 2026 15:50:53 +0000</pubDate>
       <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sat, 05 Dec 2026 15:37:52 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65901 Account-specific &quot;Selected model is at capacity&quot; (~300-374s backoff) on Codex Desktop/CLI (ChatGPT Pro, 0% quota used)</title>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">146198142d5c8fce</guid>
       <pubDate>Sat, 05 Dec 2026 06:18:03 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From &quot;About Codex&quot; dialog)? 26.1013.4894.0 (Windows 11) What subscription do you have? ChatGPT Plus (USD 20/month) What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex repeatedly fails at the tool-execution stage with: The agent runs a command or edits a file, and instead of returnin…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #56373 [Critical Bug] Codex Unusable Across Two Separate Accounts – All Models Return &quot;Selected model is at capacity&quot;</title>
-      <link>https://github.com/openai/codex/issues/56373</link>
-      <guid isPermaLink="false">0d28512c2cb68d91</guid>
-      <pubDate>Sat, 05 Dec 2026 06:17:17 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 0.164.0 What subscription do you have? Plus What platform is your computer? Windows What issue are you seeing? Critical: Codex Is Unusable Across Two Separate Accounts I am experiencing a severe and persistent service failure in the Codex desktop application. Both of my separate ChatGPT accounts are affec…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
-      <link>https://github.com/openai/codex/issues/64701</link>
-      <guid isPermaLink="false">211756cd0c08d2be</guid>
-      <pubDate>Sat, 05 Dec 2026 06:04:25 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
     </item>
   </channel>
 </rss>
