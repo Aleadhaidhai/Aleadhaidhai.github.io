@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:18:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:07:18 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114293 Fast mode turns itself off after every task on an Ultra plan</title>
+      <link>https://github.com/anthropics/claude-code/issues/114293</link>
+      <guid isPermaLink="false">a3af4e8957ec8f13</guid>
+      <pubDate>Sat, 05 Dec 2026 22:57:31 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What happens I&#x27;m on the Ultra plan. When I use fast mode in the Claude desktop app (Code tab), it runs fine for one task. As soon as Claude finishes, a dialog appears in the bottom-right corner saying I need more credits for fast mode, and fast mode switches off. I then have to turn it back on by hand for the next task, and the same thing happens again. What I expected Once I…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · Google] Antigravity 周活突破 500 万，全员重置额度</title>
+      <link>https://www.v2ex.com/t/1262473</link>
+      <guid isPermaLink="false">64ad55aadf34a0c7</guid>
+      <pubDate>Sat, 05 Dec 2026 22:38:15 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。 AGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! Testing time! Again 👀</title>
+      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rU1drWFBFRzFMQ05GbUFtZGN4TFpQUko3M2FSOHROX2t0eWxoQ2Y0OW95ZC1jalZIb3NCeGZFaFNKcHRXWjQtQ3dTSVp0bEZhMmk1NmFERHRnTGtfT1Bmcm8xOHV6UQ?oc=5</link>
+      <guid isPermaLink="false">800bd1f6df0ab2bf</guid>
+      <pubDate>Sat, 05 Dec 2026 22:16:36 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! Testing time! Again 👀</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #97581 You&#x27;ve hit your session limit · resets 6:40pm (Asia/Kuala_Lumpur)</title>
       <link>https://github.com/anthropics/claude-code/issues/97581</link>
@@ -26,6 +47,13 @@
       <guid isPermaLink="false">4b293c90fa564eea</guid>
       <pubDate>Sat, 05 Dec 2026 22:06:47 +0000</pubDate>
       <description>分类: quota | 严重度: high | When a session usage limit terminates a foreground subagent, the Agent tool returns a successful tool result. The transcript records toolUseResult.status: &quot;completed&quot; and omits is_error, so the UI renders the killed agent as &quot;Done&quot; alongside its tool-use and token counts. This contradicts the documented behavior in sub-agents.md: Foreground: if a rate limit, overload, or serve…</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!</title>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDcjJXSlVPMTFNdVl1MU16RVdaVElRdGxPSHE5bDFrQU1CRkxPeHFJc0lSdDBDelRkajBoUFBoa2oxUXhyOWxHakFYZmV1eVR3a0xBcWpSMUJQaGNVV2kxWg?oc=5</link>
+      <guid isPermaLink="false">235a055658379ffb</guid>
+      <pubDate>Sat, 05 Dec 2026 22:05:13 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65943 Pro 500: &quot;Selected model is at capacity&quot; in HTTP 200 streams with 301 to 374 s waits at 38% usage</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">211756cd0c08d2be</guid>
       <pubDate>Sat, 05 Dec 2026 06:04:25 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
-      <link>https://github.com/openai/codex/issues/65794</link>
-      <guid isPermaLink="false">57d5d334d5fa3734</guid>
-      <pubDate>Sat, 05 Dec 2026 05:47:50 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
-      <link>https://github.com/openai/codex/issues/65768</link>
-      <guid isPermaLink="false">40a013098d84368d</guid>
-      <pubDate>Sat, 05 Dec 2026 05:28:31 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65823</link>
-      <guid isPermaLink="false">b646874a3398beec</guid>
-      <pubDate>Sat, 05 Dec 2026 05:28:28 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64133 Codex Desktop Plus: five-hour allowance exhausted ~25 minutes after reset with large inherited subagent contexts and repeated orchestration</title>
-      <link>https://github.com/openai/codex/issues/64133</link>
-      <guid isPermaLink="false">7e57315a8fe97dc0</guid>
-      <pubDate>Sat, 05 Dec 2026 04:55:54 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Environment - Windows Codex Desktop, bundled CLI 0.171.0 - ChatGPT Plus, standard speed configuration - GPT-6.2 Sol Low parent and two Sol Low subagents; later GPT-6.2 Astra High subagent Observed behavior On 2026-11-26 (CST, UTC−06:00), the five-hour usage telemetry reset at 03:46:27. At 03:48:05, 97% remained. At 03:51:57 an Astra High subagent was spawned with fork_turns: &quot;…</description>
     </item>
   </channel>
 </rss>
