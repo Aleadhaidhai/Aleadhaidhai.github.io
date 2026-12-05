@@ -5,7 +5,14 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:43:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:49:03 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][V2EX · Claude] 关于 iOS App Store 取消订阅后，重新订阅是否还能恢复原账号的问题</title>
+      <link>https://www.v2ex.com/t/1262330</link>
+      <guid isPermaLink="false">295353ef05ff91a3</guid>
+      <pubDate>Sat, 05 Dec 2026 00:20:18 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 想请教一下有实际经验的朋友。 我之前通过美区 Apple ID，在 iOS App Store 内订阅了 Claude Pro（月度订阅）。 假设以下情况： 1. 第一个月正常订阅 Claude Pro。 2. 在订阅周期结束前，提前取消自动续订。 3. 当前订阅到期后，Claude 账号恢复为免费版。 4. 中间间隔一个月、两个月，甚至更长时间。 5. 之后使用同一个美区 Apple ID，点续定 想了解几个问题： - 重新订阅后，Claude 是否会自动恢复原来账号的 Pro 权益？ - 是否还会自动关联之前购买时使用的 Claude 账号？ - 是否需要重新登录 Claude，或者在 App 内手动恢复购买（Restore Purchases）？ - 苹果的订阅记录与 Claude 账号之间的绑定关系，会不会因为中间停订而失效？ - 这个绑定…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
       <link>https://github.com/openai/codex/issues/65794</link>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">b93b06b30686aa53</guid>
       <pubDate>Fri, 04 Dec 2026 10:08:24 +0000</pubDate>
       <description>分类: billing | 严重度: high | Bug Description helg with hermes zu in cli zu programieren und mit agenten stack Environment Info - Platform: win32 - Terminal: xterm-256color - Version: 2.1.216 - Feedback ID: 17a2d326-8e9a-49a3-a63a-29f9f1c1dee9 Errors</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #108822 [BUG] Redeeming one Fable usage reset consumed both available resets (single click)</title>
-      <link>https://github.com/anthropics/claude-code/issues/108822</link>
-      <guid isPermaLink="false">38b454e0c030da54</guid>
-      <pubDate>Fri, 04 Dec 2026 10:08:12 +0000</pubDate>
-      <description>分类: reset | 严重度: high | Summary My account had 2 unused Fable usage resets. I clicked the reset button once to redeem one of them. Afterwards both resets were gone: the available count went from 2 to 0 instead of 1. Environment - OS: macOS - Date/time: 2026-11-10, around 15:00 UTC - The resets had been granted shortly before. 1. Have an account with 2 unused Fable usage resets. 2. Click the Fable usa…</description>
     </item>
   </channel>
 </rss>
