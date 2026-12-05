@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:55:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:50:49 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Sat, 05 Dec 2026 11:35:28 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sat, 05 Dec 2026 11:18:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65860</link>
@@ -63,13 +77,6 @@
       <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sat, 05 Dec 2026 08:29:21 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
       <title>[gemini][V2EX · 程序员] 亲测有效！Antigravity 无需短信与刷脸的替代方案实测</title>
       <link>https://www.v2ex.com/t/1262398</link>
       <guid isPermaLink="false">d1ebe7de94dbd176</guid>
@@ -103,13 +110,6 @@
       <guid isPermaLink="false">b43be274ae3672ef</guid>
       <pubDate>Sat, 05 Dec 2026 06:43:05 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 第一次验证 注册完 claude 账号，付费购买 Pro 订阅 第二次验证 刚刚显示，需要门户验证 --- 非本人账户和套餐 现在 Pro 都要风控了吗？还是有大厂在用 pro 的套餐进行蒸馏？</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Sat, 05 Dec 2026 06:36:27 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #55798 Selected model is at capacity on every model with 98% of weekly quota remaining (Plus, Codex desktop 26.1013.4894.0)</title>
