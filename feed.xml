@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:28:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:23:13 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes</title>
+      <link>https://github.com/openai/codex/issues/65826</link>
+      <guid isPermaLink="false">431bd43db4d78172</guid>
+      <pubDate>Sat, 05 Dec 2026 17:54:07 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #38332 Unexpected weekly usage reset overwrites active Codex window and moves reset date — third occurrence</title>
+      <link>https://github.com/openai/codex/issues/38332</link>
+      <guid isPermaLink="false">7923d053b87be26b</guid>
+      <pubDate>Sat, 05 Dec 2026 17:51:36 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.147.0 What subscription do you have? ChatGPT Plus Which model were you using? gpt-5.6-sol with reasoning set to High What platform is your computer? Ubuntu Linux What issue are you seeing? On 2026-08-13 at approximately 10:30 CEST, my Codex weekly usage unexpectedly returned to 100% remaining even though I did not intentionally…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65771 [ChatGPT Desktop + Codex CLI / macOS / ChatGPT Pro] Account effectively unusable for over a week: &quot;Selected model is at capacity&quot; on gpt-6.2-sol, gpt-6.2-astra and gpt-6-luna, 302–371 s retry…</title>
       <link>https://github.com/openai/codex/issues/65771</link>
@@ -217,13 +231,6 @@
       <description>分类: quota,billing | 严重度: high | What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65826 Severe abnormal Codex usage depletion: 92% to 0% in just 10 minutes</title>
-      <link>https://github.com/openai/codex/issues/65826</link>
-      <guid isPermaLink="false">431bd43db4d78172</guid>
-      <pubDate>Sat, 05 Dec 2026 09:27:55 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Sol (XHigh) What platform is your computer? Windows What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? I am experiencing a potentially serious usage accounting bug. Inc…</description>
-    </item>
-    <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
       <link>https://github.com/anthropics/claude-code/issues/111886</link>
       <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">1691001cda4913d0</guid>
       <pubDate>Fri, 04 Dec 2026 22:14:17 +0000</pubDate>
       <description>分类: quota | 严重度: high | Description Codex repeatedly returns the following error across multiple models: This does not appear to be limited to a single model. I observed the issue when switching between multiple GPT-5 and GPT-6 models, including GPT-6 Astra and GPT-5.6 variants. Requests fail with: Switching between available GPT-5 / GPT-6 models often results in the same error. Retrying does not rel…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #28507 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/28507</link>
-      <guid isPermaLink="false">73856e251a5de40f</guid>
-      <pubDate>Fri, 04 Dec 2026 22:10:54 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.609.71450 What subscription do you have? Pro 5x What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? I am writing to report a persistent issue with the Codex GPT-5.5 model. Over the past hour, I have received the error message &#x27;Selected model is at capacity.…</description>
     </item>
   </channel>
 </rss>
