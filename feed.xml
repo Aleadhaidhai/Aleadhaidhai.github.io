@@ -5,20 +5,27 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:34:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:28:59 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65771 [ChatGPT Desktop + Codex CLI / macOS / ChatGPT Pro] Account effectively unusable for over a week: &quot;Selected model is at capacity&quot; on gpt-6.2-sol, gpt-6.2-astra and gpt-6-luna, 302–371 s retry…</title>
+      <link>https://github.com/openai/codex/issues/65771</link>
+      <guid isPermaLink="false">9b3d585529bfd2a3</guid>
+      <pubDate>Sat, 05 Dec 2026 17:26:18 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65914 [Windows][Android][Remote Control] Switching between two ChatGPT Pro accounts leaves a stale remote-control enrollment and prevents pairing with the second account</title>
+      <link>https://github.com/openai/codex/issues/65914</link>
+      <guid isPermaLink="false">7e6c4927c16150a6</guid>
+      <pubDate>Sat, 05 Dec 2026 16:58:03 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 1. Environment - Incident date: December 5, 2026 - Desktop application: OpenAI Codex Desktop 26.1201.5006.0 (Windows) - Mobile client: ChatGPT for Android (version not recorded) - Subscriptions: two separate ChatGPT Pro accounts belonging to the same user - Installation: one Windows workstation and one Codex Desktop installation - Authentication: ChatGPT account authentication…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114237 [Bug] Agent spawns dozens of subagents unnecessarily, consuming 60-80% of weekly quota in under an hour</title>
       <link>https://github.com/anthropics/claude-code/issues/114237</link>
       <guid isPermaLink="false">c825ab6dc05b9ea0</guid>
       <pubDate>Sat, 05 Dec 2026 16:09:50 +0000</pubDate>
       <description>分类: quota | 严重度: high | Bug Description agent spawned dozens of agent for no reason and not pssoible outcome for no reason, wasted 60-80% of my *weekly* quota in less than an hour. escalate this to human asap Environment Info - Platform: darwin - Terminal: iTerm.app - Version: 2.1.328 - Feedback ID: 568c79dc-9994-432b-b835-4c36020f6230</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65771 [ChatGPT Desktop + Codex CLI / macOS / ChatGPT Pro] Account effectively unusable for over a week: &quot;Selected model is at capacity&quot; on gpt-6.2-sol, gpt-6.2-astra and gpt-6-luna, 302–371 s retry…</title>
-      <link>https://github.com/openai/codex/issues/65771</link>
-      <guid isPermaLink="false">9b3d585529bfd2a3</guid>
-      <pubDate>Sat, 05 Dec 2026 16:05:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">73856e251a5de40f</guid>
       <pubDate>Fri, 04 Dec 2026 22:10:54 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.609.71450 What subscription do you have? Pro 5x What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? I am writing to report a persistent issue with the Codex GPT-5.5 model. Over the past hour, I have received the error message &#x27;Selected model is at capacity.…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111362 [BUG] Desktop app (Code tab) reports plan as &quot;Pro&quot; on an Ultra subscription</title>
-      <link>https://github.com/anthropics/claude-code/issues/111362</link>
-      <guid isPermaLink="false">eb316360274ddfc9</guid>
-      <pubDate>Fri, 04 Dec 2026 22:07:44 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What happens In the Claude desktop app (Code tab), the plan usage data reports the plan as &quot;Pro&quot;, but the account is on Ultra. It shows &quot;Pro&quot; every time, not just once. The value comes from the same data as the app&#x27;s usage card, as returned by the session&#x27;s usage tool: - plan: &quot;Pro&quot; - windows: &quot;Weekly · all models&quot;, &quot;Weekly · Fable&quot; Expected The plan should be shown as &quot;Ultra&quot;…</description>
     </item>
   </channel>
 </rss>
