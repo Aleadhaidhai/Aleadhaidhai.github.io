@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:52:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:51:58 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sun, 06 Dec 2026 09:47:29 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] You can now use your existing Claude Code subscription with the @laravel AI SDK. This makes it even easier to start building something with the newly released Laravel Converse and Agent Kit packages…</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FOWdxOVVTRVVWZ2FMNDV4STB3Si10ckdydXZsYlJIcXZ0UUI1UUY3UGUxN2d2Tzhmdk9lUU8tUTdUZXBGSTNHMmwzRkJXZzlfQlZSWi1IQ2F2dVM1aEZ3Rm4zZw?oc=5</link>
+      <guid isPermaLink="false">4ed786086b1b658c</guid>
+      <pubDate>Sun, 06 Dec 2026 09:17:49 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | You can now use your existing Claude Code subscription with the @laravel AI SDK. This makes it even easier to start building something with the newly released Laravel Converse and Agent Kit packages…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before</title>
       <link>https://github.com/openai/codex/issues/60530</link>
@@ -75,13 +89,6 @@
       <guid isPermaLink="false">bfdeb8ef2fc0d237</guid>
       <pubDate>Sun, 06 Dec 2026 06:52:46 +0000</pubDate>
       <description>分类: quota | 严重度: high | 谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 新浪财经</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sun, 06 Dec 2026 06:39:54 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[gemini][V2EX · 程序员] Google AI 开会员有优惠吗？</title>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">207ebc49e2c50b7d</guid>
       <pubDate>Sat, 05 Dec 2026 14:32:13 +0000</pubDate>
       <description>分类: quota | 严重度: high | Bug Description ▎ Max 20x user: 39% of my weekly limit (and ~54% of the Fable weekly limit) was consumed in under 24h by one unattended session that fanned out ~16 Fable max-effort reviewer subagents, each re-reading up to 300k tokens per call, and it ignored usage warnings injected by hooks. The status line JSON only exposes five_hour/seven_day, so the per-model weekly limit…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #93911 Background subagents burn the weekly quota with no cost visibility, and a rate-limited subagent leaves half-finished work behind</title>
-      <link>https://github.com/anthropics/claude-code/issues/93911</link>
-      <guid isPermaLink="false">b8822a998ff10d4e</guid>
-      <pubDate>Sat, 05 Dec 2026 14:27:05 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Reporting on behalf of my own usage, with numbers taken from Claude Code&#x27;s own subagent completion notifications (duration, tokens, tool calls). No estimates. Environment: Claude Code desktop app, one multi-repo project, one session, 11–13 September 2026. The actual impact: my work stopped This is the part that matters most to me. The weekly limit ran out on work I did not ask…</description>
     </item>
   </channel>
 </rss>
