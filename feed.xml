@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:20:03 +0000</lastBuildDate>
+    <item>
+      <title>[gemini][V2EX · Google] 土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招</title>
+      <link>https://www.v2ex.com/t/1262487</link>
+      <guid isPermaLink="false">76582ded4dda229b</guid>
+      <pubDate>Sun, 06 Dec 2026 01:52:55 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | 11 月 Google 推出 Gemini 4 的时候，跟风在土区正常订阅了 Google AI Ultra 5X 套餐（土区礼品卡非卡 bug）。正常用了差不多一周，11 月 26 号账号直接被封了。 到现在已经过去 9 天，折腾了一圈毫无进展，目前的情况如下： 申诉被拒：11 月 27 号提交了申诉，结果直接被拒。 验证死循环：现在尝试登录一直卡在发短信验证和 “Try another way” 之间无限循环，根本进不去。 多方联系无果：在 X 上把能找到的 Google 相关工作人员全 @ 了一遍，也发了私信，邮件也发了，但目前完全没有收到任何回复。 未收到退款：看网上不少卡 bug 买土区套餐的都陆续拿到退款了，反倒我这种正常付费被封的，到现在一分没退。 想请教下各位 V 友： 这种申诉被拒 + 卡死验证循环的情况，接下来还有什么办法能解封…</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users https://t.co/bToxvYkQRj by @technacity</title>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE5adl82d2d3VWVUcUZZRnE2WktITXhTRkVKYnZhcGRQeUFibDljWkltQmJFSVZSN3lxVWZkUjExZGNMZTVCQW1teTdfZG9OUzc5M2Y5LUVndXpMOFdsekloNQ?oc=5</link>
+      <guid isPermaLink="false">af2d1fd5e766d239</guid>
+      <pubDate>Sun, 06 Dec 2026 01:32:17 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users https://t.co/bToxvYkQRj by @technacity</description>
+    </item>
     <item>
       <title>[claude-code,codex][X.com] All on one Claude Code, Codex, and Grok Bot subscription</title>
       <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE84XzhNMzljVmR3RGxtQ2paZ0F4b0NnVGJLbnliRk8zYUFXazEyOXNQcjZuX0ZCR1R4QVZCMEEyQ3ZSX2cxSDZwQnZrRFh5bGZ2cGNDWWdNLTVLOFRKQTVEc0JKVV8?oc=5</link>
@@ -33,6 +47,13 @@
       <guid isPermaLink="false">c3ac971f803e3260</guid>
       <pubDate>Sat, 05 Dec 2026 23:12:01 +0000</pubDate>
       <description>分类: billing | 严重度: high | Bug Description /doctor output Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.160 - Feedback ID: 85f9de8e-bee6-4d3b-9ff4-6b78b72f0d08 Errors</description>
+    </item>
+    <item>
+      <title>[gemini][X.com] 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</title>
+      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE80djZOVkR3SkpTMGI2ZUlMYTJ1RmdFQ3hlSjJXVGphMUJNanpaQ29IWDFmanY3b3lJZ0hsc003M3czWWxZcHFMU0pyRFlHRmZEbzNFdmNqX2xKaWxCVGYtZWx2QjdRMEZ0eUN3dXdXSDM?oc=5</link>
+      <guid isPermaLink="false">66965884132b0813</guid>
+      <pubDate>Sat, 05 Dec 2026 23:01:15 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114293 Fast mode turns itself off after every task on an Ultra plan</title>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">43ca4ec5dcac5059</guid>
       <pubDate>Sat, 05 Dec 2026 07:14:02 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享发现] 把 B 站观看历史每天发到 Gmail，再让 AI 分析，感觉打开了一种新的玩法</title>
-      <link>https://www.v2ex.com/t/1262386</link>
-      <guid isPermaLink="false">63c5e401cfdb1a3d</guid>
-      <pubDate>Sat, 05 Dec 2026 06:52:30 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 最近买了 google ai pro 想要充分榨干 gemini 于是找到了自己使用时间最多的 app bilibili 把我每天的历史记录都通过 email 发给 gmail 然后让 gemini 分析 这些数据能分析出一些习惯 比如中午会看红警 08 的视频下饭 以及自己关注的一些东西,是不是可以通过这些数据开发一些针对自己的个性化推荐内容呢 目前想到的是每天根据我的历史内容 对我发问 询问我真正感兴趣的东西 然后给我推荐内容,而不是被现在的短视频算法所控制</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #101847 Plugin API: session.usage().rateLimits omits the per-model weekly window that /usage shows</title>
-      <link>https://github.com/anthropics/claude-code/issues/101847</link>
-      <guid isPermaLink="false">b49730b11f6dff8c</guid>
-      <pubDate>Sat, 05 Dec 2026 06:47:40 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary /usage reports a per-model weekly window (e.g. Current week (Fable): 77% used) alongside the 5-hour and 7-day all-models windows, but the plugin hooks API&#x27;s session.usage() returns only five_hour, seven_day and the gateway spend_limit in rateLimits. A plugin that draws rate-limit bars (mine: a docked side panel, https://github.com/wesleystagg/claude-sidebar) therefore…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] Claude Pro 用了不到 2 天遇到门户验证~ 凉凉了~</title>
-      <link>https://www.v2ex.com/t/1262385</link>
-      <guid isPermaLink="false">b43be274ae3672ef</guid>
-      <pubDate>Sat, 05 Dec 2026 06:43:05 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 第一次验证 注册完 claude 账号，付费购买 Pro 订阅 第二次验证 刚刚显示，需要门户验证 --- 非本人账户和套餐 现在 Pro 都要风控了吗？还是有大厂在用 pro 的套餐进行蒸馏？</description>
     </item>
   </channel>
 </rss>
