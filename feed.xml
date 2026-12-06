@@ -5,7 +5,49 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:27:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:22:50 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58477 Explicit CODEX_HOME enables additional UserPromptSubmit hook due to path-keyed state, and CLI reports uncached tokens as total</title>
+      <link>https://github.com/openai/codex/issues/58477</link>
+      <guid isPermaLink="false">63af6ab8cefa1e56</guid>
+      <pubDate>Sun, 06 Dec 2026 17:20:27 +0000</pubDate>
+      <description>分类: quota | 严重度: high | This issue documents a behavior observed with Codex CLI v0.165.0 on Linux. Draft for openai/codex maintainers; not submitted. Revised against the R37 source analysis. Two effects previously conflated here are separate: path-keyed hook state enables an additional hook, while the CLI token display obscures cache accounting. The earlier claim of roughly 14K extra prompt injection…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #54055 codex exec --json: terminal usage can be missing, stale or divergent without coverage status</title>
+      <link>https://github.com/openai/codex/issues/54055</link>
+      <guid isPermaLink="false">55f9cb3e1406b35b</guid>
+      <pubDate>Sun, 06 Dec 2026 17:19:00 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Could you confirm whether an existing supported correction or version-specific contract addresses the cases below, and identify the applicable release, documentation, source change and regression evidence? Source reviewed: commit 740e5af33c71225640e0c1c1555c514c2c93ab74, associated with rust-v0.162.0-alpha.17.2. Scope: the Responses HTTP/WebSocket path, a fresh non-resumed sin…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #49574 TypeScript SDK: resumed turn.completed.usage returns thread totals despite the per-turn Usage contract</title>
+      <link>https://github.com/openai/codex/issues/49574</link>
+      <guid isPermaLink="false">b91695ce8fcb0c9e</guid>
+      <pubDate>Sun, 06 Dec 2026 17:09:31 +0000</pubDate>
+      <description>分类: quota | 严重度: high | What issue are you seeing? With @openai/codex-sdk@0.159.2 and the matching Codex CLI on Linux, the turn.completed.usage returned for a resumed thread includes tokens from earlier user turns. Thread.run().usage exposes the same value. However, the TypeScript Usage type and its individual fields describe usage during the current turn. An integration that stores one usage record…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65894 Selected model is at capacity</title>
+      <link>https://github.com/openai/codex/issues/65894</link>
+      <guid isPermaLink="false">fda6d6abff4e25cd</guid>
+      <pubDate>Sun, 06 Dec 2026 16:56:37 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 Codex CLI version: 0.174.0 What subscription do you have? Plus What platform is your computer? Windows 11 Pro x64. What issue are you seeing? I&#x27;m experiencing persistent problems with Codex. The issue started after the first day of normal usage. On the first day, everything worked as expec…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
+      <link>https://github.com/openai/codex/issues/65875</link>
+      <guid isPermaLink="false">436180b0dcbe606e</guid>
+      <pubDate>Sun, 06 Dec 2026 16:45:54 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64663 [windows] Dictation always fails with &quot;Transcription limit reached&quot; in desktop app - survives clean reinstall, works on mobile (same account)</title>
+      <link>https://github.com/openai/codex/issues/64663</link>
+      <guid isPermaLink="false">958e3a85c98a6b9d</guid>
+      <pubDate>Sun, 06 Dec 2026 16:45:45 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.6357.0 (x64) - Microsoft Store package OpenAI.Codex_26.1120.6357.0_x642p2nqsd0c76g0 Client build number: 30866 Build commit: dac8f3acfa7c1b3f0980e2ed70966d84592f5d96 What subscription do you have? Pro plan What platform is your computer? Microsoft Windows NT 10.0.26340.0 x64 What issue are you see…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
       <link>https://github.com/openai/codex/issues/64598</link>
@@ -383,48 +425,6 @@
       <guid isPermaLink="false">1849ede3d4a0ab25</guid>
       <pubDate>Sun, 06 Dec 2026 05:32:27 +0000</pubDate>
       <description>分类: account | 严重度: high | https://chromewebstore.google.com/detail/v2ex-blocker/fbccmhikkgdmlajglmcbpeodmonjlhai?hl=zh-CN&amp;utm_source=ext_sidebar 我个人觉得这种帖子都很无聊，也不想看到，其他的 v2 扩展功能太多，我反而不喜欢 这个只有这一个功能，过滤不喜欢的帖子，正则或者关键字过滤，自用规则： /(claude|codex|openai|tibo).*(重置|封号|kyc|验证|降智)/i</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] Claude CVP Mythos 5.2 / 5.1 Ultra</title>
-      <link>https://www.v2ex.com/t/1262512</link>
-      <guid isPermaLink="false">229a1bb3203d7194</guid>
-      <pubDate>Sun, 06 Dec 2026 05:27:32 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 t.me/andeliexin</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65901 Account-specific &quot;Selected model is at capacity&quot; (~300-374s backoff) on Codex Desktop/CLI (ChatGPT Pro, 0% quota used)</title>
-      <link>https://github.com/openai/codex/issues/65901</link>
-      <guid isPermaLink="false">ed747f730564a19a</guid>
-      <pubDate>Sun, 06 Dec 2026 05:26:00 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.41126 (bundled CLI 0.174.0-alpha.17) What subscription do you have? ChatGPT Pro (weekly quota 0% used, ordinaryUsageAllowed=true, active credits balance) What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? My account persistently receives Selected model…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Sun, 06 Dec 2026 05:25:26 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 找到了稳定使用 Claude 的方法</title>
-      <link>https://www.v2ex.com/t/1262508</link>
-      <guid isPermaLink="false">4221c998bfa9c1d0</guid>
-      <pubDate>Sun, 06 Dec 2026 05:01:31 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 兄弟们有一家售后包赔的 claude 订阅服务商很稳定，北美线路比东南亚好用。 goodman.uno</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #83062 [Billing][Bug] $995.67 in two Individual-plan auto-recharges after included limits reset</title>
-      <link>https://github.com/anthropics/claude-code/issues/83062</link>
-      <guid isPermaLink="false">02d8e3fd94ad8c6e</guid>
-      <pubDate>Sun, 06 Dec 2026 04:49:00 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65974 FeedBack ID 01a20897-a881-7c42-8792-e07c4f1a5d99</title>
-      <link>https://github.com/openai/codex/issues/65974</link>
-      <guid isPermaLink="false">e67cd04658006e2c</guid>
-      <pubDate>Sun, 06 Dec 2026 04:28:06 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Version 26.1201.41126 Dec 5, 2026 What subscription do you have? Selected model is at capacity. Please try a different model. Thinking What platform is your computer? x64 What issue are you seeing? Selected model is at capacity. Please try a different model. 正在思考 What steps can repr…</description>
     </item>
   </channel>
 </rss>
