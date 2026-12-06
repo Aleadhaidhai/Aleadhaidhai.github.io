@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:16:39 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66080 GUYS WE NEED IT! Expose prepaid API credit balance in Codex App Server</title>
+      <link>https://github.com/openai/codex/issues/66080</link>
+      <guid isPermaLink="false">d87aaba8562c7249</guid>
+      <pubDate>Sun, 06 Dec 2026 23:14:53 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | What variant of Codex are you using? Codex App Server with API-key authentication. What feature would you like to see? Expose the organization&#x27;s remaining prepaid API credits through a documented, read-only interface that App Server clients can use without making a model request. The response should distinguish an exhausted balance from an unavailable balance, and identify the…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114527 [Re-raised, still happening] [BUG] Model launches a dozen parallel subagents and exhausts the account usage limit</title>
+      <link>https://github.com/anthropics/claude-code/issues/114527</link>
+      <guid isPermaLink="false">21aa661d11ff313e</guid>
+      <pubDate>Sun, 06 Dec 2026 22:23:44 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Re-raise of #97129, closed by the stale bot without a fix. Still happening. For a whole-codebase review the model spawned 12 long-running background agents at once, some of which spawned their own sub-agents. The account hit its session usage limit, at least 6 agents were terminated mid-task, and 4 had to be relaunched after the reset, repeating work. Expected: fan-out sized t…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114526 [Re-raised, still happening] [BUG] Background agents killed by the usage limit are reported as failed even when their report was already delivered</title>
+      <link>https://github.com/anthropics/claude-code/issues/114526</link>
+      <guid isPermaLink="false">1f14296205724e47</guid>
+      <pubDate>Sun, 06 Dec 2026 22:23:05 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Re-raise of #97130, closed by the stale bot without a fix. Still happening. When the session usage limit was hit, several background agents got a failed task notification (rate_limit, HTTP 429). Some of them had already delivered a complete hand-back report before that notification; others had only written partial output files. The notification gives no indication of which, so…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #106458 [BUG] Individual API plan: interactive Claude Code returns &quot;Credit balance too low&quot; despite $199 credit; claude -p works</title>
       <link>https://github.com/anthropics/claude-code/issues/106458</link>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">63219c83c8be62c1</guid>
       <pubDate>Sun, 06 Dec 2026 08:45:57 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1103.60933 - Released Nov 8, 2026 What subscription do you have? ChatGPT Pro 500 ($500/month), upgraded from ChatGPT Pro 200 ($200/month) on November 9, 2026. What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Summary I am reporting a potentially se…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 推广] GPT 公益站 openminds.one，每天 200 刀免费领额度</title>
-      <link>https://www.v2ex.com/t/1262536</link>
-      <guid isPermaLink="false">883594f3b1b8a90c</guid>
-      <pubDate>Sun, 06 Dec 2026 08:45:27 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，开放注册了~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 干货，100%Claude 防封号教学指南！</title>
-      <link>https://www.v2ex.com/t/1262533</link>
-      <guid isPermaLink="false">69c56b9b14514ff2</guid>
-      <pubDate>Sun, 06 Dec 2026 08:37:43 +0000</pubDate>
-      <description>分类: subscription,billing,account | 严重度: high | 写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 推广] [站长自荐] openminds.one 公益站，每天 200 刀免费领额度</title>
-      <link>https://www.v2ex.com/t/1262527</link>
-      <guid isPermaLink="false">06b27a9ab8cb42ac</guid>
-      <pubDate>Sun, 06 Dec 2026 07:50:49 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，手快有手慢无~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
     </item>
   </channel>
 </rss>
