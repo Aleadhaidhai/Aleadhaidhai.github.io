@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:19:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:23:22 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
+      <link>https://github.com/openai/codex/issues/66017</link>
+      <guid isPermaLink="false">2d4f0c53d1ff8d30</guid>
+      <pubDate>Sun, 06 Dec 2026 19:21:15 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
+      <link>https://github.com/openai/codex/issues/57854</link>
+      <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
+      <pubDate>Sun, 06 Dec 2026 18:20:14 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58477 Explicit CODEX_HOME enables additional UserPromptSubmit hook due to path-keyed state, and CLI reports uncached tokens as total</title>
       <link>https://github.com/openai/codex/issues/58477</link>
@@ -117,13 +131,6 @@
       <guid isPermaLink="false">c17bb377136e00e2</guid>
       <pubDate>Sun, 06 Dec 2026 13:44:27 +0000</pubDate>
       <description>分类: reset,quota,subscription | 严重度: high | Bug Description Title: [BUG] Ultra plan Fable weekly limit hit 100% in 1 day of Claude Code use (vs. 48 hours last week) + missing limit resets Body:Plan: Ultra (formerly Max 20x) Surface: Claude Code CLI (100% of weekly usage per support) Feedback Report ID: [Paste ID from /bug here] Description My weekly cycle reset on December 5 at 13:00 UTC. Within a single day (by Decembe…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
-      <link>https://github.com/openai/codex/issues/66017</link>
-      <guid isPermaLink="false">2d4f0c53d1ff8d30</guid>
-      <pubDate>Sun, 06 Dec 2026 12:49:35 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">9b3d585529bfd2a3</guid>
       <pubDate>Sun, 06 Dec 2026 05:49:47 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][V2EX · 分享创造] 指定关键字或正则过滤 V2EX 上不喜欢的帖子，比如重置、封号、降智这种</title>
-      <link>https://www.v2ex.com/t/1262513</link>
-      <guid isPermaLink="false">1849ede3d4a0ab25</guid>
-      <pubDate>Sun, 06 Dec 2026 05:32:27 +0000</pubDate>
-      <description>分类: account | 严重度: high | https://chromewebstore.google.com/detail/v2ex-blocker/fbccmhikkgdmlajglmcbpeodmonjlhai?hl=zh-CN&amp;utm_source=ext_sidebar 我个人觉得这种帖子都很无聊，也不想看到，其他的 v2 扩展功能太多，我反而不喜欢 这个只有这一个功能，过滤不喜欢的帖子，正则或者关键字过滤，自用规则： /(claude|codex|openai|tibo).*(重置|封号|kyc|验证|降智)/i</description>
     </item>
   </channel>
 </rss>
