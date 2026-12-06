@@ -5,7 +5,14 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:53:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:00:51 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex][X.com] All on one Claude Code, Codex, and Grok Bot subscription</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE84XzhNMzljVmR3RGxtQ2paZ0F4b0NnVGJLbnliRk8zYUFXazEyOXNQcjZuX0ZCR1R4QVZCMEEyQ3ZSX2cxSDZwQnZrRFh5bGZ2cGNDWWdNLTVLOFRKQTVEc0JKVV8?oc=5</link>
+      <guid isPermaLink="false">fd15345731bdac71</guid>
+      <pubDate>Sun, 06 Dec 2026 00:29:53 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | All on one Claude Code, Codex, and Grok Bot subscription</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65954 Request to Restore Separate ChatGPT and Codex Usage Limits — The New Shared Usage Policy Is Unacceptable for Professional Users</title>
       <link>https://github.com/openai/codex/issues/65954</link>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">b43be274ae3672ef</guid>
       <pubDate>Sat, 05 Dec 2026 06:43:05 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | 第一次验证 注册完 claude 账号，付费购买 Pro 订阅 第二次验证 刚刚显示，需要门户验证 --- 非本人账户和套餐 现在 Pro 都要风控了吗？还是有大厂在用 pro 的套餐进行蒸馏？</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #55798 Selected model is at capacity on every model with 98% of weekly quota remaining (Plus, Codex desktop 26.1013.4894.0)</title>
-      <link>https://github.com/openai/codex/issues/55798</link>
-      <guid isPermaLink="false">146198142d5c8fce</guid>
-      <pubDate>Sat, 05 Dec 2026 06:18:03 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From &quot;About Codex&quot; dialog)? 26.1013.4894.0 (Windows 11) What subscription do you have? ChatGPT Plus (USD 20/month) What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex repeatedly fails at the tool-execution stage with: The agent runs a command or edits a file, and instead of returnin…</description>
     </item>
   </channel>
 </rss>
