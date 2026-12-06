@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:20:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:35:41 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65974 FeedBack ID 01a20897-a881-7c42-8792-e07c4f1a5d99</title>
+      <link>https://github.com/openai/codex/issues/65974</link>
+      <guid isPermaLink="false">e67cd04658006e2c</guid>
+      <pubDate>Sun, 06 Dec 2026 04:28:06 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Version 26.1201.41126 Dec 5, 2026 What subscription do you have? Selected model is at capacity. Please try a different model. Thinking What platform is your computer? x64 What issue are you seeing? Selected model is at capacity. Please try a different model. 正在思考 What steps can repr…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][V2EX · 推广] 做了个「来源写明、不虚标模型、可开票」的 AI API 中转站云舟 API（¥10 起充，不卖订阅，回帖送测 + 抽 3 份 $10）</title>
+      <link>https://www.v2ex.com/t/1262500</link>
+      <guid isPermaLink="false">231d550ac4017acf</guid>
+      <pubDate>Sun, 06 Dec 2026 03:53:18 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | 先说在前头：本帖老老实实发在「推广」节点，不吹“全网最强”也不画大饼，把价格、渠道分层和限制都摊开写清楚，觉得合适再试。 之前自己重度跑 Claude Code 和 Codex，换过七八家中转，最烦的其实不是贵几分钱，而是信息不透明： - 列表挂着二十几个模型，建完 Key 一调一半报 model not found； - 标着高稳官转，跑长上下文突然变傻，或者缓存读取悄悄按原价算； - 强制买月卡，用不完作废，出问题连个工单入口都没有； - 团队/小公司想报销开不了票。 后来索性把手里长期在跑、验证过的 18 条上游整理成了 云舟 API（ https://yzapi.dev ），目前拆了 63 个分组，尽量把每条渠道的底细直接写在名字里。 四条基本底线 1. 来源与特性写进分组名：是自营、官转、Kiro、Vertex 还是退款流，带不带 免费F…</description>
+    </item>
     <item>
       <title>[gemini][V2EX · Google] 土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招</title>
       <link>https://www.v2ex.com/t/1262487</link>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
       <pubDate>Sat, 05 Dec 2026 09:08:10 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] 亲测有效！Antigravity 无需短信与刷脸的替代方案实测</title>
-      <link>https://www.v2ex.com/t/1262398</link>
-      <guid isPermaLink="false">d1ebe7de94dbd176</guid>
-      <pubDate>Sat, 05 Dec 2026 07:43:48 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Antigravity 更新后需要进行认证。以下是我在认证过程中遇到的情况： 账号 1（Windows） - 在 Windows 上登录账号 1，通过手机 A 刷脸完成认证。 账号 2（Mac） - 第二天在 Mac 上登录另一个账号 2 的 Antigravity。 - 在浏览器中选择刷脸进入页面时，提示服务器错误。 尝试短信认证 - 改用手机 B 扫码发短信，使用日本节点时，获取到的收信号码是日本国内的短码地址，短信无法发送。 - 换成香港节点后，收件号码变为香港号码，短信发送成功且已扣费，但谷歌没有任何反应。 换回手机 A - 换用手机 A 扫码重新发短信，扫码成功后并未发送短信，而是直接跳转到认证成功页面。 看来只要使用已认证过的设备，无需扫码和刷脸即可通过，谷歌只是在验证是否为机器人。</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65639</link>
-      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
-      <pubDate>Sat, 05 Dec 2026 07:14:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
     </item>
   </channel>
 </rss>
