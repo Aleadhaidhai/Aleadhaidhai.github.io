@@ -5,7 +5,49 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:35:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:38:04 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex][V2EX · 分享创造] 指定关键字或正则过滤 V2EX 上不喜欢的帖子，比如重置、封号、降智这种</title>
+      <link>https://www.v2ex.com/t/1262513</link>
+      <guid isPermaLink="false">1849ede3d4a0ab25</guid>
+      <pubDate>Sun, 06 Dec 2026 05:32:27 +0000</pubDate>
+      <description>分类: account | 严重度: high | https://chromewebstore.google.com/detail/v2ex-blocker/fbccmhikkgdmlajglmcbpeodmonjlhai?hl=zh-CN&amp;utm_source=ext_sidebar 我个人觉得这种帖子都很无聊，也不想看到，其他的 v2 扩展功能太多，我反而不喜欢 这个只有这一个功能，过滤不喜欢的帖子，正则或者关键字过滤，自用规则： /(claude|codex|openai|tibo).*(重置|封号|kyc|验证|降智)/i</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] Claude CVP Mythos 5.2 / 5.1 Ultra</title>
+      <link>https://www.v2ex.com/t/1262512</link>
+      <guid isPermaLink="false">229a1bb3203d7194</guid>
+      <pubDate>Sun, 06 Dec 2026 05:27:32 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 t.me/andeliexin</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65901 Account-specific &quot;Selected model is at capacity&quot; (~300-374s backoff) on Codex Desktop/CLI (ChatGPT Pro, 0% quota used)</title>
+      <link>https://github.com/openai/codex/issues/65901</link>
+      <guid isPermaLink="false">ed747f730564a19a</guid>
+      <pubDate>Sun, 06 Dec 2026 05:26:00 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.41126 (bundled CLI 0.174.0-alpha.17) What subscription do you have? ChatGPT Pro (weekly quota 0% used, ordinaryUsageAllowed=true, active credits balance) What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? My account persistently receives Selected model…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Sun, 06 Dec 2026 05:25:26 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] 找到了稳定使用 Claude 的方法</title>
+      <link>https://www.v2ex.com/t/1262508</link>
+      <guid isPermaLink="false">4221c998bfa9c1d0</guid>
+      <pubDate>Sun, 06 Dec 2026 05:01:31 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 兄弟们有一家售后包赔的 claude 订阅服务商很稳定，北美线路比东南亚好用。 goodman.uno</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #83062 [Billing][Bug] $995.67 in two Individual-plan auto-recharges after included limits reset</title>
+      <link>https://github.com/anthropics/claude-code/issues/83062</link>
+      <guid isPermaLink="false">02d8e3fd94ad8c6e</guid>
+      <pubDate>Sun, 06 Dec 2026 04:49:00 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65974 FeedBack ID 01a20897-a881-7c42-8792-e07c4f1a5d99</title>
       <link>https://github.com/openai/codex/issues/65974</link>
@@ -98,11 +140,11 @@
       <description>分类: reset,quota,subscription | 严重度: high | Bug Description Claude Pro, macOS, Claude Code 2.1.283. Current 5-hour session is 100% used, weekly usage is only 36%. Usage credits are disabled. /limit-reset returns “A session-limit reset isn’t available right now.” /low-priority returns “Lower-priority mode isn’t available right now.” Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.283 - Feedb…</description>
     </item>
     <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #83062 [Billing][Bug] $995.67 in two Individual-plan auto-recharges after included limits reset</title>
-      <link>https://github.com/anthropics/claude-code/issues/83062</link>
-      <guid isPermaLink="false">02d8e3fd94ad8c6e</guid>
-      <pubDate>Sat, 05 Dec 2026 22:06:52 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
+      <title>[gemini][X.com] Gemini quota reset for everyone on @antigravity ! Tell us what you are building this weekend 🚧</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yb0NlUUxKc0prVTZrdUtObERqalUyQzRwRHdfS1h2ZmtOOFZJZlh5M1ZxUGhBbEJ0T2kzQy1GcWh2dkxYTG1BemdhZDlOYW1VNnlkVWFrdGJ4d1ozR2cySjZKMWw?oc=5</link>
+      <guid isPermaLink="false">dc87367930a0b58a</guid>
+      <pubDate>Sat, 05 Dec 2026 22:08:58 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Gemini quota reset for everyone on @antigravity ! Tell us what you are building this weekend 🚧</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #82829 [BUG] Usage-limit-terminated subagent is recorded as status: completed and rendered as &quot;Done&quot;</title>
@@ -252,13 +294,6 @@
       <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65901 Account-specific &quot;Selected model is at capacity&quot; (~300-374s backoff) on Codex Desktop/CLI (ChatGPT Pro, 0% quota used)</title>
-      <link>https://github.com/openai/codex/issues/65901</link>
-      <guid isPermaLink="false">ed747f730564a19a</guid>
-      <pubDate>Sat, 05 Dec 2026 15:24:39 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.41126 (bundled CLI 0.174.0-alpha.17) What subscription do you have? ChatGPT Pro (weekly quota 0% used, ordinaryUsageAllowed=true, active credits balance) What platform is your computer? Darwin 27.2.0 arm64 arm What issue are you seeing? My account persistently receives Selected model…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
       <link>https://github.com/openai/codex/issues/64598</link>
       <guid isPermaLink="false">918fa9535570dbc7</guid>
@@ -278,13 +313,6 @@
       <guid isPermaLink="false">083fcf2a3bdf8058</guid>
       <pubDate>Sat, 05 Dec 2026 14:57:15 +0000</pubDate>
       <description>分类: billing | 严重度: high | Correction — September 3, 2026: Authenticated Claude Platform billing history and API-usage reconciliation established that the August charges of USD 49.88 and USD 49.20 were genuine Claude Platform/API credit grants, not Claude Individual extra-usage charges. The former USD 99.08 refund demand is withdrawn. A later USD 45.28 Platform grant is also genuine and is not disputed.…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
-      <link>https://github.com/openai/codex/issues/43337</link>
-      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
-      <pubDate>Sat, 05 Dec 2026 14:50:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65894 Selected model is at capacity</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">c66db31dbbbf5bc6</guid>
       <pubDate>Sat, 05 Dec 2026 10:09:53 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Effective usage on the 20x Max plan dropped to roughly one third this week, with no change on my side — same model, same thinking and effort settings, same type of work. Comparing the two rate-limit windows reported by /usage: | | 5-hour window consumed | Corresponding weekly window consumed | |---|---|---| | Previously | ~10% | 1% | | Now | ~3% | 1% | In other words, the week…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] 🚨 CONFIRMED: ChatGPT and Codex limits just got MERGED for Chatgpt Plus users. I honestly can&#x27;t believe this. I thought OpenAI would eventually scrap this idea. But nope. It&#x27;s not happening. It&#x27;s roll…</title>
-      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlM2tQYTBXbEhKX1lkLWozTUhENjQxV0ZibVF1bmFKMm03WE1CNlBZX1FESW5ZRmZWdm5KcnJaNDBnR3FhOW1pNGN0bDNmaVAyeWd5dFZFMG9qZUZhMWMtV1EwbHBCX00?oc=5</link>
-      <guid isPermaLink="false">7efd4fed05599a66</guid>
-      <pubDate>Sat, 05 Dec 2026 09:54:47 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 🚨 CONFIRMED: ChatGPT and Codex limits just got MERGED for Chatgpt Plus users. I honestly can&#x27;t believe this. I thought OpenAI would eventually scrap this idea. But nope. It&#x27;s not happening. It&#x27;s roll…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 程序员] 想知道 google 5x ultra 和 chatgpt 5X 用量相差多少</title>
-      <link>https://www.v2ex.com/t/1262421</link>
-      <guid isPermaLink="false">d84f05fae7d740a5</guid>
-      <pubDate>Sat, 05 Dec 2026 09:54:32 +0000</pubDate>
-      <description>分类: quota | 严重度: high | chatgpt 5X 没有 5 小时限额，奈何太磨叽了，干活也不行了最近。 google 5x ultra 难受的是 5 小时限额。目前是 pro 感觉用不了几下就限额了，而且周额度也就是 3 个 5 小时限额的样子。</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65717 Resumed long-running session recorded 29.7M tokens in one 10-minute turn and hit usage limit</title>
-      <link>https://github.com/openai/codex/issues/65717</link>
-      <guid isPermaLink="false">7961a480872375bf</guid>
-      <pubDate>Sat, 05 Dec 2026 09:27:56 +0000</pubDate>
-      <description>分类: quota,billing | 严重度: high | What issue are you seeing? After resuming a long-running, tool-heavy Codex session following a usage-limit interruption and a credit top-up, one work turn recorded 29,691,909 total tokens in approximately 10 minutes before hitting the usage limit again. The recorded total is dominated by cached input; this report does not claim duplicate billing or establish how cached tokens…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111886 [BUG] Max plan: 5-hour session limit drains ~6x faster since Nov 23 for identical usage</title>
-      <link>https://github.com/anthropics/claude-code/issues/111886</link>
-      <guid isPermaLink="false">fc2f62ddc0f13bfa</guid>
-      <pubDate>Sat, 05 Dec 2026 09:08:10 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary Since Nov 23, 2026 (after the &quot;Elevated errors for multiple models&quot; incident, 09:39–09:56 UTC), my 5-hour session limit drains far faster than before. The workload and setup haven&#x27;t changed, and I&#x27;m using much fewer tokens than the day before. Environment - Plan: Claude Max - Claude Code 2.1.330 (VS Code extension), Windows 11 - Model: Opus 5.5, standard speed, same lo…</description>
     </item>
   </channel>
 </rss>
