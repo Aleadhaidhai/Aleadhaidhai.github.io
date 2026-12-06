@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:40:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:52:24 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114399 [Bug] Ultra plan Fable weekly limit exhausted in ~1 day vs. 48h prior week; Limit resets missing</title>
+      <link>https://github.com/anthropics/claude-code/issues/114399</link>
+      <guid isPermaLink="false">c17bb377136e00e2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:44:27 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | Bug Description Title: [BUG] Ultra plan Fable weekly limit hit 100% in 1 day of Claude Code use (vs. 48 hours last week) + missing limit resets Body:Plan: Ultra (formerly Max 20x) Surface: Claude Code CLI (100% of weekly usage per support) Feedback Report ID: [Paste ID from /bug here] Description My weekly cycle reset on December 5 at 13:00 UTC. Within a single day (by Decembe…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
+      <link>https://github.com/openai/codex/issues/66017</link>
+      <guid isPermaLink="false">2d4f0c53d1ff8d30</guid>
+      <pubDate>Sun, 06 Dec 2026 12:49:35 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
       <link>https://github.com/openai/codex/issues/65794</link>
@@ -224,7 +238,7 @@
       <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，开放注册了~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
     </item>
     <item>
-      <title>[claude-code][V2EX · Claude] 干货，100%Claude 防封号教学指南！</title>
+      <title>[claude-code][V2EX · 推广] 干货，100%Claude 防封号教学指南！</title>
       <link>https://www.v2ex.com/t/1262533</link>
       <guid isPermaLink="false">69c56b9b14514ff2</guid>
       <pubDate>Sun, 06 Dec 2026 08:37:43 +0000</pubDate>
@@ -407,24 +421,10 @@
     </item>
     <item>
       <title>[gemini][X.com] 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bG1INkFEcGJNekY1OWFxRUlYM0xycXpleHBfVUw1OFE2MDNqNjB5bnlqOWxvMTBCRkYwcTJ6WUJsVFVPYTRRR0pIQzY4b0RLcGNKbUl3ZTVHZ2JxcmRkVTNpWE1Vdw?oc=5</link>
+      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE80djZOVkR3SkpTMGI2ZUlMYTJ1RmdFQ3hlSjJXVGphMUJNanpaQ29IWDFmanY3b3lJZ0hsc003M3czWWxZcHFMU0pyRFlHRmZEbzNFdmNqX2xKaWxCVGYtZWx2QjdRMEZ0eUN3dXdXSDM?oc=5</link>
       <guid isPermaLink="false">66965884132b0813</guid>
       <pubDate>Sat, 05 Dec 2026 23:01:15 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114293 Fast mode turns itself off after every task on an Ultra plan</title>
-      <link>https://github.com/anthropics/claude-code/issues/114293</link>
-      <guid isPermaLink="false">a3af4e8957ec8f13</guid>
-      <pubDate>Sat, 05 Dec 2026 22:57:31 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What happens I&#x27;m on the Ultra plan. When I use fast mode in the Claude desktop app (Code tab), it runs fine for one task. As soon as Claude finishes, a dialog appears in the bottom-right corner saying I need more credits for fast mode, and fast mode switches off. I then have to turn it back on by hand for the next task, and the same thing happens again. What I expected Once I…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · Google] Antigravity 周活突破 500 万，全员重置额度</title>
-      <link>https://www.v2ex.com/t/1262473</link>
-      <guid isPermaLink="false">64ad55aadf34a0c7</guid>
-      <pubDate>Sat, 05 Dec 2026 22:38:15 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。 AGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/</description>
     </item>
   </channel>
 </rss>
