@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:23:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:22:00 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sun, 06 Dec 2026 20:01:49 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65771 [ChatGPT Desktop + Codex CLI / macOS / ChatGPT Pro] Account effectively unusable for over a week: &quot;Selected model is at capacity&quot; on gpt-6.2-sol, gpt-6.2-astra and gpt-6-luna, 302–371 s retry…</title>
+      <link>https://github.com/openai/codex/issues/65771</link>
+      <guid isPermaLink="false">9b3d585529bfd2a3</guid>
+      <pubDate>Sun, 06 Dec 2026 19:56:42 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
       <link>https://github.com/openai/codex/issues/66017</link>
@@ -89,13 +103,6 @@
       <guid isPermaLink="false">1990cf3dfa2bca0b</guid>
       <pubDate>Sun, 06 Dec 2026 15:35:17 +0000</pubDate>
       <description>分类: quota | 严重度: high | Problem Statement Description Problem Claude Desktop displays quota information (session %, weekly %) in the UI, but this data is not accessible to Claude Code CLI users or automation scripts. This forces users to manually check the desktop app and record values, preventing automated monitoring and workflow optimization. Request Expose quota information via Claude Code CLI thr…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sun, 06 Dec 2026 15:32:34 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">583a74fabe24def0</guid>
       <pubDate>Sun, 06 Dec 2026 06:16:49 +0000</pubDate>
       <description>分类: reset,subscription | 严重度: high | Limit resets apply across the whole account, including Claude Code usage. On my Max account they have disappeared before their expiry dates, and support cannot investigate. Opening this as a new issue because #110052 was auto-closed by the bot, and at least three Max users have now reported the same thing (see #110052 and the comment there from Nov 21). - Plan: Max, no downgra…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65771 [ChatGPT Desktop + Codex CLI / macOS / ChatGPT Pro] Account effectively unusable for over a week: &quot;Selected model is at capacity&quot; on gpt-6.2-sol, gpt-6.2-astra and gpt-6-luna, 302–371 s retry…</title>
-      <link>https://github.com/openai/codex/issues/65771</link>
-      <guid isPermaLink="false">9b3d585529bfd2a3</guid>
-      <pubDate>Sun, 06 Dec 2026 05:49:47 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
     </item>
   </channel>
 </rss>
