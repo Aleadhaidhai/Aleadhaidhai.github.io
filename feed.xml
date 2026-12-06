@@ -5,9 +5,51 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:38:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:57:49 +0000</lastBuildDate>
     <item>
-      <title>[gemini][V2EX · 问与答] Google AI 开会员有优惠吗？</title>
+      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65823</link>
+      <guid isPermaLink="false">b646874a3398beec</guid>
+      <pubDate>Sun, 06 Dec 2026 07:54:22 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 推广] [站长自荐] openminds.one 公益站，每天 200 刀免费领额度</title>
+      <link>https://www.v2ex.com/t/1262527</link>
+      <guid isPermaLink="false">06b27a9ab8cb42ac</guid>
+      <pubDate>Sun, 06 Dec 2026 07:50:49 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，手快有手慢无~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 问与答] 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。</title>
+      <link>https://www.v2ex.com/t/1262525</link>
+      <guid isPermaLink="false">fe83f6dee6a3ef70</guid>
+      <pubDate>Sun, 06 Dec 2026 07:19:45 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。</description>
+    </item>
+    <item>
+      <title>[gemini][DoNews] Antigravity周活用户破500万，Gemini额度重置 - DoNews</title>
+      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RLWVqRmhqdWFQZ0FqU09SQU81SEt4ZlRPcW9lR21TTzloLXhQdEtpX1I1S3BPZEQwNG03Y19tLWptLUFud0kxRkFoWDlBOVJTaHJmUTBERURDb3R3LXc?oc=5</link>
+      <guid isPermaLink="false">838dcaee39a9ea16</guid>
+      <pubDate>Sun, 06 Dec 2026 06:59:03 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Antigravity周活用户破500万，Gemini额度重置 DoNews</description>
+    </item>
+    <item>
+      <title>[gemini][新浪财经] 谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 - 新浪财经</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1vdmN6cjJ0Q1RwejYyb3RRdlBaSmNaQVlzbl9lTTlVMk9QSk41clJDbnlrblIxVzdTVGZOZGNTVkRRMHVJT1dGN0h3a3h2d2FtNUJ1MDl2Nk0yTjZWZmprNFZIT096UmZiQV9OQmIyRHBuRWRYeHBQSVJqbU9jWFU?oc=5</link>
+      <guid isPermaLink="false">bfdeb8ef2fc0d237</guid>
+      <pubDate>Sun, 06 Dec 2026 06:52:46 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 新浪财经</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sun, 06 Dec 2026 06:39:54 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] Google AI 开会员有优惠吗？</title>
       <link>https://www.v2ex.com/t/1262519</link>
       <guid isPermaLink="false">76530e87263b2ad0</guid>
       <pubDate>Sun, 06 Dec 2026 06:36:40 +0000</pubDate>
@@ -124,13 +166,6 @@
       <guid isPermaLink="false">555551834c115432</guid>
       <pubDate>Sat, 05 Dec 2026 23:43:41 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | I am writing to express my serious dissatisfaction with OpenAI&#x27;s recent changes to the usage limit system, particularly the decision to combine ChatGPT and Codex into a shared usage allowance. As a business owner and a paying ChatGPT Plus subscriber, I have integrated OpenAI&#x27;s products deeply into my company&#x27;s daily operations. ChatGPT and Codex are not simply experimental too…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sat, 05 Dec 2026 23:41:33 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114296 Credit balance is too low</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">19636ac8a71e7c85</guid>
       <pubDate>Sat, 05 Dec 2026 12:52:28 +0000</pubDate>
       <description>分类: subscription,billing,account | 严重度: high | 估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清 我有如下订阅 - gpt 200 美元订阅 x2 - gemini 200 美元订阅 x1 - claude 200 美元订阅 x2 + team premium x1 - deepseek 官方余额 10000+ - grok 30 美元订阅 x1 - command code goat 10 美元订阅 x1 市面上几乎每个提得上名字的模型我都会去使用和测试 我会详细评估每个模型以及 Harness 在我的工作里面适合什么，要用多少 我有充分的理由在部分场景选择 claude，即使面临封号风险，它仍有不可替代性 --- 回归正题：记录 claude pro 账号的被封经历 这个账号于 2026 年 11 月 13 日注册，并立即开通 pro 全程无 kyc 和手机验证 注册环境为…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113510 Single prompt spawns dozens of subagents unprompted and burns &gt;60% of weekly limit</title>
-      <link>https://github.com/anthropics/claude-code/issues/113510</link>
-      <guid isPermaLink="false">5f4ed567d7512a96</guid>
-      <pubDate>Sat, 05 Dec 2026 12:51:59 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…</description>
-    </item>
-    <item>
-      <title>[codex,gemini][V2EX · 开源软件] 分享一个自己写的 Antigravity 插件：codex-worker-mcp。</title>
-      <link>https://www.v2ex.com/t/1262441</link>
-      <guid isPermaLink="false">9fa44f60a3f99e8a</guid>
-      <pubDate>Sat, 05 Dec 2026 12:40:32 +0000</pubDate>
-      <description>分类: account | 严重度: high | 分享一个自己写的 Antigravity 插件：codex-worker-mcp。 平时用 Antigravity，Gemini 的沟通、规划和编排体验很好，但重度编码和后端实现我更习惯 Codex。为了不脱离官方 IDE 去折腾第三方框架，也不走反代避免风控，就按标准 MCP 写了这个本地插件： - Antigravity 负责规划和编排，本机 Codex CLI 负责执行，纯官方环境，无封号风险 - 直接调用本机已登录的 codex exec，无需打开 Codex App，也不影响原有对话窗口 - 纯 Python 零依赖，支持单任务异步派发、最多 100 项并发批处理、共享验收命令，以及 worker / explorer / reviewer 三角色分流 本机装有 Python 3.11+ 和 Codex CLI 的话，把下面这句话发给 A…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #37394 [BUG] Claude Code Usage for Max Plan hitting limits extremely fast</title>
-      <link>https://github.com/anthropics/claude-code/issues/37394</link>
-      <guid isPermaLink="false">a53fd65b31a623b1</guid>
-      <pubDate>Sat, 05 Dec 2026 12:25:57 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | I have a Max subscription plan and all of a sudden hit the 5 hour usage limit in under 30 minute (Opus 4.6 high). When literally 2 days ago I was never hitting them in the 5 hour window and would have 2-3 hour long sessions of agents just running. I just updated to the latest claude code (2.1.81) and then it started happening. I don&#x27;t recall what the previous version was, I wa…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #19215 Limit hit very early in GPT 5.5</title>
-      <link>https://github.com/openai/codex/issues/19215</link>
-      <guid isPermaLink="false">727fabf40da25eac</guid>
-      <pubDate>Sat, 05 Dec 2026 12:25:01 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? v0.124.0 What subscription do you have? Bussiness Which model were you using? gpt 5.5 What platform is your computer? _No response_ What terminal emulator and version are you using (if applicable)? _No response_ What issue are you seeing? I&#x27;m hitting limits very early in gpt 5.5 usage, even though /status shows that much of my limits remai…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
-      <link>https://github.com/openai/codex/issues/65875</link>
-      <guid isPermaLink="false">436180b0dcbe606e</guid>
-      <pubDate>Sat, 05 Dec 2026 12:20:37 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
     </item>
   </channel>
 </rss>
