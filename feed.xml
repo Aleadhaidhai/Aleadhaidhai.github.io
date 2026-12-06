@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:57:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:52:55 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before</title>
+      <link>https://github.com/openai/codex/issues/60530</link>
+      <guid isPermaLink="false">75c6e0516adbf758</guid>
+      <pubDate>Sun, 06 Dec 2026 08:47:13 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? GPT-6.1 What subscription do you have? 26.1029.70936 What platform is your computer? windows What issue are you seeing? I&#x27;m experiencing a dramatic increase in how quickly GPT-6.1 Sol consumes my five-hour and weekly usage allowances in Codex. I&#x27;m using the same model and reasoning settings as before, wit…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #60704 [Bug][Pro 500] Severe weekly quota depletion after upgrade: 75% in under 24h, another 17% in ~5h on Sol 6.1 Standard</title>
+      <link>https://github.com/openai/codex/issues/60704</link>
+      <guid isPermaLink="false">63219c83c8be62c1</guid>
+      <pubDate>Sun, 06 Dec 2026 08:45:57 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1103.60933 - Released Nov 8, 2026 What subscription do you have? ChatGPT Pro 500 ($500/month), upgraded from ChatGPT Pro 200 ($200/month) on November 9, 2026. What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Summary I am reporting a potentially se…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 推广] GPT 公益站 openminds.one，每天 200 刀免费领额度</title>
+      <link>https://www.v2ex.com/t/1262536</link>
+      <guid isPermaLink="false">883594f3b1b8a90c</guid>
+      <pubDate>Sun, 06 Dec 2026 08:45:27 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，开放注册了~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] 干货，100%Claude 防封号教学指南！</title>
+      <link>https://www.v2ex.com/t/1262533</link>
+      <guid isPermaLink="false">69c56b9b14514ff2</guid>
+      <pubDate>Sun, 06 Dec 2026 08:37:43 +0000</pubDate>
+      <description>分类: subscription,billing,account | 严重度: high | 写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65823</link>
@@ -26,6 +54,13 @@
       <guid isPermaLink="false">fe83f6dee6a3ef70</guid>
       <pubDate>Sun, 06 Dec 2026 07:19:45 +0000</pubDate>
       <description>分类: quota | 严重度: high | 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。</description>
+    </item>
+    <item>
+      <title>[gemini][凤凰网科技] 谷歌Antigravity周活跃用户突破500万，官方将为所有用户重置Gemini额度 - 凤凰网科技</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hNVBiMy04TE5oQ0k5WUkzenR6OW9OaGdlT2ZkNHlxbTVlZ1lXbS12cHJnMkJNUklnaTJaeldCUVE5ZHpLSmFmaDlENHI?oc=5</link>
+      <guid isPermaLink="false">06fdfb96b5c4cbb6</guid>
+      <pubDate>Sun, 06 Dec 2026 07:01:36 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | 谷歌Antigravity周活跃用户突破500万，官方将为所有用户重置Gemini额度 凤凰网科技</description>
     </item>
     <item>
       <title>[gemini][DoNews] Antigravity周活用户破500万，Gemini额度重置 - DoNews</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">b8822a998ff10d4e</guid>
       <pubDate>Sat, 05 Dec 2026 14:27:05 +0000</pubDate>
       <description>分类: quota | 严重度: high | Reporting on behalf of my own usage, with numbers taken from Claude Code&#x27;s own subagent completion notifications (duration, tokens, tool calls). No estimates. Environment: Claude Code desktop app, one multi-repo project, one session, 11–13 September 2026. The actual impact: my work stopped This is the part that matters most to me. The weekly limit ran out on work I did not ask…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #32195 Show 5-hour and weekly usage limits in the Codex App status area</title>
-      <link>https://github.com/openai/codex/issues/32195</link>
-      <guid isPermaLink="false">bd87d9c421f679f1</guid>
-      <pubDate>Sat, 05 Dec 2026 14:19:32 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What variant of Codex are you using? Codex App (desktop) What feature would you like to see? Please show the current 5-hour usage limit and weekly usage limit persistently in the Codex App&#x27;s bottom status/composer area, similar to the information available in Codex CLI. A compact presentation would be sufficient, for example: The indicator should: - show both the 5-hour and we…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114215 Weekly usage limit accounting bug on Claude Max.</title>
-      <link>https://github.com/anthropics/claude-code/issues/114215</link>
-      <guid isPermaLink="false">783fca030b1070eb</guid>
-      <pubDate>Sat, 05 Dec 2026 14:09:50 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | What happened Weekly usage limit accounting bug on Claude Max. My weekly usage limits reset on December 5, 2026, at 12:00 UTC. I did not use Claude after the reset, but my usage showed: - 5-hour limit: 100% - Weekly all models: 21% - Weekly Fable: 41% The AI support agent refused to escalate this issue to human support. Please investigate whether usage from the previous weekly…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Sat, 05 Dec 2026 13:44:57 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #51976 Feature Request: Automatically pause goals at configurable plan usage thresholds (5-hour / weekly)</title>
-      <link>https://github.com/openai/codex/issues/51976</link>
-      <guid isPermaLink="false">a268ec0344f415f2</guid>
-      <pubDate>Sat, 05 Dec 2026 13:43:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What variant of Codex are you using? cli What feature would you like to see? Problem I&#x27;d like to leave long-running goals unattended while keeping some of my subscription quota available for other work. Codex supports pausing and resuming goals and setting token budgets, but I haven&#x27;t found a way to pause a goal automatically when my plan usage reaches a chosen percentage. My…</description>
-    </item>
-    <item>
-      <title>[claude-code,gemini][V2EX · Claude] claude pro 被封过程记录，帮排坑</title>
-      <link>https://www.v2ex.com/t/1262442</link>
-      <guid isPermaLink="false">19636ac8a71e7c85</guid>
-      <pubDate>Sat, 05 Dec 2026 12:52:28 +0000</pubDate>
-      <description>分类: subscription,billing,account | 严重度: high | 估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清 我有如下订阅 - gpt 200 美元订阅 x2 - gemini 200 美元订阅 x1 - claude 200 美元订阅 x2 + team premium x1 - deepseek 官方余额 10000+ - grok 30 美元订阅 x1 - command code goat 10 美元订阅 x1 市面上几乎每个提得上名字的模型我都会去使用和测试 我会详细评估每个模型以及 Harness 在我的工作里面适合什么，要用多少 我有充分的理由在部分场景选择 claude，即使面临封号风险，它仍有不可替代性 --- 回归正题：记录 claude pro 账号的被封经历 这个账号于 2026 年 11 月 13 日注册，并立即开通 pro 全程无 kyc 和手机验证 注册环境为…</description>
     </item>
   </channel>
 </rss>
