@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T09:51:58Z",
+  "generated_at": "2026-12-06T10:51:22Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 76,
+    "last_24h": 91,
     "by_product": {
-      "claude-code": 120,
-      "codex": 180,
-      "gemini": 66
+      "claude-code": 119,
+      "codex": 182,
+      "gemini": 64
     },
     "by_source": {
-      "x": 62,
-      "github": 167,
-      "status": 1,
+      "x": 55,
+      "github": 176,
+      "status": 0,
       "hn": 0,
       "v2ex": 70,
-      "news": 20
+      "news": 19
     },
     "by_category": {
-      "reset": 44,
-      "quota": 205,
-      "subscription": 208,
-      "billing": 32,
+      "reset": 41,
+      "quota": 208,
+      "subscription": 214,
+      "billing": 33,
       "account": 15
     },
     "by_severity": {
       "critical": 0,
-      "high": 249,
-      "medium": 71,
+      "high": 250,
+      "medium": 70,
       "info": 0
     }
   },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-06T09:51:52Z",
+      "updated_at": "2026-12-06T10:51:16Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 56,
+      "count": 53,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 29,
+      "count": 38,
       "errors": []
     },
     "official_status": {
@@ -94,7 +94,7 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "errors": []
     },
     "tech_news": {
@@ -104,6 +104,471 @@
     }
   },
   "items": [
+    {
+      "id": "7fac27c94fdee43b",
+      "title": "#46149 Codex models repeatedly return \"Selected model is at capacity\" / \"servers are currently overloaded\" on ChatGPT Pro account with usage remaining",
+      "summary": "What version of Codex CLI is running? v0.153.4 What subscription do you have? ChatGPT Pro x20 Which model were you using? All What platform is your computer? _No response_ What terminal emulator and version are you using (if applicable)? _No response_ Codex doctor report What issue are you seeing? Selected model is at capacity. Please try a different model. Our servers are cur…",
+      "url": "https://github.com/openai/codex/issues/46149",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "CoolEnoughSmile",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 6,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:48:22Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "613164c970154287",
+      "title": "#44531 [Bug] Intermittent \"Selected model is at capacity\" errors in Codex Desktop (all models) on ChatGPT Pro",
+      "summary": "Describe the bug On a ChatGPT Pro subscription, Codex Desktop keeps throwing this error intermittently (works for a while, then fails, then recovers): Selected model is at capacity. Please try a different model. It happens frequently and interrupts long-running tasks, which do not resume on their own. Importantly, it occurs with any model — not a single high-demand one — which…",
+      "url": "https://github.com/openai/codex/issues/44531",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "itluoxu-max",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-06T10:48:18Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "81bbbb8bb2a78502",
+      "title": "#43663 Repeated \"Selected model is at capacity\" errors on ChatGPT Pro despite 100% usage remaining; rollout logs show server_overloaded",
+      "summary": "What version of the IDE extension are you using? 26.901.22334 What subscription do you have? pro 20x Which IDE are you using? vscode What platform is your computer? Linux 5.15.0-79-generic x86_64 x86_64 What issue are you seeing? Codex repeatedly fails with the following error when using gpt-5.6-sol and gpt-6-astra: I inspected the Codex rollout logs and found that all failed…",
+      "url": "https://github.com/openai/codex/issues/43663",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "nano8259",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 16,
+      "tags": [
+        "bug",
+        "extension",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:48:14Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "c856b09a976a9c29",
+      "title": "#41790 Repeated \"Selected model is at capacity\" errors interrupting Codex tasks on ChatGPT Pro",
+      "summary": "What issue are you seeing? I am a ChatGPT Pro user using the latest Codex app. Starting today, August 31, 2026, Codex has repeatedly shown the following error: \"Selected model is at capacity. Please try a different model.\" This is happening very frequently during normal agent tasks even though I still have plenty of usage remaining. In one single task lasting about 15 minutes,…",
+      "url": "https://github.com/openai/codex/issues/41790",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "gucheng2020-svg",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 60,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:48:11Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "02be30e3c4828797",
+      "title": "#58858 Codex returns \"Selected model is at capacity\" across models despite sufficient Plus allowance",
+      "summary": "What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Sol; GPT-6 Luna and others also affected What platform is your computer? Windows 11 x64 What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? Codex has been cons…",
+      "url": "https://github.com/openai/codex/issues/58858",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "amysddl",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 9,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-06T10:48:03Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "eb4f2b72dbea60f6",
+      "title": "#46189 Paid $200/month for GPT-6, getting capacity errors or degraded fallback instead — this is unacceptable",
+      "summary": "Summary I am aware that many users have already reported similar problems. That is exactly the problem. I reported my Pro 20x account becoming effectively unusable several days ago. Since then, I have repeatedly provided OpenAI Support with timestamps, thread IDs, request IDs, screenshots, affected models, and reproduction information. I have been told the issue was temporary.…",
+      "url": "https://github.com/openai/codex/issues/46189",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Jiu-xiao",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 19,
+      "tags": [
+        "bug",
+        "model-behavior",
+        "rate-limits",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:48:00Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "46ce57cca9682663",
+      "title": "#59665 [Bug] Repeated \"Selected model is at capacity\" errors despite available Pro quota (Desktop Remote SSH + Web)",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1027.51404 (Build 23880) What subscription do you have? 200dollars What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Repeated model capacity errors despite available ChatGPT Pro usage allowance I am experiencing repeated, intermittent Codex failures with the following e…",
+      "url": "https://github.com/openai/codex/issues/59665",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "arlisgreat",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-06T10:47:52Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "d9c42c58048e59b2",
+      "title": "#56368 Codex App repeatedly shows \"Selected model is at capacity\" while web version works normally",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.62342 What subscription do you have? ChatGPT Plus What platform is your computer? macOS Sequoia 15.3.2 What issue are you seeing? The Codex desktop app repeatedly returns the following error: \"Selected model is at capacity. Please try a different model.\" The issue started around 9:00 AM Beijing Ti…",
+      "url": "https://github.com/openai/codex/issues/56368",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "goblinModeL",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-06T10:47:44Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "c2b6a6507dd23256",
+      "title": "#59099 [Bug] Persistent \"Selected model is at capacity\" (server_overloaded) for weeks on single tasks across all models despite unused quota",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1027.61615 What subscription do you have? Plus What platform is your computer? Darwin 24.6.0 arm64 arm What issue are you seeing? For the past several weeks, my paid account has been completely unusable on Codex. Even when running a single, minimal task in a fresh session with no parallel sub-agents, i…",
+      "url": "https://github.com/openai/codex/issues/59099",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "liangzhang1978",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 9,
+      "tags": [
+        "bug",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:47:37Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "b7e331b3b9ba86dc",
+      "title": "#53569 [Bug] Frequent \"Selected model is at capacity\" errors across Codex Desktop, Web, and CLI despite sufficient quota",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex 26.1007.30912 What subscription do you have? pro $200 What platform is your computer? Darwin 24.5.0 arm64 arm What issue are you seeing? [Bug] Frequent \"Selected model is at capacity\" errors across Codex Desktop, Web, and CLI despite sufficient quota Since October 9, 2026, I have been experiencing f…",
+      "url": "https://github.com/openai/codex/issues/53569",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "charleswang916",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 48,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-06T10:47:33Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "c1ab05e335092b21",
+      "title": "#56346 [bug] Persistent server_is_overloaded (HTTP 200, in-stream) on Codex official channel — Plus plan, ~30% of requests, all models",
+      "summary": "What happened Since 2026-10-21, the official Codex channel (https://chatgpt.com/backend-api/codex/responses) intermittently rejects requests with server_is_overloaded, surfaced in the desktop app as the misleading message \"Selected model is at capacity. Please try a different model.\" The rejection happens inside the SSE body — HTTP status is always 200. Raw in-stream error: En…",
+      "url": "https://github.com/openai/codex/issues/56346",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zsan60465-code",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 13,
+      "tags": [
+        "bug",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-06T10:47:26Z",
+      "collected_at": "2026-12-06T10:51:13Z"
+    },
+    {
+      "id": "b8ebb84ed37d6a66",
+      "title": "#56324 \"Selected model is at capacity\" on ALL models for 2+ days — account-wide (ChatGPT + Work + Codex), Pro plan, support confirms no outage",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.61520 (from the About dialog; released 2026-10-22) What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 What issue are you seeing? Every request in the Codex desktop app returns: \"Selected model is at capacity. Please try a different model.\" No codex_error_info or…",
+      "url": "https://github.com/openai/codex/issues/56324",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zxc8976",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 14,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-06T10:47:22Z",
+      "collected_at": "2026-12-06T10:51:12Z"
+    },
+    {
+      "id": "8a07a136c7103b1e",
+      "title": "#59088 Codex returns \"Selected model is at capacity\" across all models despite available Pro 200 quota",
+      "summary": "What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? All available model families and models, including GPT-6.1 Sol, GPT-5.6 Terra, and other available models across different model families. What platform is your computer? Linux 5.4.250.bsk.9-amd64 x86_64 unknown What terminal emulator and version a…",
+      "url": "https://github.com/openai/codex/issues/59088",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "QIFENGA",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 8,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "CLI"
+      ],
+      "published_at": "2026-12-06T10:47:14Z",
+      "collected_at": "2026-12-06T10:51:12Z"
+    },
+    {
+      "id": "8197efc8ef4162c1",
+      "title": "ChatGPT 充值了 50$礼品卡后，最后发现还是需要绑卡， 不然无法订阅",
+      "summary": "有卡我还需要用得着购买礼品卡吗",
+      "url": "https://www.v2ex.com/t/1262555",
+      "source_type": "v2ex",
+      "source_name": "V2EX · OpenAI",
+      "author": "plusor",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-06T10:44:43Z",
+      "collected_at": "2026-12-06T10:51:17Z"
+    },
+    {
+      "id": "bd61a37468f746c7",
+      "title": "土耳其区的 Codex 暂停后，以后再想订阅会不会还是 10 刀？",
+      "summary": "同时订阅了 Devin，想问一下大佬有没有这样操作过，现在没那么多活了，想先暂停一个。",
+      "url": "https://www.v2ex.com/t/1262554",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 问与答",
+      "author": "kuxuan",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-06T10:36:58Z",
+      "collected_at": "2026-12-06T10:51:17Z"
+    },
+    {
+      "id": "9f94c3a9cd1d9efe",
+      "title": "#94581 [BUG] Max plan 5-hour limit jumped to 33% in ~18 minutes with no activity",
+      "summary": "Plan: Max Client: Claude desktop app (Code tab), macOS Date: 2026-09-15, 5-hour window resetting 2026-09-16 01:00 UTC What happened The 5-hour usage limit jumped to 33% in about 18 minutes while I was not using Claude. - 5-hour limit: 33% - Weekly, all models: 22% - Weekly, Fable: 25% What was checked - No scheduled tasks and no cron jobs exist. - No session was running during…",
+      "url": "https://github.com/anthropics/claude-code/issues/94581",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "andril-art",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:macos",
+        "area:cost",
+        "area:desktop",
+        "stale"
+      ],
+      "published_at": "2026-12-06T10:08:21Z",
+      "collected_at": "2026-12-06T10:51:10Z"
+    },
+    {
+      "id": "5f5a604b096ced81",
+      "title": "#91834 Claude Code CLI blocked — \"Your organization has disabled Claude subscription access\"",
+      "summary": "Subject: Claude Code CLI blocked — \"Your organization has disabled Claude subscription access\" Plan: Claude Pro (active, billing current) ISSUE Claude Code in the terminal refuses to run any prompt. It starts up normally and then returns: \"Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable a…",
+      "url": "https://github.com/anthropics/claude-code/issues/91834",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "tuhna771996-maker",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:windows",
+        "area:auth",
+        "stale"
+      ],
+      "published_at": "2026-12-06T10:07:46Z",
+      "collected_at": "2026-12-06T10:51:11Z"
+    },
+    {
+      "id": "538ee2f0ff993441",
+      "title": "#85446 [Bug] Rapid, unexplained usage limit consumption during normal usage",
+      "summary": "Bug Description Unexpected rapid increase in both the 5‑hour usage limit and the weekly usage limit - At the start of this session, the 5‑hour context usage indicator was approximately 20%. While working normally for about 20 minutes, the usage percentage began increasing unusually fast — jumping in increments of 5–10% every ~2 minutes. Within that short period, the indicator…",
+      "url": "https://github.com/anthropics/claude-code/issues/85446",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "mbprogrammer",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 13,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost",
+        "stale"
+      ],
+      "published_at": "2026-12-06T10:06:51Z",
+      "collected_at": "2026-12-06T10:51:11Z"
+    },
     {
       "id": "8537068270feb03c",
       "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
@@ -148,7 +613,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "75c6e0516adbf758",
@@ -221,7 +686,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T08:45:27Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "69c56b9b14514ff2",
@@ -241,10 +706,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 9,
+      "engagement": 12,
       "tags": [],
       "published_at": "2026-12-06T08:37:43Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "b646874a3398beec",
@@ -291,7 +756,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:50:49Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "fe83f6dee6a3ef70",
@@ -312,7 +777,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-06T07:19:45Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "06fdfb96b5c4cbb6",
@@ -334,7 +799,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -356,7 +821,29 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
+    },
+    {
+      "id": "c3ac99c19ae409a1",
+      "title": "谷歌Antigravity周活跃用户突破500万，官方将重置Gemini额度 - 手机新浪网",
+      "summary": "谷歌Antigravity周活跃用户突破500万，官方将重置Gemini额度 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDWExzamVYanB4V3ppb3BndTRXcS1tNkIwU0VkQnRNbnJoZDd6SXFkX09NcjZfUG5IRWNyUUdaY2ZTRmZ0bG5LaUQ1VFlIeHRBdHA0TE43V2U5NzNaMlpCcl8tVUQ5cUlHbmtBRHVFU0c?oc=5",
+      "source_type": "news",
+      "source_name": "手机新浪网",
+      "author": "",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-06T06:52:48Z",
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -377,7 +864,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -396,10 +883,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 5,
+      "engagement": 6,
       "tags": [],
       "published_at": "2026-12-06T06:36:40Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "b9453191c88f1a7f",
@@ -450,7 +937,7 @@
         "invalid"
       ],
       "published_at": "2026-12-06T06:16:49Z",
-      "collected_at": "2026-12-06T09:51:48Z"
+      "collected_at": "2026-12-06T10:51:10Z"
     },
     {
       "id": "9b3d585529bfd2a3",
@@ -496,10 +983,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 2,
+      "engagement": 4,
       "tags": [],
       "published_at": "2026-12-06T05:32:27Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "229a1bb3203d7194",
@@ -520,7 +1007,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T05:27:32Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "ed747f730564a19a",
@@ -596,7 +1083,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T05:01:31Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "02d8e3fd94ad8c6e",
@@ -620,7 +1107,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-06T04:49:00Z",
-      "collected_at": "2026-12-06T09:51:48Z"
+      "collected_at": "2026-12-06T10:51:10Z"
     },
     {
       "id": "e67cd04658006e2c",
@@ -739,7 +1226,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -761,7 +1248,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "555551834c115432",
@@ -811,13 +1298,13 @@
         "area:auth"
       ],
       "published_at": "2026-12-05T23:12:01Z",
-      "collected_at": "2026-12-06T09:51:48Z"
+      "collected_at": "2026-12-06T10:51:10Z"
     },
     {
       "id": "66965884132b0813",
       "title": "5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80djZOVkR3SkpTMGI2ZUlMYTJ1RmdFQ3hlSjJXVGphMUJNanpaQ29IWDFmanY3b3lJZ0hsc003M3czWWxZcHFMU0pyRFlHRmZEbzNFdmNqX2xKaWxCVGYtZWx2QjdRMEZ0eUN3dXdXSDM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bG1INkFEcGJNekY1OWFxRUlYM0xycXpleHBfVUw1OFE2MDNqNjB5bnlqOWxvMTBCRkYwcTJ6WUJsVFVPYTRRR0pIQzY4b0RLcGNKbUl3ZTVHZ2JxcmRkVTNpWE1Vdw?oc=5",
       "source_type": "x",
       "source_name": "X.com",
       "author": "",
@@ -833,7 +1320,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -880,7 +1367,7 @@
       "engagement": 23,
       "tags": [],
       "published_at": "2026-12-05T22:38:15Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "800bd1f6df0ab2bf",
@@ -902,7 +1389,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -1001,7 +1488,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "abb26d73a055ef2a",
@@ -1732,7 +2219,7 @@
       "engagement": 25,
       "tags": [],
       "published_at": "2026-12-05T12:52:28Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "5f4ed567d7512a96",
@@ -1878,10 +2365,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 19,
+      "engagement": 20,
       "tags": [],
       "published_at": "2026-12-05T12:07:23Z",
-      "collected_at": "2026-12-06T09:51:53Z"
+      "collected_at": "2026-12-06T10:51:17Z"
     },
     {
       "id": "451d2c7dd2c9ea0f",
@@ -2027,7 +2514,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -2778,31 +3265,6 @@
       "collected_at": "2026-12-05T08:59:52Z"
     },
     {
-      "id": "c1ab05e335092b21",
-      "title": "#56346 [bug] Persistent server_is_overloaded (HTTP 200, in-stream) on Codex official channel — Plus plan, ~30% of requests, all models",
-      "summary": "What happened Since 2026-10-21, the official Codex channel (https://chatgpt.com/backend-api/codex/responses) intermittently rejects requests with server_is_overloaded, surfaced in the desktop app as the misleading message \"Selected model is at capacity. Please try a different model.\" The rejection happens inside the SSE body — HTTP status is always 200. Raw in-stream error: En…",
-      "url": "https://github.com/openai/codex/issues/56346",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "zsan60465-code",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 12,
-      "tags": [
-        "bug",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-04T21:57:47Z",
-      "collected_at": "2026-12-05T00:48:54Z"
-    },
-    {
       "id": "90f30855bafada23",
       "title": "#65529 [Windows][Pro 100] Weekly Codex usage rose 19 points in under 7 hours on GPT-6.2 Sol Medium / Standard configured",
       "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 (installed OpenAI.Codex MSIX package version) What subscription do you have? ChatGPT Pro 100 (personal subscription, as reported by the account holder) What platform is your computer? Windows 11 25H2, build 26200.7462; Codex Desktop What issue are you seeing? Summary On December 3, 2026, m…",
@@ -2881,32 +3343,6 @@
         "connectivity"
       ],
       "published_at": "2026-12-04T21:35:25Z",
-      "collected_at": "2026-12-04T22:42:08Z"
-    },
-    {
-      "id": "b7e331b3b9ba86dc",
-      "title": "#53569 [Bug] Frequent \"Selected model is at capacity\" errors across Codex Desktop, Web, and CLI despite sufficient quota",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex 26.1007.30912 What subscription do you have? pro $200 What platform is your computer? Darwin 24.5.0 arm64 arm What issue are you seeing? [Bug] Frequent \"Selected model is at capacity\" errors across Codex Desktop, Web, and CLI despite sufficient quota Since October 9, 2026, I have been experiencing f…",
-      "url": "https://github.com/openai/codex/issues/53569",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "charleswang916",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 47,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-04T21:32:02Z",
       "collected_at": "2026-12-04T22:42:08Z"
     },
     {
@@ -3018,33 +3454,6 @@
       "collected_at": "2026-12-04T21:42:32Z"
     },
     {
-      "id": "c856b09a976a9c29",
-      "title": "#41790 Repeated \"Selected model is at capacity\" errors interrupting Codex tasks on ChatGPT Pro",
-      "summary": "What issue are you seeing? I am a ChatGPT Pro user using the latest Codex app. Starting today, August 31, 2026, Codex has repeatedly shown the following error: \"Selected model is at capacity. Please try a different model.\" This is happening very frequently during normal agent tasks even though I still have plenty of usage remaining. In one single task lasting about 15 minutes,…",
-      "url": "https://github.com/openai/codex/issues/41790",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "gucheng2020-svg",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 59,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-04T20:54:59Z",
-      "collected_at": "2026-12-04T21:42:32Z"
-    },
-    {
       "id": "0d959f04f0f5643c",
       "title": "#65765 [IDE Extension] Restore the status bar icon with quick access to usage limits",
       "summary": "What variant of Codex are you using? VS Code 1.149.0 + Codex OpenAI’s coding agent 26.51123.101703 What feature would you like to see? Please restore the Codex status bar icon and its quick menu in the VS Code extension, at least as an optional setting. Previously, the status bar provided convenient access to usage limits. Now this information is hidden inside the “Work locall…",
@@ -3088,7 +3497,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -3136,7 +3545,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:46:56Z",
-      "collected_at": "2026-12-06T08:52:40Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "39850f8637bde636",
@@ -3410,7 +3819,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -3486,32 +3895,6 @@
       "tags": [],
       "published_at": "2026-12-04T15:10:34Z",
       "collected_at": "2026-12-05T02:23:17Z"
-    },
-    {
-      "id": "8a07a136c7103b1e",
-      "title": "#59088 Codex returns \"Selected model is at capacity\" across all models despite available Pro 200 quota",
-      "summary": "What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? All available model families and models, including GPT-6.1 Sol, GPT-5.6 Terra, and other available models across different model families. What platform is your computer? Linux 5.4.250.bsk.9-amd64 x86_64 unknown What terminal emulator and version a…",
-      "url": "https://github.com/openai/codex/issues/59088",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "QIFENGA",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 7,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "CLI"
-      ],
-      "published_at": "2026-12-04T14:39:39Z",
-      "collected_at": "2026-12-04T19:55:10Z"
     },
     {
       "id": "8162259d94293921",
@@ -3708,7 +4091,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -4307,7 +4690,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "022d9601727444f6",
@@ -4601,7 +4984,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -4669,7 +5052,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -4788,7 +5171,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -4809,7 +5192,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -4878,7 +5261,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -5047,7 +5430,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -5089,7 +5472,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "765facf680110589",
@@ -5719,7 +6102,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "37949065c048b460",
@@ -5823,7 +6206,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -5946,7 +6329,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "bc1c0e482450566a",
@@ -5969,7 +6352,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:50:14Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -5992,7 +6375,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -6135,7 +6518,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T08:00:00Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "36e80075d5a2039a",
@@ -6627,7 +7010,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "2785de39052cfc44",
@@ -6671,7 +7054,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-06T09:51:47Z"
+      "collected_at": "2026-12-06T10:51:09Z"
     },
     {
       "id": "aff345c38419aae4",
@@ -6836,7 +7219,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T23:35:18Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "cd0b83b41e68dd15",
@@ -6948,7 +7331,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T19:04:26Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "20e8e1f26dd2e3da",
@@ -7037,7 +7420,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T17:45:24Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "d011b5d0ecaf86ae",
@@ -7176,7 +7559,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:50:01Z",
-      "collected_at": "2026-12-06T09:51:42Z"
+      "collected_at": "2026-12-06T10:51:05Z"
     },
     {
       "id": "d445d6b6fbb27799",
@@ -7283,7 +7666,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T14:46:41Z",
-      "collected_at": "2026-12-06T09:51:58Z"
+      "collected_at": "2026-12-06T10:51:22Z"
     },
     {
       "id": "a20ff453aad15cda",
@@ -7393,7 +7776,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T13:30:00Z",
-      "collected_at": "2026-12-06T09:51:45Z"
+      "collected_at": "2026-12-06T10:51:07Z"
     },
     {
       "id": "1341f0952f21be03",
@@ -7466,343 +7849,6 @@
       "tags": [],
       "published_at": "2026-12-02T12:15:00Z",
       "collected_at": "2026-12-06T01:00:17Z"
-    },
-    {
-      "id": "3290b3425601eee4",
-      "title": "Antigravity usage was absolutely goated Nov 21–23. Now the quota disappears instantly. Same product. Same coding work. Completely different economics. Here’s what I’m seeing: 1. The baseline drain ju…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44NklvVU5LU3NmUkJWS1VmdTNvaERTSUR2QmxPM0x0TzB1Uy0wME0td3lKRFpld0ZIdDAwakpORjFLN01wSE9fYy00ZEY1ajhrV3JfSVpQWUtPb2NfTVBUdmItYnNyQQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T11:39:00Z",
-      "collected_at": "2026-12-02T17:29:10Z"
-    },
-    {
-      "id": "58ed5dd8a94686da",
-      "title": "#65233 usage is disappearing in 5 min",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.6357.0 What subscription do you have? plus What platform is your computer? win What issue are you seeing? Before starting this conversation, I had 100% of my Codex usage allowance remaining. After just 5 minutes and 58 seconds of activity in a single conversation, Codex exhausted my entire usage l…",
-      "url": "https://github.com/openai/codex/issues/65233",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Extra125",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-02T11:36:47Z",
-      "collected_at": "2026-12-02T17:29:13Z"
-    },
-    {
-      "id": "2476ff2a6aebe531",
-      "title": "#65227 usage Issues",
-      "summary": "What version of Codex CLI is running? 0.171.0-alpha.13.2 What subscription do you have? plus Which model were you using? gpt 6.1 sol, gpt astra 6.1 , gpt astra 6.2, gpt astra 6.2 sol What platform is your computer? Darwin 27.2.0 arm64 arm What terminal emulator and version are you using (if applicable)? terminal Codex doctor report What issue are you seeing? Subject: Codex Usa…",
-      "url": "https://github.com/openai/codex/issues/65227",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Mavi2902",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "CLI"
-      ],
-      "published_at": "2026-12-02T11:16:44Z",
-      "collected_at": "2026-12-02T15:22:34Z"
-    },
-    {
-      "id": "83ec9bfbaf6dfe09",
-      "title": "好几个 google 账号的 gemini ai pro 会员掉了。",
-      "summary": "在闲鱼上找人冲的那种 gemini ai pro 会员，这几天好几个账号都陆续掉了会员。 你们有这种情况吗？ 感觉剩下的 1 个也危险了。",
-      "url": "https://www.v2ex.com/t/1261673",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 程序员",
-      "author": "sn0wdr1am",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 13,
-      "tags": [],
-      "published_at": "2026-12-02T10:16:53Z",
-      "collected_at": "2026-12-02T15:00:01Z"
-    },
-    {
-      "id": "e7d3039c12c793ad",
-      "title": "#107432 [BUG] OAuth login still issued with rateLimitTier default_claude_max_5x after upgrading to Ultra; fresh sign-in doesn't fix it; weekly limit still Max 5x",
-      "summary": "After a mid-week plan upgrade from Max 5x to Ultra, the OAuth login that Claude Code receives is still issued with the old Max 5x tier. A fresh sign-out and sign-in does not change it. The account profile shows the new tier at the same time. Non-secret fields read on 5 Nov 2026 at about 03:16 UTC, after signing out of the desktop app and back in: | Source | Field | Value | |--…",
-      "url": "https://github.com/anthropics/claude-code/issues/107432",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "parveensamplay99-ship-it",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 8,
-      "tags": [
-        "bug",
-        "platform:windows",
-        "area:cost",
-        "area:auth",
-        "stale"
-      ],
-      "published_at": "2026-12-02T10:10:00Z",
-      "collected_at": "2026-12-02T15:22:31Z"
-    },
-    {
-      "id": "86411bd958ea3f93",
-      "title": "Codex is getting another usage reset tomorrow 🔥 ​ OpenAI says the previous reset is complete, and the next one will happen by the end of the day tomorrow",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yU2FvT3E1djFSdG9Jelc3R0hLdnNWbHlzZ2xjM2tGU2RxRXNRRlpoN2VxUHFkUmNGWXRqaXhjcV9tVFZEa25FdDRJbV9yS1d3c0xkU0Rmb3AtSnZxaFVBVnhENkk?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "reset"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T10:05:28Z",
-      "collected_at": "2026-12-06T09:51:45Z"
-    },
-    {
-      "id": "875af3241e822b52",
-      "title": "@OpenAI @OpenAIDevs @thsottiaux Feature request: Configurable usage reserves for Codex CLI Goals. With the rollout of shared usage limits across ChatGPT and Codex, users need a simple way to preserve…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FRWxqa2FMWUVKQU4yTkZDV0ZHVDZzLV9TbU13OWxtWEFXWWNPRU5sV2VyYy1LQVN0LWQzYTJhYkwyQzctUzZrNVZZWkJ0RHVLWDZlay0ybVF4UVRRQkFDUFhLbw?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T09:54:14Z",
-      "collected_at": "2026-12-06T09:51:45Z"
-    },
-    {
-      "id": "13299149863cf56e",
-      "title": "i used up claude code ultra usage in 5 days. time to use my last weekly reset, which expires in a few days anyway.",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iMzM0MWdmeFVDOTJLZ1pRX1Y0QUVsU1pJempLQjdXUUtuZU1PbUZMTUlnalk0QmdWbU1uR3RWSnRjLXd4anYySTZjMVl4Wllud2V3a1ludjlzbnRLU2l3?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T09:47:37Z",
-      "collected_at": "2026-12-06T09:51:42Z"
-    },
-    {
-      "id": "f0ab736c2ceaa5a9",
-      "title": "OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch - UA.NEWS",
-      "summary": "OpenAI向ChatGPT Plus订阅用户开放Dots代理——TechCrunch UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHc0THlzVDlXWkl0bl9KUlV6aGhyNi1TZF9EUFE5WHM3YWd6Qms2VHI3akg5cEhzTlhMVWM0U2xteDBUcUlpdHJTNGNla3NLRFJmWG85NHRwM3ZteEZtSVpBbm5CbmxoTkRkdWVrMFJjOFJrRWVzOFd5ZDJJZXZPTEw1Mll2M05uOFlvMUhnbThTejEwMUVLMVR0WWYzamRYZ1hmeFpZd2tHQ011bFE?oc=5",
-      "source_type": "news",
-      "source_name": "UA.NEWS",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T09:00:00Z",
-      "collected_at": "2026-12-06T09:51:58Z"
-    },
-    {
-      "id": "c8865c9a1ff19f9a",
-      "title": "Tibo Confirmed the first global Codex quota RESET has just finished rolling out, and OpenAI is already giving everyone ANOTHER RESET TOMORROW EOD! Meanwhile, Google reset Gemini quotas for all Antigr…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ck82TThrVjl6ZUt4X0lOS3VsSGJ6U3JwQUJTamQ2ai1aamkxeWUyVXE5TUotbnNuOVhYUkh2VzN3MU1ROWxWTWJ6ZXVXWnRaMm1nNk9qbEFRYWk0bWln?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T07:21:03Z",
-      "collected_at": "2026-12-03T18:44:15Z"
-    },
-    {
-      "id": "cd838b9b059f7b72",
-      "title": "Gemini 的 Pro 用量情况怎么样？",
-      "summary": "GPT Plus 6.2 sol high 现在 5 小时大概有 40m-50m，查 bug 小改动就够用，要开始实现功能时就只能跑 2-3 个任务就拉闸了。现在都不敢让 sol 直接实现了，只能让他规划和出提示词，公司给的 deepseek flash 去实现，再丢回 codex review，哪怕这样 5h 额度也是 2 小时拉闸。 最近开发任务多了，可能要双持订阅才行，看下是不是开个 gemini pro。 gemini pro 的 neon 5h 能跑多少量呢？开了个 plus 只能用 hydrogen，周额度实现了一个功能就用完了，不过体感不错，160tokens 速度，写出来的东西也可以。更好奇 neon 的效果了。",
-      "url": "https://www.v2ex.com/t/1261595",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 程序员",
-      "author": "kerwin1874",
-      "products": [
-        "codex",
-        "gemini"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 56,
-      "tags": [],
-      "published_at": "2026-12-02T07:04:10Z",
-      "collected_at": "2026-12-03T06:52:48Z"
-    },
-    {
-      "id": "2d8f868317da2ba2",
-      "title": "Codex just did a global usage reset. And another one tomorrow, \"by EOD\". Half my timeline is celebrating like it's payday :) It's basicallyyyy a slot machine: - Limits got tighter a week ago - Then a…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FOWk0MTdNZUMxSDZYT0VzOTV2MDl4ZkwxLWlxQ0pKMU5ZZWFoQWd3ZXZLWjdaTGh5ajJOcFdfV09qVlhMbmpyM1ZXTUtod3JTNkdNZ2xJR21UQVE2ZlVya1dDQ0ROdw?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "reset"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T06:53:04Z",
-      "collected_at": "2026-12-06T09:51:45Z"
-    },
-    {
-      "id": "2e57978da96acc63",
-      "title": "ChatGPT Plus用户质疑额度消耗过快：文件分析7分钟耗掉25% - 디지털투데이",
-      "summary": "ChatGPT Plus用户质疑额度消耗过快：文件分析7分钟耗掉25% 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1NvSXVhbnZsbHAweGI5ZEVFSURqMTc0R3JvN2t5WnZVLUMzT3hCbHZEdlNuaG5LUHM2eERteUxpQ2tEUEJLYUJobGQ4QVpiQzNRZktQSWlYWTItRXF6OGkzb09lVml3am5feWNqMzgwRDJuWXd3VU52TjdydnliSXBxMndvcy1hSVFNb0Y0a19NQjJaSG9tenBjMF9FdWFvS2VHSThoVnhuTGxUX1phQktzZDFOU2cz?oc=5",
-      "source_type": "news",
-      "source_name": "디지털투데이",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T05:53:00Z",
-      "collected_at": "2026-12-06T09:51:58Z"
-    },
-    {
-      "id": "d41b7a05ad726883",
-      "title": "claude users, thank me later a step by step guide to get Claude PRO for free in 2026 no credit card. no subscription you're welcome 🫶🏼",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tOUlCUTVqRUtEaUgtYWNNM0pjSWwycHBPWXFTRHVRQ3ZaOEVyTFVXNmg0REdJWFR5bHJFbmlrV2x6TUZCUXdKTTh4dE1zQUZLeWZRcGIxYjdSREtM?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-02T05:42:37Z",
-      "collected_at": "2026-12-03T14:20:45Z"
-    },
-    {
-      "id": "9e14ca58155d553a",
-      "title": "[Claude Status · resolved] Delays in the arrival of purchased Claude credits",
-      "summary": "The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.",
-      "url": "https://stspg.io/k6j638b4nthq",
-      "source_type": "status",
-      "source_name": "Claude Status",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "resolved",
-        "minor"
-      ],
-      "published_at": "2026-12-02T05:10:19Z",
-      "collected_at": "2026-12-06T09:51:52Z"
     }
   ]
 }
