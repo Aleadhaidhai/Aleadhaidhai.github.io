@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:52:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:47:09 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
+      <link>https://github.com/openai/codex/issues/65696</link>
+      <guid isPermaLink="false">79f1a815d7c86956</guid>
+      <pubDate>Sun, 06 Dec 2026 14:42:30 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64086 [REGRESSION][GPT-6.2][ChatGPT Work][Plus] Severe Context Continuity Degradation, Instruction Compliance Failures and Abnormal Token Consumption</title>
+      <link>https://github.com/openai/codex/issues/64086</link>
+      <guid isPermaLink="false">98f4c77e438f68fa</guid>
+      <pubDate>Sun, 06 Dec 2026 14:40:44 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 1. Environment - Subscription: ChatGPT Plus - Model: GPT-6.2 - Platforms: ChatGPT Desktop and ChatGPT Work - Operating system: Windows 11 Professional - Usage profile: Advanced software engineering, cybersecurity, technical documentation, web development and long-running projects - Memory: Enabled - Persistent custom instructions: Enabled - Report date: November 26, 2026 - Cod…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sun, 06 Dec 2026 14:40:39 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #24182 Feature request: Show 5-hour and weekly usage limits persistently in the Chatgpt/Codex app</title>
+      <link>https://github.com/openai/codex/issues/24182</link>
+      <guid isPermaLink="false">1ebeb27b8aa5aadc</guid>
+      <pubDate>Sun, 06 Dec 2026 14:22:07 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Feature request Please add a persistent place in the Codex App UI to show current usage information, instead of requiring users to open Settings specifically to check it. Motivation Usage is something users may want to monitor while working, especially during longer sessions. Having it only available under Settings makes it harder to keep an eye on consumption and can interrup…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/38335</link>
+      <guid isPermaLink="false">7c9ff281dca05536</guid>
+      <pubDate>Sun, 06 Dec 2026 14:17:55 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114399 [Bug] Ultra plan Fable weekly limit exhausted in ~1 day vs. 48h prior week; Limit resets missing</title>
       <link>https://github.com/anthropics/claude-code/issues/114399</link>
@@ -203,13 +238,6 @@
       <description>分类: quota | 严重度: high | Bug Description Unexpected rapid increase in both the 5‑hour usage limit and the weekly usage limit - At the start of this session, the 5‑hour context usage indicator was approximately 20%. While working normally for about 20 minutes, the usage percentage began increasing unusually fast — jumping in increments of 5–10% every ~2 minutes. Within that short period, the indicator…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sun, 06 Dec 2026 09:47:29 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
       <title>[claude-code][X.com] You can now use your existing Claude Code subscription with the @laravel AI SDK. This makes it even easier to start building something with the newly released Laravel Converse and Agent Kit packages…</title>
       <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FOWdxOVVTRVVWZ2FMNDV4STB3Si10ckdydXZsYlJIcXZ0UUI1UUY3UGUxN2d2Tzhmdk9lUU8tUTdUZXBGSTNHMmwzRkJXZzlfQlZSWi1IQ2F2dVM1aEZ3Rm4zZw?oc=5</link>
       <guid isPermaLink="false">4ed786086b1b658c</guid>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">af2d1fd5e766d239</guid>
       <pubDate>Sun, 06 Dec 2026 01:32:17 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users https://t.co/bToxvYkQRj by @technacity</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][X.com] All on one Claude Code, Codex, and Grok Bot subscription</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE84XzhNMzljVmR3RGxtQ2paZ0F4b0NnVGJLbnliRk8zYUFXazEyOXNQcjZuX0ZCR1R4QVZCMEEyQ3ZSX2cxSDZwQnZrRFh5bGZ2cGNDWWdNLTVLOFRKQTVEc0JKVV8?oc=5</link>
-      <guid isPermaLink="false">fd15345731bdac71</guid>
-      <pubDate>Sun, 06 Dec 2026 00:29:53 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | All on one Claude Code, Codex, and Grok Bot subscription</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65954 Request to Restore Separate ChatGPT and Codex Usage Limits — The New Shared Usage Policy Is Unacceptable for Professional Users</title>
-      <link>https://github.com/openai/codex/issues/65954</link>
-      <guid isPermaLink="false">555551834c115432</guid>
-      <pubDate>Sat, 05 Dec 2026 23:43:41 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | I am writing to express my serious dissatisfaction with OpenAI&#x27;s recent changes to the usage limit system, particularly the decision to combine ChatGPT and Codex into a shared usage allowance. As a business owner and a paying ChatGPT Plus subscriber, I have integrated OpenAI&#x27;s products deeply into my company&#x27;s daily operations. ChatGPT and Codex are not simply experimental too…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114296 Credit balance is too low</title>
-      <link>https://github.com/anthropics/claude-code/issues/114296</link>
-      <guid isPermaLink="false">c3ac971f803e3260</guid>
-      <pubDate>Sat, 05 Dec 2026 23:12:01 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Bug Description /doctor output Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.160 - Feedback ID: 85f9de8e-bee6-4d3b-9ff4-6b78b72f0d08 Errors</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</title>
-      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTE80djZOVkR3SkpTMGI2ZUlMYTJ1RmdFQ3hlSjJXVGphMUJNanpaQ29IWDFmanY3b3lJZ0hsc003M3czWWxZcHFMU0pyRFlHRmZEbzNFdmNqX2xKaWxCVGYtZWx2QjdRMEZ0eUN3dXdXSDM?oc=5</link>
-      <guid isPermaLink="false">66965884132b0813</guid>
-      <pubDate>Sat, 05 Dec 2026 23:01:15 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday.</description>
     </item>
   </channel>
 </rss>
