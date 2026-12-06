@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:51:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:46:21 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #97727 [BUG] Max subscriber: web/desktop login redirected to claude.ai/onboarding (&quot;create account&quot;) for existing account; mobile apps work — no human response for 7 days</title>
+      <link>https://github.com/anthropics/claude-code/issues/97727</link>
+      <guid isPermaLink="false">d011b5d0ecaf86ae</guid>
+      <pubDate>Sun, 06 Dec 2026 11:32:40 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Summary Since 2026-09-18, logging in to my existing Claude Max account from any Windows PC path (claude.ai in Chrome, Chrome incognito, VPN on/off, and the Claude desktop app for Windows) verifies my email successfully but then redirects to https://claude.ai/onboarding (&quot;Let&#x27;s create your account&quot;). The same email logs in normally on the iOS app (iPhone, iPad) and the Android…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64103 Severe Codex Desktop Performance Degradation and Repeated Capacity Errors Despite No Account Rate Limits</title>
+      <link>https://github.com/openai/codex/issues/64103</link>
+      <guid isPermaLink="false">3dfaec4584bd53fc</guid>
+      <pubDate>Sun, 06 Dec 2026 11:05:32 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.11515 What subscription do you have? ChatGPT Plus What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Since November 24, 2026, I have been experiencing severe and persistent performance degradation when using GPT-6.2-sol in Codex within the ChatGPT desk…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64618 [Windows][Codex Desktop] Repeated capacity errors and server-directed 329–359s retry delays despite available Plus quota, reproduced over native HTTP/SSE</title>
+      <link>https://github.com/openai/codex/issues/64618</link>
+      <guid isPermaLink="false">f2809b652893634f</guid>
+      <pubDate>Sun, 06 Dec 2026 10:59:53 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 x64 - Subscription: ChatGPT Plus - Codex Desktop version: 26.1120.50957 - Windows package version: 26.1120.6357.0 - Desktop embedded Codex core: 0.171.0-alpha.13.2 - Standalone Codex CLI: 0.164.0 - Affected models: gpt-6.2-sol (High reasoning), gpt-6-luna (Low and Medium reasoning) - Service tier: Default - Authentication: ChatGPT subscription - Ne…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #55305 [Windows][ChatGPT subscription] Persistent model-at-capacity errors across fresh sessions while API provider works in same Codex client</title>
+      <link>https://github.com/openai/codex/issues/55305</link>
+      <guid isPermaLink="false">f1a62f2c0d0331bc</guid>
+      <pubDate>Sun, 06 Dec 2026 10:48:26 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (from About Codex)? Exact version not independently confirmed. Codex Desktop on Windows 11. What subscription do you have? ChatGPT Plus, with remaining Codex usage allowance shown in the UI. What platform is your computer? Windows 11. What issue are you seeing? Starting October 19, 2026, at approximately 14:00 (UTC+8), Codex Desktop…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #46149 Codex models repeatedly return &quot;Selected model is at capacity&quot; / &quot;servers are currently overloaded&quot; on ChatGPT Pro account with usage remaining</title>
       <link>https://github.com/openai/codex/issues/46149</link>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">4b293c90fa564eea</guid>
       <pubDate>Sat, 05 Dec 2026 22:06:47 +0000</pubDate>
       <description>分类: quota | 严重度: high | When a session usage limit terminates a foreground subagent, the Agent tool returns a successful tool result. The transcript records toolUseResult.status: &quot;completed&quot; and omits is_error, so the UI renders the killed agent as &quot;Done&quot; alongside its tool-use and token counts. This contradicts the documented behavior in sub-agents.md: Foreground: if a rate limit, overload, or serve…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDcjJXSlVPMTFNdVl1MU16RVdaVElRdGxPSHE5bDFrQU1CRkxPeHFJc0lSdDBDelRkajBoUFBoa2oxUXhyOWxHakFYZmV1eVR3a0xBcWpSMUJQaGNVV2kxWg?oc=5</link>
-      <guid isPermaLink="false">235a055658379ffb</guid>
-      <pubDate>Sat, 05 Dec 2026 22:05:13 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Antigravity is growing quickly, just hit 5 million weekly active users 🚀 Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #103648 [BUG] Expired subscription login silently falls back to ant CLI Console credentials, billing per-token</title>
-      <link>https://github.com/anthropics/claude-code/issues/103648</link>
-      <guid isPermaLink="false">abb26d73a055ef2a</guid>
-      <pubDate>Sat, 05 Dec 2026 21:04:23 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | When the subscription (/login) token expires, Claude Code CLI silently falls back to the ant CLI&#x27;s Console OAuth credentials in ~/.config/anthropic/credentials/default.json instead of asking the user to log in again. From that moment, all usage is billed per token to the Console org, not the Max subscription. Nothing in the UI says so. Evidence, claude auth status --text: With…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58653 ChatGPT Plus 1-month free trial: UPI checkout always fails with &quot;Payment was not approved&quot; (₹0 authorization not supported by UPI); card succeeds</title>
-      <link>https://github.com/openai/codex/issues/58653</link>
-      <guid isPermaLink="false">0bc9fb7e02fbba40</guid>
-      <pubDate>Sat, 05 Dec 2026 20:49:44 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What issue are you seeing? Claiming the 1-month free trial in India is impossible with UPI. The trial checkout presents UPI as a payment method, but selecting it always fails with &quot;Payment was not approved&quot;. Card works for the same trial. Two details that separate this from a generic decline: 1. Card succeeds, UPI never does. A card is accepted for the ₹0 trial authorization,…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #63859 [Billing] Unable to upgrade Google Play Plus subscription to Pro – Unsupported subscription processor</title>
-      <link>https://github.com/openai/codex/issues/63859</link>
-      <guid isPermaLink="false">fa48a84e07da7683</guid>
-      <pubDate>Sat, 05 Dec 2026 20:20:07 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | What issue are you seeing? My ChatGPT Plus subscription is billed through Google Play (US region). Every available ChatGPT Pro tier fails to upgrade. - Android: The app shows “Purchase unsuccessful” without opening the Google Play payment confirmation screen. - Web: The upgrade also fails. The upgrade preview request returns HTTP 400 with the response {&quot;detail&quot;:&quot;Unsupported su…</description>
     </item>
   </channel>
 </rss>
