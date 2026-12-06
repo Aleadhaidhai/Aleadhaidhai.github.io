@@ -5,7 +5,7 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:22:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:19:42 +0000</lastBuildDate>
     <item>
       <title>[codex][GitHub · openai/codex] #58477 Explicit CODEX_HOME enables additional UserPromptSubmit hook due to path-keyed state, and CLI reports uncached tokens as total</title>
       <link>https://github.com/openai/codex/issues/58477</link>

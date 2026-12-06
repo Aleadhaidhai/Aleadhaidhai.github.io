@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:22:50Z",
+  "generated_at": "2026-12-06T18:19:42Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 95,
+    "last_24h": 94,
     "by_product": {
       "claude-code": 117,
       "codex": 182,
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-06T17:22:45Z",
+      "updated_at": "2026-12-06T18:18:41Z",
       "active_incidents": 0
     }
   },
@@ -73,13 +73,17 @@
       "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
     },
     "x_gnews": {
-      "status": "ok",
-      "count": 56,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "claude-code: HTTP Error 503: Service Unavailable",
+        "codex: HTTP Error 503: Service Unavailable",
+        "gemini: HTTP Error 503: Service Unavailable"
+      ]
     },
     "github_issues": {
       "status": "ok",
-      "count": 37,
+      "count": 28,
       "errors": []
     },
     "official_status": {
@@ -98,9 +102,12 @@
       "errors": []
     },
     "tech_news": {
-      "status": "ok",
-      "count": 32,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "en: HTTP Error 503: Service Unavailable",
+        "zh: HTTP Error 503: Service Unavailable"
+      ]
     }
   },
   "items": [
@@ -129,7 +136,7 @@
         "config"
       ],
       "published_at": "2026-12-06T17:20:27Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "55f9cb3e1406b35b",
@@ -155,7 +162,7 @@
         "app-server"
       ],
       "published_at": "2026-12-06T17:19:00Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "b91695ce8fcb0c9e",
@@ -182,7 +189,7 @@
         "session"
       ],
       "published_at": "2026-12-06T17:09:31Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "fda6d6abff4e25cd",
@@ -210,7 +217,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T16:56:37Z",
-      "collected_at": "2026-12-06T17:22:43Z"
+      "collected_at": "2026-12-06T18:18:38Z"
     },
     {
       "id": "436180b0dcbe606e",
@@ -235,7 +242,7 @@
         "app"
       ],
       "published_at": "2026-12-06T16:45:54Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "958e3a85c98a6b9d",
@@ -262,7 +269,7 @@
         "app"
       ],
       "published_at": "2026-12-06T16:45:45Z",
-      "collected_at": "2026-12-06T17:22:43Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "918fa9535570dbc7",
@@ -289,7 +296,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T16:20:46Z",
-      "collected_at": "2026-12-06T17:22:43Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "aca1fad107322d62",
@@ -340,7 +347,7 @@
         "app"
       ],
       "published_at": "2026-12-06T15:52:30Z",
-      "collected_at": "2026-12-06T17:22:43Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "1990cf3dfa2bca0b",
@@ -366,7 +373,7 @@
         "area:api"
       ],
       "published_at": "2026-12-06T15:35:17Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:36Z"
     },
     {
       "id": "8537068270feb03c",
@@ -391,7 +398,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T15:32:34Z",
-      "collected_at": "2026-12-06T17:22:43Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -437,7 +444,7 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 5,
       "tags": [
         "bug",
         "model-behavior",
@@ -446,7 +453,7 @@
         "memory"
       ],
       "published_at": "2026-12-06T14:40:44Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "1ebeb27b8aa5aadc",
@@ -471,7 +478,7 @@
         "app"
       ],
       "published_at": "2026-12-06T14:22:07Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:37Z"
     },
     {
       "id": "7c9ff281dca05536",
@@ -497,7 +504,7 @@
         "regression"
       ],
       "published_at": "2026-12-06T14:17:55Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:36Z"
     },
     {
       "id": "c17bb377136e00e2",
@@ -524,7 +531,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-06T13:44:27Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:36Z"
     },
     {
       "id": "2d4f0c53d1ff8d30",
@@ -605,7 +612,7 @@
         "area:desktop"
       ],
       "published_at": "2026-12-06T12:09:01Z",
-      "collected_at": "2026-12-06T17:22:41Z"
+      "collected_at": "2026-12-06T18:18:35Z"
     },
     {
       "id": "659daf2917b1231e",
@@ -653,7 +660,7 @@
       "engagement": 7,
       "tags": [],
       "published_at": "2026-12-06T11:58:00Z",
-      "collected_at": "2026-12-06T17:22:46Z"
+      "collected_at": "2026-12-06T18:18:42Z"
     },
     {
       "id": "d011b5d0ecaf86ae",
@@ -676,7 +683,7 @@
         "invalid"
       ],
       "published_at": "2026-12-06T11:32:40Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:36Z"
     },
     {
       "id": "3dfaec4584bd53fc",
@@ -1116,10 +1123,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 1,
+      "engagement": 2,
       "tags": [],
       "published_at": "2026-12-06T10:44:43Z",
-      "collected_at": "2026-12-06T17:22:46Z"
+      "collected_at": "2026-12-06T18:18:42Z"
     },
     {
       "id": "bd61a37468f746c7",
@@ -1140,7 +1147,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-06T10:36:58Z",
-      "collected_at": "2026-12-06T17:22:46Z"
+      "collected_at": "2026-12-06T18:18:42Z"
     },
     {
       "id": "9f94c3a9cd1d9efe",
@@ -1169,7 +1176,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T10:08:21Z",
-      "collected_at": "2026-12-06T17:22:41Z"
+      "collected_at": "2026-12-06T18:18:35Z"
     },
     {
       "id": "5f5a604b096ced81",
@@ -1197,7 +1204,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T10:07:46Z",
-      "collected_at": "2026-12-06T17:22:42Z"
+      "collected_at": "2026-12-06T18:18:35Z"
     },
     {
       "id": "538ee2f0ff993441",
@@ -1832,10 +1839,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 20,
+      "engagement": 21,
       "tags": [],
       "published_at": "2026-12-06T01:52:55Z",
-      "collected_at": "2026-12-06T17:22:46Z"
+      "collected_at": "2026-12-06T18:18:42Z"
     },
     {
       "id": "af2d1fd5e766d239",
@@ -1998,7 +2005,7 @@
       "engagement": 29,
       "tags": [],
       "published_at": "2026-12-05T22:38:15Z",
-      "collected_at": "2026-12-06T17:22:46Z"
+      "collected_at": "2026-12-06T18:18:42Z"
     },
     {
       "id": "800bd1f6df0ab2bf",
