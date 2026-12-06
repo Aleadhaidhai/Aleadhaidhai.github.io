@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:40:28 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
+      <link>https://github.com/openai/codex/issues/65794</link>
+      <guid isPermaLink="false">57d5d334d5fa3734</guid>
+      <pubDate>Sun, 06 Dec 2026 12:35:05 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
+      <link>https://github.com/anthropics/claude-code/issues/113856</link>
+      <guid isPermaLink="false">d66ee87867421af7</guid>
+      <pubDate>Sun, 06 Dec 2026 12:09:01 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66012 [iOS] Codex cloud task usage-limit error appears to show UTC instead of local reset time</title>
+      <link>https://github.com/openai/codex/issues/66012</link>
+      <guid isPermaLink="false">659daf2917b1231e</guid>
+      <pubDate>Sun, 06 Dec 2026 12:02:59 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description When a Codex cloud goal hits the usage limit, its inline error in the ChatGPT iOS app displays a different reset time from both the Work usage-limit screen in the same app and the Codex macOS client. Environment - ChatGPT Plus - ChatGPT for iOS 1.2026.328 (iOS 26.6.2) - Codex on macOS (exact desktop build not recorded) - Device timezone: UTC+10 (Australia/Brisbane)…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] Antigravity 也开始封号了？</title>
+      <link>https://www.v2ex.com/t/1262560</link>
+      <guid isPermaLink="false">41808ab63a900255</guid>
+      <pubDate>Sun, 06 Dec 2026 11:58:00 +0000</pubDate>
+      <description>分类: billing,account | 严重度: high | antigravity 登录之后就提示： 1. 出口 IP 是 US，同一个 IP 登录另外一个谷歌的账号没问题 2. Google 账号是美区的，使用的也是 Google Play 来支付的。账单地址、支付的 profile 等都是 US 的 3. 购买的是一年的 Pro （黑五$99一年的活动） 感觉像封号了似的，有遇到的朋友吗？求思路 附图：</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #97727 [BUG] Max subscriber: web/desktop login redirected to claude.ai/onboarding (&quot;create account&quot;) for existing account; mobile apps work — no human response for 7 days</title>
       <link>https://github.com/anthropics/claude-code/issues/97727</link>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">64ad55aadf34a0c7</guid>
       <pubDate>Sat, 05 Dec 2026 22:38:15 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。 AGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! Testing time! Again 👀</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rU1drWFBFRzFMQ05GbUFtZGN4TFpQUko3M2FSOHROX2t0eWxoQ2Y0OW95ZC1jalZIb3NCeGZFaFNKcHRXWjQtQ3dTSVp0bEZhMmk1NmFERHRnTGtfT1Bmcm8xOHV6UQ?oc=5</link>
-      <guid isPermaLink="false">800bd1f6df0ab2bf</guid>
-      <pubDate>Sat, 05 Dec 2026 22:16:36 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! Testing time! Again 👀</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #97581 You&#x27;ve hit your session limit · resets 6:40pm (Asia/Kuala_Lumpur)</title>
-      <link>https://github.com/anthropics/claude-code/issues/97581</link>
-      <guid isPermaLink="false">fd09ed3e316041e9</guid>
-      <pubDate>Sat, 05 Dec 2026 22:09:22 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Bug Description Claude Pro, macOS, Claude Code 2.1.283. Current 5-hour session is 100% used, weekly usage is only 36%. Usage credits are disabled. /limit-reset returns “A session-limit reset isn’t available right now.” /low-priority returns “Lower-priority mode isn’t available right now.” Environment Info - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.283 - Feedb…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Gemini quota reset for everyone on @antigravity ! Tell us what you are building this weekend 🚧</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yb0NlUUxKc0prVTZrdUtObERqalUyQzRwRHdfS1h2ZmtOOFZJZlh5M1ZxUGhBbEJ0T2kzQy1GcWh2dkxYTG1BemdhZDlOYW1VNnlkVWFrdGJ4d1ozR2cySjZKMWw?oc=5</link>
-      <guid isPermaLink="false">dc87367930a0b58a</guid>
-      <pubDate>Sat, 05 Dec 2026 22:08:58 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Gemini quota reset for everyone on @antigravity ! Tell us what you are building this weekend 🚧</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #82829 [BUG] Usage-limit-terminated subagent is recorded as status: completed and rendered as &quot;Done&quot;</title>
-      <link>https://github.com/anthropics/claude-code/issues/82829</link>
-      <guid isPermaLink="false">4b293c90fa564eea</guid>
-      <pubDate>Sat, 05 Dec 2026 22:06:47 +0000</pubDate>
-      <description>分类: quota | 严重度: high | When a session usage limit terminates a foreground subagent, the Agent tool returns a successful tool result. The transcript records toolUseResult.status: &quot;completed&quot; and omits is_error, so the UI renders the killed agent as &quot;Done&quot; alongside its tool-use and token counts. This contradicts the documented behavior in sub-agents.md: Foreground: if a rate limit, overload, or serve…</description>
     </item>
   </channel>
 </rss>
