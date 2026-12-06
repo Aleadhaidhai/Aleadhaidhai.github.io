@@ -5,7 +5,14 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:32:12 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Sun, 06 Dec 2026 14:49:33 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
       <link>https://github.com/openai/codex/issues/65696</link>
@@ -19,13 +26,6 @@
       <guid isPermaLink="false">98f4c77e438f68fa</guid>
       <pubDate>Sun, 06 Dec 2026 14:40:44 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | 1. Environment - Subscription: ChatGPT Plus - Model: GPT-6.2 - Platforms: ChatGPT Desktop and ChatGPT Work - Operating system: Windows 11 Professional - Usage profile: Advanced software engineering, cybersecurity, technical documentation, web development and long-running projects - Memory: Enabled - Persistent custom instructions: Enabled - Report date: November 26, 2026 - Cod…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sun, 06 Dec 2026 14:40:39 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #24182 Feature request: Show 5-hour and weekly usage limits persistently in the Chatgpt/Codex app</title>

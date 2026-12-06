@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:47:09Z",
+  "generated_at": "2026-12-06T15:32:12Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 91,
+    "last_24h": 89,
     "by_product": {
-      "claude-code": 119,
-      "codex": 181,
+      "claude-code": 118,
+      "codex": 182,
       "gemini": 65
     },
     "by_source": {
-      "x": 51,
+      "x": 52,
       "github": 179,
       "status": 0,
       "hn": 0,
       "v2ex": 70,
-      "news": 20
+      "news": 19
     },
     "by_category": {
       "reset": 42,
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-06T14:47:03Z",
+      "updated_at": "2026-12-06T15:32:07Z",
       "active_incidents": 0
     }
   },
@@ -74,7 +74,7 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 56,
+      "count": 57,
       "errors": []
     },
     "github_issues": {
@@ -99,11 +99,36 @@
     },
     "tech_news": {
       "status": "ok",
-      "count": 32,
+      "count": 31,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "8537068270feb03c",
+      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
+      "url": "https://github.com/openai/codex/issues/58530",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "HoshizoraArchive",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 442,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-06T14:49:33Z",
+      "collected_at": "2026-12-06T15:32:05Z"
+    },
     {
       "id": "79f1a815d7c86956",
       "title": "#65696 Pro account: service_tier priority/ultrafast always served as \"default\" on gpt-6.2-sol (tier entitlement not applied)",
@@ -129,7 +154,7 @@
         "performance"
       ],
       "published_at": "2026-12-06T14:42:30Z",
-      "collected_at": "2026-12-06T14:47:01Z"
+      "collected_at": "2026-12-06T15:32:05Z"
     },
     {
       "id": "98f4c77e438f68fa",
@@ -157,32 +182,7 @@
         "memory"
       ],
       "published_at": "2026-12-06T14:40:44Z",
-      "collected_at": "2026-12-06T14:47:01Z"
-    },
-    {
-      "id": "8537068270feb03c",
-      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
-      "url": "https://github.com/openai/codex/issues/58530",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "HoshizoraArchive",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 441,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-06T14:40:39Z",
-      "collected_at": "2026-12-06T14:47:01Z"
+      "collected_at": "2026-12-06T15:32:05Z"
     },
     {
       "id": "1ebeb27b8aa5aadc",
@@ -207,7 +207,7 @@
         "app"
       ],
       "published_at": "2026-12-06T14:22:07Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "7c9ff281dca05536",
@@ -233,7 +233,7 @@
         "regression"
       ],
       "published_at": "2026-12-06T14:17:55Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:03Z"
     },
     {
       "id": "c17bb377136e00e2",
@@ -260,7 +260,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-06T13:44:27Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:03Z"
     },
     {
       "id": "2d4f0c53d1ff8d30",
@@ -288,7 +288,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T12:49:35Z",
-      "collected_at": "2026-12-06T14:47:01Z"
+      "collected_at": "2026-12-06T15:32:05Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -315,7 +315,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T12:35:05Z",
-      "collected_at": "2026-12-06T14:47:01Z"
+      "collected_at": "2026-12-06T15:32:05Z"
     },
     {
       "id": "d66ee87867421af7",
@@ -341,7 +341,7 @@
         "area:desktop"
       ],
       "published_at": "2026-12-06T12:09:01Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "659daf2917b1231e",
@@ -367,7 +367,7 @@
         "iOS"
       ],
       "published_at": "2026-12-06T12:02:59Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "41808ab63a900255",
@@ -389,7 +389,7 @@
       "engagement": 7,
       "tags": [],
       "published_at": "2026-12-06T11:58:00Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "d011b5d0ecaf86ae",
@@ -412,7 +412,7 @@
         "invalid"
       ],
       "published_at": "2026-12-06T11:32:40Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:03Z"
     },
     {
       "id": "3dfaec4584bd53fc",
@@ -440,7 +440,7 @@
         "performance"
       ],
       "published_at": "2026-12-06T11:05:32Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "f2809b652893634f",
@@ -467,7 +467,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T10:59:53Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "f1a62f2c0d0331bc",
@@ -494,7 +494,7 @@
         "app"
       ],
       "published_at": "2026-12-06T10:48:26Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "7fac27c94fdee43b",
@@ -521,7 +521,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T10:48:22Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "613164c970154287",
@@ -547,7 +547,7 @@
         "app"
       ],
       "published_at": "2026-12-06T10:48:18Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "81bbbb8bb2a78502",
@@ -572,7 +572,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T10:48:14Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "c856b09a976a9c29",
@@ -599,7 +599,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T10:48:11Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:04Z"
     },
     {
       "id": "02be30e3c4828797",
@@ -855,7 +855,7 @@
       "engagement": 1,
       "tags": [],
       "published_at": "2026-12-06T10:44:43Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "bd61a37468f746c7",
@@ -876,7 +876,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-06T10:36:58Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "9f94c3a9cd1d9efe",
@@ -905,7 +905,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T10:08:21Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "5f5a604b096ced81",
@@ -933,7 +933,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T10:07:46Z",
-      "collected_at": "2026-12-06T14:47:00Z"
+      "collected_at": "2026-12-06T15:32:03Z"
     },
     {
       "id": "538ee2f0ff993441",
@@ -959,7 +959,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T10:06:51Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "4ed786086b1b658c",
@@ -980,7 +980,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "75c6e0516adbf758",
@@ -1050,10 +1050,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 0,
+      "engagement": 1,
       "tags": [],
       "published_at": "2026-12-06T08:45:27Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "69c56b9b14514ff2",
@@ -1166,7 +1166,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -1188,7 +1188,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -1210,7 +1210,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -1231,7 +1231,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -1568,10 +1568,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 15,
+      "engagement": 19,
       "tags": [],
       "published_at": "2026-12-06T01:52:55Z",
-      "collected_at": "2026-12-06T08:52:50Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "af2d1fd5e766d239",
@@ -1593,7 +1593,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -1615,7 +1615,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "555551834c115432",
@@ -1687,7 +1687,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -1734,7 +1734,7 @@
       "engagement": 26,
       "tags": [],
       "published_at": "2026-12-05T22:38:15Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-06T15:32:08Z"
     },
     {
       "id": "800bd1f6df0ab2bf",
@@ -1756,7 +1756,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -1855,7 +1855,28 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
+    },
+    {
+      "id": "c608ec0f4bd26617",
+      "title": "🚨 Codex and Plus users !! You might be able to upgrade to ChatGPT Pro 100 for $20 this month. Select Plus accounts are seeing an $80 first-month discount, with unused Plus days prorated off the bill.…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PS1A4YXVJa1FQeE9yeDN1RXloWDEzRnl6VkZsdWdFdkp3MDdCdVY1d0RrUnYtcHJRRDhvUDBPMmp5UmxuaUo1SFFRS0M2X2xwcDMzQ1BfVjJYS2JReHNvbg?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-05T21:32:37Z",
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "abb26d73a055ef2a",
@@ -2855,7 +2876,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -3350,7 +3371,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -3789,7 +3810,7 @@
       "id": "10c2fdb914fa3759",
       "title": "you can keep Claude Code running after you hit your usage limit... but read this before you do it with client work free, open-source tools like Free Claude Code let Claude Code use other AI models in…",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkQlZhU3VsSFhQMk16OHE5WjViQUkydUsyYVBpNVpxcDNGU1hQdnV0TDlMNFFKcGFNLTNOSHFKYVhEZEZITGFCTlVXc3JDUDRjckhydkM0LTFZbGw3dVFNR29RRlVUVkg4LWhDbW5B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85TGJfN3V1dGt2Y0pRYW5vS0lwSXJyZEpNaElmTlkwVXBlT2FObkpYd1VTODFNRUF2UmtxRmRid3R0NmhjbEl3NDYySEFSUERta2FSWm9EWU5hdzZKMzFrWmxzcw?oc=5",
       "source_type": "x",
       "source_name": "X.com",
       "author": "",
@@ -3804,7 +3825,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:46:56Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "39850f8637bde636",
@@ -3952,27 +3973,6 @@
       ],
       "published_at": "2026-12-04T17:43:07Z",
       "collected_at": "2026-12-04T22:42:07Z"
-    },
-    {
-      "id": "0f94004546bf9156",
-      "title": "Anthropic Must Face Claude Max Suit: 5x, 20x Claims [2026] - shattered.io",
-      "summary": "Anthropic Must Face Claude Max Suit: 5x, 20x Claims [2026] shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRl9aS3B0LWJTclBvcEx5ZFlsWUpGTVlQVDhfRGpRNWYxZFF4dVo2UFdnNkFmd24yWTAtT0ZTMFR3MWFqYkYySEJubGdsT1JhTEV2Sm1TWVJEOWE1bTFoWGlzNkt4QlFTNkRoc2JyQ25lcDN6UndUYkUwTHhub0dhR3hSdXBTUQ?oc=5",
-      "source_type": "news",
-      "source_name": "shattered.io",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T17:38:41Z",
-      "collected_at": "2026-12-06T14:47:06Z"
     },
     {
       "id": "d9c36d36061d1f50",
@@ -4318,7 +4318,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -4917,7 +4917,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "022d9601727444f6",
@@ -5211,7 +5211,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -5279,7 +5279,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -5398,7 +5398,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -5419,7 +5419,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -5467,7 +5467,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:51:40Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "d308656dc919130e",
@@ -5488,7 +5488,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -5657,7 +5657,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -5699,7 +5699,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "765facf680110589",
@@ -5921,7 +5921,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T16:59:03Z",
-      "collected_at": "2026-12-06T12:40:14Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "1a303691fe9d932a",
@@ -6329,7 +6329,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "37949065c048b460",
@@ -6433,7 +6433,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -6556,7 +6556,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "bc1c0e482450566a",
@@ -6579,7 +6579,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:50:14Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -6602,7 +6602,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -6745,7 +6745,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T08:00:00Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "36e80075d5a2039a",
@@ -7120,7 +7120,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T02:19:57Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "16d6989e331309b8",
@@ -7237,7 +7237,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "2785de39052cfc44",
@@ -7281,7 +7281,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-06T14:46:59Z"
+      "collected_at": "2026-12-06T15:32:02Z"
     },
     {
       "id": "aff345c38419aae4",
@@ -7302,7 +7302,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "aa480d944cf0240f",
@@ -7446,7 +7446,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T23:35:18Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "cd0b83b41e68dd15",
@@ -7558,7 +7558,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T19:04:26Z",
-      "collected_at": "2026-12-06T14:46:56Z"
+      "collected_at": "2026-12-06T15:31:59Z"
     },
     {
       "id": "20e8e1f26dd2e3da",
@@ -7647,7 +7647,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T17:45:24Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "eac939c9bf42ca12",
@@ -7763,7 +7763,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:50:01Z",
-      "collected_at": "2026-12-06T14:46:54Z"
+      "collected_at": "2026-12-06T15:31:57Z"
     },
     {
       "id": "d445d6b6fbb27799",
@@ -7805,7 +7805,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T15:17:00Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     },
     {
       "id": "2a6b4377d467ff0a",
@@ -7870,7 +7870,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-02T14:46:41Z",
-      "collected_at": "2026-12-06T14:47:09Z"
+      "collected_at": "2026-12-06T15:32:12Z"
     }
   ]
 }
