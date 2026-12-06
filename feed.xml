@@ -5,7 +5,77 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:23:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:21:32 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #106458 [BUG] Individual API plan: interactive Claude Code returns &quot;Credit balance too low&quot; despite $199 credit; claude -p works</title>
+      <link>https://github.com/anthropics/claude-code/issues/106458</link>
+      <guid isPermaLink="false">1be8fb375f23591b</guid>
+      <pubDate>Sun, 06 Dec 2026 22:09:48 +0000</pubDate>
+      <description>分类: billing | 严重度: high | Summary On an Individual API plan organization with ~$200 of prepaid credit, interactive Claude Code using API-key auth fails every prompt with: The same key works for plain Messages API calls and for claude -p. The Console shows $199.61 in organization credits. Reproduction Claude Code v2.1.316, Linux, ANTHROPIC_API_KEY set. The key starts with sk-ant-usr-, the standard prefi…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #105826 [Bug] First Prompt After Limit Reset Consumes 26% of 5-Hour Usage Limit</title>
+      <link>https://github.com/anthropics/claude-code/issues/105826</link>
+      <guid isPermaLink="false">461b28eec1b4a3f8</guid>
+      <pubDate>Sun, 06 Dec 2026 22:09:23 +0000</pubDate>
+      <description>分类: reset,quota,billing | 严重度: high | Bug Description First prompt after limit reset consumes 26% of 5 hour limit, and the prompt is to make a project handoff file which sould not consume more than 2-3%. I want a limit reset right now or a refund !! Environment Info - Platform: linux - Terminal: xterm-256color - Version: 2.1.312 - Feedback ID: d400064a-5232-44f2-bcdb-98f7ea96de55</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #100429 [Bug] Fable 5.1 Requires Usage Credits on Claude Max 5x Plan</title>
+      <link>https://github.com/anthropics/claude-code/issues/100429</link>
+      <guid isPermaLink="false">bb81442e6ec707af</guid>
+      <pubDate>Sun, 06 Dec 2026 22:08:13 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | Bug Description /var/folders/84/n1qm0s4sd3l1ftcl6dwvqw0000gn/T/orca-paste-1791443017414-f8a6a274-bae8-4dac-a83e-57796482ad0b.png I&#x27;m on the Claude Max 5x plan, but when I try to switch to Fable 5.1 in Claude Code, I get a prompt saying: &quot;Fable 5.1 runs on usage credits, purchased separately from your plan. You don&#x27;t have usage credits yet.&quot; It asks me to buy usage credits befo…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #99371 Credit balance is too low</title>
+      <link>https://github.com/anthropics/claude-code/issues/99371</link>
+      <guid isPermaLink="false">fd25e8762fd7a8d9</guid>
+      <pubDate>Sun, 06 Dec 2026 22:07:02 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | Bug Description Claude Code non-interactive mode is incorrectly failing with Credit balance is too low. I use Claude Code with my Claude subscription, not an Anthropic API key. I have confirmed that the following variables are absent at Process, User and Machine scope: ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN ANTHROPIC_BASE_URL CLAUDE_CODE_OAUTH_TOKEN The issue can be reproduced…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #98996 [Bug] Auto-continue at session limit broken since v2.1.277</title>
+      <link>https://github.com/anthropics/claude-code/issues/98996</link>
+      <guid isPermaLink="false">67ca67c0d01219b9</guid>
+      <pubDate>Sun, 06 Dec 2026 22:06:35 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Bug Description auto-continue at session limit worked through 2.1.276, stopped from 2.1.277 onward, still broken in 2.1.286; example session 61088e73 on Oct 1, limit reset 1 minute later and no resume. Environment Info - Platform: darwin - Terminal: WarpTerminal - Version: 2.1.286 - Feedback ID: edd65175-7ce8-4c76-96b9-2c3ba56119c7 Errors</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114481 Claude Security plugin (v0.13.1), Claude Code desktop on Windows, Max plan, mod…</title>
+      <link>https://github.com/anthropics/claude-code/issues/114481</link>
+      <guid isPermaLink="false">c421a5a40f7779fa</guid>
+      <pubDate>Sun, 06 Dec 2026 22:03:30 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude Security plugin (v0.13.1), Claude Code desktop on Windows, Max plan, model Opus 5.5. A whole-repository scan at medium effort (697 tracked files, about 121 candidate findings) cannot reach a finished report, because the run is longer than one 5-hour usage window and resuming does not keep verification work that already finished. What happened Claude Security plugin (v0.…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114480 [FEATURE] Show free limit resets (how many are left, when each expires) in status line rate_limits</title>
+      <link>https://github.com/anthropics/claude-code/issues/114480</link>
+      <guid isPermaLink="false">d335a46311c831ac</guid>
+      <pubDate>Sun, 06 Dec 2026 21:58:52 +0000</pubDate>
+      <description>分类: reset | 严重度: high | Problem Statement Claude Code offers free limit resets through /limit-reset: a full weekly reset, model resets such as Fable resets, and so on. Each one expires on a date, and an unused reset is simply lost. Today the only places that show which resets I hold and when they expire are: - the /limit-reset dialog, which is an action (confirming it spends a reset), so it is not so…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65823</link>
+      <guid isPermaLink="false">b646874a3398beec</guid>
+      <pubDate>Sun, 06 Dec 2026 21:34:12 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
+      <link>https://github.com/openai/codex/issues/65794</link>
+      <guid isPermaLink="false">57d5d334d5fa3734</guid>
+      <pubDate>Sun, 06 Dec 2026 21:31:12 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
+      <link>https://github.com/openai/codex/issues/66017</link>
+      <guid isPermaLink="false">2d4f0c53d1ff8d30</guid>
+      <pubDate>Sun, 06 Dec 2026 21:30:06 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
+    </item>
     <item>
       <title>[claude-code,codex,gemini][X.com] According to you, which AI subscription is the worst right now? Codex Plus - $20 ? Claude Pro - $20 ? Gemini pro - $20 ?</title>
       <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQVdteTBTXzkxMTliamdONzBVcDdVNnlEdXh0bWQtcEVNdkFCcmtlWmI3UmQyLUFTWmFSWGgtc3FjZ1lnM1BsRmJOUlE3ZW40X2UtU1Uyc2hZbGdvTmNtWlVfQQ?oc=5</link>
@@ -26,13 +96,6 @@
       <guid isPermaLink="false">9b3d585529bfd2a3</guid>
       <pubDate>Sun, 06 Dec 2026 19:56:42 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66017 Codex unusable for over 24 hours — all models return &quot;Selected model is at capacity&quot;</title>
-      <link>https://github.com/openai/codex/issues/66017</link>
-      <guid isPermaLink="false">2d4f0c53d1ff8d30</guid>
-      <pubDate>Sun, 06 Dec 2026 19:21:15 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
@@ -145,13 +208,6 @@
       <guid isPermaLink="false">c17bb377136e00e2</guid>
       <pubDate>Sun, 06 Dec 2026 13:44:27 +0000</pubDate>
       <description>分类: reset,quota,subscription | 严重度: high | Bug Description Title: [BUG] Ultra plan Fable weekly limit hit 100% in 1 day of Claude Code use (vs. 48 hours last week) + missing limit resets Body:Plan: Ultra (formerly Max 20x) Surface: Claude Code CLI (100% of weekly usage per support) Feedback Report ID: [Paste ID from /bug here] Description My weekly cycle reset on December 5 at 13:00 UTC. Within a single day (by Decembe…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
-      <link>https://github.com/openai/codex/issues/65794</link>
-      <guid isPermaLink="false">57d5d334d5fa3734</guid>
-      <pubDate>Sun, 06 Dec 2026 12:35:05 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
@@ -364,67 +420,11 @@
       <description>分类: subscription,billing,account | 严重度: high | 写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65823</link>
-      <guid isPermaLink="false">b646874a3398beec</guid>
-      <pubDate>Sun, 06 Dec 2026 07:54:22 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
-    </item>
-    <item>
       <title>[codex][V2EX · 推广] [站长自荐] openminds.one 公益站，每天 200 刀免费领额度</title>
       <link>https://www.v2ex.com/t/1262527</link>
       <guid isPermaLink="false">06b27a9ab8cb42ac</guid>
       <pubDate>Sun, 06 Dec 2026 07:50:49 +0000</pubDate>
       <description>分类: quota | 严重度: high | Openminds 公益，codex 每人每天赠送 200 刀额度，手快有手慢无~ 不定时发放额外福利 codex 公益站：https://openminds.one</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 问与答] 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。</title>
-      <link>https://www.v2ex.com/t/1262525</link>
-      <guid isPermaLink="false">fe83f6dee6a3ef70</guid>
-      <pubDate>Sun, 06 Dec 2026 07:19:45 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 有没有大佬知道 gemini 怎么想的，pro 价格是 plus 的四倍，额度只有两倍。。。</description>
-    </item>
-    <item>
-      <title>[gemini][凤凰网科技] 谷歌Antigravity周活跃用户突破500万，官方将为所有用户重置Gemini额度 - 凤凰网科技</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hNVBiMy04TE5oQ0k5WUkzenR6OW9OaGdlT2ZkNHlxbTVlZ1lXbS12cHJnMkJNUklnaTJaeldCUVE5ZHpLSmFmaDlENHI?oc=5</link>
-      <guid isPermaLink="false">06fdfb96b5c4cbb6</guid>
-      <pubDate>Sun, 06 Dec 2026 07:01:36 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 谷歌Antigravity周活跃用户突破500万，官方将为所有用户重置Gemini额度 凤凰网科技</description>
-    </item>
-    <item>
-      <title>[gemini][DoNews] Antigravity周活用户破500万，Gemini额度重置 - DoNews</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RLWVqRmhqdWFQZ0FqU09SQU81SEt4ZlRPcW9lR21TTzloLXhQdEtpX1I1S3BPZEQwNG03Y19tLWptLUFud0kxRkFoWDlBOVJTaHJmUTBERURDb3R3LXc?oc=5</link>
-      <guid isPermaLink="false">838dcaee39a9ea16</guid>
-      <pubDate>Sun, 06 Dec 2026 06:59:03 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Antigravity周活用户破500万，Gemini额度重置 DoNews</description>
-    </item>
-    <item>
-      <title>[gemini][手机新浪网] 谷歌Antigravity周活跃用户突破500万，官方将重置Gemini额度 - 手机新浪网</title>
-      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBDWExzamVYanB4V3ppb3BndTRXcS1tNkIwU0VkQnRNbnJoZDd6SXFkX09NcjZfUG5IRWNyUUdaY2ZTRmZ0bG5LaUQ1VFlIeHRBdHA0TE43V2U5NzNaMlpCcl8tVUQ5cUlHbmtBRHVFU0c?oc=5</link>
-      <guid isPermaLink="false">c3ac99c19ae409a1</guid>
-      <pubDate>Sun, 06 Dec 2026 06:52:48 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 谷歌Antigravity周活跃用户突破500万，官方将重置Gemini额度 手机新浪网</description>
-    </item>
-    <item>
-      <title>[gemini][新浪财经] 谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 - 新浪财经</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1vdmN6cjJ0Q1RwejYyb3RRdlBaSmNaQVlzbl9lTTlVMk9QSk41clJDbnlrblIxVzdTVGZOZGNTVkRRMHVJT1dGN0h3a3h2d2FtNUJ1MDl2Nk0yTjZWZmprNFZIT096UmZiQV9OQmIyRHBuRWRYeHBQSVJqbU9jWFU?oc=5</link>
-      <guid isPermaLink="false">bfdeb8ef2fc0d237</guid>
-      <pubDate>Sun, 06 Dec 2026 06:52:46 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 新浪财经</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] Google AI 开会员有优惠吗？</title>
-      <link>https://www.v2ex.com/t/1262519</link>
-      <guid isPermaLink="false">76530e87263b2ad0</guid>
-      <pubDate>Sun, 06 Dec 2026 06:36:40 +0000</pubDate>
-      <description>分类: subscription,account | 严重度: high | 先说下我的情况： - Google 账号关联地是美国 - Google Play 支付资料也是美区 - 现在想开 Google AI Pro，订阅页显示就是原价 19.99$/月，没有任何折扣 - 这个号平时经常用，不敢伪造学生认证怕封号 想请教老哥们除了学生认证还有其他优惠吗？</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65943 Pro 500: &quot;Selected model is at capacity&quot; in HTTP 200 streams with 301 to 374 s waits at 38% usage</title>
-      <link>https://github.com/openai/codex/issues/65943</link>
-      <guid isPermaLink="false">b9453191c88f1a7f</guid>
-      <pubDate>Sun, 06 Dec 2026 06:20:58 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…</description>
     </item>
   </channel>
 </rss>
