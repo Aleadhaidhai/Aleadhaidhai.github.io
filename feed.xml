@@ -5,7 +5,14 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:23:14 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex,gemini][X.com] According to you, which AI subscription is the worst right now? Codex Plus - $20 ? Claude Pro - $20 ? Gemini pro - $20 ?</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQVdteTBTXzkxMTliamdONzBVcDdVNnlEdXh0bWQtcEVNdkFCcmtlWmI3UmQyLUFTWmFSWGgtc3FjZ1lnM1BsRmJOUlE3ZW40X2UtU1Uyc2hZbGdvTmNtWlVfQQ?oc=5</link>
+      <guid isPermaLink="false">629666bb6aa2d87d</guid>
+      <pubDate>Sun, 06 Dec 2026 20:30:00 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | According to you, which AI subscription is the worst right now? Codex Plus - $20 ? Claude Pro - $20 ? Gemini pro - $20 ?</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
@@ -418,13 +425,6 @@
       <guid isPermaLink="false">b9453191c88f1a7f</guid>
       <pubDate>Sun, 06 Dec 2026 06:20:58 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #111743 Max plan: unexpired limit resets (which cover Claude Code usage) removed without redemption — 3+ accounts affected, no support path</title>
-      <link>https://github.com/anthropics/claude-code/issues/111743</link>
-      <guid isPermaLink="false">583a74fabe24def0</guid>
-      <pubDate>Sun, 06 Dec 2026 06:16:49 +0000</pubDate>
-      <description>分类: reset,subscription | 严重度: high | Limit resets apply across the whole account, including Claude Code usage. On my Max account they have disappeared before their expiry dates, and support cannot investigate. Opening this as a new issue because #110052 was auto-closed by the bot, and at least three Max users have now reported the same thing (see #110052 and the comment there from Nov 21). - Plan: Max, no downgra…</description>
     </item>
   </channel>
 </rss>
