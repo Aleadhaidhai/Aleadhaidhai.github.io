@@ -5,12 +5,40 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:32:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:27:47 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Sun, 06 Dec 2026 16:20:46 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64586 MCP Events subscription fails before observed subscribe ingress in Dot and Work web</title>
+      <link>https://github.com/openai/codex/issues/64586</link>
+      <guid isPermaLink="false">aca1fad107322d62</guid>
+      <pubDate>Sun, 06 Dec 2026 16:06:15 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Summary MCP event discovery and ordinary task reads work through a private MCP composer behind Secure MCP Tunnel, but creating a notification-only event subscription fails in both a Dot and a separate ChatGPT Work web session. In both cases the server&#x27;s sanitized diagnostics show no events/subscribe ingress in the test window. We cannot establish which component stopped the re…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
+      <link>https://github.com/openai/codex/issues/62442</link>
+      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
+      <pubDate>Sun, 06 Dec 2026 15:52:30 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #13585 Add Quota Information Access to Claude Code CLI</title>
+      <link>https://github.com/anthropics/claude-code/issues/13585</link>
+      <guid isPermaLink="false">1990cf3dfa2bca0b</guid>
+      <pubDate>Sun, 06 Dec 2026 15:35:17 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Problem Statement Description Problem Claude Desktop displays quota information (session %, weekly %) in the UI, but this data is not accessible to Claude Code CLI users or automation scripts. This forces users to manually check the desktop app and record values, preventing automated monitoring and workflow optimization. Request Expose quota information via Claude Code CLI thr…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
       <link>https://github.com/openai/codex/issues/58530</link>
       <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Sun, 06 Dec 2026 14:49:33 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 15:32:34 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">e67cd04658006e2c</guid>
       <pubDate>Sun, 06 Dec 2026 04:28:06 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Version 26.1201.41126 Dec 5, 2026 What subscription do you have? Selected model is at capacity. Please try a different model. Thinking What platform is your computer? x64 What issue are you seeing? Selected model is at capacity. Please try a different model. 正在思考 What steps can repr…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][V2EX · 推广] 做了个「来源写明、不虚标模型、可开票」的 AI API 中转站云舟 API（¥10 起充，不卖订阅，回帖送测 + 抽 3 份 $10）</title>
-      <link>https://www.v2ex.com/t/1262500</link>
-      <guid isPermaLink="false">231d550ac4017acf</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:18 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | 先说在前头：本帖老老实实发在「推广」节点，不吹“全网最强”也不画大饼，把价格、渠道分层和限制都摊开写清楚，觉得合适再试。 之前自己重度跑 Claude Code 和 Codex，换过七八家中转，最烦的其实不是贵几分钱，而是信息不透明： - 列表挂着二十几个模型，建完 Key 一调一半报 model not found； - 标着高稳官转，跑长上下文突然变傻，或者缓存读取悄悄按原价算； - 强制买月卡，用不完作废，出问题连个工单入口都没有； - 团队/小公司想报销开不了票。 后来索性把手里长期在跑、验证过的 18 条上游整理成了 云舟 API（ https://yzapi.dev ），目前拆了 63 个分组，尽量把每条渠道的底细直接写在名字里。 四条基本底线 1. 来源与特性写进分组名：是自营、官转、Kiro、Vertex 还是退款流，带不带 免费F…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #6341 Using @codex in PR comment incorerclty gives You have reached your Codex usage limits as a reply</title>
-      <link>https://github.com/openai/codex/issues/6341</link>
-      <guid isPermaLink="false">527bea0616f40bdc</guid>
-      <pubDate>Sun, 06 Dec 2026 03:08:08 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex is running? Web What subscription do you have? Pro Which model were you using? codex5 What platform is your computer? Web What issue are you seeing? I have a PR. I want codex to look at it. I write &quot;@code pls review&quot; Codex immediately responds &quot;You have reached your Codex usage limits. You can see your limits in the Codex usage dashboard.&quot; In my dashboard…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · Google] 土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招</title>
-      <link>https://www.v2ex.com/t/1262487</link>
-      <guid isPermaLink="false">76582ded4dda229b</guid>
-      <pubDate>Sun, 06 Dec 2026 01:52:55 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | 11 月 Google 推出 Gemini 4 的时候，跟风在土区正常订阅了 Google AI Ultra 5X 套餐（土区礼品卡非卡 bug）。正常用了差不多一周，11 月 26 号账号直接被封了。 到现在已经过去 9 天，折腾了一圈毫无进展，目前的情况如下： 申诉被拒：11 月 27 号提交了申诉，结果直接被拒。 验证死循环：现在尝试登录一直卡在发短信验证和 “Try another way” 之间无限循环，根本进不去。 多方联系无果：在 X 上把能找到的 Google 相关工作人员全 @ 了一遍，也发了私信，邮件也发了，但目前完全没有收到任何回复。 未收到退款：看网上不少卡 bug 买土区套餐的都陆续拿到退款了，反倒我这种正常付费被封的，到现在一分没退。 想请教下各位 V 友： 这种申诉被拒 + 卡死验证循环的情况，接下来还有什么办法能解封…</description>
-    </item>
-    <item>
-      <title>[gemini][X.com] Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users https://t.co/bToxvYkQRj by @technacity</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE5adl82d2d3VWVUcUZZRnE2WktITXhTRkVKYnZhcGRQeUFibDljWkltQmJFSVZSN3lxVWZkUjExZGNMZTVCQW1teTdfZG9OUzc5M2Y5LUVndXpMOFdsekloNQ?oc=5</link>
-      <guid isPermaLink="false">af2d1fd5e766d239</guid>
-      <pubDate>Sun, 06 Dec 2026 01:32:17 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M users https://t.co/bToxvYkQRj by @technacity</description>
     </item>
   </channel>
 </rss>
