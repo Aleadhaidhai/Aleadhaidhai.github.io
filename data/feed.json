@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T23:16:39Z",
+  "generated_at": "2026-12-07T00:06:28Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 85,
+    "last_24h": 84,
     "by_product": {
       "claude-code": 123,
       "codex": 175,
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-06T23:16:33Z",
+      "updated_at": "2026-12-07T00:06:16Z",
       "active_incidents": 0
     }
   },
@@ -79,7 +79,7 @@
     },
     "github_issues": {
       "status": "ok",
-      "count": 25,
+      "count": 24,
       "errors": []
     },
     "official_status": {
@@ -94,12 +94,12 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "errors": []
     },
     "tech_news": {
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "errors": []
     }
   },
@@ -128,7 +128,7 @@
         "app-server"
       ],
       "published_at": "2026-12-06T23:14:53Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:15Z"
     },
     {
       "id": "21aa661d11ff313e",
@@ -153,7 +153,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:44Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "1f14296205724e47",
@@ -177,7 +177,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:05Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "1be8fb375f23591b",
@@ -205,7 +205,7 @@
         "api:anthropic"
       ],
       "published_at": "2026-12-06T22:09:48Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "461b28eec1b4a3f8",
@@ -233,7 +233,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:09:23Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "bb81442e6ec707af",
@@ -260,7 +260,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:08:13Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "fd25e8762fd7a8d9",
@@ -287,7 +287,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:07:02Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "67ca67c0d01219b9",
@@ -314,7 +314,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:06:35Z",
-      "collected_at": "2026-12-06T23:16:30Z"
+      "collected_at": "2026-12-07T00:06:13Z"
     },
     {
       "id": "c421a5a40f7779fa",
@@ -391,7 +391,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T21:34:12Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -418,7 +418,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T21:31:12Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "2d4f0c53d1ff8d30",
@@ -469,7 +469,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T20:30:00Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "8537068270feb03c",
@@ -494,7 +494,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T20:01:49Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "9b3d585529bfd2a3",
@@ -521,7 +521,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T19:56:42Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "2cbdb27db4ee5c54",
@@ -547,7 +547,7 @@
         "app"
       ],
       "published_at": "2026-12-06T18:20:14Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "63af6ab8cefa1e56",
@@ -574,7 +574,7 @@
         "config"
       ],
       "published_at": "2026-12-06T17:20:27Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "55f9cb3e1406b35b",
@@ -600,7 +600,7 @@
         "app-server"
       ],
       "published_at": "2026-12-06T17:19:00Z",
-      "collected_at": "2026-12-06T23:16:31Z"
+      "collected_at": "2026-12-07T00:06:14Z"
     },
     {
       "id": "b91695ce8fcb0c9e",
@@ -1018,7 +1018,7 @@
       "engagement": 7,
       "tags": [],
       "published_at": "2026-12-06T11:58:00Z",
-      "collected_at": "2026-12-06T23:16:34Z"
+      "collected_at": "2026-12-07T00:06:23Z"
     },
     {
       "id": "d011b5d0ecaf86ae",
@@ -1481,10 +1481,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 2,
+      "engagement": 4,
       "tags": [],
       "published_at": "2026-12-06T10:44:43Z",
-      "collected_at": "2026-12-06T23:16:34Z"
+      "collected_at": "2026-12-07T00:06:23Z"
     },
     {
       "id": "bd61a37468f746c7",
@@ -1505,7 +1505,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-06T10:36:58Z",
-      "collected_at": "2026-12-06T23:16:34Z"
+      "collected_at": "2026-12-07T00:06:23Z"
     },
     {
       "id": "9f94c3a9cd1d9efe",
@@ -1609,7 +1609,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "75c6e0516adbf758",
@@ -1702,10 +1702,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 17,
+      "engagement": 19,
       "tags": [],
       "published_at": "2026-12-06T08:37:43Z",
-      "collected_at": "2026-12-06T14:47:04Z"
+      "collected_at": "2026-12-07T00:06:23Z"
     },
     {
       "id": "06b27a9ab8cb42ac",
@@ -1769,7 +1769,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -1791,7 +1791,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -1813,7 +1813,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -1834,7 +1834,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -2147,7 +2147,7 @@
       "engagement": 21,
       "tags": [],
       "published_at": "2026-12-06T01:52:55Z",
-      "collected_at": "2026-12-06T23:16:34Z"
+      "collected_at": "2026-12-07T00:06:23Z"
     },
     {
       "id": "af2d1fd5e766d239",
@@ -2191,7 +2191,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -2212,7 +2212,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "555551834c115432",
@@ -2284,7 +2284,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -2353,7 +2353,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -2452,7 +2452,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -3367,7 +3367,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -3862,7 +3862,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -4268,7 +4268,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -4564,7 +4564,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-06T20:21:48Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -4809,7 +4809,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -5408,7 +5408,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "022d9601727444f6",
@@ -5770,7 +5770,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -5889,7 +5889,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -5910,7 +5910,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -5979,7 +5979,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -6054,7 +6054,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T19:30:00Z",
-      "collected_at": "2026-12-06T21:23:00Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "7438c62e69a294f6",
@@ -6148,7 +6148,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -6190,7 +6190,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "765facf680110589",
@@ -6412,7 +6412,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T16:59:03Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "1a303691fe9d932a",
@@ -6841,7 +6841,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "37949065c048b460",
@@ -6945,7 +6945,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -7068,7 +7068,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "bc1c0e482450566a",
@@ -7091,7 +7091,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:50:14Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -7114,7 +7114,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-06T23:16:39Z"
+      "collected_at": "2026-12-07T00:06:28Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -7257,7 +7257,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T08:00:00Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "36e80075d5a2039a",
@@ -7632,7 +7632,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T02:19:57Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "16d6989e331309b8",
@@ -7749,7 +7749,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-06T23:16:27Z"
+      "collected_at": "2026-12-07T00:06:10Z"
     },
     {
       "id": "2785de39052cfc44",
@@ -7793,7 +7793,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-06T23:16:29Z"
+      "collected_at": "2026-12-07T00:06:12Z"
     },
     {
       "id": "aff345c38419aae4",
@@ -7814,7 +7814,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-06T23:16:24Z"
+      "collected_at": "2026-12-07T00:06:07Z"
     },
     {
       "id": "aa480d944cf0240f",
