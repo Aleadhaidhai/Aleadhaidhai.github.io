@@ -5,7 +5,21 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:48:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:50:31 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66204 Billing review requested for prolonged goal-seeking after hardware blocker</title>
+      <link>https://github.com/openai/codex/issues/66204</link>
+      <guid isPermaLink="false">e54fecbc479f12fd</guid>
+      <pubDate>Mon, 07 Dec 2026 16:43:26 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | What version of Codex CLI is running? codex-cli 0.174.0-alpha.17 What subscription do you have? Business-Workspace, pay-as-you-go Which model were you using? GPT-6-Astra Low What platform is your computer? Linux 6.6.87.2-microsoft-standard-WSL2 x86_64 x86_64 inside of Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? VS Cod…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66143 Codex completely unusable for $200/month Pro subscriber — persistent model capacity errors across multiple models and infinite retry loops</title>
+      <link>https://github.com/openai/codex/issues/66143</link>
+      <guid isPermaLink="false">9be893faa5ea8ddf</guid>
+      <pubDate>Mon, 07 Dec 2026 16:15:13 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am a $200/month ChatGPT Pro subscriber. Since approximately 11:00 AM (UTC+8) on December 7, 2026, Codex has been effectively unusable for over five hours. Almost every request repeatedly encounters the following error: Selected model is at capacity. Please try a different model. Switching to a different model does not resolve the issue. Affected Models - GPT-6.2…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114878 Model deviated from user&#x27;s explicit workbench definition and repeatedly refused user&#x27;s instruction to file complaints, wasting user&#x27;s time and quota</title>
       <link>https://github.com/anthropics/claude-code/issues/114878</link>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">e92dce0f662f5cfb</guid>
       <pubDate>Mon, 07 Dec 2026 06:03:02 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | 平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] 出点老外自用的 Claude pro 免 k 号 成本最低不烧心</title>
-      <link>https://www.v2ex.com/t/1262754</link>
-      <guid isPermaLink="false">3cf5363fe6c2d711</guid>
-      <pubDate>Mon, 07 Dec 2026 05:44:45 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 出点 Claude pro 老外自用免 kyc 号 硬的一笔随便造 只能通过插件上官网使用 不能上台子不能 Claude code 盲盒号质量随机 质保首登 藏得好的话 老外不改密码可以一直用 价格 35 https://img.imgdd.com/f12f94cd-31f4-4b8a-b98d-2d49337416d8.png https://img.imgdd.com/647b9022-284d-4766-b80e-baa1abc0eaf3.jpg</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #41506 Max Plan: Token usage increased ~3-5x without any configuration change (since ~March 28-29)</title>
-      <link>https://github.com/anthropics/claude-code/issues/41506</link>
-      <guid isPermaLink="false">c63f832535fbea7d</guid>
-      <pubDate>Mon, 07 Dec 2026 05:39:04 +0000</pubDate>
-      <description>分类: subscription | 严重度: high | Summary Since approximately March 28-29, 2026, my token consumption on the Max plan ($100/month) has increased dramatically — roughly 3-5x — without any changes to my setup. Before (working fine for months) - 5+ hour coding sessions possible - Multiple terminals in parallel - 30-60 minute cooldown between heavy sessions - Same plugins, same model, same configuration Now (since…</description>
     </item>
   </channel>
 </rss>
