@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:42:42Z",
+  "generated_at": "2026-12-07T21:45:21Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 111,
+    "last_24h": 113,
     "by_product": {
       "claude-code": 132,
-      "codex": 164,
-      "gemini": 62
+      "codex": 165,
+      "gemini": 60
     },
     "by_source": {
-      "x": 36,
-      "github": 197,
+      "x": 35,
+      "github": 198,
       "status": 0,
       "hn": 0,
       "v2ex": 77,
       "news": 10
     },
     "by_category": {
-      "reset": 39,
-      "quota": 211,
+      "reset": 38,
+      "quota": 209,
       "subscription": 203,
-      "billing": 46,
+      "billing": 47,
       "account": 20
     },
     "by_severity": {
       "critical": 0,
-      "high": 259,
-      "medium": 61,
+      "high": 258,
+      "medium": 62,
       "info": 0
     }
   },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T20:42:36Z",
+      "updated_at": "2026-12-07T21:45:15Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 53,
+      "count": 54,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 25,
+      "count": 28,
       "errors": []
     },
     "official_status": {
@@ -105,6 +105,134 @@
   },
   "items": [
     {
+      "id": "b9453191c88f1a7f",
+      "title": "#65943 Pro 500: \"Selected model is at capacity\" in HTTP 200 streams with 301 to 374 s waits at 38% usage",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…",
+      "url": "https://github.com/openai/codex/issues/65943",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "leojkwan",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-07T21:34:22Z",
+      "collected_at": "2026-12-07T21:45:12Z"
+    },
+    {
+      "id": "9a0c0fa8872e3a76",
+      "title": "#66246 CAD custom credit purchase rejected because currency conversion produces fractional credits",
+      "summary": "What issue are you seeing? In the Codex credit checkout, with prices displayed in Canadian dollars (CAD), entering CA$100 under Other displays 1,785.714 credits and marks the amount invalid with this message: Enter an amount that converts to a whole number of credits. The problem: the form asks for a currency amount, converts it to a fractional credit count, and then rejects i…",
+      "url": "https://github.com/openai/codex/issues/66246",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "alexyaroshe",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "codex-web"
+      ],
+      "published_at": "2026-12-07T21:14:13Z",
+      "collected_at": "2026-12-07T21:45:12Z"
+    },
+    {
+      "id": "70a333bd89627e67",
+      "title": "#59428 [ChatGPT Work][Nov 1–6] Recurrent message-limit, conversation-load, attachment and APICore failures after partial recovery",
+      "summary": "New regression update — 5–6 November 2026 (Europe/Amsterdam) The 4 November return of Work access was only partial/temporary. This issue remains ongoing. I can sometimes open Work again, but ordinary use is repeatedly blocked by several distinct failures: 1. \"Message limit reached\" across ChatGPT Work, even in new/idle conversations. This is not limited to ongoing tasks. On Wi…",
+      "url": "https://github.com/openai/codex/issues/59428",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "tapperwijn89",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [
+        "bug",
+        "codex-web",
+        "rate-limits",
+        "connectivity"
+      ],
+      "published_at": "2026-12-07T21:07:37Z",
+      "collected_at": "2026-12-07T21:45:12Z"
+    },
+    {
+      "id": "df3a666f5a8b4b19",
+      "title": "#57851 [macOS][Chat][Quota] Explicit GPT-5.6 Pro selection can silently switch to GPT-6 Pro after sending",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex & OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro $200 What platform is your computer? macOS, Apple Silicon What issue are you seeing? In an ordinary Chat conversation, I can explicitly select GPT-5.6 Pro in the model picker b…",
+      "url": "https://github.com/openai/codex/issues/57851",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "GGBondBlueWhale",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T21:07:33Z",
+      "collected_at": "2026-12-07T21:45:12Z"
+    },
+    {
+      "id": "6054facb5030c1fb",
+      "title": "#63226 [ChatGPT Web][Nov 22–23] New “A temporary limit is preventing this chat from loading” error blocks all existing chats on Pro",
+      "summary": "What issue are you seeing? Since November 22, 2026, a new error message has been appearing when I try to open existing ChatGPT conversations: A temporary limit is preventing this chat from loading. Try again later. At approximately 02:21 CET on November 23, I captured the error again. During this incident, every existing conversation I tried to open failed, preventing me from…",
+      "url": "https://github.com/openai/codex/issues/63226",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "tapperwijn89",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 21,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "session"
+      ],
+      "published_at": "2026-12-07T21:07:32Z",
+      "collected_at": "2026-12-07T21:45:11Z"
+    },
+    {
       "id": "8537068270feb03c",
       "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
       "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
@@ -127,7 +255,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:42:18Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:12Z"
     },
     {
       "id": "c74433b57bec2d1c",
@@ -152,7 +280,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:37:43Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:12Z"
     },
     {
       "id": "ecc9e6b1e2720501",
@@ -173,7 +301,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-07T19:59:28Z",
-      "collected_at": "2026-12-07T20:42:38Z"
+      "collected_at": "2026-12-07T21:45:16Z"
     },
     {
       "id": "1ecb704f99be913b",
@@ -204,7 +332,7 @@
         "automations"
       ],
       "published_at": "2026-12-07T19:17:32Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:11Z"
     },
     {
       "id": "3039ef2a3a169b31",
@@ -232,7 +360,7 @@
         "session"
       ],
       "published_at": "2026-12-07T18:52:22Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:11Z"
     },
     {
       "id": "bae49e9eedaf4884",
@@ -254,31 +382,6 @@
       "tags": [],
       "published_at": "2026-12-07T18:51:00Z",
       "collected_at": "2026-12-07T20:42:29Z"
-    },
-    {
-      "id": "6054facb5030c1fb",
-      "title": "#63226 [ChatGPT Web][Nov 22–23] New “A temporary limit is preventing this chat from loading” error blocks all existing chats on Pro",
-      "summary": "What issue are you seeing? Since November 22, 2026, a new error message has been appearing when I try to open existing ChatGPT conversations: A temporary limit is preventing this chat from loading. Try again later. At approximately 02:21 CET on November 23, I captured the error again. During this incident, every existing conversation I tried to open failed, preventing me from…",
-      "url": "https://github.com/openai/codex/issues/63226",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "tapperwijn89",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 20,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "session"
-      ],
-      "published_at": "2026-12-07T18:00:27Z",
-      "collected_at": "2026-12-07T20:42:34Z"
     },
     {
       "id": "a72152149202fd1e",
@@ -331,7 +434,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T17:03:31Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:11Z"
     },
     {
       "id": "8fac023bbd18e376",
@@ -384,7 +487,7 @@
         "CLI"
       ],
       "published_at": "2026-12-07T16:43:26Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:11Z"
     },
     {
       "id": "9be893faa5ea8ddf",
@@ -438,7 +541,7 @@
         "model"
       ],
       "published_at": "2026-12-07T15:44:06Z",
-      "collected_at": "2026-12-07T20:42:32Z"
+      "collected_at": "2026-12-07T21:45:09Z"
     },
     {
       "id": "7c9ff281dca05536",
@@ -464,7 +567,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T15:34:14Z",
-      "collected_at": "2026-12-07T20:42:32Z"
+      "collected_at": "2026-12-07T21:45:09Z"
     },
     {
       "id": "b9f99901abd2d63a",
@@ -517,7 +620,7 @@
         "app"
       ],
       "published_at": "2026-12-07T15:31:08Z",
-      "collected_at": "2026-12-07T20:42:34Z"
+      "collected_at": "2026-12-07T21:45:11Z"
     },
     {
       "id": "41864ee71d767b52",
@@ -562,7 +665,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T15:26:09Z",
-      "collected_at": "2026-12-07T20:42:38Z"
+      "collected_at": "2026-12-07T21:45:16Z"
     },
     {
       "id": "1fa06d8fb7315ba1",
@@ -590,7 +693,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T15:15:38Z",
-      "collected_at": "2026-12-07T20:42:32Z"
+      "collected_at": "2026-12-07T21:45:09Z"
     },
     {
       "id": "650dc9c0e9862205",
@@ -617,7 +720,7 @@
         "area:desktop"
       ],
       "published_at": "2026-12-07T15:13:16Z",
-      "collected_at": "2026-12-07T20:42:32Z"
+      "collected_at": "2026-12-07T21:45:09Z"
     },
     {
       "id": "afa566783abf363e",
@@ -642,7 +745,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T15:06:11Z",
-      "collected_at": "2026-12-07T20:42:32Z"
+      "collected_at": "2026-12-07T21:45:09Z"
     },
     {
       "id": "dc21b977d60fda04",
@@ -694,7 +797,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T14:20:03Z",
-      "collected_at": "2026-12-07T20:42:38Z"
+      "collected_at": "2026-12-07T21:45:16Z"
     },
     {
       "id": "f1ea8d604e9e8f57",
@@ -906,6 +1009,28 @@
       "collected_at": "2026-12-07T14:39:08Z"
     },
     {
+      "id": "5ce8c827fc883016",
+      "title": "If you'd told me a month ago that I'd cancel my Claude Max subscription and subscribe to Gemini Ultra, I never would've believed you. Yet here we are...",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CN19RTHZTcFZvUnFIZFFrc2RxbDNhTEpHRjNpRzl6VnRacW1LNDZ5RWY1MHZIV1V4UmEzVmN1aE1GaHlWekRobHZMbGMzX1RXSjh4S0piZ3ZrbXF3UWc?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T12:48:40Z",
+      "collected_at": "2026-12-07T21:45:03Z"
+    },
+    {
       "id": "57d5d334d5fa3734",
       "title": "#65794 Account-specific persistent \"Selected model is at capacity\" (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota",
       "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…",
@@ -1101,7 +1226,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T10:15:24Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -1264,6 +1389,27 @@
       "collected_at": "2026-12-07T14:39:12Z"
     },
     {
+      "id": "098e89a1a505f755",
+      "title": "I think I might cancel my Claude Max subscription cause grok bot is so epic.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qVDd3VGJoRmo3aGpweFF0Xy1keUhVMWV6Z1VuUTJDWTViZG93eHUtdUtfNEhpLXNzSURldThUSDA5OTRNYmMwa0Q2MGJZQmVSVWY0c3pKaU5TbTBnOWdNMkxYYw?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T09:58:11Z",
+      "collected_at": "2026-12-07T21:45:03Z"
+    },
+    {
       "id": "478b5974949e475c",
       "title": "qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode",
       "summary": "我的环境是 r5 5500 配 48g 的 ddr4 2666 内存。 先让 glm5.4 搭架子，第一版是把 strata 的 cuda 翻译成 sycl，没做算子优化和时序上的排序优化，此时跑到了 28tps，相比于 llamacpp 不做任何优化的 10tps,此时已翻三倍。 然后设置 goal，连续跑了 15 个小时，中间我去睡觉了，优化到了 60tps，glm5.4 没额度了。我换了 gemini neon 跑了 1 个小时也没额度了，又换 6.2sol 跑了一个小时，此时 decode 已经来到了 75tps(开 mtp)和 59tps(关 mtp) 前沿模型自主编写推理引擎的能力其实远超我们的想象，sycl 是众所周知的区，在 ai 时代以前，🐶都不用的东西，现在让前沿模型一顿优化，也能跑出和 cuda 相近的效果了。要知道 a750…",
@@ -1354,7 +1500,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -1785,7 +1931,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -1926,7 +2072,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -2283,7 +2429,7 @@
       "id": "ac8e7b154dd8973d",
       "title": "研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 - 网易新闻客户端",
       "summary": "研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 网易新闻客户端",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSDBudTZJOGxDVEwtQlRydVdBRzJfV3Q0Sm5aRmJFTHZvdGJrM2ZveVVncTZTX1UxeDdsREJRbXliekcwbDlzMEpVWm02THlmbzZLaGpoSTBsTm9ST29WXzZKNFBURlk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WQjgzSXFKUGNSX1JaNjk3SnVkY2dBc3V0eWd5aXVDTzRLaFN3aE9CU2t2MWtWVWVhNmdWYW1GYmNESEsxRmowTkZ6V2pNeVAzV3J3?oc=5",
       "source_type": "news",
       "source_name": "网易新闻客户端",
       "author": "",
@@ -2297,8 +2443,8 @@
       "is_subscription_related": true,
       "engagement": 0,
       "tags": [],
-      "published_at": "2026-12-07T02:08:23Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "published_at": "2026-12-07T02:20:42Z",
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -3109,7 +3255,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -3130,7 +3276,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-07T20:42:29Z"
+      "collected_at": "2026-12-07T21:45:05Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -3846,7 +3992,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -3980,7 +4126,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -4002,7 +4148,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -4024,7 +4170,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -4045,7 +4191,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -4068,33 +4214,6 @@
       "tags": [],
       "published_at": "2026-12-06T06:36:40Z",
       "collected_at": "2026-12-06T12:40:24Z"
-    },
-    {
-      "id": "b9453191c88f1a7f",
-      "title": "#65943 Pro 500: \"Selected model is at capacity\" in HTTP 200 streams with 301 to 374 s waits at 38% usage",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…",
-      "url": "https://github.com/openai/codex/issues/65943",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "leojkwan",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-06T06:20:58Z",
-      "collected_at": "2026-12-06T09:51:49Z"
     },
     {
       "id": "583a74fabe24def0",
@@ -4380,7 +4499,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -4402,7 +4521,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T20:42:29Z"
+      "collected_at": "2026-12-07T21:45:05Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -4423,7 +4542,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T20:42:29Z"
+      "collected_at": "2026-12-07T21:45:05Z"
     },
     {
       "id": "555551834c115432",
@@ -4495,7 +4614,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -4564,7 +4683,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -4663,7 +4782,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -5472,7 +5591,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -5868,7 +5987,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T02:52:00Z",
-      "collected_at": "2026-12-07T18:00:58Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "47eb978462a08923",
@@ -5940,7 +6059,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -6346,7 +6465,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -6642,7 +6761,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-07T20:42:29Z"
+      "collected_at": "2026-12-07T21:45:05Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -6887,7 +7006,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7486,7 +7605,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T20:42:42Z"
+      "collected_at": "2026-12-07T21:45:21Z"
     },
     {
       "id": "022d9601727444f6",
@@ -7780,7 +7899,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-07T20:42:31Z"
+      "collected_at": "2026-12-07T21:45:08Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -7848,126 +7967,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-07T20:42:27Z"
-    },
-    {
-      "id": "09c4c5ba2aba9ee7",
-      "title": "Gemini 4 Neon is rolling out in Search! Neon is a *really* incredible model – excited to bring it to all Google AI Pro & Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – p…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aNWdwX0p2cEp4NGlQaEZCb2NoX3pDdTRBcVY3S3pSVXAxWkhYRC11RGotLVJ5QjdyMHc2U0RZdkFNc2xGSGp1MGdPLTBITGNDVkFQblM5OFFTQmJ3?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T01:55:26Z",
-      "collected_at": "2026-12-04T08:12:39Z"
-    },
-    {
-      "id": "733def58b359cca8",
-      "title": "Gemini 3.8 Flash was removed from Antigravity recently. Google AI Pro quota are still generous, but with 3.8 Flash I found it hard to run them down. Neon (with orchestrator) gives great results, but…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jb1M0S1JBQUV3X0t0ZDVWTFFjdDNJVzNiVzNITmNZZTNNdHpXUk9fTDl3WVVlR2hkbkp4Yk1IUnhlYjFTa1hvckd0R2ZjUUpheHN4Y09NSQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T00:47:29Z",
-      "collected_at": "2026-12-05T16:34:13Z"
-    },
-    {
-      "id": "7b94a3fd98ad1a20",
-      "title": "#113834 [FEATURE] request: support multiple subscriptions in Claude Desktop with combined usage, or a higher-tier plan",
-      "summary": "What happened Is it possible to connect multiple subscriptions to the same Claude desktop app and have usage counted across all of them? Or to offer a larger plan? I'd like to centralize all my AI spending in Claude, but my current usage limits don't cover my needs. Environment - Filed from: Claude Code in the Claude desktop app - Feedback ID: 4ac3d6e3-4de1-438b-b3ac-90521c290…",
-      "url": "https://github.com/anthropics/claude-code/issues/113834",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "joaoAPina",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "enhancement",
-        "area:cost",
-        "area:desktop"
-      ],
-      "published_at": "2026-12-03T23:33:22Z",
-      "collected_at": "2026-12-04T08:12:39Z"
-    },
-    {
-      "id": "022fccf3c63f673d",
-      "title": "#48700 Windows desktop app: Chat / Work toggle missing, app opens Work only",
-      "summary": "Summary In the new ChatGPT Windows desktop app, the Chat / Work toggle is completely missing under ChatGPT. The app opens the Work experience directly. When the Codex/Work quota is exhausted, this blocks use of the desktop app even though normal Chat works correctly on chatgpt.com with the same Plus account. Under ChatGPT, the top toggle should show: - Chat - Work Normal Chat…",
-      "url": "https://github.com/openai/codex/issues/48700",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "willemsjeanmichel-ship-it",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 35,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T23:30:08Z",
-      "collected_at": "2026-12-04T06:39:48Z"
-    },
-    {
-      "id": "8f07ec4faf3b1a11",
-      "title": "stop letting your coding-agent quota vanish every week... most of us pay for Claude Code, Codex, Gemini CLI, Cursor, or OpenCode and leave spare usage sitting on the table at reset. @shoalclub built…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1TENKVUtFbjZLbWNTb2tlM3FpTE5vODVvZUI0VjY5RG01XzJNd2tMbTNkaFMzRWhiR2QwR2JRZ1VucTNnWkRBN2RkMnRkNU5wRmVSNk1LR192SHEtUUE?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code",
-        "codex",
-        "gemini"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-07T20:42:27Z"
+      "collected_at": "2026-12-07T21:45:03Z"
     }
   ]
 }
