@@ -5,13 +5,55 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:42:42 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Mon, 07 Dec 2026 20:42:18 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66233 Codex usage limits are becoming a strategic barrier to OpenAI&#x27;s developer ecosystem</title>
+      <link>https://github.com/openai/codex/issues/66233</link>
+      <guid isPermaLink="false">c74433b57bec2d1c</guid>
+      <pubDate>Mon, 07 Dec 2026 20:37:43 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | The problem I am a $200 Pro subscriber building AI-native products and using Codex as a core development tool. With sustained agentic development, parallel execution, and long-running tasks, my weekly allowance can be exhausted in just 2–3 days. This is not an unusual or unintended use of the product. It is precisely the kind of workflow that Codex is designed to enable. There…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 问与答] 开发瓶颈? 求 Claude 解决方案</title>
+      <link>https://www.v2ex.com/t/1262915</link>
+      <guid isPermaLink="false">ecc9e6b1e2720501</guid>
+      <pubDate>Mon, 07 Dec 2026 19:59:28 +0000</pubDate>
+      <description>分类: account | 严重度: high | RT, 目前的主力开发机是 m5 pro + 48GB +2TB 的配置, 我大概有 3 个 Claude account, 一个 Personal Ultra, 两个 Team 的, 我现在面临以下瓶颈: 1. 本地开发内存经常不够用, RAM 和 SWAP 全满是日常了, 多个 worktree 2. 多个 Claude 账号用不完 我想知道大家有没有什么好的解决方案, 比如在多个 Claude 账号之间切换是怎么做到传递 context 和进度和不被封号的. 谢谢大家</description>
+    </item>
     <item>
       <title>[codex,gemini][GitHub · openai/codex] #66212 GPT-6.2 Sol High unexpectedly spawns four High-effort native subagents during external-delegation workflow; quota exhausted in ~20 minutes</title>
       <link>https://github.com/openai/codex/issues/66212</link>
       <guid isPermaLink="false">1ecb704f99be913b</guid>
-      <pubDate>Mon, 07 Dec 2026 17:14:26 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 19:17:32 +0000</pubDate>
       <description>分类: quota,subscription,billing | 严重度: high | Environment - Codex desktop on Windows; exact app version not yet captured. - ChatGPT subscription allowance, not a reported API billing charge. - Incident date: December 7, 2026 (US Eastern time). - Model recorded in local rollout logs: gpt-6.2-sol. What happened I had been running a long engineering campaign successfully with Sol Medium, external Antigravity delegation, loca…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66221 [macOS][Codex Desktop] Usage meter may show stale 57% while session records reach 17%</title>
+      <link>https://github.com/openai/codex/issues/66221</link>
+      <guid isPermaLink="false">3039ef2a3a169b31</guid>
+      <pubDate>Mon, 07 Dec 2026 18:52:22 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 (Desktop client log; About dialog not captured) What subscription do you have? ChatGPT Pro (local rate-limit record: plan_type=pro) What platform is your computer? macOS (exact uname -mprs output not collected) What issue are you seeing? I’m an AI assistant working on the account holder’s be…</description>
+    </item>
+    <item>
+      <title>[codex][X.com] If your Codex quota is disappearing too quickly, check which models your subagents are using. GPT-6.2 Astra can consume significantly more credits than Sol or Luna. By default, subagents can also inh…</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3N09qbFRreDB4R19qN3g5eTIzTjdPdzlTcmJIYlo5MUxjNHpVZDM4bnZQVElPci1fUF9sQlRtYWdhck1YcUp2WElCMjFFYXE0dEhLZW9aZDhLanBZZ3lJ?oc=5</link>
+      <guid isPermaLink="false">bae49e9eedaf4884</guid>
+      <pubDate>Mon, 07 Dec 2026 18:51:00 +0000</pubDate>
+      <description>分类: quota | 严重度: high | If your Codex quota is disappearing too quickly, check which models your subagents are using. GPT-6.2 Astra can consume significantly more credits than Sol or Luna. By default, subagents can also inh…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63226 [ChatGPT Web][Nov 22–23] New “A temporary limit is preventing this chat from loading” error blocks all existing chats on Pro</title>
+      <link>https://github.com/openai/codex/issues/63226</link>
+      <guid isPermaLink="false">6054facb5030c1fb</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:27 +0000</pubDate>
+      <description>分类: quota | 严重度: high | What issue are you seeing? Since November 22, 2026, a new error message has been appearing when I try to open existing ChatGPT conversations: A temporary limit is preventing this chat from loading. Try again later. At approximately 02:21 CET on November 23, I captured the error again. During this incident, every existing conversation I tried to open failed, preventing me from…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66178 Always selected model is at capatity. Please try a dfferent model.</title>
@@ -26,13 +68,6 @@
       <guid isPermaLink="false">897895224194d25c</guid>
       <pubDate>Mon, 07 Dec 2026 17:03:31 +0000</pubDate>
       <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Mon, 07 Dec 2026 17:02:15 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66208 0.174.0: repeated prompt-cache misses (cached_tokens=0) following world-state updates in long sessions</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">1a806ca6b3e4817f</guid>
       <pubDate>Mon, 07 Dec 2026 08:43:36 +0000</pubDate>
       <description>分类: quota | 严重度: high | 我是后端开发，用了一段时间 claude 5x，目前是这样用的： 1. 需求理解，架构设计： 用 opus 5.5 high 2. 需求确定后，写代码： 用 opus 5.5 medium 3. 日常普通问题 opus 5.5 medium 4. 设计图案/figma/前端动态等 fable 5.2 medium （之前用 opus 发现图案有严重的逻辑问题，比如画一只鸟，结果出来的鸟翅膀是断开的，所有后来都用 fable 做了） gpt 的话，一直用 sol high 速度上是满意的，挺快，但是这样选择，会不会有点“大材小用” ，浪费额度？ 想看看网友们日常是怎么选择模型的。(ChatGPT 也可以聊下)</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] 大家对抗了这么久，还在坚持用 claude 吗</title>
-      <link>https://www.v2ex.com/t/1262816</link>
-      <guid isPermaLink="false">261b4fe6627da360</guid>
-      <pubDate>Mon, 07 Dec 2026 08:36:19 +0000</pubDate>
-      <description>分类: account | 严重度: high | 封号越来越严重了，对抗的手段层出不穷，已经放弃 claude 了，gpt 又降智，现在用 dp 了，感觉都差不多了</description>
-    </item>
-    <item>
-      <title>[claude-code,gemini][V2EX · 推广] [中转自荐] 自荐新手中转 buysr | 海内外模型齐全 | 注册即送额度</title>
-      <link>https://www.v2ex.com/t/1262813</link>
-      <guid isPermaLink="false">95550bd9363ecd1e</guid>
-      <pubDate>Mon, 07 Dec 2026 08:33:44 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 各位 V 友们大家好，自荐一下自己运营的新手 API 中转站 buysr。 站点地址：https://www.buysr.cn/ 目前支持以下模型，详情可查看模型广场： GPT 系列，grok 系列等等，也包含国模（claude 和 gemini 即将上线） 具体定价可在分组中查看，后续价格应该还会调整，保证让各位大佬们满意 我们是属于自建号池，保证稳定满血，绝不掺水，这点请大家可以放心！随意测试。 目前给新用户准备了一些试用福利： - 注册赠送 $3 测试额度。 - 本帖回复站内 ID 并加入 QQ 群，可额外领取 $2 测试额度，让大佬们爽蹬！ QQ 群号：1137846261 企业用户可支持对公转账，可开发票 目前站子还在起步阶段，后续各种福利也在持续进行推进中… 如果有任何问题可以随时留言，也可在 QQ 群联系客服，感谢各位大佬支持！</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
-      <link>https://github.com/openai/codex/issues/65875</link>
-      <guid isPermaLink="false">436180b0dcbe606e</guid>
-      <pubDate>Mon, 07 Dec 2026 07:42:03 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享发现] 开了 Google AI pro 千万别知识用模型，NotebookLM 绝对是款宝藏产品</title>
-      <link>https://www.v2ex.com/t/1262799</link>
-      <guid isPermaLink="false">6cf2f3951b97b49a</guid>
-      <pubDate>Mon, 07 Dec 2026 07:38:24 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 把一个领域的知识都导入进去，可以快速帮我总结，生成图文、信息流图、音频、视频等，用来学习相关领域知识和做内容创作非常实用。</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66128 Rapid Codex usage depletion and suspected unexpected subagent session restoration on macOS</title>
-      <link>https://github.com/openai/codex/issues/66128</link>
-      <guid isPermaLink="false">8cf720f8c1726998</guid>
-      <pubDate>Mon, 07 Dec 2026 07:31:41 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Recorded Codex engine version: 0.148.0-alpha.15. Desktop app version not yet verified. 复制版本信息 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.4.0 arm64 arm What issue are you seeing? 我在macOS上经历了极快的Codex使用消耗，这连续三天严重扰乱了我的软件开发工作。观察到的行为：- 12月5日：剩余5小时的津贴在大约三分钟内从14%下降到2%。-…</description>
     </item>
   </channel>
 </rss>
