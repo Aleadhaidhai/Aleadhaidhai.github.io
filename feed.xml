@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:50:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:00:58 +0000</lastBuildDate>
+    <item>
+      <title>[codex,gemini][GitHub · openai/codex] #66212 GPT-6.2 Sol High unexpectedly spawns four High-effort native subagents during external-delegation workflow; quota exhausted in ~20 minutes</title>
+      <link>https://github.com/openai/codex/issues/66212</link>
+      <guid isPermaLink="false">1ecb704f99be913b</guid>
+      <pubDate>Mon, 07 Dec 2026 17:14:26 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | Environment - Codex desktop on Windows; exact app version not yet captured. - ChatGPT subscription allowance, not a reported API billing charge. - Incident date: December 7, 2026 (US Eastern time). - Model recorded in local rollout logs: gpt-6.2-sol. What happened I had been running a long engineering campaign successfully with Sol Medium, external Antigravity delegation, loca…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66178 Always selected model is at capatity. Please try a dfferent model.</title>
+      <link>https://github.com/openai/codex/issues/66178</link>
+      <guid isPermaLink="false">a72152149202fd1e</guid>
+      <pubDate>Mon, 07 Dec 2026 17:07:04 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? pro 200 What platform is your computer? macOS, Linux What issue are you seeing? Always “selected model is at capatity. Please try a dfferent model.”. Every model reports this error. I am unable to work. I just made a payment, but now it’s not working at all. An…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker</title>
+      <link>https://github.com/openai/codex/issues/41220</link>
+      <guid isPermaLink="false">897895224194d25c</guid>
+      <pubDate>Mon, 07 Dec 2026 17:03:31 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Mon, 07 Dec 2026 17:02:15 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66208 0.174.0: repeated prompt-cache misses (cached_tokens=0) following world-state updates in long sessions</title>
+      <link>https://github.com/openai/codex/issues/66208</link>
+      <guid isPermaLink="false">8fac023bbd18e376</guid>
+      <pubDate>Mon, 07 Dec 2026 17:01:01 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 (problem observed). With the same session on 0.172.0 before and on 0.173.0 after a downgrade we did not observe the same elevated miss pattern. What subscription do you have? ChatGPT Pro Which model were you using? gpt-6-astra, reasoning effort high What platform is your computer? Linux 6.12.118+deb13-amd64 x86_64 unknown What term…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66204 Billing review requested for prolonged goal-seeking after hardware blocker</title>
       <link>https://github.com/openai/codex/issues/66204</link>
@@ -89,13 +124,6 @@
       <guid isPermaLink="false">dc21b977d60fda04</guid>
       <pubDate>Mon, 07 Dec 2026 14:55:29 +0000</pubDate>
       <description>分类: reset,quota,subscription | 严重度: high | Environment Codex Desktop on Windows; personal ChatGPT Pro $200. Mostly GPT-6.2 Astra at High reasoning. Fast and Ultrafast were off. The exact Desktop version during the incident is not verified. What happened All times are Taiwan time (UTC+8), 2026. - Nov 28, 08:38: After redeeming a saved usage reset, Usage showed 100% weekly allowance remaining. - Nov 29, around 14:13: Usa…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Mon, 07 Dec 2026 14:51:00 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[claude-code,codex][V2EX · 分享创造] 我用 Swift 6 + sing-box 写了开源 Mac 代理与 AI 用量工具 Pax Connect（v1.0.2，支持 brew）</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">8cf720f8c1726998</guid>
       <pubDate>Mon, 07 Dec 2026 07:31:41 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Recorded Codex engine version: 0.148.0-alpha.15. Desktop app version not yet verified. 复制版本信息 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.4.0 arm64 arm What issue are you seeing? 我在macOS上经历了极快的Codex使用消耗，这连续三天严重扰乱了我的软件开发工作。观察到的行为：- 12月5日：剩余5小时的津贴在大约三分钟内从14%下降到2%。-…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] claude 反代分环境封号吗</title>
-      <link>https://www.v2ex.com/t/1262793</link>
-      <guid isPermaLink="false">296b3db16ee5ce3d</guid>
-      <pubDate>Mon, 07 Dec 2026 07:31:29 +0000</pubDate>
-      <description>分类: account | 严重度: high | 现在还有好的反代策略吗, 主要我是需要连接国内的服务器进行使用 我用美区 VPS 使用 cliproxyapi, 在国内服务器上调用 api, 秒封; 但是我看到有的号贩, 在日区家宽能正常使用 sub2api 反代, 反代也分环境封号吗?</description>
-    </item>
-    <item>
-      <title>[claude-code,gemini][X.com] You have $100/month to spend on AI. Which subscription are you choosing? - Claude Max ($100) - Google AI Ultra ($99.99) Which one gives you more value for coding, building products, research and ever…</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QdkhjUUxUd0RoVVU2eHZseERxcXloWW52SnpkRmdfSzBPNEd4djRmZG5icnVEbGlSQTl4ZHVHYnFBMUZQYlEzV0lUNjJjWjJsSnBlSENNc0NCMm1KM3hHc21n?oc=5</link>
-      <guid isPermaLink="false">7fac446df0944c09</guid>
-      <pubDate>Mon, 07 Dec 2026 06:26:24 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | You have $100/month to spend on AI. Which subscription are you choosing? - Claude Max ($100) - Google AI Ultra ($99.99) Which one gives you more value for coding, building products, research and ever…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 推广] [本周福利] CCZZZ API：新用户先白嫖 ¥12，满血渠道，1:1 充值，先测再充，够把流程跑通，觉得不合适随时走</title>
-      <link>https://www.v2ex.com/t/1262762</link>
-      <guid isPermaLink="false">d2539b49e893d193</guid>
-      <pubDate>Mon, 07 Dec 2026 06:19:25 +0000</pubDate>
-      <description>分类: reset,quota,billing | 严重度: high | 大家好，我是 CCZZZ 的站长 [本周给新用户准备了两项福利]： 🎁：注册赠送：¥5 站内 API 使用额度 👉：领取方式：注册后回帖留下站内用户名，当天到账 🎁：首次充值：¥10 再赠 ¥7 站内 API 使用额度 👉：领取方式：[103966538] 加官方 QQ 群，订单截图发客服，核对即到 ✅：完成注册和首次充值，合计可获得 ¥12 赠送额度，四舍五入等于白嫖 可以先拿平时会用到的任务体验一下，看看回复效果、响应速度和实际扣费，再决定是否继续使用。 🌐简单介绍一下站点：https://gptzzz.ai/i/v 1.能接什么模型？ 提供 GPT / Codex、Claude 等模型，分组齐全，具体可用范围以模型广场为准 2.怎么算钱？ 按量计费 ，1:1 充值，具体花多少看分组和倍率，没有隐藏费用 3.价格透明吗？ 价格可查，模型广场展示…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 分享创造] 写了个同步 AI 编程会话的桌面工具</title>
-      <link>https://www.v2ex.com/t/1262759</link>
-      <guid isPermaLink="false">e92dce0f662f5cfb</guid>
-      <pubDate>Mon, 07 Dec 2026 06:03:02 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本…</description>
     </item>
   </channel>
 </rss>
