@@ -5,7 +5,63 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:58:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:16:43 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
+      <link>https://github.com/openai/codex/issues/66130</link>
+      <guid isPermaLink="false">00473ea0ca0adc86</guid>
+      <pubDate>Mon, 07 Dec 2026 06:12:17 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am a ChatGPT Plus subscriber and frequently encounter a model congestion message in Codex asking me to switch to another model. This repeatedly interrupts my development workflow. 1. Sign in to Codex with a ChatGPT Plus account. 2. Submit a coding request. 3. Observe the recurring model congestion message asking the user to switch models. Codex should process req…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 分享创造] 写了个同步 AI 编程会话的桌面工具</title>
+      <link>https://www.v2ex.com/t/1262759</link>
+      <guid isPermaLink="false">e92dce0f662f5cfb</guid>
+      <pubDate>Mon, 07 Dec 2026 06:03:02 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | 平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66128 Rapid Codex usage depletion and suspected unexpected subagent session restoration on macOS</title>
+      <link>https://github.com/openai/codex/issues/66128</link>
+      <guid isPermaLink="false">8cf720f8c1726998</guid>
+      <pubDate>Mon, 07 Dec 2026 05:58:49 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Recorded Codex engine version: 0.148.0-alpha.15. Desktop app version not yet verified. 复制版本信息 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.4.0 arm64 arm What issue are you seeing? 我在macOS上经历了极快的Codex使用消耗，这连续三天严重扰乱了我的软件开发工作。观察到的行为：- 12月5日：剩余5小时的津贴在大约三分钟内从14%下降到2%。-…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] 出点老外自用的 Claude pro 免 k 号 成本最低不烧心</title>
+      <link>https://www.v2ex.com/t/1262754</link>
+      <guid isPermaLink="false">3cf5363fe6c2d711</guid>
+      <pubDate>Mon, 07 Dec 2026 05:44:45 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 出点 Claude pro 老外自用免 kyc 号 硬的一笔随便造 只能通过插件上官网使用 不能上台子不能 Claude code 盲盒号质量随机 质保首登 藏得好的话 老外不改密码可以一直用 价格 35 https://img.imgdd.com/f12f94cd-31f4-4b8a-b98d-2d49337416d8.png https://img.imgdd.com/647b9022-284d-4766-b80e-baa1abc0eaf3.jpg</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #41506 Max Plan: Token usage increased ~3-5x without any configuration change (since ~March 28-29)</title>
+      <link>https://github.com/anthropics/claude-code/issues/41506</link>
+      <guid isPermaLink="false">c63f832535fbea7d</guid>
+      <pubDate>Mon, 07 Dec 2026 05:39:04 +0000</pubDate>
+      <description>分类: subscription | 严重度: high | Summary Since approximately March 28-29, 2026, my token consumption on the Max plan ($100/month) has increased dramatically — roughly 3-5x — without any changes to my setup. Before (working fine for months) - 5+ hour coding sessions possible - Multiple terminals in parallel - 30-60 minute cooldown between heavy sessions - Same plugins, same model, same configuration Now (since…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114750 Max 20x / Ultra: Fable is capped at 50% of my weekly limit and comes out of the…</title>
+      <link>https://github.com/anthropics/claude-code/issues/114750</link>
+      <guid isPermaLink="false">14c518b5382fd96d</guid>
+      <pubDate>Mon, 07 Dec 2026 05:16:48 +0000</pubDate>
+      <description>分类: quota | 严重度: high | What happened Max 20x / Ultra: Fable is capped at 50% of my weekly limit and comes out of the same pool as every other model. I upgraded to 20x specifically to do far more work across all models, Fable included, and now I&#x27;m told I&#x27;ll run out by Thursday on the most expensive plan. Support confirmed they can&#x27;t change the cap or my limits. Please either give Fable its own allowa…</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] What do you actually get with a $20/month AI subscription? Claude Pro ($20/month) • Claude chat and Claude Code share the same usage allowance. • Both chatting and coding consume your quota. • 5-hour…</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSVV1Y084dzlLQzd0SVpqZ0hjYXh4emVXelp0SEY2MDNObk1tajk4WkJfZ0pqRFF5b0t5ckM0c1djam1RZnpMMGZzWU1McV9VcC1nZXQwOWhLWmYyUXJN?oc=5</link>
+      <guid isPermaLink="false">e389136c3ca0e021</guid>
+      <pubDate>Mon, 07 Dec 2026 05:11:34 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What do you actually get with a $20/month AI subscription? Claude Pro ($20/month) • Claude chat and Claude Code share the same usage allowance. • Both chatting and coding consume your quota. • 5-hour…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
+      <link>https://github.com/openai/codex/issues/65696</link>
+      <guid isPermaLink="false">79f1a815d7c86956</guid>
+      <pubDate>Mon, 07 Dec 2026 04:58:21 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · 推广] claude|能不能长期用下去？新人 10 美元额度自己验</title>
       <link>https://www.v2ex.com/t/1262731</link>
@@ -173,6 +229,13 @@
       <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
       <pubDate>Mon, 07 Dec 2026 00:16:48 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
+    </item>
+    <item>
+      <title>[codex][X.com] I cancelled my OpenAI subscription for the first time in maybe a year or more I usually kept it for the Pro model and specific abstracted deep research queries but this is the first time I find mysel…</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUWVSSVhWTmFpS0xadG5Iem5uSWlhZDd1UDF0eDJLX0JQTlVLNkVGb2NjLXVkRm9mOHlHWEVGU3IzOUtWNG80X2RPU1ROaGRnZnA4MTRld0UyOE1QTXR6VWN5Q0o?oc=5</link>
+      <guid isPermaLink="false">1f91b8c567369c8b</guid>
+      <pubDate>Sun, 06 Dec 2026 23:21:46 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | I cancelled my OpenAI subscription for the first time in maybe a year or more I usually kept it for the Pro model and specific abstracted deep research queries but this is the first time I find mysel…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66080 GUYS WE NEED IT! Expose prepaid API credit balance in Codex App Server</title>
@@ -362,69 +425,6 @@
       <guid isPermaLink="false">1990cf3dfa2bca0b</guid>
       <pubDate>Sun, 06 Dec 2026 15:35:17 +0000</pubDate>
       <description>分类: quota | 严重度: high | Problem Statement Description Problem Claude Desktop displays quota information (session %, weekly %) in the UI, but this data is not accessible to Claude Code CLI users or automation scripts. This forces users to manually check the desktop app and record values, preventing automated monitoring and workflow optimization. Request Expose quota information via Claude Code CLI thr…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
-      <link>https://github.com/openai/codex/issues/65696</link>
-      <guid isPermaLink="false">79f1a815d7c86956</guid>
-      <pubDate>Sun, 06 Dec 2026 14:42:30 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64086 [REGRESSION][GPT-6.2][ChatGPT Work][Plus] Severe Context Continuity Degradation, Instruction Compliance Failures and Abnormal Token Consumption</title>
-      <link>https://github.com/openai/codex/issues/64086</link>
-      <guid isPermaLink="false">98f4c77e438f68fa</guid>
-      <pubDate>Sun, 06 Dec 2026 14:40:44 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | 1. Environment - Subscription: ChatGPT Plus - Model: GPT-6.2 - Platforms: ChatGPT Desktop and ChatGPT Work - Operating system: Windows 11 Professional - Usage profile: Advanced software engineering, cybersecurity, technical documentation, web development and long-running projects - Memory: Enabled - Persistent custom instructions: Enabled - Report date: November 26, 2026 - Cod…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #24182 Feature request: Show 5-hour and weekly usage limits persistently in the Chatgpt/Codex app</title>
-      <link>https://github.com/openai/codex/issues/24182</link>
-      <guid isPermaLink="false">1ebeb27b8aa5aadc</guid>
-      <pubDate>Sun, 06 Dec 2026 14:22:07 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Feature request Please add a persistent place in the Codex App UI to show current usage information, instead of requiring users to open Settings specifically to check it. Motivation Usage is something users may want to monitor while working, especially during longer sessions. Having it only available under Settings makes it harder to keep an eye on consumption and can interrup…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Sun, 06 Dec 2026 14:17:55 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114399 [Bug] Ultra plan Fable weekly limit exhausted in ~1 day vs. 48h prior week; Limit resets missing</title>
-      <link>https://github.com/anthropics/claude-code/issues/114399</link>
-      <guid isPermaLink="false">c17bb377136e00e2</guid>
-      <pubDate>Sun, 06 Dec 2026 13:44:27 +0000</pubDate>
-      <description>分类: reset,quota,subscription | 严重度: high | Bug Description Title: [BUG] Ultra plan Fable weekly limit hit 100% in 1 day of Claude Code use (vs. 48 hours last week) + missing limit resets Body:Plan: Ultra (formerly Max 20x) Surface: Claude Code CLI (100% of weekly usage per support) Feedback Report ID: [Paste ID from /bug here] Description My weekly cycle reset on December 5 at 13:00 UTC. Within a single day (by Decembe…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113856 [BUG] Unrequested &quot;warming_v7&quot; / &quot;warming_v8&quot; sessions appear on my account, apparently counted against usage limits</title>
-      <link>https://github.com/anthropics/claude-code/issues/113856</link>
-      <guid isPermaLink="false">d66ee87867421af7</guid>
-      <pubDate>Sun, 06 Dec 2026 12:09:01 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 10 sessions I did not create appeared in the Claude desktop app sidebar under &quot;No folder&quot;: four titled warming_v8 and six titled warming_v7. Four of the v7 sessions show a cloud icon; the rest show unread (blue dot) markers. Around then, my 5-hour limit was reached, and I believe my weekly allowance was heavily used too. Observed: - Each session I opened starts with a very lar…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66012 [iOS] Codex cloud task usage-limit error appears to show UTC instead of local reset time</title>
-      <link>https://github.com/openai/codex/issues/66012</link>
-      <guid isPermaLink="false">659daf2917b1231e</guid>
-      <pubDate>Sun, 06 Dec 2026 12:02:59 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description When a Codex cloud goal hits the usage limit, its inline error in the ChatGPT iOS app displays a different reset time from both the Work usage-limit screen in the same app and the Codex macOS client. Environment - ChatGPT Plus - ChatGPT for iOS 1.2026.328 (iOS 26.6.2) - Codex on macOS (exact desktop build not recorded) - Device timezone: UTC+10 (Australia/Brisbane)…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] Antigravity 也开始封号了？</title>
-      <link>https://www.v2ex.com/t/1262560</link>
-      <guid isPermaLink="false">41808ab63a900255</guid>
-      <pubDate>Sun, 06 Dec 2026 11:58:00 +0000</pubDate>
-      <description>分类: billing,account | 严重度: high | antigravity 登录之后就提示： 1. 出口 IP 是 US，同一个 IP 登录另外一个谷歌的账号没问题 2. Google 账号是美区的，使用的也是 Google Play 来支付的。账单地址、支付的 profile 等都是 US 的 3. 购买的是一年的 Pro （黑五$99一年的活动） 感觉像封号了似的，有遇到的朋友吗？求思路 附图：</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #97727 [BUG] Max subscriber: web/desktop login redirected to claude.ai/onboarding (&quot;create account&quot;) for existing account; mobile apps work — no human response for 7 days</title>
-      <link>https://github.com/anthropics/claude-code/issues/97727</link>
-      <guid isPermaLink="false">d011b5d0ecaf86ae</guid>
-      <pubDate>Sun, 06 Dec 2026 11:32:40 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Summary Since 2026-09-18, logging in to my existing Claude Max account from any Windows PC path (claude.ai in Chrome, Chrome incognito, VPN on/off, and the Claude desktop app for Windows) verifies my email successfully but then redirects to https://claude.ai/onboarding (&quot;Let&#x27;s create your account&quot;). The same email logs in normally on the iOS app (iPhone, iPad) and the Android…</description>
     </item>
   </channel>
 </rss>
