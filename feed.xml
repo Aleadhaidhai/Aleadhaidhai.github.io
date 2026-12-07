@@ -5,13 +5,55 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:06:12 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
+      <link>https://github.com/openai/codex/issues/65875</link>
+      <guid isPermaLink="false">436180b0dcbe606e</guid>
+      <pubDate>Mon, 07 Dec 2026 07:42:03 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 分享发现] 开了 Google AI pro 千万别知识用模型，NotebookLM 绝对是款宝藏产品</title>
+      <link>https://www.v2ex.com/t/1262799</link>
+      <guid isPermaLink="false">6cf2f3951b97b49a</guid>
+      <pubDate>Mon, 07 Dec 2026 07:38:24 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 把一个领域的知识都导入进去，可以快速帮我总结，生成图文、信息流图、音频、视频等，用来学习相关领域知识和做内容创作非常实用。</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66128 Rapid Codex usage depletion and suspected unexpected subagent session restoration on macOS</title>
+      <link>https://github.com/openai/codex/issues/66128</link>
+      <guid isPermaLink="false">8cf720f8c1726998</guid>
+      <pubDate>Mon, 07 Dec 2026 07:31:41 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Recorded Codex engine version: 0.148.0-alpha.15. Desktop app version not yet verified. 复制版本信息 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.4.0 arm64 arm What issue are you seeing? 我在macOS上经历了极快的Codex使用消耗，这连续三天严重扰乱了我的软件开发工作。观察到的行为：- 12月5日：剩余5小时的津贴在大约三分钟内从14%下降到2%。-…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] claude 反代分环境封号吗</title>
+      <link>https://www.v2ex.com/t/1262793</link>
+      <guid isPermaLink="false">296b3db16ee5ce3d</guid>
+      <pubDate>Mon, 07 Dec 2026 07:31:29 +0000</pubDate>
+      <description>分类: account | 严重度: high | 现在还有好的反代策略吗, 主要我是需要连接国内的服务器进行使用 我用美区 VPS 使用 cliproxyapi, 在国内服务器上调用 api, 秒封; 但是我看到有的号贩, 在日区家宽能正常使用 sub2api 反代, 反代也分环境封号吗?</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
       <link>https://github.com/openai/codex/issues/66130</link>
       <guid isPermaLink="false">00473ea0ca0adc86</guid>
-      <pubDate>Mon, 07 Dec 2026 06:12:17 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:31:19 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Description I am a ChatGPT Plus subscriber and frequently encounter a model congestion message in Codex asking me to switch to another model. This repeatedly interrupts my development workflow. 1. Sign in to Codex with a ChatGPT Plus account. 2. Submit a coding request. 3. Observe the recurring model congestion message asking the user to switch models. Codex should process req…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114767 MCP 2026-07-28: no re-listen after a cleanly closed subscriptions/listen stream, and ttlMs on tools/list is ignored</title>
+      <link>https://github.com/anthropics/claude-code/issues/114767</link>
+      <guid isPermaLink="false">d6ded83b6d93989d</guid>
+      <pubDate>Mon, 07 Dec 2026 07:07:31 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude Code version: 2.1.331 (Linux), HTTP MCP server, protocol negotiated as 2026-07-28 When a server is redeployed, Claude Code never learns that its tool list may have changed. Two behaviours combine to cause this: 1. No re-listen after a clean close. When the server exits on SIGTERM, which is what docker compose up / docker stop send on a redeploy, the subscriptions/listen…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 推广] [本周福利] CCZZZ API：新用户先白嫖 ¥12，满血渠道，1:1 充值，先测再充，够把流程跑通，觉得不合适随时走</title>
+      <link>https://www.v2ex.com/t/1262762</link>
+      <guid isPermaLink="false">d2539b49e893d193</guid>
+      <pubDate>Mon, 07 Dec 2026 06:19:25 +0000</pubDate>
+      <description>分类: reset,quota,billing | 严重度: high | 大家好，我是 CCZZZ 的站长 [本周给新用户准备了两项福利]： 🎁：注册赠送：¥5 站内 API 使用额度 👉：领取方式：注册后回帖留下站内用户名，当天到账 🎁：首次充值：¥10 再赠 ¥7 站内 API 使用额度 👉：领取方式：[103966538] 加官方 QQ 群，订单截图发客服，核对即到 ✅：完成注册和首次充值，合计可获得 ¥12 赠送额度，四舍五入等于白嫖 可以先拿平时会用到的任务体验一下，看看回复效果、响应速度和实际扣费，再决定是否继续使用。 🌐简单介绍一下站点：https://gptzzz.ai/i/v 1.能接什么模型？ 提供 GPT / Codex、Claude 等模型，分组齐全，具体可用范围以模型广场为准 2.怎么算钱？ 按量计费 ，1:1 充值，具体花多少看分组和倍率，没有隐藏费用 3.价格透明吗？ 价格可查，模型广场展示…</description>
     </item>
     <item>
       <title>[claude-code,codex,gemini][V2EX · 分享创造] 写了个同步 AI 编程会话的桌面工具</title>
@@ -19,13 +61,6 @@
       <guid isPermaLink="false">e92dce0f662f5cfb</guid>
       <pubDate>Mon, 07 Dec 2026 06:03:02 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | 平时在公司和家里两台电脑来回切，Claude Code、Codex、Cursor、Antigravity 这些工具轮着用，一直挺烦一件事：对话记录全锁在各自机器本地。换台电脑上下文就断了，想翻前两天跟 AI 聊过的某个坑还得回另一台机子找。所以就写了个开源桌面工具 Huma，挂后台跑就行。 自动同步，换机原生续聊：后台增量同步会话，拉到另一台电脑后可以直接镜像回本地工具里，比如回家直接 claude --resume 或 codex resume 就能接着聊。目前支持了 33 款 AI 编程工具，也支持跨工具迁移或导出 HANDOFF.md。 跨工具全文检索：本地用 SQLite FTS5 建了索引，不管之前在哪台机器、哪个工具里聊过，直接搜关键词就能翻出来。 数据全存在你自己那：不走第三方服务器，支持直连 Cloudflare R2（免费额度基本…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66128 Rapid Codex usage depletion and suspected unexpected subagent session restoration on macOS</title>
-      <link>https://github.com/openai/codex/issues/66128</link>
-      <guid isPermaLink="false">8cf720f8c1726998</guid>
-      <pubDate>Mon, 07 Dec 2026 05:58:49 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Recorded Codex engine version: 0.148.0-alpha.15. Desktop app version not yet verified. 复制版本信息 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.4.0 arm64 arm What issue are you seeing? 我在macOS上经历了极快的Codex使用消耗，这连续三天严重扰乱了我的软件开发工作。观察到的行为：- 12月5日：剩余5小时的津贴在大约三分钟内从14%下降到2%。-…</description>
     </item>
     <item>
       <title>[claude-code][V2EX · 推广] 出点老外自用的 Claude pro 免 k 号 成本最低不烧心</title>
@@ -336,6 +371,13 @@
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…</description>
     </item>
     <item>
+      <title>[claude-code,codex][X.com] Every time I hit a usage limit I jump from Claude Code to Neon to Codex, and it&#x27;s like starting over. Neither one knows what the other just did. How are you passing context between them?</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JY29TLTVNUnlmRUtYeVVhYVFLS01nZXp4aGZpSzd4a29zdjloZnpjUFFkZnVxZm1uUFVkcTk5bURSSnlLUmdvdFY3MVg4RlZZckdtOFMxREUxbmgxcGkw?oc=5</link>
+      <guid isPermaLink="false">c8a390238ceabe18</guid>
+      <pubDate>Sun, 06 Dec 2026 20:50:14 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Every time I hit a usage limit I jump from Claude Code to Neon to Codex, and it&#x27;s like starting over. Neither one knows what the other just did. How are you passing context between them?</description>
+    </item>
+    <item>
       <title>[claude-code,codex,gemini][X.com] According to you, which AI subscription is the worst right now? Codex Plus - $20 ? Claude Pro - $20 ? Gemini pro - $20 ?</title>
       <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQVdteTBTXzkxMTliamdONzBVcDdVNnlEdXh0bWQtcEVNdkFCcmtlWmI3UmQyLUFTWmFSWGgtc3FjZ1lnM1BsRmJOUlE3ZW40X2UtU1Uyc2hZbGdvTmNtWlVfQQ?oc=5</link>
       <guid isPermaLink="false">629666bb6aa2d87d</guid>
@@ -383,48 +425,6 @@
       <guid isPermaLink="false">fda6d6abff4e25cd</guid>
       <pubDate>Sun, 06 Dec 2026 16:56:37 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.13983.0 Codex CLI version: 0.174.0 What subscription do you have? Plus What platform is your computer? Windows 11 Pro x64. What issue are you seeing? I&#x27;m experiencing persistent problems with Codex. The issue started after the first day of normal usage. On the first day, everything worked as expec…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65875 ChatGPT macOS app: “Codex dictation usage limit reached” / “Transcription limit reached” but dictation works on web</title>
-      <link>https://github.com/openai/codex/issues/65875</link>
-      <guid isPermaLink="false">436180b0dcbe606e</guid>
-      <pubDate>Sun, 06 Dec 2026 16:45:54 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Dictation/transcription in the ChatGPT macOS desktop app stopped working and shows usage-limit banners, but the same account can dictate successfully on the web. Steps to reproduce: Open ChatGPT macOS desktop app (new desktop app). Go to Chat (also happens in Work). Click Dictate (microphone icon next to the message composer). Observe the error banner(s). Expected result: Audi…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64663 [windows] Dictation always fails with &quot;Transcription limit reached&quot; in desktop app - survives clean reinstall, works on mobile (same account)</title>
-      <link>https://github.com/openai/codex/issues/64663</link>
-      <guid isPermaLink="false">958e3a85c98a6b9d</guid>
-      <pubDate>Sun, 06 Dec 2026 16:45:45 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.6357.0 (x64) - Microsoft Store package OpenAI.Codex_26.1120.6357.0_x642p2nqsd0c76g0 Client build number: 30866 Build commit: dac8f3acfa7c1b3f0980e2ed70966d84592f5d96 What subscription do you have? Pro plan What platform is your computer? Microsoft Windows NT 10.0.26340.0 x64 What issue are you see…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64586 MCP Events subscription fails before observed subscribe ingress in Dot and Work web</title>
-      <link>https://github.com/openai/codex/issues/64586</link>
-      <guid isPermaLink="false">aca1fad107322d62</guid>
-      <pubDate>Sun, 06 Dec 2026 16:06:15 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Summary MCP event discovery and ordinary task reads work through a private MCP composer behind Secure MCP Tunnel, but creating a notification-only event subscription fails in both a Dot and a separate ChatGPT Work web session. In both cases the server&#x27;s sanitized diagnostics show no events/subscribe ingress in the test window. We cannot establish which component stopped the re…</description>
-    </item>
-    <item>
-      <title>[gemini][凤凰网科技] 德国工会向奔驰妥协，中国商业航天公共试验平台获批，YouTube停发AI音乐分成，谷歌为所有用户重置Gemini额度，这就是今天的其他大新闻 - 凤凰网科技</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CN2N1VjZIY1g2cS1menB3NWh5Y0ZGVmtKWHdlSk8yMk5qb3ZzZDNDbUNjbTB5OUtUQXpSNEFWbnpOZXdYcFZmMW96M0k?oc=5</link>
-      <guid isPermaLink="false">18b640dbb9357472</guid>
-      <pubDate>Sun, 06 Dec 2026 16:01:00 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | 德国工会向奔驰妥协，中国商业航天公共试验平台获批，YouTube停发AI音乐分成，谷歌为所有用户重置Gemini额度，这就是今天的其他大新闻 凤凰网科技</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
-      <link>https://github.com/openai/codex/issues/62442</link>
-      <guid isPermaLink="false">a9ec53ff2e464f19</guid>
-      <pubDate>Sun, 06 Dec 2026 15:52:30 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT Desktop on macOS, installed build 26.1111.71025 when checked. The affected session logs recorded Codex runtime 0.169.0-alpha.11.1. What subscription do you have? Signed in with ChatGPT and using the Work/Codex plan allowance. What platform is your computer? macOS 27.2.1 (arm64). What issue are you…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #13585 Add Quota Information Access to Claude Code CLI</title>
-      <link>https://github.com/anthropics/claude-code/issues/13585</link>
-      <guid isPermaLink="false">1990cf3dfa2bca0b</guid>
-      <pubDate>Sun, 06 Dec 2026 15:35:17 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Problem Statement Description Problem Claude Desktop displays quota information (session %, weekly %) in the UI, but this data is not accessible to Claude Code CLI users or automation scripts. This forces users to manually check the desktop app and record values, preventing automated monitoring and workflow optimization. Request Expose quota information via Claude Code CLI thr…</description>
     </item>
   </channel>
 </rss>
