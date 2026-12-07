@@ -5,7 +5,49 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:48:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:45:19 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66251 Pro 500: &quot;Selected model is at capacity&quot; across 3 models with 307–373 s retry delays on Windows</title>
+      <link>https://github.com/openai/codex/issues/66251</link>
+      <guid isPermaLink="false">425caebff9b9fd9e</guid>
+      <pubDate>Mon, 07 Dec 2026 23:43:23 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? codex-cli 0.174.0 What subscription do you have? PRO 500 What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex is effectively unusable, with individual tool calls and responses taking 30–60 minutes. On December 7, the Codex client logged 21 capacity rejecti…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65743 [macOS] Show the next automatic weekly reset in the Codex usage popover</title>
+      <link>https://github.com/openai/codex/issues/65743</link>
+      <guid isPermaLink="false">bbd1ca3f15ea9553</guid>
+      <pubDate>Mon, 07 Dec 2026 23:10:09 +0000</pubDate>
+      <description>分类: reset,quota,subscription,billing | 严重度: high | What variant of Codex are you using? Codex / Work desktop app on macOS, with a ChatGPT Pro plan. What feature would you like to see? Show when the weekly allowance next resets automatically, directly under the Weekly limit row in the compact sidebar usage popover. Today the popover shows the weekly percentage remaining and the credits balance, but I have to click Manage usage…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114851 [BUG] Free weekly usage reset doesn&#x27;t move the reset time — ticket is nearly wasted if used close to the regular reset</title>
+      <link>https://github.com/anthropics/claude-code/issues/114851</link>
+      <guid isPermaLink="false">f1ea8d604e9e8f57</guid>
+      <pubDate>Mon, 07 Dec 2026 23:10:08 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Plan: Ultra What happened: On 2026-12-07 I redeemed the free weekly limit reset ticket. Usage went to 0%, but the next weekly reset stayed at Tue 2026-12-08 10:00 KST (~11 hours later). Why it&#x27;s unfair: The ticket effectively gave ~11 hours of fresh quota instead of a full week. Nothing in the UI warned that the reset time is not restarted, so the value of the ticket depends e…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] 我突然发现，Gemini 的 pro，美区 App Store 订阅，前 3 个月优惠价是 5 美元，但是我绑定的 PayPal 实际上没有付钱，不知道为啥，google 是草台班子吗</title>
+      <link>https://www.v2ex.com/t/1262921</link>
+      <guid isPermaLink="false">a321283a66577b3c</guid>
+      <pubDate>Mon, 07 Dec 2026 22:56:36 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | PayPal 没看到付款通知，我咋感觉首月不会是免费的吧，因为我这个 google 号也有 9 年了，算是老号了，但是没有主号老</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #41502 Feature request: --wait-on-usage-limit flag for non-interactive / remote-control sessions</title>
+      <link>https://github.com/anthropics/claude-code/issues/41502</link>
+      <guid isPermaLink="false">e62981cade47343d</guid>
+      <pubDate>Mon, 07 Dec 2026 22:55:05 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Problem When running Claude Code via /remote-control (e.g. from the mobile app), hitting the usage limit causes an interactive prompt to appear on the local terminal. This prompt blocks the session indefinitely and cannot be dismissed through the remote control channel. For mobile app users, this means the session is permanently stuck until someone physically accesses the comp…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #56978 Graceful handling when hitting usage limits mid-session</title>
+      <link>https://github.com/anthropics/claude-code/issues/56978</link>
+      <guid isPermaLink="false">84ea337c85d94c41</guid>
+      <pubDate>Mon, 07 Dec 2026 22:54:26 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Problem When using Claude Code on the Max plan with 1M context models (Opus), hitting the usage limit mid-session completely locks the session with a 429 error: &quot;Request rejected (429) · Extra usage is required for long context requests.&quot; There is no way to: - Save or export key context from the locked session - Transfer context to a new session - Compact the conversation to f…</description>
+    </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114983 [BUG] [Billing] Annual Pro → Max upgrade fails with &quot;This purchase couldn&#x27;t be completed&quot; (blocking Claude Code / Cowork usage)</title>
       <link>https://github.com/anthropics/claude-code/issues/114983</link>
@@ -33,13 +75,6 @@
       <guid isPermaLink="false">7387e648116454a9</guid>
       <pubDate>Mon, 07 Dec 2026 22:08:55 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | Every Claude Code request fails with: &quot;Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access&quot; Account: personal Pro plan, auto-generated personal org, I am the only member and admin. Not part of any Team or Enterprise org. I never changed this setting. Org ID: ae6861ad-8bb6-489c-ae41-9bc…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66251 Pro 500: &quot;Selected model is at capacity&quot; across 3 models with 307–373 s retry delays on Windows</title>
-      <link>https://github.com/openai/codex/issues/66251</link>
-      <guid isPermaLink="false">425caebff9b9fd9e</guid>
-      <pubDate>Mon, 07 Dec 2026 22:02:53 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? codex-cli 0.174.0 What subscription do you have? PRO 500 What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex is effectively unusable, with individual tool calls and responses taking 30–60 minutes. On December 7, the Codex client logged 21 capacity rejecti…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66246 CAD custom credit purchase rejected because currency conversion produces fractional credits</title>
@@ -238,13 +273,6 @@
       <description>分类: quota,billing,account | 严重度: high | 上个月查我的美国纯净住宅 IP 账单，3 天没了 105G，直接去了一半配额。翻记录才发现是后台有个进程对着 cdn.jjdsn.site 偷偷下了 54G。 那阵子顺带还踩了另外两个坑：Claude 配了代理照样封号，查明细漏了两个关联域名；Codex 一条会话跑久了，单步价格贵了好几倍。 烦了，自己用 Swift 6 + Pure AppKit 套 Go 写的 sing-box 做了个原生 Mac 工具叫 Pax Connect（先说明，自家项目，整库 GPL-3.0 开源）。这周刚升到 v1.0.2，顺手上了 Homebrew Tap，发出来给 V 友看看怎么解这几个问题的。 1. Claude 配了代理还封号，原来漏了两个域名 之前我只盯着 anthropic.com 和 claude.ai 配规则，封号后把连接明细拉出来看，请求绕过了 c…</description>
     </item>
     <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114851 [BUG] Free weekly usage reset doesn&#x27;t move the reset time — ticket is nearly wasted if used close to the regular reset</title>
-      <link>https://github.com/anthropics/claude-code/issues/114851</link>
-      <guid isPermaLink="false">f1ea8d604e9e8f57</guid>
-      <pubDate>Mon, 07 Dec 2026 14:05:03 +0000</pubDate>
-      <description>分类: reset,quota | 严重度: high | Plan: Ultra What happened: On 2026-12-07 I redeemed the free weekly limit reset ticket. Usage went to 0%, but the next weekly reset stayed at Tue 2026-12-08 10:00 KST (~11 hours later). Why it&#x27;s unfair: The ticket effectively gave ~11 hours of fresh quota instead of a full week. Nothing in the UI warned that the reset time is not restarted, so the value of the ticket depends e…</description>
-    </item>
-    <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #97679 [FEATURE] Setting to hide or dismiss the weekly usage limit warning banner (&quot;You&#x27;ve used 75% of your weekly limit&quot;)</title>
       <link>https://github.com/anthropics/claude-code/issues/97679</link>
       <guid isPermaLink="false">5673f74578e83177</guid>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">c397df7a61186782</guid>
       <pubDate>Mon, 07 Dec 2026 09:58:53 +0000</pubDate>
       <description>分类: subscription,billing,account | 严重度: high | apple 订阅的 查不多 10 天封号的 但是 apple 不给退了 A 畜也不给退 我靠 有没有佬知道的能不能退啊</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] I think I might cancel my Claude Max subscription cause grok bot is so epic.</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qVDd3VGJoRmo3aGpweFF0Xy1keUhVMWV6Z1VuUTJDWTViZG93eHUtdUtfNEhpLXNzSURldThUSDA5OTRNYmMwa0Q2MGJZQmVSVWY0c3pKaU5TbTBnOWdNMkxYYw?oc=5</link>
-      <guid isPermaLink="false">098e89a1a505f755</guid>
-      <pubDate>Mon, 07 Dec 2026 09:58:11 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | I think I might cancel my Claude Max subscription cause grok bot is so epic.</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode</title>
-      <link>https://www.v2ex.com/t/1262843</link>
-      <guid isPermaLink="false">478b5974949e475c</guid>
-      <pubDate>Mon, 07 Dec 2026 09:53:37 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 我的环境是 r5 5500 配 48g 的 ddr4 2666 内存。 先让 glm5.4 搭架子，第一版是把 strata 的 cuda 翻译成 sycl，没做算子优化和时序上的排序优化，此时跑到了 28tps，相比于 llamacpp 不做任何优化的 10tps,此时已翻三倍。 然后设置 goal，连续跑了 15 个小时，中间我去睡觉了，优化到了 60tps，glm5.4 没额度了。我换了 gemini neon 跑了 1 个小时也没额度了，又换 6.2sol 跑了一个小时，此时 decode 已经来到了 75tps(开 mtp)和 59tps(关 mtp) 前沿模型自主编写推理引擎的能力其实远超我们的想象，sycl 是众所周知的区，在 ai 时代以前，🐶都不用的东西，现在让前沿模型一顿优化，也能跑出和 cuda 相近的效果了。要知道 a750…</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 程序员] 花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，Capital One 信用卡的话是不是需要美国地址啊，大家弄完的能说下是怎么解决的吗？</title>
-      <link>https://www.v2ex.com/t/1262835</link>
-      <guid isPermaLink="false">1c4cee37d1ed85e8</guid>
-      <pubDate>Mon, 07 Dec 2026 09:40:11 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | 花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，其实已经用苹果商店购买 ChatGPT 订阅半年多了，一直是用招行的全币种信用卡买的礼品卡充值的，原来的流程其实没啥问题，就是想再折腾下看看直接弄个美卡玩，看别人都说先申请 Capital One 的信用卡比较容易，就想问下大家的美国地址都是怎么解决的，或者有不需要地址的什么其他卡推荐吗？ https://i.imgur.com/OulZ3ea.png</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66102 Account-specific persistent &quot;Selected model is at capacity&quot; (300-374s retry loop) across Codex Desktop, CLI &amp; ChatGPT Work despite ~10% Pro quota used</title>
-      <link>https://github.com/openai/codex/issues/66102</link>
-      <guid isPermaLink="false">b740a8a2eb08e25a</guid>
-      <pubDate>Mon, 07 Dec 2026 09:38:17 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…</description>
     </item>
   </channel>
 </rss>
