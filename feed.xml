@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:06:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:25:49 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #59835 Consider switching codex-auto-review from GPT-5.6 Luna to GPT-6 Luna to reduce background usage costs</title>
+      <link>https://github.com/openai/codex/issues/59835</link>
+      <guid isPermaLink="false">e8fabf1b8c27f22b</guid>
+      <pubDate>Mon, 07 Dec 2026 00:50:18 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1103.31037 What subscription do you have? GPT Pro What platform is your computer? Windows (x64) What issue are you seeing? Auto-review generates a substantial number of background model calls, and I would like to request that its default model be updated from GPT-5.6 Luna to GPT-6 Luna, if GPT-6 Luna m…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #42357 Usage limits deplete unusually fast with mostly cached input</title>
+      <link>https://github.com/openai/codex/issues/42357</link>
+      <guid isPermaLink="false">bb1504add2f9ca02</guid>
+      <pubDate>Mon, 07 Dec 2026 00:36:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? - Codex CLI: 0.152.1 What subscription do you have? The work consisted mainly of reading and editing local Markdown files, analyzing documents, running shell commands, and generating a small PDF. No sub-agents or image-generation tasks Cached context and routine tool interactions should not exhaust almost the entire 5-hour allowance during…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65931 ChatGPT Pro: ~125% weekly quota consumed in under 13 hours, mostly two GPT-6.2 Sol Medium agents</title>
+      <link>https://github.com/openai/codex/issues/65931</link>
+      <guid isPermaLink="false">1a17ea7dca103c5a</guid>
+      <pubDate>Mon, 07 Dec 2026 00:27:55 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.5006.0 (Windows package version) What subscription do you have? ChatGPT Pro ($200) What platform is your computer? Windows 11, Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? December 5, 2026 (Sofia, UTC+2). My usual workload with the same chats, context, tasks and settings (four…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
+      <link>https://github.com/openai/codex/issues/57854</link>
+      <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
+      <pubDate>Mon, 07 Dec 2026 00:16:48 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66080 GUYS WE NEED IT! Expose prepaid API credit balance in Codex App Server</title>
       <link>https://github.com/openai/codex/issues/66080</link>
@@ -119,13 +147,6 @@
       <description>分类: quota,subscription | 严重度: high | Summary For more than a week, every day, my ChatGPT Pro account has been effectively unusable. Most requests end with &quot;Selected model is at capacity. Please try a different model.&quot; At best about 20 % of my requests get through, often there is no answer at all. Tasks that normally take two minutes now take two hours or longer. I still have 94 % of my weekly allowance left and w…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
-      <link>https://github.com/openai/codex/issues/57854</link>
-      <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
-      <pubDate>Sun, 06 Dec 2026 18:20:14 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #58477 Explicit CODEX_HOME enables additional UserPromptSubmit hook due to path-keyed state, and CLI reports uncached tokens as total</title>
       <link>https://github.com/openai/codex/issues/58477</link>
       <guid isPermaLink="false">63af6ab8cefa1e56</guid>
@@ -180,6 +201,13 @@
       <guid isPermaLink="false">aca1fad107322d62</guid>
       <pubDate>Sun, 06 Dec 2026 16:06:15 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | Summary MCP event discovery and ordinary task reads work through a private MCP composer behind Secure MCP Tunnel, but creating a notification-only event subscription fails in both a Dot and a separate ChatGPT Work web session. In both cases the server&#x27;s sanitized diagnostics show no events/subscribe ingress in the test window. We cannot establish which component stopped the re…</description>
+    </item>
+    <item>
+      <title>[gemini][凤凰网科技] 德国工会向奔驰妥协，中国商业航天公共试验平台获批，YouTube停发AI音乐分成，谷歌为所有用户重置Gemini额度，这就是今天的其他大新闻 - 凤凰网科技</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CN2N1VjZIY1g2cS1menB3NWh5Y0ZGVmtKWHdlSk8yMk5qb3ZzZDNDbUNjbTB5OUtUQXpSNEFWbnpOZXdYcFZmMW96M0k?oc=5</link>
+      <guid isPermaLink="false">18b640dbb9357472</guid>
+      <pubDate>Sun, 06 Dec 2026 16:01:00 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | 德国工会向奔驰妥协，中国商业航天公共试验平台获批，YouTube停发AI音乐分成，谷歌为所有用户重置Gemini额度，这就是今天的其他大新闻 凤凰网科技</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #62442 GPT-6.2 Astra missing from the desktop Codex usage breakdown</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">5f5a604b096ced81</guid>
       <pubDate>Sun, 06 Dec 2026 10:07:46 +0000</pubDate>
       <description>分类: subscription,billing | 严重度: high | Subject: Claude Code CLI blocked — &quot;Your organization has disabled Claude subscription access&quot; Plan: Claude Pro (active, billing current) ISSUE Claude Code in the terminal refuses to run any prompt. It starts up normally and then returns: &quot;Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable a…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #85446 [Bug] Rapid, unexplained usage limit consumption during normal usage</title>
-      <link>https://github.com/anthropics/claude-code/issues/85446</link>
-      <guid isPermaLink="false">538ee2f0ff993441</guid>
-      <pubDate>Sun, 06 Dec 2026 10:06:51 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Bug Description Unexpected rapid increase in both the 5‑hour usage limit and the weekly usage limit - At the start of this session, the 5‑hour context usage indicator was approximately 20%. While working normally for about 20 minutes, the usage percentage began increasing unusually fast — jumping in increments of 5–10% every ~2 minutes. Within that short period, the indicator…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] You can now use your existing Claude Code subscription with the @laravel AI SDK. This makes it even easier to start building something with the newly released Laravel Converse and Agent Kit packages…</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FOWdxOVVTRVVWZ2FMNDV4STB3Si10ckdydXZsYlJIcXZ0UUI1UUY3UGUxN2d2Tzhmdk9lUU8tUTdUZXBGSTNHMmwzRkJXZzlfQlZSWi1IQ2F2dVM1aEZ3Rm4zZw?oc=5</link>
-      <guid isPermaLink="false">4ed786086b1b658c</guid>
-      <pubDate>Sun, 06 Dec 2026 09:17:49 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | You can now use your existing Claude Code subscription with the @laravel AI SDK. This makes it even easier to start building something with the newly released Laravel Converse and Agent Kit packages…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before</title>
-      <link>https://github.com/openai/codex/issues/60530</link>
-      <guid isPermaLink="false">75c6e0516adbf758</guid>
-      <pubDate>Sun, 06 Dec 2026 08:47:13 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? GPT-6.1 What subscription do you have? 26.1029.70936 What platform is your computer? windows What issue are you seeing? I&#x27;m experiencing a dramatic increase in how quickly GPT-6.1 Sol consumes my five-hour and weekly usage allowances in Codex. I&#x27;m using the same model and reasoning settings as before, wit…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #60704 [Bug][Pro 500] Severe weekly quota depletion after upgrade: 75% in under 24h, another 17% in ~5h on Sol 6.1 Standard</title>
-      <link>https://github.com/openai/codex/issues/60704</link>
-      <guid isPermaLink="false">63219c83c8be62c1</guid>
-      <pubDate>Sun, 06 Dec 2026 08:45:57 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Version 26.1103.60933 - Released Nov 8, 2026 What subscription do you have? ChatGPT Pro 500 ($500/month), upgraded from ChatGPT Pro 200 ($200/month) on November 9, 2026. What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Summary I am reporting a potentially se…</description>
     </item>
   </channel>
 </rss>
