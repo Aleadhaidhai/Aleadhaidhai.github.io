@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:45:21Z",
+  "generated_at": "2026-12-07T22:48:48Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 113,
+    "last_24h": 110,
     "by_product": {
-      "claude-code": 132,
+      "claude-code": 134,
       "codex": 165,
-      "gemini": 60
+      "gemini": 56
     },
     "by_source": {
-      "x": 35,
-      "github": 198,
+      "x": 33,
+      "github": 202,
       "status": 0,
       "hn": 0,
-      "v2ex": 77,
+      "v2ex": 75,
       "news": 10
     },
     "by_category": {
-      "reset": 38,
-      "quota": 209,
-      "subscription": 203,
-      "billing": 47,
+      "reset": 39,
+      "quota": 211,
+      "subscription": 201,
+      "billing": 49,
       "account": 20
     },
     "by_severity": {
       "critical": 0,
-      "high": 258,
-      "medium": 62,
+      "high": 261,
+      "medium": 59,
       "info": 0
     }
   },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T21:45:15Z",
+      "updated_at": "2026-12-07T22:48:20Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 54,
+      "count": 52,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 28,
+      "count": 31,
       "errors": []
     },
     "official_status": {
@@ -105,13 +105,125 @@
   },
   "items": [
     {
-      "id": "b9453191c88f1a7f",
-      "title": "#65943 Pro 500: \"Selected model is at capacity\" in HTTP 200 streams with 301 to 374 s waits at 38% usage",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…",
-      "url": "https://github.com/openai/codex/issues/65943",
+      "id": "b990904eb3e8abb3",
+      "title": "#114983 [BUG] [Billing] Annual Pro → Max upgrade fails with \"This purchase couldn't be completed\" (blocking Claude Code / Cowork usage)",
+      "summary": "Summary I am trying to upgrade my active annual Claude Pro subscription (originally purchased via the web at claude.ai) to Claude Max ($100/mo) because I have hit my weekly quota limit running Claude Cowork / Claude Code workflows. Every upgrade attempt fails immediately at checkout with: This purchase couldn't be completed. No payment authorization ever reaches my bank or car…",
+      "url": "https://github.com/anthropics/claude-code/issues/114983",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "andrewaziz18-eng",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cowork"
+      ],
+      "published_at": "2026-12-07T22:15:46Z",
+      "collected_at": "2026-12-07T22:48:15Z"
+    },
+    {
+      "id": "bf74c76d82741a13",
+      "title": "#94694 \"Approaching weekly usage limit\" banner fires at 54% weekly usage",
+      "summary": "Environment - Claude desktop app 2.110.0, Windows 11 (MSIX install) - Bundled Claude Code 2.1.271 - Plan: Max (20x) What happens A banner appears above the composer reading: Approaching weekly usage limit — Resets Sun, Sep 20, 2:00 PM At the same moment, the plan usage popup shows: | Window | Used | Resets | |---|---|---| | 5-hour limit | 4% | in 4 hr 16 min | | Weekly, all mo…",
+      "url": "https://github.com/anthropics/claude-code/issues/94694",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "navigatorpnw",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:windows",
+        "area:cost",
+        "area:desktop",
+        "stale"
+      ],
+      "published_at": "2026-12-07T22:11:02Z",
+      "collected_at": "2026-12-07T22:48:15Z"
+    },
+    {
+      "id": "8edac8bcceb0ca8d",
+      "title": "#103854 Interactive session reports “Credit balance too low” with a valid ANTHROPIC_API_KEY, while claude --print and direct API calls succeed with the same key",
+      "summary": "Bug Description Claude Code authenticates with ANTHROPIC_API_KEY (Console org with $200 of prepaid credits), but every prompt in an interactive session fails with: Credit balance too low · Add funds: https://platform.claude.com/settings/billing The same key works everywhere else: - curl https://api.anthropic.com/v1/messages with x-api-key: $ANTHROPIC_API_KEY → 200 OK (claude-h…",
+      "url": "https://github.com/anthropics/claude-code/issues/103854",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "overflowed7",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "bug",
+        "platform:linux",
+        "area:cost",
+        "area:tui",
+        "area:auth",
+        "api:anthropic"
+      ],
+      "published_at": "2026-12-07T22:09:25Z",
+      "collected_at": "2026-12-07T22:48:15Z"
+    },
+    {
+      "id": "7387e648116454a9",
+      "title": "#109155 [BUG] Personal Pro org blocked: \"Your organization has disabled Claude subscription access for Claude Code\"",
+      "summary": "Every Claude Code request fails with: \"Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access\" Account: personal Pro plan, auto-generated personal org, I am the only member and admin. Not part of any Team or Enterprise org. I never changed this setting. Org ID: ae6861ad-8bb6-489c-ae41-9bc…",
+      "url": "https://github.com/anthropics/claude-code/issues/109155",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "jesses-syd",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:macos",
+        "area:auth",
+        "regression",
+        "stale"
+      ],
+      "published_at": "2026-12-07T22:08:55Z",
+      "collected_at": "2026-12-07T22:48:15Z"
+    },
+    {
+      "id": "425caebff9b9fd9e",
+      "title": "#66251 Pro 500: \"Selected model is at capacity\" across 3 models with 307–373 s retry delays on Windows",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? codex-cli 0.174.0 What subscription do you have? PRO 500 What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex is effectively unusable, with individual tool calls and responses taking 30–60 minutes. On December 7, the Codex client logged 21 capacity rejecti…",
+      "url": "https://github.com/openai/codex/issues/66251",
       "source_type": "github",
       "source_name": "GitHub · openai/codex",
-      "author": "leojkwan",
+      "author": "TrevorSundberg",
       "products": [
         "codex"
       ],
@@ -121,20 +233,22 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 4,
       "tags": [
         "bug",
+        "windows-os",
         "rate-limits",
+        "CLI",
         "app",
         "connectivity"
       ],
-      "published_at": "2026-12-07T21:34:22Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "published_at": "2026-12-07T22:02:53Z",
+      "collected_at": "2026-12-07T22:48:17Z"
     },
     {
       "id": "9a0c0fa8872e3a76",
       "title": "#66246 CAD custom credit purchase rejected because currency conversion produces fractional credits",
-      "summary": "What issue are you seeing? In the Codex credit checkout, with prices displayed in Canadian dollars (CAD), entering CA$100 under Other displays 1,785.714 credits and marks the amount invalid with this message: Enter an amount that converts to a whole number of credits. The problem: the form asks for a currency amount, converts it to a fractional credit count, and then rejects i…",
+      "summary": "With a non-USD currency (tested with CAD), checkout doesn’t round the converted credit amount. Entering CA$100 gives 1,785.714 credits, then fails with \"Enter an amount that converts to a whole number of credits.\" Checkout should handle conversion and rounding automatically instead of requiring users to calculate a valid amount.",
       "url": "https://github.com/openai/codex/issues/66246",
       "source_type": "github",
       "source_name": "GitHub · openai/codex",
@@ -152,8 +266,35 @@
         "bug",
         "codex-web"
       ],
-      "published_at": "2026-12-07T21:14:13Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "published_at": "2026-12-07T21:49:57Z",
+      "collected_at": "2026-12-07T22:48:17Z"
+    },
+    {
+      "id": "b9453191c88f1a7f",
+      "title": "#65943 Pro 500: \"Selected model is at capacity\" in HTTP 200 streams with 301 to 374 s waits at 38% usage",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app 26.1123.101703 (build 33106) with Codex, and Codex CLI 0.172.0. Signed in with ChatGPT, no API key. What subscription do you have? ChatGPT Pro 500 ($500/month). Configured service tier during the window below: ultrafast. What platform is your computer? macOS 27.2.1, Apple silicon (M5 U…",
+      "url": "https://github.com/openai/codex/issues/65943",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "leojkwan",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-07T21:34:22Z",
+      "collected_at": "2026-12-07T22:48:17Z"
     },
     {
       "id": "70a333bd89627e67",
@@ -179,7 +320,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T21:07:37Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "collected_at": "2026-12-07T22:48:17Z"
     },
     {
       "id": "df3a666f5a8b4b19",
@@ -205,7 +346,7 @@
         "app"
       ],
       "published_at": "2026-12-07T21:07:33Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "collected_at": "2026-12-07T22:48:17Z"
     },
     {
       "id": "6054facb5030c1fb",
@@ -230,7 +371,7 @@
         "session"
       ],
       "published_at": "2026-12-07T21:07:32Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "8537068270feb03c",
@@ -255,7 +396,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:42:18Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "collected_at": "2026-12-07T22:48:17Z"
     },
     {
       "id": "c74433b57bec2d1c",
@@ -274,13 +415,34 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 5,
       "tags": [
         "enhancement",
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:37:43Z",
-      "collected_at": "2026-12-07T21:45:12Z"
+      "collected_at": "2026-12-07T22:48:17Z"
+    },
+    {
+      "id": "8723557b272de96d",
+      "title": "If your Codex quota is draining unusually fast, check whether Fast or Ultrafast mode is still enabled. These settings can carry over between sessions, and subagents may also run at higher speed tiers…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pekRwRkhzZlp3VEI0REV0SDlxbm1tT3Z1ZzRlaG1KQWpKTGxjUnpwakIwaVhvQ0VlR0pjM0lXUV93LU5NU3hlZlQ0MnpSUmlLOERER3RFTEExTV9kSlp3?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T20:30:00Z",
+      "collected_at": "2026-12-07T22:48:11Z"
     },
     {
       "id": "ecc9e6b1e2720501",
@@ -301,7 +463,7 @@
       "engagement": 3,
       "tags": [],
       "published_at": "2026-12-07T19:59:28Z",
-      "collected_at": "2026-12-07T21:45:16Z"
+      "collected_at": "2026-12-07T22:48:44Z"
     },
     {
       "id": "1ecb704f99be913b",
@@ -332,7 +494,7 @@
         "automations"
       ],
       "published_at": "2026-12-07T19:17:32Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "3039ef2a3a169b31",
@@ -360,7 +522,7 @@
         "session"
       ],
       "published_at": "2026-12-07T18:52:22Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "bae49e9eedaf4884",
@@ -434,7 +596,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T17:03:31Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "8fac023bbd18e376",
@@ -487,7 +649,7 @@
         "CLI"
       ],
       "published_at": "2026-12-07T16:43:26Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "9be893faa5ea8ddf",
@@ -620,7 +782,7 @@
         "app"
       ],
       "published_at": "2026-12-07T15:31:08Z",
-      "collected_at": "2026-12-07T21:45:11Z"
+      "collected_at": "2026-12-07T22:48:16Z"
     },
     {
       "id": "41864ee71d767b52",
@@ -665,7 +827,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T15:26:09Z",
-      "collected_at": "2026-12-07T21:45:16Z"
+      "collected_at": "2026-12-07T22:48:44Z"
     },
     {
       "id": "1fa06d8fb7315ba1",
@@ -797,7 +959,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T14:20:03Z",
-      "collected_at": "2026-12-07T21:45:16Z"
+      "collected_at": "2026-12-07T22:48:44Z"
     },
     {
       "id": "f1ea8d604e9e8f57",
@@ -1226,7 +1388,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T10:15:24Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -1407,7 +1569,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:58:11Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "478b5974949e475c",
@@ -1500,7 +1662,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -1931,7 +2093,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -2072,7 +2234,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -2444,7 +2606,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:20:42Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -3255,7 +3417,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -3276,7 +3438,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-07T21:45:05Z"
+      "collected_at": "2026-12-07T22:48:11Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -3992,7 +4154,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -4126,7 +4288,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -4148,7 +4310,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -4170,7 +4332,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -4191,7 +4353,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -4499,7 +4661,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-07T21:45:08Z"
+      "collected_at": "2026-12-07T22:48:13Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -4521,7 +4683,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T21:45:05Z"
+      "collected_at": "2026-12-07T22:48:11Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -4542,7 +4704,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T21:45:05Z"
+      "collected_at": "2026-12-07T22:48:11Z"
     },
     {
       "id": "555551834c115432",
@@ -4614,7 +4776,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T21:45:08Z"
+      "collected_at": "2026-12-07T22:48:13Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -4683,7 +4845,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T21:45:08Z"
+      "collected_at": "2026-12-07T22:48:13Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -4782,7 +4944,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T21:45:08Z"
+      "collected_at": "2026-12-07T22:48:13Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -5591,7 +5753,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -6059,7 +6221,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T21:45:08Z"
+      "collected_at": "2026-12-07T22:48:13Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -6465,7 +6627,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -7006,7 +7168,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T21:45:03Z"
+      "collected_at": "2026-12-07T22:48:09Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7605,7 +7767,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T21:45:21Z"
+      "collected_at": "2026-12-07T22:48:48Z"
     },
     {
       "id": "022d9601727444f6",
@@ -7835,139 +7997,6 @@
       "tags": [],
       "published_at": "2026-12-04T03:27:43Z",
       "collected_at": "2026-12-05T02:23:17Z"
-    },
-    {
-      "id": "c1c2967b303074bf",
-      "title": "[开源] 用 gemini neon 搓了个苹果电脑的风扇温控曲线工具 MacFanCurve（纯原生 SwiftUI）",
-      "summary": "前情提要 之前一直用 macsfancontrol 和 istatsmenus@6 管风扇，前者要存多套预设得付费（穷～），也没法画多点曲线；istatsmenus 切策略又时灵时不灵的，一跑编译或者高负载，定死转速压不住，老得手动切来切去给我搞烦到了... 借着土区 bug 价订阅的谷歌 one，用 neon 按自己的需求手搓了一个风扇温控管理器，叫 MacFanCurve。目前 1.0 版本（刚修完几个小细节发到 v1.0.2）算是成型了，完全免费开源，发出来给有同样需求的朋友使用。 功能特点 软件是纯原生 SwiftUI 写的，兼容 macOS 15.7+，界面完全跟着系统走，个人觉得挺清爽的，macOS 26+ 上也有原生的液态玻璃效果。仅适配 Apple M 系列芯片，不支持 Intel 芯片（狗头～） 核心特点是支持自定义多点温控曲线，…",
-      "url": "https://www.v2ex.com/t/1262100",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 分享创造",
-      "author": "imqiyue",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T03:17:12Z",
-      "collected_at": "2026-12-04T05:33:46Z"
-    },
-    {
-      "id": "d047d16a9cb7c456",
-      "title": "长期直采官方 AI API 额度｜稳定供给可谈高价 | Buying Official AI API Capacity in Bulk",
-      "summary": "我们是直接买方，长期大量采购 Claude、OpenAI GPT、Gemini、AWS Bedrock 和 Azure OpenAI 的官方 API 额度，按实际用量结算。能稳定供给的渠道，我们愿意谈更高报价。 有授权供货的朋友，欢迎私聊 @menglliyu，带上平台、模型、可供额度和报价。 We buy official API capacity directly and in volume for Claude, OpenAI GPT, Gemini, AWS Bedrock, and Azure OpenAI. We settle based on actual usage and can offer higher rates for reliable supply. If you’re an authorized supplier, DM…",
-      "url": "https://www.v2ex.com/t/1262090",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 推广",
-      "author": "knownight",
-      "products": [
-        "claude-code",
-        "codex",
-        "gemini"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T02:50:09Z",
-      "collected_at": "2026-12-04T05:33:46Z"
-    },
-    {
-      "id": "d1decf5d7750d48d",
-      "title": "We support your Antigravity subscription or API key. Learn more and see what else is new: https://t.co/JXSDyOOKbW",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wUEU4SWFUV1FWc2FrSEJzM2xhVkxBZkc3encxOHVqekppTEFHWl9SeDVnQ0MtT3NyUG1ISy1uUjRBbVRkWjZJeG5aR1ZKN0Z5emh5VXRTRHJvakJKZUpKci10VQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-07T21:45:08Z"
-    },
-    {
-      "id": "e1129369c0eb97cc",
-      "title": "#65616 Persistent \"Selected model is at capacity\" Error in Codex",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? least What subscription do you have? Persistent \"Selected model is at capacity\" Error in Codex What platform is your computer? mac m4 pro What issue are you seeing? Hello Codex Team, I'm experiencing persistent capacity errors when using Codex. The error message is: Selected model is at capacity. Please t…",
-      "url": "https://github.com/openai/codex/issues/65616",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "MuchFunOffice",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-04T02:40:13Z",
-      "collected_at": "2026-12-04T04:15:39Z"
-    },
-    {
-      "id": "be7b5640644250a2",
-      "title": "Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step qu…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T02:06:55Z",
-      "collected_at": "2026-12-04T14:18:28Z"
-    },
-    {
-      "id": "1303f9986a36083e",
-      "title": "Claude Max people: on reset day do you go all in right away or actually pace the week?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMlMweHlBMjFSVWVvaVcycFloRXJSVGxNM0xKZG5aTlJKM2UwOERVTU9kWnFwbnJqU2pLeXRHM1BpRTJhdGpUQUoyZlY1UVdwUm9ic1k5T1FxQmJO?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-07T21:45:03Z"
     }
   ]
 }
