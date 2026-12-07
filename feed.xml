@@ -5,20 +5,90 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:39:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:48:52 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114878 Model deviated from user&#x27;s explicit workbench definition and repeatedly refused user&#x27;s instruction to file complaints, wasting user&#x27;s time and quota</title>
+      <link>https://github.com/anthropics/claude-code/issues/114878</link>
+      <guid isPermaLink="false">e2285bd4e09e07da</guid>
+      <pubDate>Mon, 07 Dec 2026 15:44:06 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do The user (Claude Max subscriber, Traditional Chinese) is building a litigation control system and set a clear definition of what counts as a &quot;workbench&quot; in a written document. Over this session the model repeatedly deviated from that definition and from the user&#x27;s instructions: 1…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/38335</link>
+      <guid isPermaLink="false">7c9ff281dca05536</guid>
+      <pubDate>Mon, 07 Dec 2026 15:34:14 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114874 [BUG] I&#x27;ll cancel my MAX subscription because of COMPACT</title>
+      <link>https://github.com/anthropics/claude-code/issues/114874</link>
+      <guid isPermaLink="false">b9f99901abd2d63a</guid>
+      <pubDate>Mon, 07 Dec 2026 15:32:01 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | My agent lost all his memory after compact and now he don&#x27;t know nothing about the 3 systems that I&#x27;ve build with it, so is the end of my business. What Should Happen? He should help me, not become a DUMB after compacting Error Messages/Logs OMG Claude Model Opus Is this a regression? Yes, this worked in a previous version Last Working Version _No response_ Claude Code Version…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before</title>
+      <link>https://github.com/openai/codex/issues/60530</link>
+      <guid isPermaLink="false">75c6e0516adbf758</guid>
+      <pubDate>Mon, 07 Dec 2026 15:31:08 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? GPT-6.1 What subscription do you have? 26.1029.70936 What platform is your computer? windows What issue are you seeing? I&#x27;m experiencing a dramatic increase in how quickly GPT-6.1 Sol consumes my five-hour and weekly usage allowances in Codex. I&#x27;m using the same model and reasoning settings as before, wit…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66195 Let ChatGPT Voice on iPhone check my remaining Codex usage with permission</title>
+      <link>https://github.com/openai/codex/issues/66195</link>
+      <guid isPermaLink="false">41864ee71d767b52</guid>
+      <pubDate>Mon, 07 Dec 2026 15:30:41 +0000</pubDate>
+      <description>分类: quota | 严重度: high | When using ChatGPT Work by voice on my iPhone, I’d like to ask “How much Codex usage do I have left?” and hear the same remaining percentages and reset times I can check in the Codex app on Windows. Please add an opt-in, read-only permission for the assistant to check my signed-in account’s Codex usage when I ask. If both a five-hour and a weekly limit apply, the spoken answer…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · Claude] 从小机场老板的角度看 Claude 封号的理解，以及注册，养号，日常使用的最佳实践</title>
+      <link>https://www.v2ex.com/t/1262899</link>
+      <guid isPermaLink="false">b7ee0ea893650cb6</guid>
+      <pubDate>Mon, 07 Dec 2026 15:26:09 +0000</pubDate>
+      <description>分类: account | 严重度: high | 话先说前边，整理这种信息太多太杂不可避免要用到 AI，我已经审阅过几遍了但还是用什么降 AI 味的 Skill 都用处不大，即使是 Claude，信息源来自 X，抖音，视频号，淘宝咸鱼等号商（链接这里就先不放了，这是在太长，后边看反馈分两篇放吧），真实用户反馈，以及本人自用一个 Pro 一个 Max 账号从 25 年底到现在不被封的经验分享、经手账号交易的博客主一手经验、以及多方交叉的社区共识。 这里是实战篇，废话不多说 注册前你应该注意什么 注册之前就得把这四件事想清楚：用什么邮箱、从哪个 IP 出去、拿什么卡付、注册完怎么养。想好后那就发车开始！ 邮箱权重 你用邮箱注册的那一刻，Claude 就按这个邮箱的权重给你打了一个初始分。这个分后面很难加，行为只会扣分。分数掉到阈值以下，就是封号或进观察期（观察期特征：掉登录、频繁验证、弹 KYC）。…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114871 Pro weekly limit fits fewer than 6 five-hour sessions</title>
+      <link>https://github.com/anthropics/claude-code/issues/114871</link>
+      <guid isPermaLink="false">1fa06d8fb7315ba1</guid>
+      <pubDate>Mon, 07 Dec 2026 15:15:38 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | According to the Pro plan, one full 5-hour session takes about 18% of my weekly limit, so for the whole week you get no more than 5-6 sessions — less than one 5-hour limit per day! It used to be much more, more than twice as much. This happens regardless of the effort settings of the Opus 5.5 model (with or without maximum effort). Different interactions and tasks are the main…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #105621 [BUG] Usage limits drain drastically faster since mid-October 2026 with an unchanged workflow (Max, Windows desktop app)</title>
+      <link>https://github.com/anthropics/claude-code/issues/105621</link>
+      <guid isPermaLink="false">650dc9c0e9862205</guid>
+      <pubDate>Mon, 07 Dec 2026 15:13:16 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Since mid-October 2026 my usage limits drain drastically faster than before, with no change in how I work. Before October, even long, heavy sessions took only a small part of my 5-hour limit, and I rarely came close to it. Now a short session of light work (a few questions and a few tool calls) uses a large part of the 5-hour limit, and the weekly limit runs out much earlier t…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114855 [BUG] Enabling Remote Control across existing Desktop sessions unexpectedly consumes 50% of the five-hour usage allowance</title>
+      <link>https://github.com/anthropics/claude-code/issues/114855</link>
+      <guid isPermaLink="false">afa566783abf363e</guid>
+      <pubDate>Mon, 07 Dec 2026 15:06:11 +0000</pubDate>
+      <description>分类: quota | 严重度: high | When attempting to enable Remote Control across multiple existing Claude Code Desktop sessions, Claude suggested and executed an operation that sent messages to 14 other sessions. Although the messages only instructed the sessions to reply with &quot;OK,&quot; my five-hour usage allowance jumped from approximately 50% to 100% almost immediately. The operation was interrupted by the usag…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66190 [Codex Desktop][Pro $200] Weekly allowance dropped from 100% to 3% after a saved reset</title>
+      <link>https://github.com/openai/codex/issues/66190</link>
+      <guid isPermaLink="false">dc21b977d60fda04</guid>
+      <pubDate>Mon, 07 Dec 2026 14:55:29 +0000</pubDate>
+      <description>分类: reset,quota,subscription | 严重度: high | Environment Codex Desktop on Windows; personal ChatGPT Pro $200. Mostly GPT-6.2 Astra at High reasoning. Fast and Ultrafast were off. The exact Desktop version during the incident is not verified. What happened All times are Taiwan time (UTC+8), 2026. - Nov 28, 08:38: After redeeming a saved usage reset, Usage showed 100% weekly allowance remaining. - Nov 29, around 14:13: Usa…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Mon, 07 Dec 2026 14:51:00 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
     <item>
       <title>[claude-code,codex][V2EX · 分享创造] 我用 Swift 6 + sing-box 写了开源 Mac 代理与 AI 用量工具 Pax Connect（v1.0.2，支持 brew）</title>
       <link>https://www.v2ex.com/t/1262885</link>
       <guid isPermaLink="false">17c4481df2cde14f</guid>
       <pubDate>Mon, 07 Dec 2026 14:20:03 +0000</pubDate>
       <description>分类: quota,billing,account | 严重度: high | 上个月查我的美国纯净住宅 IP 账单，3 天没了 105G，直接去了一半配额。翻记录才发现是后台有个进程对着 cdn.jjdsn.site 偷偷下了 54G。 那阵子顺带还踩了另外两个坑：Claude 配了代理照样封号，查明细漏了两个关联域名；Codex 一条会话跑久了，单步价格贵了好几倍。 烦了，自己用 Swift 6 + Pure AppKit 套 Go 写的 sing-box 做了个原生 Mac 工具叫 Pax Connect（先说明，自家项目，整库 GPL-3.0 开源）。这周刚升到 v1.0.2，顺手上了 Homebrew Tap，发出来给 V 友看看怎么解这几个问题的。 1. Claude 配了代理还封号，原来漏了两个域名 之前我只盯着 anthropic.com 和 claude.ai 配规则，封号后把连接明细拉出来看，请求绕过了 c…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114855 [BUG] Enabling Remote Control across existing Desktop sessions unexpectedly consumes 50% of the five-hour usage allowance</title>
-      <link>https://github.com/anthropics/claude-code/issues/114855</link>
-      <guid isPermaLink="false">afa566783abf363e</guid>
-      <pubDate>Mon, 07 Dec 2026 14:14:35 +0000</pubDate>
-      <description>分类: quota | 严重度: high | When attempting to enable Remote Control across multiple existing Claude Code Desktop sessions, Claude suggested and executed an operation that sent messages to 14 other sessions. Although the messages only instructed the sessions to reply with &quot;OK,&quot; my five-hour usage allowance jumped from approximately 50% to 100% almost immediately. The operation was interrupted by the usag…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114851 [BUG] Free weekly usage reset doesn&#x27;t move the reset time — ticket is nearly wasted if used close to the regular reset</title>
@@ -68,20 +138,6 @@
       <guid isPermaLink="false">6d54633d8751b3d0</guid>
       <pubDate>Mon, 07 Dec 2026 12:56:53 +0000</pubDate>
       <description>分类: quota | 严重度: high | Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory &amp; Architecture (Web Chat): Deriving complex physics models, mathematical…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Mon, 07 Dec 2026 12:56:18 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Mon, 07 Dec 2026 12:55:50 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
@@ -138,6 +194,13 @@
       <guid isPermaLink="false">af55ebd1697a0059</guid>
       <pubDate>Mon, 07 Dec 2026 10:15:40 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | 最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？</description>
+    </item>
+    <item>
+      <title>[claude-code][X.com] It replaced like crazy… I sometimes use Claude to review the output, but I’ll definitely be moving away from my Claude Max subscription once it expires. Pro is more than enough for me now.</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DTkdkMWptcDZ0d1lHWGR0WmNnTUNCdkVPMGI1N0VFRVlsbmZoTEdsemU2enhzWVByeXBLZnh1TWZBUFFhakdfeF90Sm94RFlaaGtoSks5eEpPTE94?oc=5</link>
+      <guid isPermaLink="false">0cbdea04cfa4f56c</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:24 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | It replaced like crazy… I sometimes use Claude to review the output, but I’ll definitely be moving away from my Claude Max subscription once it expires. Pro is more than enough for me now.</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #81078 [BUG][Billing] Claude Code auto-created an API key + workspace after re-auth, silently routing subscription usage to pay-per-use API; runaway 8h+ session billed $104.25</title>
@@ -362,69 +425,6 @@
       <guid isPermaLink="false">c63f832535fbea7d</guid>
       <pubDate>Mon, 07 Dec 2026 05:39:04 +0000</pubDate>
       <description>分类: subscription | 严重度: high | Summary Since approximately March 28-29, 2026, my token consumption on the Max plan ($100/month) has increased dramatically — roughly 3-5x — without any changes to my setup. Before (working fine for months) - 5+ hour coding sessions possible - Multiple terminals in parallel - 30-60 minute cooldown between heavy sessions - Same plugins, same model, same configuration Now (since…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114750 Max 20x / Ultra: Fable is capped at 50% of my weekly limit and comes out of the…</title>
-      <link>https://github.com/anthropics/claude-code/issues/114750</link>
-      <guid isPermaLink="false">14c518b5382fd96d</guid>
-      <pubDate>Mon, 07 Dec 2026 05:16:48 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What happened Max 20x / Ultra: Fable is capped at 50% of my weekly limit and comes out of the same pool as every other model. I upgraded to 20x specifically to do far more work across all models, Fable included, and now I&#x27;m told I&#x27;ll run out by Thursday on the most expensive plan. Support confirmed they can&#x27;t change the cap or my limits. Please either give Fable its own allowa…</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] What do you actually get with a $20/month AI subscription? Claude Pro ($20/month) • Claude chat and Claude Code share the same usage allowance. • Both chatting and coding consume your quota. • 5-hour…</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSVV1Y084dzlLQzd0SVpqZ0hjYXh4emVXelp0SEY2MDNObk1tajk4WkJfZ0pqRFF5b0t5ckM0c1djam1RZnpMMGZzWU1McV9VcC1nZXQwOWhLWmYyUXJN?oc=5</link>
-      <guid isPermaLink="false">e389136c3ca0e021</guid>
-      <pubDate>Mon, 07 Dec 2026 05:11:34 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What do you actually get with a $20/month AI subscription? Claude Pro ($20/month) • Claude chat and Claude Code share the same usage allowance. • Both chatting and coding consume your quota. • 5-hour…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65696 Pro account: service_tier priority/ultrafast always served as &quot;default&quot; on gpt-6.2-sol (tier entitlement not applied)</title>
-      <link>https://github.com/openai/codex/issues/65696</link>
-      <guid isPermaLink="false">79f1a815d7c86956</guid>
-      <pubDate>Mon, 07 Dec 2026 04:58:21 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | My ChatGPT Pro account does not get the Fast/Ultrafast service tiers in Codex. Possibly related to #65228 and #63577, but filing separately because this is a tier-entitlement problem that persists across days, not just a capacity spike. Account: ChatGPT Pro (Codex signed in with ChatGPT, not an API key). Adding data in case it helps the team find the cause. What happens - GET…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] claude|能不能长期用下去？新人 10 美元额度自己验</title>
-      <link>https://www.v2ex.com/t/1262731</link>
-      <guid isPermaLink="false">dc20cdfe50a68063</guid>
-      <pubDate>Mon, 07 Dec 2026 04:49:02 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 有人问过我一个问题：这中转会不会哪天说停就停？ 我不想只靠承诺回答。aicoding.inc 做到现在两年多，数万用户，200 多家企业客户，其中不少是对公转账、按月结算、跑在生产环境上的。这批人对服务中断比谁都敏感，他们还在持续消耗，这比任何宣传语都有分量。 价格一直是三档：1.9 折、2.9 折、4.9 折，按量扣，后台每笔消耗都能查。国内直连，Claude Code 换一个 Base URL 就接上了，Cursor、Cline 同理。 想自己判断的，加群给你 10 美元额度，拿手上的真实任务跑几天。稳不稳，你比我清楚。 https://aicoding.inc</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] [88token] DeepSeek API 官网价 1 折，注册送 5 元体验额度，已有 1300 名注册用户</title>
-      <link>https://www.v2ex.com/t/1262728</link>
-      <guid isPermaLink="false">bab53c2dfcd6c8f6</guid>
-      <pubDate>Mon, 07 Dec 2026 04:39:46 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 各位 V 友好，我是 88token 的站长。站里的注册用户达到 1300 人了，谢谢大家的支持。今天来给自己的站打个广告，先说价格。 我们主打的是 DeepSeek API 官网价 1 折。举个例子：同一模型、相同用量和缓存命中条件下，官网计费 1 元的请求，在站里是 0.1 元。 除了 DeepSeek，站里也提供 GPT 和 Claude 系列模型。GPT 分组倍率是 0.075，具体型号和计费方式可以在站内查看。 接入走美西 CN2 GIA 线路，支持流式输出。新用户注册送 5 元站内体验额度。如果你平时用 API 写代码，可以拿一个熟悉的任务试试，看长回复是否顺畅、跑一次实际扣多少钱。 站点：https://88token.vip/ 注册发邮箱送 5 元额度</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #63138 GPT-6.2 Astra usage quota suddenly draining at least ~5x faster under comparable workloads since November 22</title>
-      <link>https://github.com/openai/codex/issues/63138</link>
-      <guid isPermaLink="false">16d6989e331309b8</guid>
-      <pubDate>Mon, 07 Dec 2026 04:34:26 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.169.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Astra What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? PowerShell Codex doctor report What issue are you seeing? Starting on the morning of November 22, 202…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 分享创造] 借助 Gemini 成功发布自己构思了很久的一部科幻现实主义小说</title>
-      <link>https://www.v2ex.com/t/1262709</link>
-      <guid isPermaLink="false">b7e2d2833c502f60</guid>
-      <pubDate>Mon, 07 Dec 2026 03:41:02 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 用两个 Gemini Pro 账号，断断续续写了半个多月，有一说一，Neon 还不错，但细节还是很容易犯各种通感混乱、作者上身的问题，主要的脏活就是在修这些问题上。最后成功发布到豆瓣上了，可以直接看完整版：https://read.douban.com/column/80500063/ 大概内容是拥有完整 AI 主权的中美竞争格局下，未来的战争形态、地缘政治、中下阶层职业和顶尖 AI 公司（没错，就是以反人类那家为原型）究竟会如何变化的具体推演，感兴趣的 V 友来看看，(✧ω✧)。</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 程序员] 大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度</title>
-      <link>https://www.v2ex.com/t/1262704</link>
-      <guid isPermaLink="false">146a5c1a72c1cc22</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:37 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 26%～31%，重的时候甚至占到 49%～71%）。 --- 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下面这三步： 1. 本地规则初筛：门槛很低，命令里只要带管道或连接符（|、&amp;&amp;、&gt;），或者用了 ssh、docker 这类命令，甚至改个本地文件，都会被送去下一步。 2. 小模型初审（约 1～1.5 秒）：看一眼当前这一步附近的记录（大概一两千字符）打个风险分。只要打分 &gt;= 1（哪怕只是最低的 1 分），或者小模型刚好超时，马上升级。 3. 大模型全量复审（约 4～6 秒）：把你从头到尾的整段聊天记录重…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude] Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下</title>
-      <link>https://www.v2ex.com/t/1262703</link>
-      <guid isPermaLink="false">3a1222f0153c73e3</guid>
-      <pubDate>Mon, 07 Dec 2026 03:32:27 +0000</pubDate>
-      <description>分类: account | 严重度: high | Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下</description>
     </item>
   </channel>
 </rss>

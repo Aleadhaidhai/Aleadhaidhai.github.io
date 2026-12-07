@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T14:39:17Z",
+  "generated_at": "2026-12-07T15:48:52Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 105,
+    "last_24h": 112,
     "by_product": {
-      "claude-code": 131,
-      "codex": 165,
+      "claude-code": 136,
+      "codex": 159,
       "gemini": 64
     },
     "by_source": {
       "x": 40,
-      "github": 194,
+      "github": 193,
       "status": 0,
       "hn": 0,
-      "v2ex": 76,
+      "v2ex": 77,
       "news": 10
     },
     "by_category": {
       "reset": 41,
-      "quota": 210,
-      "subscription": 204,
+      "quota": 208,
+      "subscription": 202,
       "billing": 44,
-      "account": 19
+      "account": 20
     },
     "by_severity": {
       "critical": 0,
-      "high": 256,
-      "medium": 64,
+      "high": 255,
+      "medium": 65,
       "info": 0
     }
   },
@@ -47,7 +47,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.claude.com",
-      "updated_at": "2026-12-07T10:07:01.113Z",
+      "updated_at": "2026-12-07T15:40:04.632Z",
       "active_incidents": 0
     },
     "gemini": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T14:39:11Z",
+      "updated_at": "2026-12-07T15:48:46Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 53,
+      "count": 54,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 28,
+      "count": 33,
       "errors": []
     },
     "official_status": {
@@ -94,16 +94,300 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "errors": []
     },
     "tech_news": {
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "e2285bd4e09e07da",
+      "title": "#114878 Model deviated from user's explicit workbench definition and repeatedly refused user's instruction to file complaints, wasting user's time and quota",
+      "summary": "Type of Behavior Issue Claude ignored my instructions or configuration What You Asked Claude to Do The user (Claude Max subscriber, Traditional Chinese) is building a litigation control system and set a clear definition of what counts as a \"workbench\" in a written document. Over this session the model repeatedly deviated from that definition and from the user's instructions: 1…",
+      "url": "https://github.com/anthropics/claude-code/issues/114878",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "o1409",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "area:model",
+        "area:agents",
+        "model"
+      ],
+      "published_at": "2026-12-07T15:44:06Z",
+      "collected_at": "2026-12-07T15:48:41Z"
+    },
+    {
+      "id": "7c9ff281dca05536",
+      "title": "#38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)",
+      "summary": "Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…",
+      "url": "https://github.com/anthropics/claude-code/issues/38335",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "karenrebecag",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1977,
+      "tags": [
+        "bug",
+        "area:cost",
+        "regression"
+      ],
+      "published_at": "2026-12-07T15:34:14Z",
+      "collected_at": "2026-12-07T15:48:42Z"
+    },
+    {
+      "id": "b9f99901abd2d63a",
+      "title": "#114874 [BUG] I'll cancel my MAX subscription because of COMPACT",
+      "summary": "My agent lost all his memory after compact and now he don't know nothing about the 3 systems that I've build with it, so is the end of my business. What Should Happen? He should help me, not become a DUMB after compacting Error Messages/Logs OMG Claude Model Opus Is this a regression? Yes, this worked in a previous version Last Working Version _No response_ Claude Code Version…",
+      "url": "https://github.com/anthropics/claude-code/issues/114874",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "escmaster",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:model",
+        "memory",
+        "needs-repro"
+      ],
+      "published_at": "2026-12-07T15:32:01Z",
+      "collected_at": "2026-12-07T15:48:42Z"
+    },
+    {
+      "id": "75c6e0516adbf758",
+      "title": "#60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? GPT-6.1 What subscription do you have? 26.1029.70936 What platform is your computer? windows What issue are you seeing? I'm experiencing a dramatic increase in how quickly GPT-6.1 Sol consumes my five-hour and weekly usage allowances in Codex. I'm using the same model and reasoning settings as before, wit…",
+      "url": "https://github.com/openai/codex/issues/60530",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "eleisenberger",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 34,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T15:31:08Z",
+      "collected_at": "2026-12-07T15:48:44Z"
+    },
+    {
+      "id": "41864ee71d767b52",
+      "title": "#66195 Let ChatGPT Voice on iPhone check my remaining Codex usage with permission",
+      "summary": "When using ChatGPT Work by voice on my iPhone, I’d like to ask “How much Codex usage do I have left?” and hear the same remaining percentages and reset times I can check in the Codex app on Windows. Please add an opt-in, read-only permission for the assistant to check my signed-in account’s Codex usage when I ask. If both a five-hour and a weekly limit apply, the spoken answer…",
+      "url": "https://github.com/openai/codex/issues/66195",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "editsons",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-07T15:30:41Z",
+      "collected_at": "2026-12-07T15:48:43Z"
+    },
+    {
+      "id": "b7ee0ea893650cb6",
+      "title": "从小机场老板的角度看 Claude 封号的理解，以及注册，养号，日常使用的最佳实践",
+      "summary": "话先说前边，整理这种信息太多太杂不可避免要用到 AI，我已经审阅过几遍了但还是用什么降 AI 味的 Skill 都用处不大，即使是 Claude，信息源来自 X，抖音，视频号，淘宝咸鱼等号商（链接这里就先不放了，这是在太长，后边看反馈分两篇放吧），真实用户反馈，以及本人自用一个 Pro 一个 Max 账号从 25 年底到现在不被封的经验分享、经手账号交易的博客主一手经验、以及多方交叉的社区共识。 这里是实战篇，废话不多说 注册前你应该注意什么 注册之前就得把这四件事想清楚：用什么邮箱、从哪个 IP 出去、拿什么卡付、注册完怎么养。想好后那就发车开始！ 邮箱权重 你用邮箱注册的那一刻，Claude 就按这个邮箱的权重给你打了一个初始分。这个分后面很难加，行为只会扣分。分数掉到阈值以下，就是封号或进观察期（观察期特征：掉登录、频繁验证、弹 KYC）。…",
+      "url": "https://www.v2ex.com/t/1262899",
+      "source_type": "v2ex",
+      "source_name": "V2EX · Claude",
+      "author": "byteharbork2",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [],
+      "published_at": "2026-12-07T15:26:09Z",
+      "collected_at": "2026-12-07T15:48:47Z"
+    },
+    {
+      "id": "1fa06d8fb7315ba1",
+      "title": "#114871 Pro weekly limit fits fewer than 6 five-hour sessions",
+      "summary": "According to the Pro plan, one full 5-hour session takes about 18% of my weekly limit, so for the whole week you get no more than 5-6 sessions — less than one 5-hour limit per day! It used to be much more, more than twice as much. This happens regardless of the effort settings of the Opus 5.5 model (with or without maximum effort). Different interactions and tasks are the main…",
+      "url": "https://github.com/anthropics/claude-code/issues/114871",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "rus-cosmism",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost",
+        "area:cowork",
+        "regression"
+      ],
+      "published_at": "2026-12-07T15:15:38Z",
+      "collected_at": "2026-12-07T15:48:41Z"
+    },
+    {
+      "id": "650dc9c0e9862205",
+      "title": "#105621 [BUG] Usage limits drain drastically faster since mid-October 2026 with an unchanged workflow (Max, Windows desktop app)",
+      "summary": "Since mid-October 2026 my usage limits drain drastically faster than before, with no change in how I work. Before October, even long, heavy sessions took only a small part of my 5-hour limit, and I rarely came close to it. Now a short session of light work (a few questions and a few tool calls) uses a large part of the 5-hour limit, and the weekly limit runs out much earlier t…",
+      "url": "https://github.com/anthropics/claude-code/issues/105621",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "ViktorGazsi",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 35,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:windows",
+        "area:cost",
+        "area:desktop"
+      ],
+      "published_at": "2026-12-07T15:13:16Z",
+      "collected_at": "2026-12-07T15:48:42Z"
+    },
+    {
+      "id": "afa566783abf363e",
+      "title": "#114855 [BUG] Enabling Remote Control across existing Desktop sessions unexpectedly consumes 50% of the five-hour usage allowance",
+      "summary": "When attempting to enable Remote Control across multiple existing Claude Code Desktop sessions, Claude suggested and executed an operation that sent messages to 14 other sessions. Although the messages only instructed the sessions to reply with \"OK,\" my five-hour usage allowance jumped from approximately 50% to 100% almost immediately. The operation was interrupted by the usag…",
+      "url": "https://github.com/anthropics/claude-code/issues/114855",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "rashadshayoup",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "platform:windows",
+        "area:cost"
+      ],
+      "published_at": "2026-12-07T15:06:11Z",
+      "collected_at": "2026-12-07T15:48:42Z"
+    },
+    {
+      "id": "dc21b977d60fda04",
+      "title": "#66190 [Codex Desktop][Pro $200] Weekly allowance dropped from 100% to 3% after a saved reset",
+      "summary": "Environment Codex Desktop on Windows; personal ChatGPT Pro $200. Mostly GPT-6.2 Astra at High reasoning. Fast and Ultrafast were off. The exact Desktop version during the incident is not verified. What happened All times are Taiwan time (UTC+8), 2026. - Nov 28, 08:38: After redeeming a saved usage reset, Usage showed 100% weekly allowance remaining. - Nov 29, around 14:13: Usa…",
+      "url": "https://github.com/openai/codex/issues/66190",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "counter612",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T14:55:29Z",
+      "collected_at": "2026-12-07T15:48:44Z"
+    },
+    {
+      "id": "8537068270feb03c",
+      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
+      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
+      "url": "https://github.com/openai/codex/issues/58530",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "HoshizoraArchive",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 465,
+      "tags": [
+        "enhancement",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-07T14:51:00Z",
+      "collected_at": "2026-12-07T15:48:44Z"
+    },
     {
       "id": "17c4481df2cde14f",
       "title": "我用 Swift 6 + sing-box 写了开源 Mac 代理与 AI 用量工具 Pax Connect（v1.0.2，支持 brew）",
@@ -126,32 +410,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T14:20:03Z",
-      "collected_at": "2026-12-07T14:39:12Z"
-    },
-    {
-      "id": "afa566783abf363e",
-      "title": "#114855 [BUG] Enabling Remote Control across existing Desktop sessions unexpectedly consumes 50% of the five-hour usage allowance",
-      "summary": "When attempting to enable Remote Control across multiple existing Claude Code Desktop sessions, Claude suggested and executed an operation that sent messages to 14 other sessions. Although the messages only instructed the sessions to reply with \"OK,\" my five-hour usage allowance jumped from approximately 50% to 100% almost immediately. The operation was interrupted by the usag…",
-      "url": "https://github.com/anthropics/claude-code/issues/114855",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "rashadshayoup",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "bug",
-        "platform:windows",
-        "area:cost"
-      ],
-      "published_at": "2026-12-07T14:14:35Z",
-      "collected_at": "2026-12-07T14:39:07Z"
+      "collected_at": "2026-12-07T15:48:47Z"
     },
     {
       "id": "f1ea8d604e9e8f57",
@@ -176,7 +435,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T14:05:03Z",
-      "collected_at": "2026-12-07T14:39:06Z"
+      "collected_at": "2026-12-07T15:48:41Z"
     },
     {
       "id": "5673f74578e83177",
@@ -203,7 +462,7 @@
         "user-experience"
       ],
       "published_at": "2026-12-07T14:00:41Z",
-      "collected_at": "2026-12-07T14:39:07Z"
+      "collected_at": "2026-12-07T15:48:42Z"
     },
     {
       "id": "f2809b652893634f",
@@ -230,7 +489,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T13:40:35Z",
-      "collected_at": "2026-12-07T14:39:09Z"
+      "collected_at": "2026-12-07T15:48:43Z"
     },
     {
       "id": "1f18941a8674c26b",
@@ -258,7 +517,7 @@
         "app-server"
       ],
       "published_at": "2026-12-07T13:11:39Z",
-      "collected_at": "2026-12-07T14:39:08Z"
+      "collected_at": "2026-12-07T15:48:43Z"
     },
     {
       "id": "9fe75b91719c51d0",
@@ -286,7 +545,7 @@
         "session"
       ],
       "published_at": "2026-12-07T13:11:37Z",
-      "collected_at": "2026-12-07T14:39:08Z"
+      "collected_at": "2026-12-07T15:48:43Z"
     },
     {
       "id": "c88604ee58a92468",
@@ -311,7 +570,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T12:57:34Z",
-      "collected_at": "2026-12-07T14:39:08Z"
+      "collected_at": "2026-12-07T15:48:43Z"
     },
     {
       "id": "6d54633d8751b3d0",
@@ -335,58 +594,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T12:56:53Z",
-      "collected_at": "2026-12-07T14:39:08Z"
-    },
-    {
-      "id": "7c9ff281dca05536",
-      "title": "#38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)",
-      "summary": "Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…",
-      "url": "https://github.com/anthropics/claude-code/issues/38335",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "karenrebecag",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1976,
-      "tags": [
-        "bug",
-        "area:cost",
-        "regression"
-      ],
-      "published_at": "2026-12-07T12:56:18Z",
-      "collected_at": "2026-12-07T14:39:07Z"
-    },
-    {
-      "id": "8537068270feb03c",
-      "title": "#58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus",
-      "summary": "Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…",
-      "url": "https://github.com/openai/codex/issues/58530",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "HoshizoraArchive",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 464,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-07T12:55:50Z",
-      "collected_at": "2026-12-07T14:39:08Z"
+      "collected_at": "2026-12-07T15:48:43Z"
     },
     {
       "id": "00473ea0ca0adc86",
@@ -489,7 +697,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T12:11:53Z",
-      "collected_at": "2026-12-07T14:39:07Z"
+      "collected_at": "2026-12-07T15:48:42Z"
     },
     {
       "id": "d6ded83b6d93989d",
@@ -515,7 +723,7 @@
         "area:mcp"
       ],
       "published_at": "2026-12-07T12:11:28Z",
-      "collected_at": "2026-12-07T14:39:07Z"
+      "collected_at": "2026-12-07T15:48:42Z"
     },
     {
       "id": "01cbf46731d8e3cf",
@@ -565,7 +773,7 @@
       "engagement": 1,
       "tags": [],
       "published_at": "2026-12-07T10:47:14Z",
-      "collected_at": "2026-12-07T14:39:12Z"
+      "collected_at": "2026-12-07T15:48:47Z"
     },
     {
       "id": "af55ebd1697a0059",
@@ -589,6 +797,27 @@
       "tags": [],
       "published_at": "2026-12-07T10:15:40Z",
       "collected_at": "2026-12-07T14:39:12Z"
+    },
+    {
+      "id": "0cbdea04cfa4f56c",
+      "title": "It replaced like crazy… I sometimes use Claude to review the output, but I’ll definitely be moving away from my Claude Max subscription once it expires. Pro is more than enough for me now.",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DTkdkMWptcDZ0d1lHWGR0WmNnTUNCdkVPMGI1N0VFRVlsbmZoTEdsemU2enhzWVByeXBLZnh1TWZBUFFhakdfeF90Sm94RFlaaGtoSks5eEpPTE94?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T10:15:24Z",
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -841,7 +1070,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -1272,7 +1501,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -1413,7 +1642,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -1811,7 +2040,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:20:42Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -2601,7 +2830,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -2622,7 +2851,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-07T14:39:03Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -3338,33 +3567,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T14:39:00Z"
-    },
-    {
-      "id": "75c6e0516adbf758",
-      "title": "#60530 GPT-6.1 Sol Usage Limits Depleting Much Faster Than Before",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? GPT-6.1 What subscription do you have? 26.1029.70936 What platform is your computer? windows What issue are you seeing? I'm experiencing a dramatic increase in how quickly GPT-6.1 Sol consumes my five-hour and weekly usage allowances in Codex. I'm using the same model and reasoning settings as before, wit…",
-      "url": "https://github.com/openai/codex/issues/60530",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "eleisenberger",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 31,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-06T08:47:13Z",
-      "collected_at": "2026-12-06T09:51:50Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -3498,7 +3701,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -3520,7 +3723,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -3542,7 +3745,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -3563,7 +3766,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -3920,7 +4123,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T14:39:03Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -3941,7 +4144,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T14:39:03Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "555551834c115432",
@@ -4013,7 +4216,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T14:39:05Z"
+      "collected_at": "2026-12-07T15:48:40Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -4082,7 +4285,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T14:39:05Z"
+      "collected_at": "2026-12-07T15:48:40Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -4181,7 +4384,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T14:39:05Z"
+      "collected_at": "2026-12-07T15:48:40Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -4990,7 +5193,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -5458,7 +5661,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T14:39:05Z"
+      "collected_at": "2026-12-07T15:48:40Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -5864,7 +6067,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -6160,7 +6363,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-07T14:39:03Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -6405,7 +6608,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7004,7 +7207,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T14:39:17Z"
+      "collected_at": "2026-12-07T15:48:52Z"
     },
     {
       "id": "022d9601727444f6",
@@ -7298,7 +7501,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:47:38Z",
-      "collected_at": "2026-12-07T14:39:05Z"
+      "collected_at": "2026-12-07T15:48:40Z"
     },
     {
       "id": "e1129369c0eb97cc",
@@ -7366,7 +7569,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -7485,7 +7688,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -7506,7 +7709,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -7575,7 +7778,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-07T14:39:00Z"
+      "collected_at": "2026-12-07T15:48:36Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -7719,7 +7922,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-07T14:39:03Z"
+      "collected_at": "2026-12-07T15:48:38Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -7741,203 +7944,6 @@
       "tags": [],
       "published_at": "2026-12-03T17:44:18Z",
       "collected_at": "2026-12-04T00:31:02Z"
-    },
-    {
-      "id": "fb34013a1c03b756",
-      "title": "@scottstts What you're looking at is Codex having *THE BEST PRICED API*. You and I however, don't even work with API, we have a subscription, and thankfully for you in tasks-per-subscription (usage v…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vOHdfZ2NCNk5wOEFfVnJEYlZnMWlzXzRiUjcyeUJtZi1WU3hPT1pKNy1fWjQ0LWYzY21NXzN4aHpRcU5XWDVsMThyYkx4bExFUkN4T0NMakpCMjQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-07T14:39:03Z"
-    },
-    {
-      "id": "765facf680110589",
-      "title": "#76272 [FEATURE] Give users control over weekly limit reset timing (configurable reset day, or banked on-demand resets like Codex)",
-      "summary": "Problem Statement 1. The weekly limit reset anchor is assigned, permanent, and outside user control. Weekly usage limits reset \"at a fixed time each week that is assigned to your account\" (Claude Help Center). There is no setting, no command, and no documented process to change it. My account is anchored to a Saturday reset. My working week starts midweek, and I have wanted a…",
-      "url": "https://github.com/anthropics/claude-code/issues/76272",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "Raiy-TW",
-      "products": [
-        "claude-code",
-        "codex"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 138,
-      "tags": [
-        "enhancement",
-        "area:cost"
-      ],
-      "published_at": "2026-12-03T17:31:33Z",
-      "collected_at": "2026-12-03T20:52:10Z"
-    },
-    {
-      "id": "30bf6bc58bc7b534",
-      "title": "#60835 Preserve Separate ChatGPT Reasoning and Codex Usage Limits for Paying Subscribers",
-      "summary": "Background: ChatGPT Business Standard subscriber I am an independent software developer currently paying for a ChatGPT Business Standard seat. Even with the current configuration, I already struggle to remain within Codex's usage limits during intensive development sessions. OpenAI has announced that, starting in December 2026, ChatGPT reasoning and Codex usage allowances will…",
-      "url": "https://github.com/openai/codex/issues/60835",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "giuliomarinelli",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 4,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:20:06Z",
-      "collected_at": "2026-12-04T00:30:29Z"
-    },
-    {
-      "id": "0febbc3844691c9f",
-      "title": "#58887 Plus users deserve better: please keep ChatGPT Chat and Codex/Work usage limits separate",
-      "summary": "I'm a ChatGPT Plus subscriber and use both Chat and Codex/Work regularly. Request 1. Do not merge Chat and Codex/Work usage limits. Keep them as separate allowances, as they are today. Combining them means heavy use of one directly eats into the other, which is effectively a reduction in value for the same price. 2. Give Plus users proper consideration. Plus is the plan most i…",
-      "url": "https://github.com/openai/codex/issues/58887",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "dreamqwq114-del",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 3,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:20:03Z",
-      "collected_at": "2026-12-03T22:40:06Z"
-    },
-    {
-      "id": "40a004130ebdc294",
-      "title": "#58765 Stop treating Plus subscribers like second-class users — keep ChatGPT and Codex quotas separate",
-      "summary": "This is extremely disappointing As a paying ChatGPT Plus subscriber, I am tired of watching Plus users get treated like second-class customers. Plus already feels like an afterthought whenever OpenAI decides who deserves meaningful access to advanced features. And now you are taking away the one remaining benefit that made this subscription feel meaningfully different: separat…",
-      "url": "https://github.com/openai/codex/issues/58765",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "ylt410",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 12,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:20:01Z",
-      "collected_at": "2026-12-03T22:40:06Z"
-    },
-    {
-      "id": "b32b3dcdc78892b7",
-      "title": "#58742 Listen to your users!! Do not merge Chat and Codex/Work usage!!",
-      "summary": "I've been a Plus subscriber for a while, and I'm genuinely disappointed by this announcement. I use ChatGPT heavily throughout the day, both professionally and personally. Medium is my go-to for most tasks, and I regularly rely on Work for more demanding projects. Having to worry about one eating into the other's allowance would be incredibly frustrating. And no, unlimited Ins…",
-      "url": "https://github.com/openai/codex/issues/58742",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "mariereveron",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 30,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:19:59Z",
-      "collected_at": "2026-12-03T22:40:06Z"
-    },
-    {
-      "id": "30303d66113430b7",
-      "title": "#64022 Please keep ChatGPT reasoning and Codex usage limits separate for Plus subscribers",
-      "summary": "Feedback from a paying Plus subscriber and independent game developer I am developing OWIO, a mobile 3D MMORPG with a custom C++/OpenGL ES engine, an authoritative C++ game server, and a world editor. I use ChatGPT and Codex together every day as engineering tools, not as interchangeable products. My workflow is roughly as follows: - I use ChatGPT with higher reasoning effort…",
-      "url": "https://github.com/openai/codex/issues/64022",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "DotAntipro",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 9,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:17:54Z",
-      "collected_at": "2026-12-03T20:52:11Z"
-    },
-    {
-      "id": "f15f9e31434236b7",
-      "title": "#59079 [Feature Request] Preserve Codex Capacity During ChatGPT Quota Unification — A/B Testing Proposal",
-      "summary": "Summary OpenAI has announced the upcoming introduction of a shared usage allowance for ChatGPT and Codex. As a paying ChatGPT Plus subscriber who extensively uses Codex for complex software development and multi-agent workflows, I am concerned that this change will introduce unnecessary competition between fundamentally different workloads. My proposal is to preserve independe…",
-      "url": "https://github.com/openai/codex/issues/59079",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "bbj94",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 5,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-03T17:17:52Z",
-      "collected_at": "2026-12-03T20:52:11Z"
     }
   ]
 }
