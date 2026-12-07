@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T01:25:49Z",
+  "generated_at": "2026-12-07T02:41:16Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 86,
+    "last_24h": 88,
     "by_product": {
-      "claude-code": 122,
-      "codex": 176,
-      "gemini": 64
+      "claude-code": 123,
+      "codex": 175,
+      "gemini": 66
     },
     "by_source": {
-      "x": 45,
-      "github": 192,
+      "x": 44,
+      "github": 191,
       "status": 0,
       "hn": 0,
-      "v2ex": 68,
+      "v2ex": 70,
       "news": 15
     },
     "by_category": {
       "reset": 43,
       "quota": 215,
-      "subscription": 209,
-      "billing": 38,
-      "account": 16
+      "subscription": 210,
+      "billing": 39,
+      "account": 17
     },
     "by_severity": {
       "critical": 0,
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T01:25:44Z",
+      "updated_at": "2026-12-07T02:40:19Z",
       "active_incidents": 0
     }
   },
@@ -73,13 +73,17 @@
       "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
     },
     "x_gnews": {
-      "status": "ok",
-      "count": 55,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "claude-code: HTTP Error 503: Service Unavailable",
+        "codex: HTTP Error 503: Service Unavailable",
+        "gemini: HTTP Error 503: Service Unavailable"
+      ]
     },
     "github_issues": {
       "status": "ok",
-      "count": 27,
+      "count": 26,
       "errors": []
     },
     "official_status": {
@@ -94,16 +98,166 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "errors": []
     },
     "tech_news": {
-      "status": "ok",
-      "count": 31,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "en: HTTP Error 503: Service Unavailable",
+        "zh: HTTP Error 503: Service Unavailable"
+      ]
     }
   },
   "items": [
+    {
+      "id": "80aa21ba88328e58",
+      "title": "[长期正价 4 人车] Google Gemini Ultra 20X 反重力 AGY Antigravity",
+      "summary": "打算人齐再开，看看有没有人愿意合租的。（以下内容抄大佬的）： 发车 - 土区 App Store 正价订阅 - 找 3 人合租，每人 300 （比较重度使用的就别来了，自己评估下用量） - 美区家庭组，建议自备美区 Google 小号上车，隐私完全隔离。 - 正价车，可查看 Apple 购买记录。 额度 - 4 人车，共享额度。 - 拉 TG 群，打算长期开（直到 Gemini 变成哈基米）。为省麻烦，仅限 LV3 以上用户。 - Magpie、CCSwitch 只能统计本机用量，服务器和 Linux 开发机上的消耗统计不到，所以用量全凭自觉和体面。极重度用户勿扰。 规则 严禁接入第三方公共反代池、用高并发脚本刷号或外借账号。因个人违规导致连坐封号的，直接清退，不退费。 售后 - 个人原因中途跳车，不退款。 - 30 天内若因非人为违规导致官方翻车…",
+      "url": "https://www.v2ex.com/t/1262677",
+      "source_type": "v2ex",
+      "source_name": "V2EX · AI Agent 智能体",
+      "author": "imxiaolong",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing",
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:37:25Z",
+      "collected_at": "2026-12-07T02:40:20Z"
+    },
+    {
+      "id": "9c4f682bab913e05",
+      "title": "[LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程",
+      "summary": "各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。 本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile 主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率： | 分组 | 倍率 | | --- | ---: | | Sale | 0.08 | | Plus | 0.15 | | Pro | 0.25 | | Pro+ | 0.35 | 🎁 新用户 5 元体验额度 注册后加入交流群，并在本帖留言，可领取 5 元站内 API 体验额度，客服核对后发放。 🎲 消费累计抽奖，最高 10…",
+      "url": "https://www.v2ex.com/t/1262673",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "ankadada",
+      "products": [
+        "claude-code",
+        "codex",
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:34:40Z",
+      "collected_at": "2026-12-07T02:40:20Z"
+    },
+    {
+      "id": "b8ebb84ed37d6a66",
+      "title": "#56324 \"Selected model is at capacity\" on ALL models for 2+ days — account-wide (ChatGPT + Work + Codex), Pro plan, support confirms no outage",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.61520 (from the About dialog; released 2026-10-22) What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 What issue are you seeing? Every request in the Codex desktop app returns: \"Selected model is at capacity. Please try a different model.\" No codex_error_info or…",
+      "url": "https://github.com/openai/codex/issues/56324",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zxc8976",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 15,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T02:25:12Z",
+      "collected_at": "2026-12-07T02:40:18Z"
+    },
+    {
+      "id": "88ead0a79f4a3fd3",
+      "title": "暖冬家宽福利！不限流/不限量/赛博鸡蛋！",
+      "summary": "天气转凉，V 站的赛博讨口子们（包括我）又到了需要囤“赛博鸡蛋”过冬的时候了。 最近搞 AI 编程（Claude/Cursor）、跑爬虫或者做电商矩阵的兄弟，应该都被机房 IP 的“降智”和风控恶心得不轻。换点干净的真实原生 ISP 家宽 IP，确实能省去很多折腾。 1024Proxy 这次暖冬福利，主打一个实在： 🩸 满血真实家宽：ASN 归属运营商，纯正 ISP 原生，高匿防关联。 ♾️ 静态真不限量：长效静态 IP 真正的不限流、不限速、不限量，长期挂机稳如泰山。 💸 动态永不过期：按量计费，流量没用完永久保留，跑采集随便造。 🎁 新客底价：全场大促，新用户体验套餐低至 $0.99 起。 废话不多说，直接发赛博鸡蛋，先到先得👇： 📝 兑换与领鸡蛋直通车： 👉 注册链接：https://1024proxy.com/?kwd=hyj-v2ex *…",
+      "url": "https://www.v2ex.com/t/1262645",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "hzjade",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:04:34Z",
+      "collected_at": "2026-12-07T02:40:20Z"
+    },
+    {
+      "id": "5f4ed567d7512a96",
+      "title": "#113510 Single prompt spawns dozens of subagents unprompted and burns >60% of weekly limit",
+      "summary": "Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…",
+      "url": "https://github.com/anthropics/claude-code/issues/113510",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "lakeside-digital-dev",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "platform:linux",
+        "area:cost",
+        "area:agents"
+      ],
+      "published_at": "2026-12-07T02:01:47Z",
+      "collected_at": "2026-12-07T02:40:16Z"
+    },
+    {
+      "id": "1a17ea7dca103c5a",
+      "title": "#65931 ChatGPT Pro: ~125% weekly quota consumed in under 13 hours, mostly two GPT-6.2 Sol Medium agents",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.5006.0 (Windows package version) What subscription do you have? ChatGPT Pro ($200) What platform is your computer? Windows 11, Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? December 5, 2026 (Sofia, UTC+2). My usual workload with the same chats, context, tasks and settings (four…",
+      "url": "https://github.com/openai/codex/issues/65931",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "synchoslav-cpu",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T01:50:04Z",
+      "collected_at": "2026-12-07T02:40:18Z"
+    },
     {
       "id": "e8fabf1b8c27f22b",
       "title": "#59835 Consider switching codex-auto-review from GPT-5.6 Luna to GPT-6 Luna to reduce background usage costs",
@@ -155,33 +309,7 @@
         "CLI"
       ],
       "published_at": "2026-12-07T00:36:58Z",
-      "collected_at": "2026-12-07T01:25:42Z"
-    },
-    {
-      "id": "1a17ea7dca103c5a",
-      "title": "#65931 ChatGPT Pro: ~125% weekly quota consumed in under 13 hours, mostly two GPT-6.2 Sol Medium agents",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.5006.0 (Windows package version) What subscription do you have? ChatGPT Pro ($200) What platform is your computer? Windows 11, Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? December 5, 2026 (Sofia, UTC+2). My usual workload with the same chats, context, tasks and settings (four…",
-      "url": "https://github.com/openai/codex/issues/65931",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "synchoslav-cpu",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-07T00:27:55Z",
-      "collected_at": "2026-12-07T01:25:42Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "2cbdb27db4ee5c54",
@@ -207,7 +335,7 @@
         "app"
       ],
       "published_at": "2026-12-07T00:16:48Z",
-      "collected_at": "2026-12-07T01:25:42Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "d87aaba8562c7249",
@@ -233,7 +361,7 @@
         "app-server"
       ],
       "published_at": "2026-12-06T23:14:53Z",
-      "collected_at": "2026-12-07T01:25:42Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "21aa661d11ff313e",
@@ -258,7 +386,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:44Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "1f14296205724e47",
@@ -282,7 +410,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:05Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "1be8fb375f23591b",
@@ -310,7 +438,7 @@
         "api:anthropic"
       ],
       "published_at": "2026-12-06T22:09:48Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "461b28eec1b4a3f8",
@@ -338,7 +466,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:09:23Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "bb81442e6ec707af",
@@ -365,7 +493,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:08:13Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "fd25e8762fd7a8d9",
@@ -392,7 +520,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:07:02Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "67ca67c0d01219b9",
@@ -419,7 +547,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:06:35Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T02:40:16Z"
     },
     {
       "id": "c421a5a40f7779fa",
@@ -496,7 +624,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T21:34:12Z",
-      "collected_at": "2026-12-07T01:25:41Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -515,7 +643,7 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 6,
+      "engagement": 8,
       "tags": [
         "bug",
         "rate-limits",
@@ -523,7 +651,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T21:31:12Z",
-      "collected_at": "2026-12-07T01:25:41Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "2d4f0c53d1ff8d30",
@@ -599,7 +727,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T20:01:49Z",
-      "collected_at": "2026-12-07T01:25:41Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "9b3d585529bfd2a3",
@@ -626,7 +754,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-06T19:56:42Z",
-      "collected_at": "2026-12-07T01:25:41Z"
+      "collected_at": "2026-12-07T02:40:17Z"
     },
     {
       "id": "63af6ab8cefa1e56",
@@ -1512,32 +1640,6 @@
       ],
       "published_at": "2026-12-06T10:47:26Z",
       "collected_at": "2026-12-06T10:51:13Z"
-    },
-    {
-      "id": "b8ebb84ed37d6a66",
-      "title": "#56324 \"Selected model is at capacity\" on ALL models for 2+ days — account-wide (ChatGPT + Work + Codex), Pro plan, support confirms no outage",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.61520 (from the About dialog; released 2026-10-22) What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 What issue are you seeing? Every request in the Codex desktop app returns: \"Selected model is at capacity. Please try a different model.\" No codex_error_info or…",
-      "url": "https://github.com/openai/codex/issues/56324",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "zxc8976",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 14,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-06T10:47:22Z",
-      "collected_at": "2026-12-06T10:51:12Z"
     },
     {
       "id": "8a07a136c7103b1e",
@@ -3173,33 +3275,6 @@
       "tags": [],
       "published_at": "2026-12-05T12:52:28Z",
       "collected_at": "2026-12-06T12:40:24Z"
-    },
-    {
-      "id": "5f4ed567d7512a96",
-      "title": "#113510 Single prompt spawns dozens of subagents unprompted and burns >60% of weekly limit",
-      "summary": "Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…",
-      "url": "https://github.com/anthropics/claude-code/issues/113510",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "lakeside-digital-dev",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "platform:linux",
-        "area:cost",
-        "area:agents"
-      ],
-      "published_at": "2026-12-05T12:51:59Z",
-      "collected_at": "2026-12-05T18:22:09Z"
     },
     {
       "id": "9fa44f60a3f99e8a",
@@ -7869,74 +7944,6 @@
       "tags": [],
       "published_at": "2026-12-03T01:04:20Z",
       "collected_at": "2026-12-07T01:25:40Z"
-    },
-    {
-      "id": "aff345c38419aae4",
-      "title": "Anthropic is the only lab that subsidizes its cheapest plan as much as its most expensive one. Claude Pro, Max and Ultra are all worth 57-59x their price on Opus 5.5. At every other lab, the cheapest…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93bVhTXzZVQi1GMW14cU5mV1Qtb29kMXhLWm9WTFBKT1l2TTRjUVFnRVFrbXJVeXVteGc0eUF2N1BxT1JoSFpFaE51b2JCb3loRmdiM0pER0ZTakVGbHNaZEljcUs?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-07T01:25:35Z"
-    },
-    {
-      "id": "aa480d944cf0240f",
-      "title": "因为 codex 的两次连续重置，感觉自己仿佛是 AI 的人形生物电池",
-      "summary": "总想着怎么尽快干完额度，那肯定就是多项目并线开。。。 但是一旦并线。。对大脑的消耗是很大的。。虽然有 ai 的帮助 然后发现搞了个养鸡场 早晨起来额度干到 23% 其中一个项目的 PR 现在神经虚弱中。也许哪天人类会被 AI 老板下指令， “在 XX 天内把这些额度用光，且不准恶意浪费” 哈哈 V2EX 主贴 · NodeSeek 主贴 · GitHub 开源仓库",
-      "url": "https://www.v2ex.com/t/1261764",
-      "source_type": "v2ex",
-      "source_name": "V2EX · Codex",
-      "author": "cloveric",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [],
-      "published_at": "2026-12-03T01:02:16Z",
-      "collected_at": "2026-12-03T01:37:27Z"
-    },
-    {
-      "id": "c767e701b028a461",
-      "title": "#64178 Same account returns two different weekly quota windows depending on network path",
-      "summary": "On Nov 26, 2026, Codex Desktop on Windows continued working while Codex on a Linux VPS rejected requests with usage_limit_exceeded. Both sessions used the same personal ChatGPT account. A fresh CLI request on the VPS with GPT-6.1 Sol also failed. I compared read-only usage responses within minutes. The account ID, plan, client header, and seven-day window length matched throug…",
-      "url": "https://github.com/openai/codex/issues/64178",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "BITTOT-ops",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 4,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "CLI",
-        "connectivity"
-      ],
-      "published_at": "2026-12-03T00:45:25Z",
-      "collected_at": "2026-12-03T04:18:12Z"
     }
   ]
 }
