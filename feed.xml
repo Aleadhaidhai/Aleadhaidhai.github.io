@@ -5,13 +5,90 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:56:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:14:54 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
+      <link>https://github.com/openai/codex/issues/63861</link>
+      <guid isPermaLink="false">1f18941a8674c26b</guid>
+      <pubDate>Mon, 07 Dec 2026 13:11:39 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66165 Codex CLI: systematic 5-hour usage limit exhaustion — 99% in 18 minutes despite 98.77% cache hit rate</title>
       <link>https://github.com/openai/codex/issues/66165</link>
       <guid isPermaLink="false">9fe75b91719c51d0</guid>
-      <pubDate>Mon, 07 Dec 2026 11:16:10 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 13:11:37 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Terra (reasoning: medium) What platform is your computer? Windows 11 — Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? 5.1.26100.10068 Codex doctor report { &quot;schemaVersion&quot;: 1, &quot;generatedAt&quot;: &quot;1796…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs</title>
+      <link>https://github.com/openai/codex/issues/62938</link>
+      <guid isPermaLink="false">c88604ee58a92468</guid>
+      <pubDate>Mon, 07 Dec 2026 12:57:34 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58655 [Feedback][Rate-Limits] Do NOT merge ChatGPT Web and Codex quotas in December—it breaks real technical workflows</title>
+      <link>https://github.com/openai/codex/issues/58655</link>
+      <guid isPermaLink="false">6d54633d8751b3d0</guid>
+      <pubDate>Mon, 07 Dec 2026 12:56:53 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory &amp; Architecture (Web Chat): Deriving complex physics models, mathematical…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
+      <link>https://github.com/anthropics/claude-code/issues/38335</link>
+      <guid isPermaLink="false">7c9ff281dca05536</guid>
+      <pubDate>Mon, 07 Dec 2026 12:56:18 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
+      <link>https://github.com/openai/codex/issues/58530</link>
+      <guid isPermaLink="false">8537068270feb03c</guid>
+      <pubDate>Mon, 07 Dec 2026 12:55:50 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
+      <link>https://github.com/openai/codex/issues/66130</link>
+      <guid isPermaLink="false">00473ea0ca0adc86</guid>
+      <pubDate>Mon, 07 Dec 2026 12:49:45 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am a ChatGPT Plus subscriber and frequently encounter a model congestion message in Codex asking me to switch to another model. This repeatedly interrupts my development workflow. 1. Sign in to Codex with a ChatGPT Plus account. 2. Submit a coding request. 3. Observe the recurring model congestion message asking the user to switch models. Codex should process req…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
+      <link>https://github.com/openai/codex/issues/65794</link>
+      <guid isPermaLink="false">57d5d334d5fa3734</guid>
+      <pubDate>Mon, 07 Dec 2026 12:46:30 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Mon, 07 Dec 2026 12:28:30 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #79773 [BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)</title>
+      <link>https://github.com/anthropics/claude-code/issues/79773</link>
+      <guid isPermaLink="false">423a2e85b0297dca</guid>
+      <pubDate>Mon, 07 Dec 2026 12:11:53 +0000</pubDate>
+      <description>分类: quota | 严重度: high | I upgraded from Max 5x ($100) to Max 20x ($200) on Thursday, July 16, 2026 (prorated charge confirmed, plan shows Max 20x in settings). Since the upgrade, my weekly usage limits deplete dramatically faster than they did on Max 5x — not 20x more capacity, but effectively less than my previous plan. What Should Happen? After upgrading to Max 20x, weekly usage limits should immed…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114767 MCP 2026-07-28: no re-listen after a cleanly closed subscriptions/listen stream, and ttlMs on tools/list is ignored</title>
+      <link>https://github.com/anthropics/claude-code/issues/114767</link>
+      <guid isPermaLink="false">d6ded83b6d93989d</guid>
+      <pubDate>Mon, 07 Dec 2026 12:11:28 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude Code version: 2.1.331 (Linux), HTTP MCP server, protocol negotiated as 2026-07-28 When a server is redeployed, Claude Code never learns that its tool list may have changed. Two behaviours combine to cause this: 1. No re-listen after a clean close. When the server exits on SIGTERM, which is what docker compose up / docker stop send on a redeploy, the subscriptions/listen…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #112217 [BUG] Ultra: 54% of weekly limit in ~36h with ~5 cloud sessions; same workload peaked at 92% for a full week last month</title>
+      <link>https://github.com/anthropics/claude-code/issues/112217</link>
+      <guid isPermaLink="false">01cbf46731d8e3cf</guid>
+      <pubDate>Mon, 07 Dec 2026 12:09:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | On the Ultra plan, my weekly &quot;all models&quot; limit reached 54% about 36 hours after the Tuesday 2:00 AM (UTC+2) reset, using ~5 Claude Code cloud sessions. For the past month I ran the same development cycles (parallel cloud sessions, same project, same prompt structure, same models) and my worst week was 92% after a full 7 days of sessions running around the clock. One Opus 5.5…</description>
     </item>
     <item>
       <title>[claude-code][V2EX · Claude Code] Claude 防封号教学指南</title>
@@ -33,13 +110,6 @@
       <guid isPermaLink="false">46dc4042974b50fb</guid>
       <pubDate>Mon, 07 Dec 2026 10:11:39 +0000</pubDate>
       <description>分类: subscription,billing | 严重度: high | I had been using Claude Code in VS Code authenticated against my Claude Team subscription, and had changed no billing or authentication settings. On 21 July 2026 Claude Code prompted me to re-authenticate. After that: 1. A workspace named &quot;Claude Code&quot; was created automatically in my Console (timestamp 21 Jul 2026, 10:59). I did not create it. 2. An API key was created automat…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #79773 [BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)</title>
-      <link>https://github.com/anthropics/claude-code/issues/79773</link>
-      <guid isPermaLink="false">423a2e85b0297dca</guid>
-      <pubDate>Mon, 07 Dec 2026 10:11:23 +0000</pubDate>
-      <description>分类: quota | 严重度: high | I upgraded from Max 5x ($100) to Max 20x ($200) on Thursday, July 16, 2026 (prorated charge confirmed, plan shows Max 20x in settings). Since the upgrade, my weekly usage limits deplete dramatically faster than they did on Max 5x — not 20x more capacity, but effectively less than my previous plan. What Should Happen? After upgrading to Max 20x, weekly usage limits should immed…</description>
     </item>
     <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #104116 Personal Pro subscription blocked in Claude Code with “organization has disabled Claude subscription access” — affects all projects/sessions, not isolated to one dir</title>
@@ -147,13 +217,6 @@
       <description>分类: quota,subscription | 严重度: high | Summary Recurring “Selected model is at capacity” and “exceeded retry limit, last status: 429 Too Many Requests” interrupt ordinary Codex work on Linux / VS Code with ChatGPT Pro authentication. This issue is a dedicated incident log for the explicit HTTP 429 failures and shared retry deadlines documented on October 25–26. The earlier capacity-only report #51054 remains separa…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
-      <link>https://github.com/openai/codex/issues/63861</link>
-      <guid isPermaLink="false">1f18941a8674c26b</guid>
-      <pubDate>Mon, 07 Dec 2026 09:06:42 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #65860 Selected model is at capacity. Please try a different model.</title>
       <link>https://github.com/openai/codex/issues/65860</link>
       <guid isPermaLink="false">4719f07c18a671be</guid>
@@ -182,25 +245,11 @@
       <description>分类: subscription | 严重度: medium | What happened Hello Claude Support team, I am a paying Claude Pro subscriber. Today, December 7, 2026, my work sessions in Claude (Projects / Claude Code) were interrupted by &quot;overloaded&quot; errors, around 2:26 PM Vietnam time (07:26 UTC). The task stopped mid-way and I had to restart it manually, which cost me time and usage. I rely on Claude daily to run my business software pr…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #58530 December 2026 usage limits: preserve access to ChatGPT High and Codex/Work on Plus</title>
-      <link>https://github.com/openai/codex/issues/58530</link>
-      <guid isPermaLink="false">8537068270feb03c</guid>
-      <pubDate>Mon, 07 Dec 2026 08:48:51 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Executive summary Thank you to the OpenAI team for continuing to make your most capable models and powerful AI experiences accessible to Plus subscribers. I am genuinely grateful for the opportunities this has given me as an individual creator. Please preserve the ability to use ChatGPT High and Codex/Work together on Plus without losing access to advanced reasoning after a lo…</description>
-    </item>
-    <item>
       <title>[claude-code][V2EX · 问与答] Claude 模型不同场景应该如何选择</title>
       <link>https://www.v2ex.com/t/1262819</link>
       <guid isPermaLink="false">1a806ca6b3e4817f</guid>
       <pubDate>Mon, 07 Dec 2026 08:43:36 +0000</pubDate>
       <description>分类: quota | 严重度: high | 我是后端开发，用了一段时间 claude 5x，目前是这样用的： 1. 需求理解，架构设计： 用 opus 5.5 high 2. 需求确定后，写代码： 用 opus 5.5 medium 3. 日常普通问题 opus 5.5 medium 4. 设计图案/figma/前端动态等 fable 5.2 medium （之前用 opus 发现图案有严重的逻辑问题，比如画一只鸟，结果出来的鸟翅膀是断开的，所有后来都用 fable 做了） gpt 的话，一直用 sol high 速度上是满意的，挺快，但是这样选择，会不会有点“大材小用” ，浪费额度？ 想看看网友们日常是怎么选择模型的。(ChatGPT 也可以聊下)</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #38335 [BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)</title>
-      <link>https://github.com/anthropics/claude-code/issues/38335</link>
-      <guid isPermaLink="false">7c9ff281dca05536</guid>
-      <pubDate>Mon, 07 Dec 2026 08:38:56 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Since March 23, 2026, the 5-hour session window on Claude Max plan is being exhausted abnormally fast when using Claude via the CLI (Claude Code). With the exact same workload and prompts as previous days, the usage limit is now hit within 1-2 hours instead of the usual full 5-hour window. The consumption rate appears to have increased drastically without any changes on our en…</description>
     </item>
     <item>
       <title>[claude-code][V2EX · Claude] 大家对抗了这么久，还在坚持用 claude 吗</title>
@@ -243,20 +292,6 @@
       <guid isPermaLink="false">296b3db16ee5ce3d</guid>
       <pubDate>Mon, 07 Dec 2026 07:31:29 +0000</pubDate>
       <description>分类: account | 严重度: high | 现在还有好的反代策略吗, 主要我是需要连接国内的服务器进行使用 我用美区 VPS 使用 cliproxyapi, 在国内服务器上调用 api, 秒封; 但是我看到有的号贩, 在日区家宽能正常使用 sub2api 反代, 反代也分环境封号吗?</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
-      <link>https://github.com/openai/codex/issues/66130</link>
-      <guid isPermaLink="false">00473ea0ca0adc86</guid>
-      <pubDate>Mon, 07 Dec 2026 07:31:19 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description I am a ChatGPT Plus subscriber and frequently encounter a model congestion message in Codex asking me to switch to another model. This repeatedly interrupts my development workflow. 1. Sign in to Codex with a ChatGPT Plus account. 2. Submit a coding request. 3. Observe the recurring model congestion message asking the user to switch models. Codex should process req…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114767 MCP 2026-07-28: no re-listen after a cleanly closed subscriptions/listen stream, and ttlMs on tools/list is ignored</title>
-      <link>https://github.com/anthropics/claude-code/issues/114767</link>
-      <guid isPermaLink="false">d6ded83b6d93989d</guid>
-      <pubDate>Mon, 07 Dec 2026 07:07:31 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude Code version: 2.1.331 (Linux), HTTP MCP server, protocol negotiated as 2026-07-28 When a server is redeployed, Claude Code never learns that its tool list may have changed. Two behaviours combine to cause this: 1. No re-listen after a clean close. When the server exits on SIGTERM, which is what docker compose up / docker stop send on a redeploy, the subscriptions/listen…</description>
     </item>
     <item>
       <title>[codex][V2EX · 推广] [本周福利] CCZZZ API：新用户先白嫖 ¥12，满血渠道，1:1 充值，先测再充，够把流程跑通，觉得不合适随时走</title>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">897895224194d25c</guid>
       <pubDate>Mon, 07 Dec 2026 02:47:51 +0000</pubDate>
       <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Mon, 07 Dec 2026 02:43:14 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · AI Agent 智能体] [长期正价 4 人车] Google Gemini Ultra 20X 反重力 AGY Antigravity</title>
-      <link>https://www.v2ex.com/t/1262677</link>
-      <guid isPermaLink="false">80aa21ba88328e58</guid>
-      <pubDate>Mon, 07 Dec 2026 02:37:25 +0000</pubDate>
-      <description>分类: quota,subscription,billing,account | 严重度: high | 打算人齐再开，看看有没有人愿意合租的。（以下内容抄大佬的）： 发车 - 土区 App Store 正价订阅 - 找 3 人合租，每人 300 （比较重度使用的就别来了，自己评估下用量） - 美区家庭组，建议自备美区 Google 小号上车，隐私完全隔离。 - 正价车，可查看 Apple 购买记录。 额度 - 4 人车，共享额度。 - 拉 TG 群，打算长期开（直到 Gemini 变成哈基米）。为省麻烦，仅限 LV3 以上用户。 - Magpie、CCSwitch 只能统计本机用量，服务器和 Linux 开发机上的消耗统计不到，所以用量全凭自觉和体面。极重度用户勿扰。 规则 严禁接入第三方公共反代池、用高并发脚本刷号或外借账号。因个人违规导致连坐封号的，直接清退，不退费。 售后 - 个人原因中途跳车，不退款。 - 30 天内若因非人为违规导致官方翻车…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex,gemini][V2EX · 推广] [LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程</title>
-      <link>https://www.v2ex.com/t/1262673</link>
-      <guid isPermaLink="false">9c4f682bab913e05</guid>
-      <pubDate>Mon, 07 Dec 2026 02:34:40 +0000</pubDate>
-      <description>分类: quota | 严重度: high | 各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。 本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile 主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率： | 分组 | 倍率 | | --- | ---: | | Sale | 0.08 | | Plus | 0.15 | | Pro | 0.25 | | Pro+ | 0.35 | 🎁 新用户 5 元体验额度 注册后加入交流群，并在本帖留言，可领取 5 元站内 API 体验额度，客服核对后发放。 🎲 消费累计抽奖，最高 10…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #56324 &quot;Selected model is at capacity&quot; on ALL models for 2+ days — account-wide (ChatGPT + Work + Codex), Pro plan, support confirms no outage</title>
-      <link>https://github.com/openai/codex/issues/56324</link>
-      <guid isPermaLink="false">b8ebb84ed37d6a66</guid>
-      <pubDate>Mon, 07 Dec 2026 02:25:12 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.61520 (from the About dialog; released 2026-10-22) What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 What issue are you seeing? Every request in the Codex desktop app returns: &quot;Selected model is at capacity. Please try a different model.&quot; No codex_error_info or…</description>
-    </item>
-    <item>
-      <title>[claude-code][网易新闻客户端] 研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 - 网易新闻客户端</title>
-      <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WQjgzSXFKUGNSX1JaNjk3SnVkY2dBc3V0eWd5aXVDTzRLaFN3aE9CU2t2MWtWVWVhNmdWYW1GYmNESEsxRmowTkZ6V2pNeVAzV3J3?oc=5</link>
-      <guid isPermaLink="false">ac8e7b154dd8973d</guid>
-      <pubDate>Mon, 07 Dec 2026 02:20:42 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 网易新闻客户端</description>
     </item>
   </channel>
 </rss>
