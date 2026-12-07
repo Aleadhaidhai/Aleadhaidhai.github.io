@@ -5,7 +5,14 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:57:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:56:23 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66165 Codex CLI: systematic 5-hour usage limit exhaustion — 99% in 18 minutes despite 98.77% cache hit rate</title>
+      <link>https://github.com/openai/codex/issues/66165</link>
+      <guid isPermaLink="false">9fe75b91719c51d0</guid>
+      <pubDate>Mon, 07 Dec 2026 11:16:10 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Terra (reasoning: medium) What platform is your computer? Windows 11 — Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? 5.1.26100.10068 Codex doctor report { &quot;schemaVersion&quot;: 1, &quot;generatedAt&quot;: &quot;1796…</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · Claude Code] Claude 防封号教学指南</title>
       <link>https://www.v2ex.com/t/1262859</link>
@@ -89,6 +96,13 @@
       <guid isPermaLink="false">b740a8a2eb08e25a</guid>
       <pubDate>Mon, 07 Dec 2026 09:38:17 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][X.com] My Claude Code subscription has expired, and many of you suggested giving OpenAI Codex a try. Today, I came across an offer for ChatGPT Plus for a month, which also includes access to Codex. I&#x27;ve had…</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Vy1mQ29jcHNUaFN5Wi12bUdiZ2VfMGRyQ3ZYNXNaM1NvT19OckFLSGhUMDRHcWV1cG5ra0Faa1lyWGNIeHhHdVdEcjVkem9oell2N0NxV2RKalBTVXRUT2JqMA?oc=5</link>
+      <guid isPermaLink="false">b4cfadf314462921</guid>
+      <pubDate>Mon, 07 Dec 2026 09:30:01 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | My Claude Code subscription has expired, and many of you suggested giving OpenAI Codex a try. Today, I came across an offer for ChatGPT Plus for a month, which also includes access to Codex. I&#x27;ve had…</description>
     </item>
     <item>
       <title>[codex,gemini][V2EX · 问与答] 每月 700 元报销额度，有必要从 GPT Pro 转投 Gemini 吗？</title>
@@ -406,25 +420,11 @@
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.61520 (from the About dialog; released 2026-10-22) What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 What issue are you seeing? Every request in the Codex desktop app returns: &quot;Selected model is at capacity. Please try a different model.&quot; No codex_error_info or…</description>
     </item>
     <item>
-      <title>[claude-code][V2EX · 推广] 暖冬家宽福利！不限流/不限量/赛博鸡蛋！</title>
-      <link>https://www.v2ex.com/t/1262645</link>
-      <guid isPermaLink="false">88ead0a79f4a3fd3</guid>
-      <pubDate>Mon, 07 Dec 2026 02:04:34 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | 天气转凉，V 站的赛博讨口子们（包括我）又到了需要囤“赛博鸡蛋”过冬的时候了。 最近搞 AI 编程（Claude/Cursor）、跑爬虫或者做电商矩阵的兄弟，应该都被机房 IP 的“降智”和风控恶心得不轻。换点干净的真实原生 ISP 家宽 IP，确实能省去很多折腾。 1024Proxy 这次暖冬福利，主打一个实在： 🩸 满血真实家宽：ASN 归属运营商，纯正 ISP 原生，高匿防关联。 ♾️ 静态真不限量：长效静态 IP 真正的不限流、不限速、不限量，长期挂机稳如泰山。 💸 动态永不过期：按量计费，流量没用完永久保留，跑采集随便造。 🎁 新客底价：全场大促，新用户体验套餐低至 $0.99 起。 废话不多说，直接发赛博鸡蛋，先到先得👇： 📝 兑换与领鸡蛋直通车： 👉 注册链接：https://1024proxy.com/?kwd=hyj-v2ex *…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #113510 Single prompt spawns dozens of subagents unprompted and burns &gt;60% of weekly limit</title>
-      <link>https://github.com/anthropics/claude-code/issues/113510</link>
-      <guid isPermaLink="false">5f4ed567d7512a96</guid>
-      <pubDate>Mon, 07 Dec 2026 02:01:47 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment: Claude Code 2.1.334, Linux (Debian 13, kernel 6.12), Ultra plan What happened: On 2026-11-30 a single ordinary prompt caused Claude to spawn dozens of subagents on its own (30–40 per session). I did not request parallel agents or multi-agent orchestration. Two sessions together consumed ~2.6B tokens (incl. cache reads), which used more than 60% of my weekly limit…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65931 ChatGPT Pro: ~125% weekly quota consumed in under 13 hours, mostly two GPT-6.2 Sol Medium agents</title>
-      <link>https://github.com/openai/codex/issues/65931</link>
-      <guid isPermaLink="false">1a17ea7dca103c5a</guid>
-      <pubDate>Mon, 07 Dec 2026 01:50:04 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.5006.0 (Windows package version) What subscription do you have? ChatGPT Pro ($200) What platform is your computer? Windows 11, Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? December 5, 2026 (Sofia, UTC+2). My usual workload with the same chats, context, tasks and settings (four…</description>
+      <title>[claude-code][网易新闻客户端] 研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 - 网易新闻客户端</title>
+      <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WQjgzSXFKUGNSX1JaNjk3SnVkY2dBc3V0eWd5aXVDTzRLaFN3aE9CU2t2MWtWVWVhNmdWYW1GYmNESEsxRmowTkZ6V2pNeVAzV3J3?oc=5</link>
+      <guid isPermaLink="false">ac8e7b154dd8973d</guid>
+      <pubDate>Mon, 07 Dec 2026 02:20:42 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 网易新闻客户端</description>
     </item>
   </channel>
 </rss>

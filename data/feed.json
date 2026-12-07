@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T10:57:06Z",
+  "generated_at": "2026-12-07T11:56:23Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 99,
+    "last_24h": 100,
     "by_product": {
       "claude-code": 130,
-      "codex": 166,
+      "codex": 165,
       "gemini": 63
     },
     "by_source": {
-      "x": 41,
+      "x": 42,
       "github": 193,
       "status": 0,
       "hn": 0,
-      "v2ex": 77,
-      "news": 9
+      "v2ex": 75,
+      "news": 10
     },
     "by_category": {
       "reset": 40,
-      "quota": 208,
-      "subscription": 206,
+      "quota": 207,
+      "subscription": 208,
       "billing": 43,
       "account": 18
     },
     "by_severity": {
       "critical": 0,
-      "high": 254,
-      "medium": 66,
+      "high": 253,
+      "medium": 67,
       "info": 0
     }
   },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T10:56:15Z",
+      "updated_at": "2026-12-07T11:56:17Z",
       "active_incidents": 0
     }
   },
@@ -73,13 +73,9 @@
       "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
     },
     "x_gnews": {
-      "status": "error",
-      "count": 0,
-      "errors": [
-        "claude-code: HTTP Error 503: Service Unavailable",
-        "codex: HTTP Error 503: Service Unavailable",
-        "gemini: HTTP Error 503: Service Unavailable"
-      ]
+      "status": "ok",
+      "count": 50,
+      "errors": []
     },
     "github_issues": {
       "status": "ok",
@@ -98,19 +94,44 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "errors": []
     },
     "tech_news": {
-      "status": "error",
-      "count": 0,
-      "errors": [
-        "en: HTTP Error 503: Service Unavailable",
-        "zh: HTTP Error 429: Too Many Requests"
-      ]
+      "status": "ok",
+      "count": 30,
+      "errors": []
     }
   },
   "items": [
+    {
+      "id": "9fe75b91719c51d0",
+      "title": "#66165 Codex CLI: systematic 5-hour usage limit exhaustion — 99% in 18 minutes despite 98.77% cache hit rate",
+      "summary": "What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Terra (reasoning: medium) What platform is your computer? Windows 11 — Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? 5.1.26100.10068 Codex doctor report { \"schemaVersion\": 1, \"generatedAt\": \"1796…",
+      "url": "https://github.com/openai/codex/issues/66165",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "AISteve2025",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "CLI",
+        "session"
+      ],
+      "published_at": "2026-12-07T11:16:10Z",
+      "collected_at": "2026-12-07T11:56:14Z"
+    },
     {
       "id": "f559b6f387b582c5",
       "title": "Claude 防封号教学指南",
@@ -129,10 +150,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 0,
+      "engagement": 1,
       "tags": [],
       "published_at": "2026-12-07T10:47:14Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "af55ebd1697a0059",
@@ -152,10 +173,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 0,
+      "engagement": 1,
       "tags": [],
       "published_at": "2026-12-07T10:15:40Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -182,7 +203,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T10:11:39Z",
-      "collected_at": "2026-12-07T10:56:11Z"
+      "collected_at": "2026-12-07T11:56:12Z"
     },
     {
       "id": "423a2e85b0297dca",
@@ -207,7 +228,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T10:11:23Z",
-      "collected_at": "2026-12-07T10:56:11Z"
+      "collected_at": "2026-12-07T11:56:12Z"
     },
     {
       "id": "41428a59a375f69d",
@@ -235,7 +256,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T10:09:43Z",
-      "collected_at": "2026-12-07T10:56:11Z"
+      "collected_at": "2026-12-07T11:56:12Z"
     },
     {
       "id": "2acc2bbc909e799f",
@@ -264,7 +285,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T10:08:31Z",
-      "collected_at": "2026-12-07T10:56:11Z"
+      "collected_at": "2026-12-07T11:56:12Z"
     },
     {
       "id": "099299da8a87134e",
@@ -317,7 +338,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T10:07:41Z",
-      "collected_at": "2026-12-07T10:56:10Z"
+      "collected_at": "2026-12-07T11:56:11Z"
     },
     {
       "id": "c397df7a61186782",
@@ -337,10 +358,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T09:58:53Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "478b5974949e475c",
@@ -361,7 +382,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:53:37Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "1c4cee37d1ed85e8",
@@ -383,7 +404,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T09:40:11Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "b740a8a2eb08e25a",
@@ -411,7 +432,29 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T09:38:17Z",
-      "collected_at": "2026-12-07T10:56:13Z"
+      "collected_at": "2026-12-07T11:56:14Z"
+    },
+    {
+      "id": "b4cfadf314462921",
+      "title": "My Claude Code subscription has expired, and many of you suggested giving OpenAI Codex a try. Today, I came across an offer for ChatGPT Plus for a month, which also includes access to Codex. I've had…",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Vy1mQ29jcHNUaFN5Wi12bUdiZ2VfMGRyQ3ZYNXNaM1NvT19OckFLSGhUMDRHcWV1cG5ra0Faa1lyWGNIeHhHdVdEcjVkem9oell2N0NxV2RKalBTVXRUT2JqMA?oc=5",
+      "source_type": "x",
+      "source_name": "X.com",
+      "author": "",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T09:30:01Z",
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -430,10 +473,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 7,
       "tags": [],
       "published_at": "2026-12-07T09:22:55Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "255258e8d2900732",
@@ -458,7 +501,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T09:22:12Z",
-      "collected_at": "2026-12-07T10:56:10Z"
+      "collected_at": "2026-12-07T11:56:11Z"
     },
     {
       "id": "3dfaec4584bd53fc",
@@ -486,7 +529,7 @@
         "performance"
       ],
       "published_at": "2026-12-07T09:17:46Z",
-      "collected_at": "2026-12-07T10:56:13Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "2926ca57346cfeb4",
@@ -507,7 +550,7 @@
       "engagement": 6,
       "tags": [],
       "published_at": "2026-12-07T09:13:59Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "bbe7f6253cbe58a0",
@@ -559,7 +602,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T09:06:53Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "1f18941a8674c26b",
@@ -587,7 +630,7 @@
         "app-server"
       ],
       "published_at": "2026-12-07T09:06:42Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "4719f07c18a671be",
@@ -639,7 +682,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T09:02:41Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "b53afe8012f7684a",
@@ -665,7 +708,7 @@
         "app"
       ],
       "published_at": "2026-12-07T09:00:53Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "2e97c9ff4a5c34fa",
@@ -689,7 +732,7 @@
         "area:api"
       ],
       "published_at": "2026-12-07T08:52:03Z",
-      "collected_at": "2026-12-07T10:56:10Z"
+      "collected_at": "2026-12-07T11:56:11Z"
     },
     {
       "id": "8537068270feb03c",
@@ -714,7 +757,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T08:48:51Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "1a806ca6b3e4817f",
@@ -735,7 +778,7 @@
       "engagement": 1,
       "tags": [],
       "published_at": "2026-12-07T08:43:36Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "7c9ff281dca05536",
@@ -761,7 +804,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T08:38:56Z",
-      "collected_at": "2026-12-07T10:56:10Z"
+      "collected_at": "2026-12-07T11:56:11Z"
     },
     {
       "id": "261b4fe6627da360",
@@ -779,10 +822,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 13,
+      "engagement": 19,
       "tags": [],
       "published_at": "2026-12-07T08:36:19Z",
-      "collected_at": "2026-12-07T10:56:16Z"
+      "collected_at": "2026-12-07T11:56:18Z"
     },
     {
       "id": "95550bd9363ecd1e",
@@ -829,7 +872,7 @@
         "app"
       ],
       "published_at": "2026-12-07T07:42:03Z",
-      "collected_at": "2026-12-07T10:56:12Z"
+      "collected_at": "2026-12-07T11:56:13Z"
     },
     {
       "id": "6cf2f3951b97b49a",
@@ -1091,7 +1134,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -1498,6 +1541,27 @@
       "collected_at": "2026-12-07T06:16:33Z"
     },
     {
+      "id": "ac8e7b154dd8973d",
+      "title": "研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 - 网易新闻客户端",
+      "summary": "研究生自费烧掉Claude套餐，蒸馏12B模型，HuggingFace下载70万 网易新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WQjgzSXFKUGNSX1JaNjk3SnVkY2dBc3V0eWd5aXVDTzRLaFN3aE9CU2t2MWtWVWVhNmdWYW1GYmNESEsxRmowTkZ6V2pNeVAzV3J3?oc=5",
+      "source_type": "news",
+      "source_name": "网易新闻客户端",
+      "author": "",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:20:42Z",
+      "collected_at": "2026-12-07T11:56:23Z"
+    },
+    {
       "id": "88ead0a79f4a3fd3",
       "title": "暖冬家宽福利！不限流/不限量/赛博鸡蛋！",
       "summary": "天气转凉，V 站的赛博讨口子们（包括我）又到了需要囤“赛博鸡蛋”过冬的时候了。 最近搞 AI 编程（Claude/Cursor）、跑爬虫或者做电商矩阵的兄弟，应该都被机房 IP 的“降智”和风控恶心得不轻。换点干净的真实原生 ISP 家宽 IP，确实能省去很多折腾。 1024Proxy 这次暖冬福利，主打一个实在： 🩸 满血真实家宽：ASN 归属运营商，纯正 ISP 原生，高匿防关联。 ♾️ 静态真不限量：长效静态 IP 真正的不限流、不限速、不限量，长期挂机稳如泰山。 💸 动态永不过期：按量计费，流量没用完永久保留，跑采集随便造。 🎁 新客底价：全场大促，新用户体验套餐低至 $0.99 起。 废话不多说，直接发赛博鸡蛋，先到先得👇： 📝 兑换与领鸡蛋直通车： 👉 注册链接：https://1024proxy.com/?kwd=hyj-v2ex *…",
@@ -1592,7 +1656,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T01:02:34Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "e8fabf1b8c27f22b",
@@ -2312,7 +2376,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -3055,7 +3119,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "75c6e0516adbf758",
@@ -3215,7 +3279,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -3237,7 +3301,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -3259,7 +3323,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -3280,7 +3344,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -3637,7 +3701,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -3658,7 +3722,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "555551834c115432",
@@ -3730,7 +3794,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T09:38:49Z"
+      "collected_at": "2026-12-07T11:56:10Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -3799,7 +3863,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T09:38:49Z"
+      "collected_at": "2026-12-07T11:56:10Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -3898,7 +3962,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T09:38:49Z"
+      "collected_at": "2026-12-07T11:56:10Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -4707,7 +4771,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -5175,7 +5239,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T09:38:49Z"
+      "collected_at": "2026-12-07T11:56:10Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -5581,7 +5645,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -5877,7 +5941,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -6122,7 +6186,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -6721,7 +6785,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T09:39:00Z"
+      "collected_at": "2026-12-07T11:56:23Z"
     },
     {
       "id": "022d9601727444f6",
@@ -7083,7 +7147,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -7202,7 +7266,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -7223,7 +7287,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -7292,7 +7356,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -7461,7 +7525,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -7503,7 +7567,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-07T09:38:47Z"
+      "collected_at": "2026-12-07T11:56:08Z"
     },
     {
       "id": "765facf680110589",
@@ -7725,7 +7789,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T16:59:03Z",
-      "collected_at": "2026-12-07T09:38:45Z"
+      "collected_at": "2026-12-07T11:56:05Z"
     },
     {
       "id": "1a303691fe9d932a",
@@ -7865,76 +7929,6 @@
       ],
       "published_at": "2026-12-03T14:45:17Z",
       "collected_at": "2026-12-03T20:52:08Z"
-    },
-    {
-      "id": "d4e149676aa23446",
-      "title": "看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
-      "summary": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。 我个人感觉 codex pro 也就 claude code 的 1/3。",
-      "url": "https://www.v2ex.com/t/1262014",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 程序员",
-      "author": "thlynn",
-      "products": [
-        "claude-code",
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 7,
-      "tags": [],
-      "published_at": "2026-12-03T14:43:28Z",
-      "collected_at": "2026-12-04T00:31:02Z"
-    },
-    {
-      "id": "0f7e5f035f2a1be9",
-      "title": "#65503 Windows Desktop: “You’ve reached your usage limit” in Codex even with Business 100% left",
-      "summary": "Codex web funziona ( https://chatgpt.com/codex ), ma nella Desktop app ogni richiesta viene bloccata immediatamente con banner limite. Session ID: 01a22ca8-ada6-79f0-b320-b48a3efaefc5 App: ChatGPT Desktop 26.1123.101703 OS: Windows 11",
-      "url": "https://github.com/openai/codex/issues/65503",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "fabrizioripoli-lang",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 3,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T14:35:35Z",
-      "collected_at": "2026-12-03T16:44:09Z"
-    },
-    {
-      "id": "27605c4403b691bc",
-      "title": "把闲置的 iPhone 改成了盯着 Claude Code / Codex 干活的桌宠：看额度、算省钱、手机上批准，开源免费",
-      "summary": "起因：AI 在等我，我在等 AI 现在写代码，很多时间是让 Claude Code 或 Codex 自己跑。问题是它跑起来以后，我就去干别的了：回消息、倒水、看另一个项目。等我想起来回到终端，经常发现它五分钟前就停在一句“要不要执行这条命令？”上，一直在等我点确认。 另一个烦恼是额度。Claude 有 5 小时和每周两道限额，Codex 也有。不打开网页根本不知道还剩多少，经常是干到一半突然被限流。 我抽屉里正好有一台换下来的旧 iPhone，于是想：能不能把它横着立在显示器旁边，专门替我盯着这些 AI？ 于是有了 Tokling：一部闲置手机，加上一只盯着 AI 的桌宠。 手机横放：一边是宠物，一边是额度 手机横放、常亮，往显示器边上一立： - 左边是宠物：一双会发光的眼睛，表情跟着 AI 的状态走。底下一行小字实时显示哪个项目在干什么、用了多少…",
-      "url": "https://www.v2ex.com/t/1262011",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 分享创造",
-      "author": "Chopper711",
-      "products": [
-        "claude-code",
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T14:29:36Z",
-      "collected_at": "2026-12-04T00:31:02Z"
     }
   ]
 }
