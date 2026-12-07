@@ -5,7 +5,84 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:57:06 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][V2EX · Claude Code] Claude 防封号教学指南</title>
+      <link>https://www.v2ex.com/t/1262859</link>
+      <guid isPermaLink="false">f559b6f387b582c5</guid>
+      <pubDate>Mon, 07 Dec 2026 10:47:14 +0000</pubDate>
+      <description>分类: subscription,billing,account | 严重度: high | 写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex][V2EX · 程序员] Claude Team 是啥？稳不稳？</title>
+      <link>https://www.v2ex.com/t/1262850</link>
+      <guid isPermaLink="false">af55ebd1697a0059</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:40 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #81078 [BUG][Billing] Claude Code auto-created an API key + workspace after re-auth, silently routing subscription usage to pay-per-use API; runaway 8h+ session billed $104.25</title>
+      <link>https://github.com/anthropics/claude-code/issues/81078</link>
+      <guid isPermaLink="false">46dc4042974b50fb</guid>
+      <pubDate>Mon, 07 Dec 2026 10:11:39 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | I had been using Claude Code in VS Code authenticated against my Claude Team subscription, and had changed no billing or authentication settings. On 21 July 2026 Claude Code prompted me to re-authenticate. After that: 1. A workspace named &quot;Claude Code&quot; was created automatically in my Console (timestamp 21 Jul 2026, 10:59). I did not create it. 2. An API key was created automat…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #79773 [BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)</title>
+      <link>https://github.com/anthropics/claude-code/issues/79773</link>
+      <guid isPermaLink="false">423a2e85b0297dca</guid>
+      <pubDate>Mon, 07 Dec 2026 10:11:23 +0000</pubDate>
+      <description>分类: quota | 严重度: high | I upgraded from Max 5x ($100) to Max 20x ($200) on Thursday, July 16, 2026 (prorated charge confirmed, plan shows Max 20x in settings). Since the upgrade, my weekly usage limits deplete dramatically faster than they did on Max 5x — not 20x more capacity, but effectively less than my previous plan. What Should Happen? After upgrading to Max 20x, weekly usage limits should immed…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #104116 Personal Pro subscription blocked in Claude Code with “organization has disabled Claude subscription access” — affects all projects/sessions, not isolated to one dir</title>
+      <link>https://github.com/anthropics/claude-code/issues/104116</link>
+      <guid isPermaLink="false">41428a59a375f69d</guid>
+      <pubDate>Mon, 07 Dec 2026 10:09:43 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude Code fails on every project and every session with: &quot;Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access&quot; This is not scoped to a single directory or session — it reproduces across every project I open, including both locally on Windows and when connected via Remote-SSH to a sep…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #102989 Expose per-model (scoped weekly) rate-limit windows in the status line and $.session.usage(); put model and reset time in the rate_limit refusal</title>
+      <link>https://github.com/anthropics/claude-code/issues/102989</link>
+      <guid isPermaLink="false">2acc2bbc909e799f</guid>
+      <pubDate>Mon, 07 Dec 2026 10:08:31 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Version: Claude Code 2.1.301, Linux (Omarchy), Max subscription, two logins. What happened A session on Fable 5.1 was refused with: At that moment the status line&#x27;s rate_limits read five_hour.used_percentage 27 and seven_day.used_percentage 60. A watcher script that reads those two windows (to move a session to the other login before a limit is hit) had no way to see the model…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #102967 [BUG] Max 20x subscription terminated ~31 minutes after purchase while using Claude Code — no reason given, refund denied by automated replies</title>
+      <link>https://github.com/anthropics/claude-code/issues/102967</link>
+      <guid isPermaLink="false">099299da8a87134e</guid>
+      <pubDate>Mon, 07 Dec 2026 10:08:28 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | I know account decisions are made by Anthropic&#x27;s Trust &amp; Safety team, not in this tracker (as noted in #67069). I&#x27;m filing this here because the subscription stopped working inside Claude Code, the appeal and both support channels I used answered only with templates, and I want the case on public record next to #5088 for others in the same situation. On October 15, 2026, I sub…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #102479 I reached my general usage limit, but I still have Fable credits, and Claude do…</title>
+      <link>https://github.com/anthropics/claude-code/issues/102479</link>
+      <guid isPermaLink="false">c6f517fddaac1f9e</guid>
+      <pubDate>Mon, 07 Dec 2026 10:07:41 +0000</pubDate>
+      <description>分类: quota | 严重度: high | What happened I reached my general usage limit, but I still have Fable credits, and Claude doesn&#x27;t let me continue on Fable. Environment - Filed from: Report a problem in Claude Code - Project ID: chan_01982hemCvGvrYStpKNML5HQ - Thread ID: cmsg_01982hemCvGvrYStpKNML5HQD2h7GHnXwhgJVD2t4H8yLs</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 程序员] ClaudeCode 封号之后 还能退款吗？</title>
+      <link>https://www.v2ex.com/t/1262846</link>
+      <guid isPermaLink="false">c397df7a61186782</guid>
+      <pubDate>Mon, 07 Dec 2026 09:58:53 +0000</pubDate>
+      <description>分类: subscription,billing,account | 严重度: high | apple 订阅的 查不多 10 天封号的 但是 apple 不给退了 A 畜也不给退 我靠 有没有佬知道的能不能退啊</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode</title>
+      <link>https://www.v2ex.com/t/1262843</link>
+      <guid isPermaLink="false">478b5974949e475c</guid>
+      <pubDate>Mon, 07 Dec 2026 09:53:37 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 我的环境是 r5 5500 配 48g 的 ddr4 2666 内存。 先让 glm5.4 搭架子，第一版是把 strata 的 cuda 翻译成 sycl，没做算子优化和时序上的排序优化，此时跑到了 28tps，相比于 llamacpp 不做任何优化的 10tps,此时已翻三倍。 然后设置 goal，连续跑了 15 个小时，中间我去睡觉了，优化到了 60tps，glm5.4 没额度了。我换了 gemini neon 跑了 1 个小时也没额度了，又换 6.2sol 跑了一个小时，此时 decode 已经来到了 75tps(开 mtp)和 59tps(关 mtp) 前沿模型自主编写推理引擎的能力其实远超我们的想象，sycl 是众所周知的区，在 ai 时代以前，🐶都不用的东西，现在让前沿模型一顿优化，也能跑出和 cuda 相近的效果了。要知道 a750…</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 程序员] 花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，Capital One 信用卡的话是不是需要美国地址啊，大家弄完的能说下是怎么解决的吗？</title>
+      <link>https://www.v2ex.com/t/1262835</link>
+      <guid isPermaLink="false">1c4cee37d1ed85e8</guid>
+      <pubDate>Mon, 07 Dec 2026 09:40:11 +0000</pubDate>
+      <description>分类: subscription,billing | 严重度: high | 花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，其实已经用苹果商店购买 ChatGPT 订阅半年多了，一直是用招行的全币种信用卡买的礼品卡充值的，原来的流程其实没啥问题，就是想再折腾下看看直接弄个美卡玩，看别人都说先申请 Capital One 的信用卡比较容易，就想问下大家的美国地址都是怎么解决的，或者有不需要地址的什么其他卡推荐吗？ https://i.imgur.com/OulZ3ea.png</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66102 Account-specific persistent &quot;Selected model is at capacity&quot; (300-374s retry loop) across Codex Desktop, CLI &amp; ChatGPT Work despite ~10% Pro quota used</title>
       <link>https://github.com/openai/codex/issues/66102</link>
@@ -348,83 +425,6 @@
       <guid isPermaLink="false">1a17ea7dca103c5a</guid>
       <pubDate>Mon, 07 Dec 2026 01:50:04 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.5006.0 (Windows package version) What subscription do you have? ChatGPT Pro ($200) What platform is your computer? Windows 11, Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? December 5, 2026 (Sofia, UTC+2). My usual workload with the same chats, context, tasks and settings (four…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][X.com] AI subscription limits right now: &gt; ChatGPT Plus: one translation eats 2% of your 5-hour limit &gt; Claude Ultra ($200): one Opus 5.5 project burns 62% of your weekly limit in two days &gt; Gemini 4 Neon:…</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5UkhxOXFDSWFQWFR1X2p3Q0tNMWlESWZnR0FUdUtiMktHSUlfMzRjcmxmSk8wUW1SbzdIRmo3Uk5EMEhfNTFVaVYxU3AteEtia2pxMFRYREpOU3pxa1VzdQ?oc=5</link>
-      <guid isPermaLink="false">822d5cf41342ac14</guid>
-      <pubDate>Mon, 07 Dec 2026 01:02:34 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | AI subscription limits right now: &gt; ChatGPT Plus: one translation eats 2% of your 5-hour limit &gt; Claude Ultra ($200): one Opus 5.5 project burns 62% of your weekly limit in two days &gt; Gemini 4 Neon:…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59835 Consider switching codex-auto-review from GPT-5.6 Luna to GPT-6 Luna to reduce background usage costs</title>
-      <link>https://github.com/openai/codex/issues/59835</link>
-      <guid isPermaLink="false">e8fabf1b8c27f22b</guid>
-      <pubDate>Mon, 07 Dec 2026 00:50:18 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1103.31037 What subscription do you have? GPT Pro What platform is your computer? Windows (x64) What issue are you seeing? Auto-review generates a substantial number of background model calls, and I would like to request that its default model be updated from GPT-5.6 Luna to GPT-6 Luna, if GPT-6 Luna m…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #42357 Usage limits deplete unusually fast with mostly cached input</title>
-      <link>https://github.com/openai/codex/issues/42357</link>
-      <guid isPermaLink="false">bb1504add2f9ca02</guid>
-      <pubDate>Mon, 07 Dec 2026 00:36:58 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? - Codex CLI: 0.152.1 What subscription do you have? The work consisted mainly of reading and editing local Markdown files, analyzing documents, running shell commands, and generating a small PDF. No sub-agents or image-generation tasks Cached context and routine tool interactions should not exhaust almost the entire 5-hour allowance during…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
-      <link>https://github.com/openai/codex/issues/57854</link>
-      <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
-      <pubDate>Mon, 07 Dec 2026 00:16:48 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
-    </item>
-    <item>
-      <title>[codex][X.com] I cancelled my OpenAI subscription for the first time in maybe a year or more I usually kept it for the Pro model and specific abstracted deep research queries but this is the first time I find mysel…</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KUWVSSVhWTmFpS0xadG5Iem5uSWlhZDd1UDF0eDJLX0JQTlVLNkVGb2NjLXVkRm9mOHlHWEVGU3IzOUtWNG80X2RPU1ROaGRnZnA4MTRld0UyOE1QTXR6VWN5Q0o?oc=5</link>
-      <guid isPermaLink="false">1f91b8c567369c8b</guid>
-      <pubDate>Sun, 06 Dec 2026 23:21:46 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | I cancelled my OpenAI subscription for the first time in maybe a year or more I usually kept it for the Pro model and specific abstracted deep research queries but this is the first time I find mysel…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66080 GUYS WE NEED IT! Expose prepaid API credit balance in Codex App Server</title>
-      <link>https://github.com/openai/codex/issues/66080</link>
-      <guid isPermaLink="false">d87aaba8562c7249</guid>
-      <pubDate>Sun, 06 Dec 2026 23:14:53 +0000</pubDate>
-      <description>分类: quota,billing | 严重度: high | What variant of Codex are you using? Codex App Server with API-key authentication. What feature would you like to see? Expose the organization&#x27;s remaining prepaid API credits through a documented, read-only interface that App Server clients can use without making a model request. The response should distinguish an exhausted balance from an unavailable balance, and identify the…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114527 [Re-raised, still happening] [BUG] Model launches a dozen parallel subagents and exhausts the account usage limit</title>
-      <link>https://github.com/anthropics/claude-code/issues/114527</link>
-      <guid isPermaLink="false">21aa661d11ff313e</guid>
-      <pubDate>Sun, 06 Dec 2026 22:23:44 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Re-raise of #97129, closed by the stale bot without a fix. Still happening. For a whole-codebase review the model spawned 12 long-running background agents at once, some of which spawned their own sub-agents. The account hit its session usage limit, at least 6 agents were terminated mid-task, and 4 had to be relaunched after the reset, repeating work. Expected: fan-out sized t…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114526 [Re-raised, still happening] [BUG] Background agents killed by the usage limit are reported as failed even when their report was already delivered</title>
-      <link>https://github.com/anthropics/claude-code/issues/114526</link>
-      <guid isPermaLink="false">1f14296205724e47</guid>
-      <pubDate>Sun, 06 Dec 2026 22:23:05 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Re-raise of #97130, closed by the stale bot without a fix. Still happening. When the session usage limit was hit, several background agents got a failed task notification (rate_limit, HTTP 429). Some of them had already delivered a complete hand-back report before that notification; others had only written partial output files. The notification gives no indication of which, so…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #106458 [BUG] Individual API plan: interactive Claude Code returns &quot;Credit balance too low&quot; despite $199 credit; claude -p works</title>
-      <link>https://github.com/anthropics/claude-code/issues/106458</link>
-      <guid isPermaLink="false">1be8fb375f23591b</guid>
-      <pubDate>Sun, 06 Dec 2026 22:09:48 +0000</pubDate>
-      <description>分类: billing | 严重度: high | Summary On an Individual API plan organization with ~$200 of prepaid credit, interactive Claude Code using API-key auth fails every prompt with: The same key works for plain Messages API calls and for claude -p. The Console shows $199.61 in organization credits. Reproduction Claude Code v2.1.316, Linux, ANTHROPIC_API_KEY set. The key starts with sk-ant-usr-, the standard prefi…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #105826 [Bug] First Prompt After Limit Reset Consumes 26% of 5-Hour Usage Limit</title>
-      <link>https://github.com/anthropics/claude-code/issues/105826</link>
-      <guid isPermaLink="false">461b28eec1b4a3f8</guid>
-      <pubDate>Sun, 06 Dec 2026 22:09:23 +0000</pubDate>
-      <description>分类: reset,quota,billing | 严重度: high | Bug Description First prompt after limit reset consumes 26% of 5 hour limit, and the prompt is to make a project handoff file which sould not consume more than 2-3%. I want a limit reset right now or a refund !! Environment Info - Platform: linux - Terminal: xterm-256color - Version: 2.1.312 - Feedback ID: d400064a-5232-44f2-bcdb-98f7ea96de55</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #100429 [Bug] Fable 5.1 Requires Usage Credits on Claude Max 5x Plan</title>
-      <link>https://github.com/anthropics/claude-code/issues/100429</link>
-      <guid isPermaLink="false">bb81442e6ec707af</guid>
-      <pubDate>Sun, 06 Dec 2026 22:08:13 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | Bug Description /var/folders/84/n1qm0s4sd3l1ftcl6dwvqw0000gn/T/orca-paste-1791443017414-f8a6a274-bae8-4dac-a83e-57796482ad0b.png I&#x27;m on the Claude Max 5x plan, but when I try to switch to Fable 5.1 in Claude Code, I get a prompt saying: &quot;Fable 5.1 runs on usage credits, purchased separately from your plan. You don&#x27;t have usage credits yet.&quot; It asks me to buy usage credits befo…</description>
     </item>
   </channel>
 </rss>

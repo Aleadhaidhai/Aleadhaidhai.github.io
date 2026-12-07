@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:39:00Z",
+  "generated_at": "2026-12-07T10:57:06Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 106,
+    "last_24h": 99,
     "by_product": {
-      "claude-code": 126,
-      "codex": 170,
+      "claude-code": 130,
+      "codex": 166,
       "gemini": 63
     },
     "by_source": {
-      "x": 43,
-      "github": 194,
+      "x": 41,
+      "github": 193,
       "status": 0,
       "hn": 0,
-      "v2ex": 73,
-      "news": 10
+      "v2ex": 77,
+      "news": 9
     },
     "by_category": {
-      "reset": 43,
-      "quota": 211,
+      "reset": 40,
+      "quota": 208,
       "subscription": 206,
-      "billing": 39,
-      "account": 17
+      "billing": 43,
+      "account": 18
     },
     "by_severity": {
       "critical": 0,
-      "high": 253,
-      "medium": 67,
+      "high": 254,
+      "medium": 66,
       "info": 0
     }
   },
@@ -47,7 +47,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.claude.com",
-      "updated_at": "2026-12-07T09:05:17.935Z",
+      "updated_at": "2026-12-07T10:07:01.113Z",
       "active_incidents": 0
     },
     "gemini": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T09:38:54Z",
+      "updated_at": "2026-12-07T10:56:15Z",
       "active_incidents": 0
     }
   },
@@ -73,13 +73,17 @@
       "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
     },
     "x_gnews": {
-      "status": "ok",
-      "count": 50,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "claude-code: HTTP Error 503: Service Unavailable",
+        "codex: HTTP Error 503: Service Unavailable",
+        "gemini: HTTP Error 503: Service Unavailable"
+      ]
     },
     "github_issues": {
       "status": "ok",
-      "count": 36,
+      "count": 29,
       "errors": []
     },
     "official_status": {
@@ -94,16 +98,293 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 7,
+      "count": 10,
       "errors": []
     },
     "tech_news": {
-      "status": "ok",
-      "count": 30,
-      "errors": []
+      "status": "error",
+      "count": 0,
+      "errors": [
+        "en: HTTP Error 503: Service Unavailable",
+        "zh: HTTP Error 429: Too Many Requests"
+      ]
     }
   },
   "items": [
+    {
+      "id": "f559b6f387b582c5",
+      "title": "Claude 防封号教学指南",
+      "summary": "写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…",
+      "url": "https://www.v2ex.com/t/1262859",
+      "source_type": "v2ex",
+      "source_name": "V2EX · Claude Code",
+      "author": "idigger",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing",
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T10:47:14Z",
+      "collected_at": "2026-12-07T10:56:16Z"
+    },
+    {
+      "id": "af55ebd1697a0059",
+      "title": "Claude Team 是啥？稳不稳？",
+      "summary": "最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？",
+      "url": "https://www.v2ex.com/t/1262850",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "CanvasSeed",
+      "products": [
+        "claude-code",
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T10:15:40Z",
+      "collected_at": "2026-12-07T10:56:16Z"
+    },
+    {
+      "id": "46dc4042974b50fb",
+      "title": "#81078 [BUG][Billing] Claude Code auto-created an API key + workspace after re-auth, silently routing subscription usage to pay-per-use API; runaway 8h+ session billed $104.25",
+      "summary": "I had been using Claude Code in VS Code authenticated against my Claude Team subscription, and had changed no billing or authentication settings. On 21 July 2026 Claude Code prompted me to re-authenticate. After that: 1. A workspace named \"Claude Code\" was created automatically in my Console (timestamp 21 Jul 2026, 10:59). I did not create it. 2. An API key was created automat…",
+      "url": "https://github.com/anthropics/claude-code/issues/81078",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "carloscanado",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 8,
+      "tags": [
+        "bug",
+        "area:cost",
+        "area:auth",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:11:39Z",
+      "collected_at": "2026-12-07T10:56:11Z"
+    },
+    {
+      "id": "423a2e85b0297dca",
+      "title": "#79773 [BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)",
+      "summary": "I upgraded from Max 5x ($100) to Max 20x ($200) on Thursday, July 16, 2026 (prorated charge confirmed, plan shows Max 20x in settings). Since the upgrade, my weekly usage limits deplete dramatically faster than they did on Max 5x — not 20x more capacity, but effectively less than my previous plan. What Should Happen? After upgrading to Max 20x, weekly usage limits should immed…",
+      "url": "https://github.com/anthropics/claude-code/issues/79773",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "Remy-authority",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 47,
+      "tags": [
+        "bug",
+        "area:cost",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:11:23Z",
+      "collected_at": "2026-12-07T10:56:11Z"
+    },
+    {
+      "id": "41428a59a375f69d",
+      "title": "#104116 Personal Pro subscription blocked in Claude Code with “organization has disabled Claude subscription access” — affects all projects/sessions, not isolated to one dir",
+      "summary": "Claude Code fails on every project and every session with: \"Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access\" This is not scoped to a single directory or session — it reproduces across every project I open, including both locally on Windows and when connected via Remote-SSH to a sep…",
+      "url": "https://github.com/anthropics/claude-code/issues/104116",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "Navneet-Rishav",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "duplicate",
+        "platform:windows",
+        "area:auth",
+        "platform:vscode",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:09:43Z",
+      "collected_at": "2026-12-07T10:56:11Z"
+    },
+    {
+      "id": "2acc2bbc909e799f",
+      "title": "#102989 Expose per-model (scoped weekly) rate-limit windows in the status line and $.session.usage(); put model and reset time in the rate_limit refusal",
+      "summary": "Version: Claude Code 2.1.301, Linux (Omarchy), Max subscription, two logins. What happened A session on Fable 5.1 was refused with: At that moment the status line's rate_limits read five_hour.used_percentage 27 and seven_day.used_percentage 60. A watcher script that reads those two windows (to move a session to the other login before a limit is hit) had no way to see the model…",
+      "url": "https://github.com/anthropics/claude-code/issues/102989",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "aachaemenes",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "duplicate",
+        "enhancement",
+        "area:cost",
+        "area:hooks",
+        "area:statusline",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:08:31Z",
+      "collected_at": "2026-12-07T10:56:11Z"
+    },
+    {
+      "id": "099299da8a87134e",
+      "title": "#102967 [BUG] Max 20x subscription terminated ~31 minutes after purchase while using Claude Code — no reason given, refund denied by automated replies",
+      "summary": "I know account decisions are made by Anthropic's Trust & Safety team, not in this tracker (as noted in #67069). I'm filing this here because the subscription stopped working inside Claude Code, the appeal and both support channels I used answered only with templates, and I want the case on public record next to #5088 for others in the same situation. On October 15, 2026, I sub…",
+      "url": "https://github.com/anthropics/claude-code/issues/102967",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "carrotRakko",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 11,
+      "tags": [
+        "bug",
+        "duplicate",
+        "area:cost",
+        "area:auth",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:08:28Z",
+      "collected_at": "2026-12-07T10:56:11Z"
+    },
+    {
+      "id": "c6f517fddaac1f9e",
+      "title": "#102479 I reached my general usage limit, but I still have Fable credits, and Claude do…",
+      "summary": "What happened I reached my general usage limit, but I still have Fable credits, and Claude doesn't let me continue on Fable. Environment - Filed from: Report a problem in Claude Code - Project ID: chan_01982hemCvGvrYStpKNML5HQ - Thread ID: cmsg_01982hemCvGvrYStpKNML5HQD2h7GHnXwhgJVD2t4H8yLs",
+      "url": "https://github.com/anthropics/claude-code/issues/102479",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "yairbensahel-aleph",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "area:cost",
+        "stale"
+      ],
+      "published_at": "2026-12-07T10:07:41Z",
+      "collected_at": "2026-12-07T10:56:10Z"
+    },
+    {
+      "id": "c397df7a61186782",
+      "title": "ClaudeCode 封号之后 还能退款吗？",
+      "summary": "apple 订阅的 查不多 10 天封号的 但是 apple 不给退了 A 畜也不给退 我靠 有没有佬知道的能不能退啊",
+      "url": "https://www.v2ex.com/t/1262846",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "1nieyutan",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription",
+        "billing",
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [],
+      "published_at": "2026-12-07T09:58:53Z",
+      "collected_at": "2026-12-07T10:56:16Z"
+    },
+    {
+      "id": "478b5974949e475c",
+      "title": "qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode",
+      "summary": "我的环境是 r5 5500 配 48g 的 ddr4 2666 内存。 先让 glm5.4 搭架子，第一版是把 strata 的 cuda 翻译成 sycl，没做算子优化和时序上的排序优化，此时跑到了 28tps，相比于 llamacpp 不做任何优化的 10tps,此时已翻三倍。 然后设置 goal，连续跑了 15 个小时，中间我去睡觉了，优化到了 60tps，glm5.4 没额度了。我换了 gemini neon 跑了 1 个小时也没额度了，又换 6.2sol 跑了一个小时，此时 decode 已经来到了 75tps(开 mtp)和 59tps(关 mtp) 前沿模型自主编写推理引擎的能力其实远超我们的想象，sycl 是众所周知的区，在 ai 时代以前，🐶都不用的东西，现在让前沿模型一顿优化，也能跑出和 cuda 相近的效果了。要知道 a750…",
+      "url": "https://www.v2ex.com/t/1262843",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "defa21312",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T09:53:37Z",
+      "collected_at": "2026-12-07T10:56:16Z"
+    },
+    {
+      "id": "1c4cee37d1ed85e8",
+      "title": "花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，Capital One 信用卡的话是不是需要美国地址啊，大家弄完的能说下是怎么解决的吗？",
+      "summary": "花了 950 块把 ITIN 办下来了，想申请个美国信用卡用来付 AI 工具，其实已经用苹果商店购买 ChatGPT 订阅半年多了，一直是用招行的全币种信用卡买的礼品卡充值的，原来的流程其实没啥问题，就是想再折腾下看看直接弄个美卡玩，看别人都说先申请 Capital One 的信用卡比较容易，就想问下大家的美国地址都是怎么解决的，或者有不需要地址的什么其他卡推荐吗？ https://i.imgur.com/OulZ3ea.png",
+      "url": "https://www.v2ex.com/t/1262835",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "EdgeTomorrow",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [],
+      "published_at": "2026-12-07T09:40:11Z",
+      "collected_at": "2026-12-07T10:56:16Z"
+    },
     {
       "id": "b740a8a2eb08e25a",
       "title": "#66102 Account-specific persistent \"Selected model is at capacity\" (300-374s retry loop) across Codex Desktop, CLI & ChatGPT Work despite ~10% Pro quota used",
@@ -130,7 +411,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T09:38:17Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:13Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -149,10 +430,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 0,
+      "engagement": 3,
       "tags": [],
       "published_at": "2026-12-07T09:22:55Z",
-      "collected_at": "2026-12-07T09:38:55Z"
+      "collected_at": "2026-12-07T10:56:16Z"
     },
     {
       "id": "255258e8d2900732",
@@ -177,7 +458,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T09:22:12Z",
-      "collected_at": "2026-12-07T09:38:51Z"
+      "collected_at": "2026-12-07T10:56:10Z"
     },
     {
       "id": "3dfaec4584bd53fc",
@@ -205,7 +486,7 @@
         "performance"
       ],
       "published_at": "2026-12-07T09:17:46Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:13Z"
     },
     {
       "id": "2926ca57346cfeb4",
@@ -223,10 +504,10 @@
       ],
       "severity": "medium",
       "is_subscription_related": true,
-      "engagement": 4,
+      "engagement": 6,
       "tags": [],
       "published_at": "2026-12-07T09:13:59Z",
-      "collected_at": "2026-12-07T09:38:55Z"
+      "collected_at": "2026-12-07T10:56:16Z"
     },
     {
       "id": "bbe7f6253cbe58a0",
@@ -278,7 +559,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T09:06:53Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "1f18941a8674c26b",
@@ -306,7 +587,7 @@
         "app-server"
       ],
       "published_at": "2026-12-07T09:06:42Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "4719f07c18a671be",
@@ -358,7 +639,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T09:02:41Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "b53afe8012f7684a",
@@ -384,7 +665,7 @@
         "app"
       ],
       "published_at": "2026-12-07T09:00:53Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "2e97c9ff4a5c34fa",
@@ -408,7 +689,7 @@
         "area:api"
       ],
       "published_at": "2026-12-07T08:52:03Z",
-      "collected_at": "2026-12-07T09:38:51Z"
+      "collected_at": "2026-12-07T10:56:10Z"
     },
     {
       "id": "8537068270feb03c",
@@ -427,13 +708,13 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 449,
+      "engagement": 455,
       "tags": [
         "enhancement",
         "rate-limits"
       ],
       "published_at": "2026-12-07T08:48:51Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "1a806ca6b3e4817f",
@@ -454,7 +735,7 @@
       "engagement": 1,
       "tags": [],
       "published_at": "2026-12-07T08:43:36Z",
-      "collected_at": "2026-12-07T09:38:55Z"
+      "collected_at": "2026-12-07T10:56:16Z"
     },
     {
       "id": "7c9ff281dca05536",
@@ -480,7 +761,7 @@
         "regression"
       ],
       "published_at": "2026-12-07T08:38:56Z",
-      "collected_at": "2026-12-07T09:38:51Z"
+      "collected_at": "2026-12-07T10:56:10Z"
     },
     {
       "id": "261b4fe6627da360",
@@ -498,10 +779,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 6,
+      "engagement": 13,
       "tags": [],
       "published_at": "2026-12-07T08:36:19Z",
-      "collected_at": "2026-12-07T09:38:55Z"
+      "collected_at": "2026-12-07T10:56:16Z"
     },
     {
       "id": "95550bd9363ecd1e",
@@ -520,10 +801,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 3,
+      "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T08:33:44Z",
-      "collected_at": "2026-12-07T09:38:55Z"
+      "collected_at": "2026-12-07T10:56:16Z"
     },
     {
       "id": "436180b0dcbe606e",
@@ -548,7 +829,7 @@
         "app"
       ],
       "published_at": "2026-12-07T07:42:03Z",
-      "collected_at": "2026-12-07T09:38:52Z"
+      "collected_at": "2026-12-07T10:56:12Z"
     },
     {
       "id": "6cf2f3951b97b49a",
@@ -7654,280 +7935,6 @@
       "tags": [],
       "published_at": "2026-12-03T14:29:36Z",
       "collected_at": "2026-12-04T00:31:02Z"
-    },
-    {
-      "id": "6855450b2e82e7f9",
-      "title": "#113757 [BUG] Account banned shortly after heavy Claude Code usage with official free limit resets — appeal auto-rejected",
-      "summary": "My paid account (Pro, later Max, paid monthly for ~6 months) was banned the day after an intensive Claude Code session. During that session I ran agents, used up several 5-hour limits, and used the free weekly/Fable limit resets that Anthropic offered officially in the app. The next day I received an identity verification request, completed it successfully, and shortly after t…",
-      "url": "https://github.com/anthropics/claude-code/issues/113757",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "leonestis",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset",
-        "account"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "bug",
-        "platform:macos",
-        "area:auth"
-      ],
-      "published_at": "2026-12-03T14:17:13Z",
-      "collected_at": "2026-12-03T20:52:10Z"
-    },
-    {
-      "id": "ec8609ea6b583aab",
-      "title": "下个月不会续订 Codex 了",
-      "summary": "我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2 竟然跟 opus5.5 是同一等级的模型，在我的体验上完全是天壤之别啊！ 而在 chat 上，额度跟 agent 合并了不说，速度是真的很慢啊，回答一个问题，gemini 早就好了 gpt 还在那思考，经过我对比，给出的回答不比 neon 好多少，两者完全伯仲之间，但是 neo…",
-      "url": "https://www.v2ex.com/t/1262003",
-      "source_type": "v2ex",
-      "source_name": "V2EX · OpenAI",
-      "author": "siyemao",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 51,
-      "tags": [],
-      "published_at": "2026-12-03T13:41:02Z",
-      "collected_at": "2026-12-04T12:55:37Z"
-    },
-    {
-      "id": "0592160951579b13",
-      "title": "kinda huge... you can now use one browser with multiple Claude/Codex subscription 😬",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZ0p6WHppaC0xcnRlZGxQTkxZbldPUExCYlJRaFQ1VThMVmE4TTRGdzZWZW1SSThnUmc1YTZYZ09ZbnZ4cEtDUGM3NXFlUE5Yb0dZbWZDVVAzczN4R3RiNXBR?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code",
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T13:08:14Z",
-      "collected_at": "2026-12-04T19:55:06Z"
-    },
-    {
-      "id": "d810db53a6eabae0",
-      "title": "#65481 Wrong business usage",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? Business Standard What platform is your computer? _No response_ What issue are you seeing? I noticed that, despite the \"double usage\" promotion, the consumption of my usage quota is the same for both my Business Standard account and my personal Plus subscripti…",
-      "url": "https://github.com/openai/codex/issues/65481",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Stoibertoto",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T13:06:55Z",
-      "collected_at": "2026-12-03T16:44:09Z"
-    },
-    {
-      "id": "e73509c624817886",
-      "title": "#113725 [UX] Usage reset doesn't say which limit it resets (5-hour vs weekly) – no confirmation, can't be undone",
-      "summary": "Problem Statement The free usage reset doesn't clearly say which limit it resets. On 3 Dec 2026 I used it believing it would reset my 5-hour session limit. It reset my weekly usage instead. There was no confirmation step and no way to undo it. Support confirmed a used reset can't be restored, so one misclick cost me my reset for the week, one day after renewing my Pro plan. A…",
-      "url": "https://github.com/anthropics/claude-code/issues/113725",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "iYazir",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset",
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "enhancement",
-        "area:cost",
-        "user-experience"
-      ],
-      "published_at": "2026-12-03T12:57:08Z",
-      "collected_at": "2026-12-03T20:52:08Z"
-    },
-    {
-      "id": "9e6148ea063c608a",
-      "title": "#113689 [BUG] Desktop app (Code tab): stale \"usage limit reached\" UI made me use my limit reset twice",
-      "summary": "In the Claude desktop app (Code tab) on Windows, after reaching the usage limit, one part of the UI kept showing \"usage limit reached\" while another part already showed the limit as available. Because of this stale state I used the limit reset twice in a row. Both times almost the full limit was still unused, so the second reset was wasted and I lost my free reset. What Should…",
-      "url": "https://github.com/anthropics/claude-code/issues/113689",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "ariutokintumi",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "platform:windows",
-        "area:desktop"
-      ],
-      "published_at": "2026-12-03T12:57:06Z",
-      "collected_at": "2026-12-03T20:52:08Z"
-    },
-    {
-      "id": "6ce7f1e7250bdc6b",
-      "title": "ChatGPT Plus just got the AI agent that used to need a $100 Pro plan Higher usage limits are temporary, and Enterprise billing begins January 14, 2027 https://t.co/IIPfNZH9N1",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaFcyQlNqdXk4ZVZSd1BISkpwdXlNWGRidXRGZ0F2WEJBRDhteG1xQlE4dU1Qc0s1UGE1XzRjcnZPWk5oanJVZmsydTN1ZkNGaFN6cTFROHM0emRGRVFuNkN6QnI?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T11:58:57Z",
-      "collected_at": "2026-12-04T11:44:20Z"
-    },
-    {
-      "id": "28ec33b4b521bca5",
-      "title": "谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 - Sohu",
-      "summary": "谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0JrNXkxWkRrSUVjNVRmN3R5OWZRVHJ6MjhRU3BpWW50VjN2SkI1QlJOelZrU3FtLVRuZlVDd2V4Mm40Ulg2bnJRZW8taXh6SndMV0xTUVFBdDNXNk5iTVdlYno2eHQ0QnlkLUFpSmJVeURsRzVNcXd1aVdTQTRNT1FEYmp2bXROdFlVXw?oc=5",
-      "source_type": "news",
-      "source_name": "Sohu",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-07T09:39:00Z"
-    },
-    {
-      "id": "37949065c048b460",
-      "title": "#39699 Codex weekly quota is being consumed far faster than expected during normal app development workflows",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 5.6 Sol What subscription do you have? ChatGPT Plus What platform is your computer? Windows 11 What issue are you seeing? Summary My Codex weekly allowance is being consumed dramatically faster than it was in earlier sessions, even though my recent work has been comparable or smaller in scope. This does n…",
-      "url": "https://github.com/openai/codex/issues/39699",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "wauspe",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 20,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T11:02:00Z",
-      "collected_at": "2026-12-03T16:44:09Z"
-    },
-    {
-      "id": "de4c5bee14bac743",
-      "title": "#55805 Intermittent Codex Desktop HTTP 429s with 88-90% weekly allowance remaining and 155-288 second retry waits",
-      "summary": "What version of Codex CLI is running? codex-cli 0.162.1 What subscription do you have? ChatGPT Pro 20x Which model were you using? GPT-5.6 Sol, xhigh What platform is your computer? Windows 11, x64 (10.0.26200) What terminal emulator and version are you using? Not applicable to reproduction. The affected clients are Codex Desktop clients connected to a shared local app server;…",
-      "url": "https://github.com/openai/codex/issues/55805",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "maren-true",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 11,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T10:41:49Z",
-      "collected_at": "2026-12-03T14:20:52Z"
-    },
-    {
-      "id": "e579fa2e57138010",
-      "title": "#92080 Fable 5.1 weekly limit is never surfaced in the CLI: the client receives it, labels it 'Fable', then drops it",
-      "summary": "The problem Fable 5.1 is gated by its own weekly limit, separate from the account-wide 5-hour and 7-day windows. There is no way to see that limit from Claude Code. It is not in the statusline hook payload, not in /usage, and not in any file or endpoint a script can read. A subscriber learns where they stand exactly once: when the session stops and prints You've hit your ... l…",
-      "url": "https://github.com/anthropics/claude-code/issues/92080",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "gmantova",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 11,
-      "tags": [
-        "duplicate",
-        "enhancement",
-        "platform:windows",
-        "area:cost",
-        "area:statusline"
-      ],
-      "published_at": "2026-12-03T10:19:44Z",
-      "collected_at": "2026-12-03T18:44:18Z"
     }
   ]
 }
