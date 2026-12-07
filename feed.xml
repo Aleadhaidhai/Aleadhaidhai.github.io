@@ -5,7 +5,84 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:45:57 +0000</lastBuildDate>
+    <item>
+      <title>[gemini][V2EX · 分享创造] 借助 Gemini 成功发布自己构思了很久的一部科幻现实主义小说</title>
+      <link>https://www.v2ex.com/t/1262709</link>
+      <guid isPermaLink="false">b7e2d2833c502f60</guid>
+      <pubDate>Mon, 07 Dec 2026 03:41:02 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 用两个 Gemini Pro 账号，断断续续写了半个多月，有一说一，Neon 还不错，但细节还是很容易犯各种通感混乱、作者上身的问题，主要的脏活就是在修这些问题上。最后成功发布到豆瓣上了，可以直接看完整版：https://read.douban.com/column/80500063/ 大概内容是拥有完整 AI 主权的中美竞争格局下，未来的战争形态、地缘政治、中下阶层职业和顶尖 AI 公司（没错，就是以反人类那家为原型）究竟会如何变化的具体推演，感兴趣的 V 友来看看，(✧ω✧)。</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 程序员] 大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度</title>
+      <link>https://www.v2ex.com/t/1262704</link>
+      <guid isPermaLink="false">146a5c1a72c1cc22</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:37 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 26%～31%，重的时候甚至占到 49%～71%）。 --- 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下面这三步： 1. 本地规则初筛：门槛很低，命令里只要带管道或连接符（|、&amp;&amp;、&gt;），或者用了 ssh、docker 这类命令，甚至改个本地文件，都会被送去下一步。 2. 小模型初审（约 1～1.5 秒）：看一眼当前这一步附近的记录（大概一两千字符）打个风险分。只要打分 &gt;= 1（哪怕只是最低的 1 分），或者小模型刚好超时，马上升级。 3. 大模型全量复审（约 4～6 秒）：把你从头到尾的整段聊天记录重…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 问与答] Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下</title>
+      <link>https://www.v2ex.com/t/1262703</link>
+      <guid isPermaLink="false">3a1222f0153c73e3</guid>
+      <pubDate>Mon, 07 Dec 2026 03:32:27 +0000</pubDate>
+      <description>分类: account | 严重度: high | Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 问与答] 又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的</title>
+      <link>https://www.v2ex.com/t/1262702</link>
+      <guid isPermaLink="false">d4820607ebad4fcf</guid>
+      <pubDate>Mon, 07 Dec 2026 03:31:09 +0000</pubDate>
+      <description>分类: account | 严重度: high | 又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65639</link>
+      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
+      <pubDate>Mon, 07 Dec 2026 03:30:02 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66102 Account-specific persistent &quot;Selected model is at capacity&quot; (300-374s retry loop) across Codex Desktop, CLI &amp; ChatGPT Work despite ~10% Pro quota used</title>
+      <link>https://github.com/openai/codex/issues/66102</link>
+      <guid isPermaLink="false">b740a8a2eb08e25a</guid>
+      <pubDate>Mon, 07 Dec 2026 03:19:56 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #46057 Codex App: allow dismissing the out-of-quota/credits prompt so users can still read conversation history</title>
+      <link>https://github.com/openai/codex/issues/46057</link>
+      <guid isPermaLink="false">ec83b2b1093523a1</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:12 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | What variant of Codex are you using? Codex App (desktop, macOS) What feature would you like to see? When the subscription quota (5-hour/weekly) or purchased extra credits are exhausted, the Codex App shows a prompt/dialog saying the user is out of Codex messages or has hit the usage limit. That prompt has no way to be closed/dismissed, so it keeps covering the conversation. Ev…</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] Claude CVP + Mythos 5.1 / 5.2 Ultra</title>
+      <link>https://www.v2ex.com/t/1262687</link>
+      <guid isPermaLink="false">84918f217c237b3d</guid>
+      <pubDate>Mon, 07 Dec 2026 02:53:56 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 telegram t.me/andeliexin</description>
+    </item>
+    <item>
+      <title>[codex][V2EX · 推广] Codex 自建池｜平价使用企业线路，双 12 福利送不完</title>
+      <link>https://www.v2ex.com/t/1262685</link>
+      <guid isPermaLink="false">57a278070951e7ea</guid>
+      <pubDate>Mon, 07 Dec 2026 02:49:45 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | • 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 包月多档可选，共享官方重置。综合最低 0.13，超值平替 plus • 源头站，可接下游 [双 12 福利送送送] 活动持续 6 天！12 月 7 日至 12 日 ① 在线充值余额，原有优惠照享，额外赠送基础额度的 10%。 ② 在售订阅套餐，新购、续费均享 9 折。 ③ 12 月 12 日零点，订阅重置 地址：codex.zhuanyedaili.com⁠ 联系方式：QQ 群：1106944249 https://codex.zhuan…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker</title>
+      <link>https://github.com/openai/codex/issues/41220</link>
+      <guid isPermaLink="false">897895224194d25c</guid>
+      <pubDate>Mon, 07 Dec 2026 02:47:51 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
+      <link>https://github.com/openai/codex/issues/64598</link>
+      <guid isPermaLink="false">918fa9535570dbc7</guid>
+      <pubDate>Mon, 07 Dec 2026 02:43:14 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
+    </item>
     <item>
       <title>[gemini][V2EX · AI Agent 智能体] [长期正价 4 人车] Google Gemini Ultra 20X 反重力 AGY Antigravity</title>
       <link>https://www.v2ex.com/t/1262677</link>
@@ -224,13 +301,6 @@
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.6357.0 (x64) - Microsoft Store package OpenAI.Codex_26.1120.6357.0_x642p2nqsd0c76g0 Client build number: 30866 Build commit: dac8f3acfa7c1b3f0980e2ed70966d84592f5d96 What subscription do you have? Pro plan What platform is your computer? Microsoft Windows NT 10.0.26340.0 x64 What issue are you see…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Sun, 06 Dec 2026 16:20:46 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #64586 MCP Events subscription fails before observed subscribe ingress in Dot and Work web</title>
       <link>https://github.com/openai/codex/issues/64586</link>
       <guid isPermaLink="false">aca1fad107322d62</guid>
@@ -355,76 +425,6 @@
       <guid isPermaLink="false">613164c970154287</guid>
       <pubDate>Sun, 06 Dec 2026 10:48:18 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Describe the bug On a ChatGPT Pro subscription, Codex Desktop keeps throwing this error intermittently (works for a while, then fails, then recovers): Selected model is at capacity. Please try a different model. It happens frequently and interrupts long-running tasks, which do not resume on their own. Importantly, it occurs with any model — not a single high-demand one — which…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #43663 Repeated &quot;Selected model is at capacity&quot; errors on ChatGPT Pro despite 100% usage remaining; rollout logs show server_overloaded</title>
-      <link>https://github.com/openai/codex/issues/43663</link>
-      <guid isPermaLink="false">81bbbb8bb2a78502</guid>
-      <pubDate>Sun, 06 Dec 2026 10:48:14 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What version of the IDE extension are you using? 26.901.22334 What subscription do you have? pro 20x Which IDE are you using? vscode What platform is your computer? Linux 5.15.0-79-generic x86_64 x86_64 What issue are you seeing? Codex repeatedly fails with the following error when using gpt-5.6-sol and gpt-6-astra: I inspected the Codex rollout logs and found that all failed…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #41790 Repeated &quot;Selected model is at capacity&quot; errors interrupting Codex tasks on ChatGPT Pro</title>
-      <link>https://github.com/openai/codex/issues/41790</link>
-      <guid isPermaLink="false">c856b09a976a9c29</guid>
-      <pubDate>Sun, 06 Dec 2026 10:48:11 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What issue are you seeing? I am a ChatGPT Pro user using the latest Codex app. Starting today, August 31, 2026, Codex has repeatedly shown the following error: &quot;Selected model is at capacity. Please try a different model.&quot; This is happening very frequently during normal agent tasks even though I still have plenty of usage remaining. In one single task lasting about 15 minutes,…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58858 Codex returns &quot;Selected model is at capacity&quot; across models despite sufficient Plus allowance</title>
-      <link>https://github.com/openai/codex/issues/58858</link>
-      <guid isPermaLink="false">02be30e3c4828797</guid>
-      <pubDate>Sun, 06 Dec 2026 10:48:03 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Sol; GPT-6 Luna and others also affected What platform is your computer? Windows 11 x64 What terminal emulator and version are you using (if applicable)? Windows PowerShell 5.1 Codex doctor report What issue are you seeing? Codex has been cons…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #46189 Paid $200/month for GPT-6, getting capacity errors or degraded fallback instead — this is unacceptable</title>
-      <link>https://github.com/openai/codex/issues/46189</link>
-      <guid isPermaLink="false">eb4f2b72dbea60f6</guid>
-      <pubDate>Sun, 06 Dec 2026 10:48:00 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary I am aware that many users have already reported similar problems. That is exactly the problem. I reported my Pro 20x account becoming effectively unusable several days ago. Since then, I have repeatedly provided OpenAI Support with timestamps, thread IDs, request IDs, screenshots, affected models, and reproduction information. I have been told the issue was temporary.…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59665 [Bug] Repeated &quot;Selected model is at capacity&quot; errors despite available Pro quota (Desktop Remote SSH + Web)</title>
-      <link>https://github.com/openai/codex/issues/59665</link>
-      <guid isPermaLink="false">46ce57cca9682663</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:52 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1027.51404 (Build 23880) What subscription do you have? 200dollars What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Repeated model capacity errors despite available ChatGPT Pro usage allowance I am experiencing repeated, intermittent Codex failures with the following e…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #56368 Codex App repeatedly shows &quot;Selected model is at capacity&quot; while web version works normally</title>
-      <link>https://github.com/openai/codex/issues/56368</link>
-      <guid isPermaLink="false">d9c42c58048e59b2</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:44 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1016.62342 What subscription do you have? ChatGPT Plus What platform is your computer? macOS Sequoia 15.3.2 What issue are you seeing? The Codex desktop app repeatedly returns the following error: &quot;Selected model is at capacity. Please try a different model.&quot; The issue started around 9:00 AM Beijing Ti…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59099 [Bug] Persistent &quot;Selected model is at capacity&quot; (server_overloaded) for weeks on single tasks across all models despite unused quota</title>
-      <link>https://github.com/openai/codex/issues/59099</link>
-      <guid isPermaLink="false">c2b6a6507dd23256</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:37 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1027.61615 What subscription do you have? Plus What platform is your computer? Darwin 24.6.0 arm64 arm What issue are you seeing? For the past several weeks, my paid account has been completely unusable on Codex. Even when running a single, minimal task in a fresh session with no parallel sub-agents, i…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #53569 [Bug] Frequent &quot;Selected model is at capacity&quot; errors across Codex Desktop, Web, and CLI despite sufficient quota</title>
-      <link>https://github.com/openai/codex/issues/53569</link>
-      <guid isPermaLink="false">b7e331b3b9ba86dc</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:33 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex 26.1007.30912 What subscription do you have? pro $200 What platform is your computer? Darwin 24.5.0 arm64 arm What issue are you seeing? [Bug] Frequent &quot;Selected model is at capacity&quot; errors across Codex Desktop, Web, and CLI despite sufficient quota Since October 9, 2026, I have been experiencing f…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #56346 [bug] Persistent server_is_overloaded (HTTP 200, in-stream) on Codex official channel — Plus plan, ~30% of requests, all models</title>
-      <link>https://github.com/openai/codex/issues/56346</link>
-      <guid isPermaLink="false">c1ab05e335092b21</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:26 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | What happened Since 2026-10-21, the official Codex channel (https://chatgpt.com/backend-api/codex/responses) intermittently rejects requests with server_is_overloaded, surfaced in the desktop app as the misleading message &quot;Selected model is at capacity. Please try a different model.&quot; The rejection happens inside the SSE body — HTTP status is always 200. Raw in-stream error: En…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #59088 Codex returns &quot;Selected model is at capacity&quot; across all models despite available Pro 200 quota</title>
-      <link>https://github.com/openai/codex/issues/59088</link>
-      <guid isPermaLink="false">8a07a136c7103b1e</guid>
-      <pubDate>Sun, 06 Dec 2026 10:47:14 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.166.0 What subscription do you have? ChatGPT Pro 200 Which model were you using? All available model families and models, including GPT-6.1 Sol, GPT-5.6 Terra, and other available models across different model families. What platform is your computer? Linux 5.4.250.bsk.9-amd64 x86_64 unknown What terminal emulator and version a…</description>
     </item>
   </channel>
 </rss>

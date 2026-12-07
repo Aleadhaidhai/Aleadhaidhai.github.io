@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:41:16Z",
+  "generated_at": "2026-12-07T03:45:57Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 88,
+    "last_24h": 97,
     "by_product": {
       "claude-code": 123,
-      "codex": 175,
+      "codex": 174,
       "gemini": 66
     },
     "by_source": {
-      "x": 44,
+      "x": 40,
       "github": 191,
       "status": 0,
       "hn": 0,
-      "v2ex": 70,
-      "news": 15
+      "v2ex": 75,
+      "news": 14
     },
     "by_category": {
       "reset": 43,
-      "quota": 215,
-      "subscription": 210,
+      "quota": 213,
+      "subscription": 209,
       "billing": 39,
-      "account": 17
+      "account": 19
     },
     "by_severity": {
       "critical": 0,
-      "high": 258,
-      "medium": 62,
+      "high": 257,
+      "medium": 63,
       "info": 0
     }
   },
@@ -39,15 +39,15 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.openai.com",
-      "updated_at": "2026-12-04T19:40:22Z",
-      "active_incidents": 1
+      "updated_at": "2026-12-07T03:01:35Z",
+      "active_incidents": 2
     },
     "claude-code": {
       "provider": "Anthropic / Claude Code",
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.claude.com",
-      "updated_at": "2026-12-07T00:39:47.119Z",
+      "updated_at": "2026-12-07T03:24:56.163Z",
       "active_incidents": 0
     },
     "gemini": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T02:40:19Z",
+      "updated_at": "2026-12-07T03:45:51Z",
       "active_incidents": 0
     }
   },
@@ -73,17 +73,13 @@
       "note": "Set RSSHUB_BASE_URL secret to enable custom X RSS"
     },
     "x_gnews": {
-      "status": "error",
-      "count": 0,
-      "errors": [
-        "claude-code: HTTP Error 503: Service Unavailable",
-        "codex: HTTP Error 503: Service Unavailable",
-        "gemini: HTTP Error 503: Service Unavailable"
-      ]
+      "status": "ok",
+      "count": 50,
+      "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 26,
+      "count": 29,
       "errors": []
     },
     "official_status": {
@@ -98,19 +94,279 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 3,
+      "count": 7,
       "errors": []
     },
     "tech_news": {
-      "status": "error",
-      "count": 0,
-      "errors": [
-        "en: HTTP Error 503: Service Unavailable",
-        "zh: HTTP Error 503: Service Unavailable"
-      ]
+      "status": "ok",
+      "count": 30,
+      "errors": []
     }
   },
   "items": [
+    {
+      "id": "b7e2d2833c502f60",
+      "title": "借助 Gemini 成功发布自己构思了很久的一部科幻现实主义小说",
+      "summary": "用两个 Gemini Pro 账号，断断续续写了半个多月，有一说一，Neon 还不错，但细节还是很容易犯各种通感混乱、作者上身的问题，主要的脏活就是在修这些问题上。最后成功发布到豆瓣上了，可以直接看完整版：https://read.douban.com/column/80500063/ 大概内容是拥有完整 AI 主权的中美竞争格局下，未来的战争形态、地缘政治、中下阶层职业和顶尖 AI 公司（没错，就是以反人类那家为原型）究竟会如何变化的具体推演，感兴趣的 V 友来看看，(✧ω✧)。",
+      "url": "https://www.v2ex.com/t/1262709",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 分享创造",
+      "author": "tajpure",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T03:41:02Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "146a5c1a72c1cc22",
+      "title": "大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度",
+      "summary": "简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 26%～31%，重的时候甚至占到 49%～71%）。 --- 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下面这三步： 1. 本地规则初筛：门槛很低，命令里只要带管道或连接符（|、&&、>），或者用了 ssh、docker 这类命令，甚至改个本地文件，都会被送去下一步。 2. 小模型初审（约 1～1.5 秒）：看一眼当前这一步附近的记录（大概一两千字符）打个风险分。只要打分 >= 1（哪怕只是最低的 1 分），或者小模型刚好超时，马上升级。 3. 大模型全量复审（约 4～6 秒）：把你从头到尾的整段聊天记录重…",
+      "url": "https://www.v2ex.com/t/1262704",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 程序员",
+      "author": "HangoX",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [],
+      "published_at": "2026-12-07T03:32:37Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "3a1222f0153c73e3",
+      "title": "Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1262703",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 问与答",
+      "author": "justtokankan",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T03:32:27Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "d4820607ebad4fcf",
+      "title": "又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的",
+      "summary": "",
+      "url": "https://www.v2ex.com/t/1262702",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 问与答",
+      "author": "kevinreadonly",
+      "products": [
+        "gemini"
+      ],
+      "categories": [
+        "account"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T03:31:09Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "43ca4ec5dcac5059",
+      "title": "#65639 Selected model is at capacity. Please try a different model.",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…",
+      "url": "https://github.com/openai/codex/issues/65639",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zengchao255",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 10,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "performance"
+      ],
+      "published_at": "2026-12-07T03:30:02Z",
+      "collected_at": "2026-12-07T03:45:49Z"
+    },
+    {
+      "id": "b740a8a2eb08e25a",
+      "title": "#66102 Account-specific persistent \"Selected model is at capacity\" (300-374s retry loop) across Codex Desktop, CLI & ChatGPT Work despite ~10% Pro quota used",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…",
+      "url": "https://github.com/openai/codex/issues/66102",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "xltangcs",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-07T03:19:56Z",
+      "collected_at": "2026-12-07T03:45:49Z"
+    },
+    {
+      "id": "ec83b2b1093523a1",
+      "title": "#46057 Codex App: allow dismissing the out-of-quota/credits prompt so users can still read conversation history",
+      "summary": "What variant of Codex are you using? Codex App (desktop, macOS) What feature would you like to see? When the subscription quota (5-hour/weekly) or purchased extra credits are exhausted, the Codex App shows a prompt/dialog saying the user is out of Codex messages or has hit the usage limit. That prompt has no way to be closed/dismissed, so it keeps covering the conversation. Ev…",
+      "url": "https://github.com/openai/codex/issues/46057",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zahT3",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 2,
+      "tags": [
+        "enhancement",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T03:00:12Z",
+      "collected_at": "2026-12-07T03:45:49Z"
+    },
+    {
+      "id": "84918f217c237b3d",
+      "title": "Claude CVP + Mythos 5.1 / 5.2 Ultra",
+      "summary": "Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 telegram t.me/andeliexin",
+      "url": "https://www.v2ex.com/t/1262687",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "jinglaef",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "subscription"
+      ],
+      "severity": "medium",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:53:56Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "57a278070951e7ea",
+      "title": "Codex 自建池｜平价使用企业线路，双 12 福利送不完",
+      "summary": "• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 包月多档可选，共享官方重置。综合最低 0.13，超值平替 plus • 源头站，可接下游 [双 12 福利送送送] 活动持续 6 天！12 月 7 日至 12 日 ① 在线充值余额，原有优惠照享，额外赠送基础额度的 10%。 ② 在售订阅套餐，新购、续费均享 9 折。 ③ 12 月 12 日零点，订阅重置 地址：codex.zhuanyedaili.com⁠ 联系方式：QQ 群：1106944249 https://codex.zhuan…",
+      "url": "https://www.v2ex.com/t/1262685",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "AI952995",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-07T02:49:45Z",
+      "collected_at": "2026-12-07T03:45:52Z"
+    },
+    {
+      "id": "897895224194d25c",
+      "title": "#41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker",
+      "summary": "Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user's prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…",
+      "url": "https://github.com/openai/codex/issues/41220",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "FromAriel",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 175,
+      "tags": [
+        "bug",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-07T02:47:51Z",
+      "collected_at": "2026-12-07T03:45:48Z"
+    },
+    {
+      "id": "918fa9535570dbc7",
+      "title": "#64598 [bug] HTTP 200 then stream closed with \"Selected model is at capacity\", ~300s retry delay, 46% success over six days",
+      "summary": "Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting \"Selected model is at capacity. Please try a different model.\" It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…",
+      "url": "https://github.com/openai/codex/issues/64598",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "sunweiyao9-netizen",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 32,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-07T02:43:14Z",
+      "collected_at": "2026-12-07T03:45:48Z"
+    },
     {
       "id": "80aa21ba88328e58",
       "title": "[长期正价 4 人车] Google Gemini Ultra 20X 反重力 AGY Antigravity",
@@ -156,7 +412,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:34:40Z",
-      "collected_at": "2026-12-07T02:40:20Z"
+      "collected_at": "2026-12-07T03:45:52Z"
     },
     {
       "id": "b8ebb84ed37d6a66",
@@ -182,7 +438,7 @@
         "app"
       ],
       "published_at": "2026-12-07T02:25:12Z",
-      "collected_at": "2026-12-07T02:40:18Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -230,7 +486,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-07T02:01:47Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "1a17ea7dca103c5a",
@@ -256,7 +512,7 @@
         "app"
       ],
       "published_at": "2026-12-07T01:50:04Z",
-      "collected_at": "2026-12-07T02:40:18Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "e8fabf1b8c27f22b",
@@ -309,7 +565,7 @@
         "CLI"
       ],
       "published_at": "2026-12-07T00:36:58Z",
-      "collected_at": "2026-12-07T02:40:17Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "2cbdb27db4ee5c54",
@@ -335,7 +591,7 @@
         "app"
       ],
       "published_at": "2026-12-07T00:16:48Z",
-      "collected_at": "2026-12-07T02:40:17Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "d87aaba8562c7249",
@@ -361,7 +617,7 @@
         "app-server"
       ],
       "published_at": "2026-12-06T23:14:53Z",
-      "collected_at": "2026-12-07T02:40:17Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "21aa661d11ff313e",
@@ -386,7 +642,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:44Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "1f14296205724e47",
@@ -410,7 +666,7 @@
         "area:agents"
       ],
       "published_at": "2026-12-06T22:23:05Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "1be8fb375f23591b",
@@ -438,7 +694,7 @@
         "api:anthropic"
       ],
       "published_at": "2026-12-06T22:09:48Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "461b28eec1b4a3f8",
@@ -466,7 +722,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:09:23Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "bb81442e6ec707af",
@@ -493,7 +749,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:08:13Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "fd25e8762fd7a8d9",
@@ -520,7 +776,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:07:02Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "67ca67c0d01219b9",
@@ -547,7 +803,7 @@
         "stale"
       ],
       "published_at": "2026-12-06T22:06:35Z",
-      "collected_at": "2026-12-07T02:40:16Z"
+      "collected_at": "2026-12-07T03:45:47Z"
     },
     {
       "id": "c421a5a40f7779fa",
@@ -624,7 +880,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-06T21:34:12Z",
-      "collected_at": "2026-12-07T02:40:17Z"
+      "collected_at": "2026-12-07T03:45:48Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -702,7 +958,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T20:30:00Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "8537068270feb03c",
@@ -917,33 +1173,6 @@
       "collected_at": "2026-12-06T21:23:06Z"
     },
     {
-      "id": "918fa9535570dbc7",
-      "title": "#64598 [bug] HTTP 200 then stream closed with \"Selected model is at capacity\", ~300s retry delay, 46% success over six days",
-      "summary": "Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting \"Selected model is at capacity. Please try a different model.\" It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…",
-      "url": "https://github.com/openai/codex/issues/64598",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "sunweiyao9-netizen",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 31,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-06T16:20:46Z",
-      "collected_at": "2026-12-06T21:23:06Z"
-    },
-    {
       "id": "aca1fad107322d62",
       "title": "#64586 MCP Events subscription fails before observed subscribe ingress in Dot and Work web",
       "summary": "Summary MCP event discovery and ordinary task reads work through a private MCP composer behind Secure MCP Tunnel, but creating a notification-only event subscription fails in both a Dot and a separate ChatGPT Work web session. In both cases the server's sanitized diagnostics show no events/subscribe ingress in the test window. We cannot establish which component stopped the re…",
@@ -988,7 +1217,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -1812,7 +2041,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "75c6e0516adbf758",
@@ -1972,7 +2201,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -1994,7 +2223,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -2016,7 +2245,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -2037,7 +2266,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -2394,7 +2623,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -2415,7 +2644,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "555551834c115432",
@@ -2487,7 +2716,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T03:45:46Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -2556,7 +2785,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T03:45:46Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -2655,7 +2884,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T03:45:46Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -3039,32 +3268,6 @@
       ],
       "published_at": "2026-12-05T16:09:50Z",
       "collected_at": "2026-12-05T21:21:08Z"
-    },
-    {
-      "id": "897895224194d25c",
-      "title": "#41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker",
-      "summary": "Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user's prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…",
-      "url": "https://github.com/openai/codex/issues/41220",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "FromAriel",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 174,
-      "tags": [
-        "bug",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-05T15:50:53Z",
-      "collected_at": "2026-12-05T19:30:04Z"
     },
     {
       "id": "b32ec3614cc28c71",
@@ -3517,7 +3720,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -3567,33 +3770,6 @@
       "tags": [],
       "published_at": "2026-12-05T07:43:48Z",
       "collected_at": "2026-12-05T12:57:41Z"
-    },
-    {
-      "id": "43ca4ec5dcac5059",
-      "title": "#65639 Selected model is at capacity. Please try a different model.",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…",
-      "url": "https://github.com/openai/codex/issues/65639",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "zengchao255",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 9,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app",
-        "performance"
-      ],
-      "published_at": "2026-12-05T07:14:02Z",
-      "collected_at": "2026-12-05T12:57:35Z"
     },
     {
       "id": "63c5e401cfdb1a3d",
@@ -4012,7 +4188,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T01:25:40Z"
+      "collected_at": "2026-12-07T03:45:46Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -4418,7 +4594,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -4714,7 +4890,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -4959,7 +5135,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -5558,7 +5734,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "022d9601727444f6",
@@ -5920,7 +6096,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T02:00:00Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "09c4c5ba2aba9ee7",
@@ -6039,7 +6215,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T23:16:18Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "d902c00de2a77245",
@@ -6060,7 +6236,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T22:30:00Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "4ef0e26b75440ce5",
@@ -6129,7 +6305,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T21:04:34Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "1307fe28bde4ca37",
@@ -6204,7 +6380,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T19:30:00Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "7438c62e69a294f6",
@@ -6298,7 +6474,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:58:14Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "1f327ebc79947ef7",
@@ -6340,7 +6516,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T17:38:54Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "765facf680110589",
@@ -6562,7 +6738,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T16:59:03Z",
-      "collected_at": "2026-12-07T01:25:35Z"
+      "collected_at": "2026-12-07T03:45:41Z"
     },
     {
       "id": "1a303691fe9d932a",
@@ -6991,7 +7167,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T11:19:30Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "37949065c048b460",
@@ -7095,7 +7271,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T10:19:27Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "f138f3ac99dc3ac1",
@@ -7218,7 +7394,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:56:45Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "bc1c0e482450566a",
@@ -7241,7 +7417,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:50:14Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "2cb687a11bbcc352",
@@ -7264,7 +7440,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T09:46:52Z",
-      "collected_at": "2026-12-07T01:25:49Z"
+      "collected_at": "2026-12-07T03:45:57Z"
     },
     {
       "id": "3f302a4f77395317",
@@ -7407,7 +7583,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-03T08:00:00Z",
-      "collected_at": "2026-12-07T01:25:37Z"
+      "collected_at": "2026-12-07T03:45:44Z"
     },
     {
       "id": "36e80075d5a2039a",
@@ -7760,190 +7936,6 @@
       "tags": [],
       "published_at": "2026-12-03T02:48:51Z",
       "collected_at": "2026-12-03T04:18:17Z"
-    },
-    {
-      "id": "b940bd97a11f4d9d",
-      "title": "Google AI Ultra 20x is an absolutely insane value for money. You get up to 20x Gemini usage and approximately $10,400+ in API credits. - 25,000 Google Flow credits - Highest usage limits in Antigravi…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5heGpKNHRsRXVWSDhPdlFReWdhQVU4TVMxQnlUb3FYb25TQlVpUVhiS29uNDhLTzZVUWtiTEJpak5HQTNHSnBTMGZtQjFHQ2xQWUM1aGZsbXAwR2MyajItLWhNdjF0UQ?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "quota",
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T02:19:57Z",
-      "collected_at": "2026-12-07T01:25:40Z"
-    },
-    {
-      "id": "16d6989e331309b8",
-      "title": "#63138 GPT-6.2 Astra usage quota suddenly draining at least ~5x faster under comparable workloads since November 22",
-      "summary": "What version of Codex CLI is running? codex-cli 0.169.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.2 Astra What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? PowerShell Codex doctor report What issue are you seeing? Starting on the morning of November 22, 202…",
-      "url": "https://github.com/openai/codex/issues/63138",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "JingkaiZeng",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 9,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "CLI"
-      ],
-      "published_at": "2026-12-03T02:15:16Z",
-      "collected_at": "2026-12-03T04:18:12Z"
-    },
-    {
-      "id": "ccecf2106ff5a74b",
-      "title": "#30546 Selected model is at capacity. Please try a different model.",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Version 26.623.61825 What subscription do you have? Plus What platform is your computer? Darwin 25.6.0 arm64 arm What issue are you seeing? The 5.5 High model cannot be used because every task immediately fails with the following error: \"Selected model is at capacity. Please try a different model.\" The is…",
-      "url": "https://github.com/openai/codex/issues/30546",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "mofocm",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 14,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-03T02:06:36Z",
-      "collected_at": "2026-12-03T04:18:12Z"
-    },
-    {
-      "id": "303942e986b03318",
-      "title": "OpenAI 的 Dots 代理扩展至 ChatGPT Plus 订阅用户 - 币界网",
-      "summary": "OpenAI 的 Dots 代理扩展至 ChatGPT Plus 订阅用户 币界网",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wV3ZWaHhDWGRZZUM1ZWN6Y24xSmRmUGhqeVhBYk9hcXRKTXBSRGFrc3ltNEVUdEtybmpQSlg2N0JQQm1FcXJLVW01U1hTV19BODlpcFA3aE1sUG1jWEtR?oc=5",
-      "source_type": "news",
-      "source_name": "币界网",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription"
-      ],
-      "severity": "medium",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T02:03:00Z",
-      "collected_at": "2026-12-04T20:50:20Z"
-    },
-    {
-      "id": "32fa9060c334ee57",
-      "title": "菊花一紧！千万别随便退登你的谷歌老号！",
-      "summary": "转： 千万别随便退登你的谷歌老号！！！谷歌最近把“反向发短信”风控拉满了，连绑了 Authenticator 的老号都不认，国内卡发不出去直接锁死！！！ 这几天技术论坛里已经炸锅了，好多人养了七八年的老号，就因为切了个节点、清了次缓存或者换台设备重新登录，直接被关在门外。 以前验证都是谷歌给你发验证码，现在一触发高级风控，页面压根不给你输 6 位 Authenticator 动态码的机会，直接甩一个二维码出来，逼你拿手机扫码、主动往海外短号（比如 244444、96831）发一条带随机串的国际短信。 问题就在这。国内三大运营商的手机卡，基本发不出去海外短代码，哪怕开了国际漫游也经常扣了费网页没反应，整个验证页直接死循环。 谷歌这么干的原因其实很直白，就是为了封杀只能收码、不能主动发信的接码平台，防脚本批量起号薅 Gemini 这些 AI 服务的额度…",
-      "url": "https://www.v2ex.com/t/1261776",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 程序员",
-      "author": "cirenbucunzai",
-      "products": [
-        "gemini"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 82,
-      "tags": [],
-      "published_at": "2026-12-03T01:29:31Z",
-      "collected_at": "2026-12-04T00:31:02Z"
-    },
-    {
-      "id": "2cd064f79415f353",
-      "title": "OpenAI's Nov 26 billing fix cut the value of every ChatGPT Pro tier on GPT-6.2 by 25-44%. Since launch, GPT-6.2 usage had been under-charged, in subscribers' favor. On Pro 200, a month of GPT-6.2 Sol…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rOE5tN0FTVkUzTUYtYV9OOHgwVXBxZFlnZThRSzJOLXkzVnlPd19wMlJtVDhsZ01NeHhvamFhbEFhQ05NVl9PdmRabks5ek9CeHUxWXYxcXNWNVJ0elQxeDlEZW56ZHNZQnBvQllndw?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-07T01:25:37Z"
-    },
-    {
-      "id": "2785de39052cfc44",
-      "title": "Here is every plan above, broken out by model. Anthropic has the deepest subsidy at every price point, and Google comes close at $200. These values assume the full usage limit is used every week, at…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSUlWMm9uNGVFdXJ4SWx6bEZnN1hEdWoxbGM2QWk2U1E0VUhBV2kydkE1YnJFMzNHMEFLVjVsWVhoVVMxUnhjaWVvS1RtTWVFWl9RanU3cmx1N0RVZW5ocHJldHg?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T01:04:21Z",
-      "collected_at": "2026-12-04T14:18:23Z"
-    },
-    {
-      "id": "4c1d5dd86ee38443",
-      "title": "Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices. Both plans cost $200 a month. Claude Ultra’s usage limit is worth $11,726 of Claude Opus 5.5 (58.6x the price), but…",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCUEpMMWJneGJYQUdvaFZzYTJaenVwZ3dmZTQtTENCdk5RTnRBQTBlM2luNnpZX2QyakIzUF9XVXNpa0IwalFkY25yTWN4T0xHdFlYMjZmOVhTV2RWbE1VZXluank?oc=5",
-      "source_type": "x",
-      "source_name": "X.com",
-      "author": "",
-      "products": [
-        "claude-code",
-        "gemini"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-03T01:04:20Z",
-      "collected_at": "2026-12-07T01:25:40Z"
     }
   ]
 }
