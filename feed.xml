@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:14:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:39:17 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code,codex][V2EX · 分享创造] 我用 Swift 6 + sing-box 写了开源 Mac 代理与 AI 用量工具 Pax Connect（v1.0.2，支持 brew）</title>
+      <link>https://www.v2ex.com/t/1262885</link>
+      <guid isPermaLink="false">17c4481df2cde14f</guid>
+      <pubDate>Mon, 07 Dec 2026 14:20:03 +0000</pubDate>
+      <description>分类: quota,billing,account | 严重度: high | 上个月查我的美国纯净住宅 IP 账单，3 天没了 105G，直接去了一半配额。翻记录才发现是后台有个进程对着 cdn.jjdsn.site 偷偷下了 54G。 那阵子顺带还踩了另外两个坑：Claude 配了代理照样封号，查明细漏了两个关联域名；Codex 一条会话跑久了，单步价格贵了好几倍。 烦了，自己用 Swift 6 + Pure AppKit 套 Go 写的 sing-box 做了个原生 Mac 工具叫 Pax Connect（先说明，自家项目，整库 GPL-3.0 开源）。这周刚升到 v1.0.2，顺手上了 Homebrew Tap，发出来给 V 友看看怎么解这几个问题的。 1. Claude 配了代理还封号，原来漏了两个域名 之前我只盯着 anthropic.com 和 claude.ai 配规则，封号后把连接明细拉出来看，请求绕过了 c…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114855 [BUG] Enabling Remote Control across existing Desktop sessions unexpectedly consumes 50% of the five-hour usage allowance</title>
+      <link>https://github.com/anthropics/claude-code/issues/114855</link>
+      <guid isPermaLink="false">afa566783abf363e</guid>
+      <pubDate>Mon, 07 Dec 2026 14:14:35 +0000</pubDate>
+      <description>分类: quota | 严重度: high | When attempting to enable Remote Control across multiple existing Claude Code Desktop sessions, Claude suggested and executed an operation that sent messages to 14 other sessions. Although the messages only instructed the sessions to reply with &quot;OK,&quot; my five-hour usage allowance jumped from approximately 50% to 100% almost immediately. The operation was interrupted by the usag…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #114851 [BUG] Free weekly usage reset doesn&#x27;t move the reset time — ticket is nearly wasted if used close to the regular reset</title>
+      <link>https://github.com/anthropics/claude-code/issues/114851</link>
+      <guid isPermaLink="false">f1ea8d604e9e8f57</guid>
+      <pubDate>Mon, 07 Dec 2026 14:05:03 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Plan: Ultra What happened: On 2026-12-07 I redeemed the free weekly limit reset ticket. Usage went to 0%, but the next weekly reset stayed at Tue 2026-12-08 10:00 KST (~11 hours later). Why it&#x27;s unfair: The ticket effectively gave ~11 hours of fresh quota instead of a full week. Nothing in the UI warned that the reset time is not restarted, so the value of the ticket depends e…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #97679 [FEATURE] Setting to hide or dismiss the weekly usage limit warning banner (&quot;You&#x27;ve used 75% of your weekly limit&quot;)</title>
+      <link>https://github.com/anthropics/claude-code/issues/97679</link>
+      <guid isPermaLink="false">5673f74578e83177</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:41 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Once weekly usage passes 75%, Claude Code shows &quot;You&#x27;ve used 75% of your weekly limit · resets in Xd&quot; and it stays there until the limit resets. Closing it only lasts for the current session, and there&#x27;s no setting or env var to turn it off. If you regularly use most of your allowance, that&#x27;s several days every week with a warning on screen that you already know about. It sits…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64618 [Windows][Codex Desktop] Repeated capacity errors and server-directed 329–359s retry delays despite available Plus quota, reproduced over native HTTP/SSE</title>
+      <link>https://github.com/openai/codex/issues/64618</link>
+      <guid isPermaLink="false">f2809b652893634f</guid>
+      <pubDate>Mon, 07 Dec 2026 13:40:35 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 x64 - Subscription: ChatGPT Plus - Codex Desktop version: 26.1120.50957 - Windows package version: 26.1120.6357.0 - Desktop embedded Codex core: 0.171.0-alpha.13.2 - Standalone Codex CLI: 0.164.0 - Affected models: gpt-6.2-sol (High reasoning), gpt-6-luna (Low and Medium reasoning) - Service tier: Default - Authentication: ChatGPT subscription - Ne…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
       <link>https://github.com/openai/codex/issues/63861</link>
@@ -294,6 +329,13 @@
       <description>分类: account | 严重度: high | 现在还有好的反代策略吗, 主要我是需要连接国内的服务器进行使用 我用美区 VPS 使用 cliproxyapi, 在国内服务器上调用 api, 秒封; 但是我看到有的号贩, 在日区家宽能正常使用 sub2api 反代, 反代也分环境封号吗?</description>
     </item>
     <item>
+      <title>[claude-code,gemini][X.com] You have $100/month to spend on AI. Which subscription are you choosing? - Claude Max ($100) - Google AI Ultra ($99.99) Which one gives you more value for coding, building products, research and ever…</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QdkhjUUxUd0RoVVU2eHZseERxcXloWW52SnpkRmdfSzBPNEd4djRmZG5icnVEbGlSQTl4ZHVHYnFBMUZQYlEzV0lUNjJjWjJsSnBlSENNc0NCMm1KM3hHc21n?oc=5</link>
+      <guid isPermaLink="false">7fac446df0944c09</guid>
+      <pubDate>Mon, 07 Dec 2026 06:26:24 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | You have $100/month to spend on AI. Which subscription are you choosing? - Claude Max ($100) - Google AI Ultra ($99.99) Which one gives you more value for coding, building products, research and ever…</description>
+    </item>
+    <item>
       <title>[codex][V2EX · 推广] [本周福利] CCZZZ API：新用户先白嫖 ¥12，满血渠道，1:1 充值，先测再充，够把流程跑通，觉得不合适随时走</title>
       <link>https://www.v2ex.com/t/1262762</link>
       <guid isPermaLink="false">d2539b49e893d193</guid>
@@ -383,48 +425,6 @@
       <guid isPermaLink="false">3a1222f0153c73e3</guid>
       <pubDate>Mon, 07 Dec 2026 03:32:27 +0000</pubDate>
       <description>分类: account | 严重度: high | Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下</description>
-    </item>
-    <item>
-      <title>[gemini][V2EX · 问与答] 又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的</title>
-      <link>https://www.v2ex.com/t/1262702</link>
-      <guid isPermaLink="false">d4820607ebad4fcf</guid>
-      <pubDate>Mon, 07 Dec 2026 03:31:09 +0000</pubDate>
-      <description>分类: account | 严重度: high | 又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65639 Selected model is at capacity. Please try a different model.</title>
-      <link>https://github.com/openai/codex/issues/65639</link>
-      <guid isPermaLink="false">43ca4ec5dcac5059</guid>
-      <pubDate>Mon, 07 Dec 2026 03:30:02 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1123.101703 What subscription do you have? ChatGPT Pro What platform is your computer? Windows 11 x64 What issue are you seeing? On the first day after I purchased the Pro subscription, everything worked smoothly and the responses were fast. However, starting on the second day, the service became extre…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #46057 Codex App: allow dismissing the out-of-quota/credits prompt so users can still read conversation history</title>
-      <link>https://github.com/openai/codex/issues/46057</link>
-      <guid isPermaLink="false">ec83b2b1093523a1</guid>
-      <pubDate>Mon, 07 Dec 2026 03:00:12 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | What variant of Codex are you using? Codex App (desktop, macOS) What feature would you like to see? When the subscription quota (5-hour/weekly) or purchased extra credits are exhausted, the Codex App shows a prompt/dialog saying the user is out of Codex messages or has hit the usage limit. That prompt has no way to be closed/dismissed, so it keeps covering the conversation. Ev…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 推广] Claude CVP + Mythos 5.1 / 5.2 Ultra</title>
-      <link>https://www.v2ex.com/t/1262687</link>
-      <guid isPermaLink="false">84918f217c237b3d</guid>
-      <pubDate>Mon, 07 Dec 2026 02:53:56 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 telegram t.me/andeliexin</description>
-    </item>
-    <item>
-      <title>[codex][V2EX · 推广] Codex 自建池｜平价使用企业线路，双 12 福利送不完</title>
-      <link>https://www.v2ex.com/t/1262685</link>
-      <guid isPermaLink="false">57a278070951e7ea</guid>
-      <pubDate>Mon, 07 Dec 2026 02:49:45 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | • 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 包月多档可选，共享官方重置。综合最低 0.13，超值平替 plus • 源头站，可接下游 [双 12 福利送送送] 活动持续 6 天！12 月 7 日至 12 日 ① 在线充值余额，原有优惠照享，额外赠送基础额度的 10%。 ② 在售订阅套餐，新购、续费均享 9 折。 ③ 12 月 12 日零点，订阅重置 地址：codex.zhuanyedaili.com⁠ 联系方式：QQ 群：1106944249 https://codex.zhuan…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker</title>
-      <link>https://github.com/openai/codex/issues/41220</link>
-      <guid isPermaLink="false">897895224194d25c</guid>
-      <pubDate>Mon, 07 Dec 2026 02:47:51 +0000</pubDate>
-      <description>分类: quota,subscription,billing | 严重度: high | Summary There are now many open Codex reports describing a common user-visible symptom family: Codex subscription quota or purchased credits are depleted materially faster than the user&#x27;s prior baseline or local/token evidence would predict, sometimes with abrupt changes during an unchanged usage window, passive/background consumption, or usage records that do not reconcile wi…</description>
     </item>
   </channel>
 </rss>
