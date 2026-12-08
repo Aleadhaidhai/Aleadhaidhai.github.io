@@ -278,6 +278,7 @@ const dom = {
   tableEmojiToggleBtn: $('tableEmojiToggleBtn'),
   tableEmojiBar: $('tableEmojiBar'),
   selfBar: $('selfBar'),
+  selfRecentRail: $('selfRecentRail'),
   selfAvatar: $('selfAvatar'),
   selfName: $('selfName'),
   selfUnoTag: $('selfUnoTag'),
@@ -1008,6 +1009,65 @@ function createCardElement(card, sizeClass = 'card-hand') {
   return wrap;
 }
 
+const RECENT_HISTORY_SLOTS = 5;
+
+function createRecentCardChip(card, isLatest = false) {
+  const chip = document.createElement('span');
+  const colorKey = card.color === 'wild' ? 'wild' : card.color || 'wild';
+  chip.className = `recent-card-chip chip-${colorKey}${isLatest ? ' is-latest' : ''}`;
+
+  let glyph = '';
+  let glyphCls = 'chip-symbol';
+  if (card.type === 'number') {
+    glyph = String(card.value ?? '');
+    if (card.value === 6 || card.value === 9) glyphCls += ' underlined';
+  } else if (card.type === 'skip') {
+    glyph = '⊘';
+  } else if (card.type === 'reverse') {
+    glyph = '⇄';
+  } else if (card.type === 'draw2') {
+    glyph = '+2';
+    glyphCls += ' is-compact';
+  } else if (card.type === 'wild') {
+    glyph = '变';
+    glyphCls += ' is-compact';
+  } else if (card.type === 'wild4') {
+    glyph = '+4';
+    glyphCls += ' is-compact';
+  }
+
+  const label =
+    card.color === 'wild' && card.chosenColor && COLOR_LABELS[card.chosenColor]
+      ? `${cardLabel(card)} 改${COLOR_LABELS[card.chosenColor]}`
+      : cardLabel(card);
+  chip.title = label;
+  chip.setAttribute('aria-label', label);
+
+  const chosenBarHtml =
+    card.color === 'wild' && card.chosenColor
+      ? `<span class="chip-chosen-bar color-${escapeHtml(card.chosenColor)}" aria-hidden="true"></span>`
+      : '';
+  chip.innerHTML = `<span class="${glyphCls}">${glyph}</span>${chosenBarHtml}`;
+  return chip;
+}
+
+function populateRecentCardsRail(container, history) {
+  if (!container) return;
+  container.innerHTML = '';
+  const items = Array.isArray(history) ? history.slice(-RECENT_HISTORY_SLOTS) : [];
+  for (let i = 0; i < RECENT_HISTORY_SLOTS; i++) {
+    const card = items[i];
+    if (card) {
+      container.appendChild(createRecentCardChip(card, i === items.length - 1));
+    } else {
+      const slot = document.createElement('span');
+      slot.className = 'recent-card-slot empty';
+      slot.setAttribute('aria-hidden', 'true');
+      container.appendChild(slot);
+    }
+  }
+}
+
 // Host Authoritative Actions & Broadcasting
 function broadcastHostState(meta = {}) {
   if (!app.isHost || !app.hostState) return;
@@ -1334,6 +1394,7 @@ function handleHostMessage(msg) {
       connected: true,
       score: 0,
       hand: [],
+      playedHistory: [],
       unoArmed: false,
       unoSafe: false,
     });
@@ -1440,6 +1501,7 @@ function hostAddBot() {
     connected: true,
     score: 0,
     hand: [],
+    playedHistory: [],
     unoArmed: false,
     unoSafe: false,
   });
@@ -1963,8 +2025,10 @@ function renderTable(state) {
           </div>
         </div>
       </div>
+      <div class="recent-cards-rail opp-recent-rail" aria-label="最近出牌"></div>
     `;
     seat.querySelector('.opp-name').textContent = p.name;
+    populateRecentCardsRail(seat.querySelector('.opp-recent-rail'), p.playedHistory);
     if (isVuln && p.id !== app.myId) {
       seat.title = '点击抓漏喊 UNO (+2)';
       seat.setAttribute('role', 'button');
@@ -2120,6 +2184,7 @@ function renderTable(state) {
     dom.selfBar.classList.toggle('is-one-card', me.hand.length === 1);
     dom.selfAvatar.textContent = me.avatar;
     dom.selfName.textContent = me.name;
+    populateRecentCardsRail(dom.selfRecentRail, me.playedHistory);
     dom.selfScoreText.textContent = `${me.score} 分`;
     dom.selfCountText.innerHTML = `<span class="self-count-label">余牌</span><span class="self-count-num">${me.hand.length}</span><span class="self-count-unit">张</span>`;
     dom.selfCountText.classList.toggle('is-one-card', me.hand.length === 1);

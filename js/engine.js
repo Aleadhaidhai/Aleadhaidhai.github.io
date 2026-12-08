@@ -123,6 +123,7 @@ export function createMatchState({ roomCode, hostId, mode = 'points500', players
       connected: true,
       score: Number.isFinite(p.score) ? p.score : 0,
       hand: [],
+      playedHistory: [],
       unoArmed: false,
       unoSafe: false,
     })),
@@ -259,6 +260,7 @@ export function startRound(state, rng = Math.random, options = {}) {
 
   for (const p of state.players) {
     p.hand = [];
+    p.playedHistory = [];
     p.unoArmed = false;
     p.unoSafe = false;
   }
@@ -467,6 +469,18 @@ export function playCard(
   player.hand.splice(cardIdx, 1);
   state.discardPile.push(card);
 
+  const playedEntry = {
+    id: card.id,
+    color: card.color,
+    type: card.type,
+    value: card.value,
+    chosenColor: card.color === 'wild' ? resolvedColor : null,
+  };
+  if (!Array.isArray(player.playedHistory)) player.playedHistory = [];
+  player.playedHistory.push(playedEntry);
+  if (player.playedHistory.length > 5) {
+    player.playedHistory.splice(0, player.playedHistory.length - 5);
+  }
 
   const snapshotHand = card.type === 'wild4' ? [...player.hand] : [];
 
@@ -1025,6 +1039,7 @@ export function sanitizeStateForBroadcast(state) {
       score: p.score,
       hand: p.hand,
       handCount: p.hand.length,
+      playedHistory: Array.isArray(p.playedHistory) ? p.playedHistory.slice(-5) : [],
       unoArmed: p.unoArmed,
       unoSafe: p.unoSafe,
     })),
