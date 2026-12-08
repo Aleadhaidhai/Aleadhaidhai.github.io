@@ -21,6 +21,7 @@ import {
 } from './engine.js';
 import { RoomChannel, generateRoomCode, normalizeRoomCode, makeMsgId } from './net.js';
 import { sfx } from './sfx.js';
+import { authManager, getProviderLabel, SUPABASE_CALLBACK_URL } from './auth.js';
 
 const AVATARS = ['🦁', '🦊', '🐼', '🐸', '🐙', '🦋', '🐯', '🐧'];
 const BOT_PROFILES = [
@@ -115,7 +116,7 @@ const SELF_PENALTY_KINDS = new Set([
   'challenge_fail',
 ]);
 
-function getOrCreatePlayerId() {
+function getOrCreateGuestPlayerId() {
   try {
     let id = sessionStorage.getItem(SESSION_PLAYER_ID);
     if (!id) {
@@ -126,6 +127,11 @@ function getOrCreatePlayerId() {
   } catch {
     return `p_${Math.random().toString(36).slice(2, 10)}`;
   }
+}
+
+function getAccountPlayerId(userId) {
+  const compact = String(userId || '').replace(/-/g, '').slice(0, 12);
+  return compact ? `u_${compact}` : getOrCreateGuestPlayerId();
 }
 
 function loadSaved(key, fallback) {
@@ -155,12 +161,18 @@ function hashAngle(str) {
 
 // Application Runtime State
 const app = {
-  myId: getOrCreatePlayerId(),
+  myId: getOrCreateGuestPlayerId(),
   myName: loadSaved(STORAGE_NAME, `玩家${Math.floor(100 + Math.random() * 900)}`),
   myAvatar: loadSaved(STORAGE_AVATAR, AVATARS[Math.floor(Math.random() * AVATARS.length)]),
   homeMode: 'points500',
   customBroker: loadSaved(STORAGE_BROKER, ''),
   botPace: BOT_PACES[loadSaved(STORAGE_BOT_PACE, 'normal')] ? loadSaved(STORAGE_BOT_PACE, 'normal') : 'normal',
+  authTab: 'password',
+  authOtpType: 'email',
+  authBusy: false,
+  lastAuthUserId: '',
+  lastAuthHydratedKey: '',
+  hasSeenAuthSnapshot: false,
   isSolo: false,
   isHost: false,
   roomCode: '',
@@ -308,6 +320,53 @@ const dom = {
   customBrokerInput: $('customBrokerInput'),
   clearBrokerBtn: $('clearBrokerBtn'),
   saveBrokerBtn: $('saveBrokerBtn'),
+
+  accountGuestRow: $('accountGuestRow'),
+  openAuthBtn: $('openAuthBtn'),
+  accountUserRow: $('accountUserRow'),
+  accountProviderTag: $('accountProviderTag'),
+  accountSyncHint: $('accountSyncHint'),
+  accountEmailText: $('accountEmailText'),
+  openAccountBtn: $('openAccountBtn'),
+  statRoundsText: $('statRoundsText'),
+  statWinsText: $('statWinsText'),
+  statPointsText: $('statPointsText'),
+
+  authModal: $('authModal'),
+  authModalTitle: $('authModalTitle'),
+  closeAuthBtn: $('closeAuthBtn'),
+  authGuestView: $('authGuestView'),
+  oauthGithubBtn: $('oauthGithubBtn'),
+  githubStatusTag: $('githubStatusTag'),
+  oauthGoogleBtn: $('oauthGoogleBtn'),
+  googleStatusTag: $('googleStatusTag'),
+  oauthSetupHint: $('oauthSetupHint'),
+  oauthSetupText: $('oauthSetupText'),
+  copyCallbackUrlBtn: $('copyCallbackUrlBtn'),
+  authEmailModeTabs: $('authEmailModeTabs'),
+  authEmailForm: $('authEmailForm'),
+  authEmailInput: $('authEmailInput'),
+  authPasswordRow: $('authPasswordRow'),
+  authPasswordInput: $('authPasswordInput'),
+  authSubmitBtn: $('authSubmitBtn'),
+  authFeedback: $('authFeedback'),
+  authOtpVerifyBox: $('authOtpVerifyBox'),
+  authOtpHint: $('authOtpHint'),
+  authOtpCodeInput: $('authOtpCodeInput'),
+  verifyOtpBtn: $('verifyOtpBtn'),
+  resendConfirmBtn: $('resendConfirmBtn'),
+
+  authUserView: $('authUserView'),
+  accountModalAvatar: $('accountModalAvatar'),
+  accountModalName: $('accountModalName'),
+  accountModalMeta: $('accountModalMeta'),
+  accountModalPersist: $('accountModalPersist'),
+  modalStatRounds: $('modalStatRounds'),
+  modalStatWins: $('modalStatWins'),
+  modalStatMatches: $('modalStatMatches'),
+  modalStatPoints: $('modalStatPoints'),
+  syncAccountBtn: $('syncAccountBtn'),
+  signOutAccountBtn: $('signOutAccountBtn'),
 };
 
 function showToast(text, variant = '') {
@@ -336,6 +395,7 @@ function cycleBotPace() {
   const idx = BOT_PACE_ORDER.indexOf(app.botPace);
   app.botPace = BOT_PACE_ORDER[(idx + 1) % BOT_PACE_ORDER.length];
   saveValue(STORAGE_BOT_PACE, app.botPace);
+  authManager.updateProfile({ bot_pace: app.botPace });
   syncBotSpeedButton();
   sfx.play('tap');
   const pace = getBotPace();
@@ -351,6 +411,13 @@ function syncSoundButtons() {
   dom.tableSoundBtn.textContent = muted ? '🔇' : '🔊';
 }
 
+function syncAvatarPickerSelection() {
+  if (!dom.avatarPicker) return;
+  dom.avatarPicker.querySelectorAll('.avatar-opt').forEach((b) => {
+    b.classList.toggle('selected', b.textContent === app.myAvatar);
+  });
+}
+
 function syncProfileInputs() {
   const raw = dom.nicknameInput.value.trim();
   if (raw) {
@@ -358,6 +425,324 @@ function syncProfileInputs() {
     saveValue(STORAGE_NAME, app.myName);
   }
   saveValue(STORAGE_AVATAR, app.myAvatar);
+  authManager.updateProfile({ nickname: app.myName, avatar: app.myAvatar });
+}
+
+function setAuthFeedback(text = '', kind = '') {
+  if (!dom.authFeedback) return;
+  dom.authFeedback.textContent = text;
+  dom.authFeedback.classList.remove('hidden', 'is-error', 'is-success');
+  if (!text) {
+    dom.authFeedback.classList.add('hidden');
+    return;
+  }
+  if (kind === 'error') dom.authFeedback.classList.add('is-error');
+  if (kind === 'success') dom.authFeedback.classList.add('is-success');
+}
+
+function setAuthBusy(busy) {
+  app.authBusy = Boolean(busy);
+  const targets = [
+    dom.oauthGithubBtn,
+    dom.oauthGoogleBtn,
+    dom.authSubmitBtn,
+    dom.verifyOtpBtn,
+    dom.resendConfirmBtn,
+    dom.syncAccountBtn,
+    dom.signOutAccountBtn,
+  ];
+  targets.forEach((btn) => {
+    if (btn) btn.disabled = app.authBusy;
+  });
+}
+
+function setAuthTab(tab) {
+  app.authTab = tab === 'register' || tab === 'otp' ? tab : 'password';
+  if (dom.authEmailModeTabs) {
+    dom.authEmailModeTabs.querySelectorAll('.auth-tab').forEach((btn) => {
+      const isActive = btn.dataset.authTab === app.authTab;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    });
+  }
+  const needPassword = app.authTab !== 'otp';
+  dom.authPasswordRow.classList.toggle('hidden', !needPassword);
+  dom.authPasswordInput.autocomplete = app.authTab === 'register' ? 'new-password' : 'current-password';
+  if (app.authTab === 'password') {
+    dom.authSubmitBtn.textContent = '立即登录';
+  } else if (app.authTab === 'register') {
+    dom.authSubmitBtn.textContent = '注册并保存资料';
+  } else {
+    dom.authSubmitBtn.textContent = '发送登录邮件';
+  }
+  setAuthFeedback('');
+  dom.authOtpVerifyBox.classList.add('hidden');
+}
+
+function renderAuthUI(snap) {
+  const loggedIn = Boolean(snap?.loggedIn);
+  const p = snap?.profile;
+  const providerName = getProviderLabel(snap?.provider);
+
+  dom.accountGuestRow.classList.toggle('hidden', loggedIn);
+  dom.accountUserRow.classList.toggle('hidden', !loggedIn);
+
+  dom.authGuestView.classList.toggle('hidden', loggedIn);
+  dom.authUserView.classList.toggle('hidden', !loggedIn);
+  dom.authModalTitle.textContent = loggedIn ? '账号与云端战绩' : '账号登录与云端存档';
+
+  const provLoaded = Boolean(snap?.providers?.loaded);
+  dom.githubStatusTag.classList.toggle('hidden', !provLoaded || Boolean(snap?.providers?.github));
+  dom.googleStatusTag.classList.toggle('hidden', !provLoaded || Boolean(snap?.providers?.google));
+
+  if (loggedIn && p) {
+    dom.accountProviderTag.textContent = `${providerName} 已登录`;
+    dom.accountSyncHint.textContent = snap.syncing
+      ? '同步中'
+      : snap.isCachedOnly
+        ? '离线缓存'
+        : '长效免密';
+    dom.accountSyncHint.classList.toggle('cached', Boolean(snap.isCachedOnly && !snap.syncing));
+    dom.accountEmailText.textContent = snap.email || p.nickname || '已同步云端账号';
+    dom.statRoundsText.textContent = String(p.rounds_played || 0);
+    dom.statWinsText.textContent = String(p.rounds_won || 0);
+    dom.statPointsText.textContent = String(p.total_points || 0);
+
+    dom.accountModalAvatar.textContent = p.avatar || app.myAvatar;
+    dom.accountModalName.textContent = p.nickname || app.myName;
+    dom.accountModalMeta.textContent = snap.email ? `${providerName} · ${snap.email}` : providerName;
+    dom.accountModalPersist.textContent = snap.isCachedOnly
+      ? '当前显示本地持久缓存，联网后自动同步云端'
+      : '双层本地持久化与自动续期运行中';
+    dom.modalStatRounds.textContent = String(p.rounds_played || 0);
+    dom.modalStatWins.textContent = String(p.rounds_won || 0);
+    dom.modalStatMatches.textContent = String(p.matches_won || 0);
+    dom.modalStatPoints.textContent = String(p.total_points || 0);
+  }
+}
+
+function applyAuthState(snap) {
+  const prevUserId = app.lastAuthUserId;
+  const justSignedIn =
+    app.hasSeenAuthSnapshot &&
+    Boolean(snap?.loggedIn) &&
+    Boolean(snap.userId) &&
+    snap.userId !== prevUserId &&
+    !snap.isCachedOnly;
+
+  app.hasSeenAuthSnapshot = true;
+
+  if (snap?.loggedIn && snap.userId) {
+    if (!app.channel && !app.viewState) {
+      app.myId = getAccountPlayerId(snap.userId);
+    }
+    const p = snap.profile;
+    if (p) {
+      const hydrationKey = `${snap.userId}:${p.updated_at || ''}:${snap.isCachedOnly ? 'c' : 's'}`;
+      if (hydrationKey !== app.lastAuthHydratedKey) {
+        app.lastAuthHydratedKey = hydrationKey;
+        if (p.nickname && document.activeElement !== dom.nicknameInput) {
+          app.myName = p.nickname.slice(0, 12);
+          dom.nicknameInput.value = app.myName;
+          saveValue(STORAGE_NAME, app.myName);
+        }
+        if (p.avatar) {
+          app.myAvatar = p.avatar;
+          saveValue(STORAGE_AVATAR, app.myAvatar);
+          syncAvatarPickerSelection();
+        }
+        if (p.bot_pace && BOT_PACES[p.bot_pace]) {
+          app.botPace = p.bot_pace;
+          saveValue(STORAGE_BOT_PACE, app.botPace);
+          syncBotSpeedButton();
+        }
+      }
+    }
+    app.lastAuthUserId = snap.userId;
+
+    if (justSignedIn && !dom.authModal.classList.contains('hidden')) {
+      dom.authModal.classList.add('hidden');
+      setAuthFeedback('');
+      dom.authOtpVerifyBox.classList.add('hidden');
+      dom.oauthSetupHint.classList.add('hidden');
+      showToast('登录成功，已为你保持长期免密登录', 'success');
+    }
+  } else {
+    app.lastAuthUserId = '';
+    app.lastAuthHydratedKey = '';
+    if (!app.channel && !app.viewState) {
+      app.myId = getOrCreateGuestPlayerId();
+    }
+  }
+
+  renderAuthUI(snap);
+}
+
+function openAuthModal() {
+  setAuthFeedback('');
+  dom.oauthSetupHint.classList.add('hidden');
+  renderAuthUI(authManager.getSnapshot());
+  dom.authModal.classList.remove('hidden');
+  authManager.fetchProviderSettings(false);
+}
+
+function closeAuthModal() {
+  dom.authModal.classList.add('hidden');
+}
+
+async function handleOAuthClick(provider) {
+  if (app.authBusy) return;
+  setAuthBusy(true);
+  setAuthFeedback('');
+  dom.oauthSetupHint.classList.add('hidden');
+  try {
+    const pendingRoom = normalizeRoomCode(dom.roomCodeInput.value || app.roomCode || '');
+    const res = await authManager.signInWithOAuth(provider, pendingRoom);
+    if (res.notEnabled) {
+      const label = getProviderLabel(provider);
+      dom.oauthSetupText.textContent = `${label} 登录尚未在 Supabase 后台启用。请先使用下方免备案邮箱账号登录；管理员在后台开启开关并填入客户端密钥后将自动生效，回调地址如下：`;
+      dom.oauthSetupHint.classList.remove('hidden');
+      return;
+    }
+    if (!res.ok) {
+      setAuthFeedback(res.error || '第三方登录发起失败，请重试', 'error');
+      return;
+    }
+    setAuthFeedback('正在跳转到授权页面，请稍候...');
+  } finally {
+    setAuthBusy(false);
+  }
+}
+
+async function handleEmailAuthSubmit(e) {
+  e.preventDefault();
+  if (app.authBusy) return;
+  const email = dom.authEmailInput.value.trim();
+  const password = dom.authPasswordInput.value;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    setAuthFeedback('请输入有效的邮箱地址', 'error');
+    dom.authEmailInput.focus();
+    return;
+  }
+
+  syncProfileInputs();
+  setAuthBusy(true);
+  setAuthFeedback('');
+
+  try {
+    if (app.authTab === 'password') {
+      if (password.length < 6) {
+        setAuthFeedback('密码长度至少需要 6 位', 'error');
+        dom.authPasswordInput.focus();
+        return;
+      }
+      const res = await authManager.signInWithPassword(email, password);
+      if (!res.ok) {
+        setAuthFeedback(res.error, 'error');
+        if (res.unconfirmed) {
+          app.authOtpType = 'signup';
+          dom.authOtpHint.textContent = '请点击邮件里的确认链接，或输入 6 位验证码完成激活：';
+          dom.resendConfirmBtn.classList.remove('hidden');
+          dom.authOtpVerifyBox.classList.remove('hidden');
+        }
+        return;
+      }
+      dom.authPasswordInput.value = '';
+      closeAuthModal();
+      showToast('登录成功，已为你保持长期免密登录', 'success');
+      return;
+    }
+
+    if (app.authTab === 'register') {
+      if (password.length < 6) {
+        setAuthFeedback('请设置至少 6 位登录密码', 'error');
+        dom.authPasswordInput.focus();
+        return;
+      }
+      const res = await authManager.signUpWithPassword(email, password, {
+        nickname: app.myName,
+        avatar: app.myAvatar,
+      });
+      if (!res.ok) {
+        setAuthFeedback(res.error, 'error');
+        return;
+      }
+      if (res.needsConfirmation) {
+        app.authOtpType = 'signup';
+        setAuthFeedback('注册邮件已发送，请打开邮箱点击确认链接即可自动激活并保持长期登录。', 'success');
+        dom.authOtpHint.textContent = '若邮件中包含 6 位验证码，也可以直接在此输入完成验证：';
+        dom.resendConfirmBtn.classList.remove('hidden');
+        dom.authOtpVerifyBox.classList.remove('hidden');
+      } else {
+        dom.authPasswordInput.value = '';
+        closeAuthModal();
+        showToast('注册并登录成功，资料已同步云端', 'success');
+      }
+      return;
+    }
+
+    // Passwordless email OTP / magic link
+    const res = await authManager.sendMagicLinkOrOtp(email, {
+      nickname: app.myName,
+      avatar: app.myAvatar,
+    });
+    if (!res.ok) {
+      setAuthFeedback(res.error, 'error');
+      return;
+    }
+    app.authOtpType = 'email';
+    setAuthFeedback('登录邮件已发送，点击邮件内链接即可直接免密登录。', 'success');
+    dom.authOtpHint.textContent = '若邮件中包含 6 位数字验证码，也可在此输入验证：';
+    dom.resendConfirmBtn.classList.add('hidden');
+    dom.authOtpVerifyBox.classList.remove('hidden');
+  } finally {
+    setAuthBusy(false);
+  }
+}
+
+async function handleVerifyOtpClick() {
+  if (app.authBusy) return;
+  const email = dom.authEmailInput.value.trim();
+  const code = dom.authOtpCodeInput.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    setAuthFeedback('请先填写正确的邮箱地址', 'error');
+    return;
+  }
+  if (!code) {
+    setAuthFeedback('请输入邮件中的验证码', 'error');
+    dom.authOtpCodeInput.focus();
+    return;
+  }
+  setAuthBusy(true);
+  try {
+    const res = await authManager.verifyOtpCode(email, code, app.authOtpType);
+    if (!res.ok) {
+      setAuthFeedback(res.error, 'error');
+      return;
+    }
+    dom.authOtpCodeInput.value = '';
+    dom.authPasswordInput.value = '';
+    closeAuthModal();
+    showToast('验证成功，已开启长期免密登录', 'success');
+  } finally {
+    setAuthBusy(false);
+  }
+}
+
+async function handleResendConfirmClick() {
+  if (app.authBusy) return;
+  const email = dom.authEmailInput.value.trim();
+  setAuthBusy(true);
+  try {
+    const res = await authManager.resendConfirmation(email);
+    if (!res.ok) {
+      setAuthFeedback(res.error, 'error');
+      return;
+    }
+    setAuthFeedback('验证邮件已重新发送，请留意收件箱或垃圾邮件箱。', 'success');
+  } finally {
+    setAuthBusy(false);
+  }
 }
 
 function switchScreen(name) {
@@ -1838,6 +2223,20 @@ function handleHandCardClick(card, state, me) {
 
 function renderResultModal(state) {
   const sum = state.roundSummary;
+  const mySeat = state.players.find((p) => p.id === app.myId);
+  if (mySeat && sum) {
+    const wonRound = sum.winnerId === app.myId;
+    const wonMatch = Boolean(sum.isMatchWin && wonRound);
+    const pointsEarned = wonRound ? Number(sum.roundPoints) || 0 : 0;
+    authManager.recordRoundResult({
+      matchKey: app.isSolo ? 'solo' : app.roomCode || 'online',
+      roundNumber: sum.roundNumber || 1,
+      seq: state.seq || 0,
+      wonRound,
+      wonMatch,
+      pointsEarned,
+    });
+  }
   if (sum.isMatchWin) {
     dom.resultTitle.textContent = `${sum.winnerName} 获得最终胜利`;
     dom.resultSubtitle.textContent =
@@ -1911,9 +2310,8 @@ function init() {
     btn.addEventListener('click', () => {
       app.myAvatar = emoji;
       saveValue(STORAGE_AVATAR, emoji);
-      dom.avatarPicker.querySelectorAll('.avatar-opt').forEach((b) => {
-        b.classList.toggle('selected', b.textContent === emoji);
-      });
+      authManager.updateProfile({ avatar: emoji });
+      syncAvatarPickerSelection();
       sfx.play('tap');
     });
     dom.avatarPicker.appendChild(btn);
@@ -2118,19 +2516,101 @@ function init() {
     }
   });
 
-  // Deep-link auto-join via ?room=XXXX or #room=XXXX
+  // Account & Auth Modal Events
+  dom.openAuthBtn.addEventListener('click', openAuthModal);
+  dom.openAccountBtn.addEventListener('click', openAuthModal);
+  dom.closeAuthBtn.addEventListener('click', closeAuthModal);
+  dom.authModal.addEventListener('click', (e) => {
+    if (e.target === dom.authModal) closeAuthModal();
+  });
+  dom.oauthGithubBtn.addEventListener('click', () => handleOAuthClick('github'));
+  dom.oauthGoogleBtn.addEventListener('click', () => handleOAuthClick('google'));
+  dom.copyCallbackUrlBtn.addEventListener('click', () =>
+    copyText(SUPABASE_CALLBACK_URL, '回调地址已复制')
+  );
+  dom.authEmailModeTabs.querySelectorAll('.auth-tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      sfx.play('tap');
+      setAuthTab(btn.dataset.authTab);
+    });
+  });
+  dom.authEmailForm.addEventListener('submit', handleEmailAuthSubmit);
+  dom.verifyOtpBtn.addEventListener('click', handleVerifyOtpClick);
+  dom.resendConfirmBtn.addEventListener('click', handleResendConfirmClick);
+  dom.syncAccountBtn.addEventListener('click', async () => {
+    if (app.authBusy) return;
+    setAuthBusy(true);
+    try {
+      syncProfileInputs();
+      const res = await authManager.syncProfileNow();
+      if (res.ok) showToast('云端资料已同步', 'success');
+      else showToast(res.error || '同步失败，请稍后重试', 'error');
+    } finally {
+      setAuthBusy(false);
+    }
+  });
+  dom.signOutAccountBtn.addEventListener('click', async () => {
+    if (app.authBusy) return;
+    setAuthBusy(true);
+    try {
+      const res = await authManager.signOut();
+      closeAuthModal();
+      showToast(res.ok ? '已退出登录，切回游客模式' : res.error || '已清除本地登录态');
+    } finally {
+      setAuthBusy(false);
+    }
+  });
+  setAuthTab('password');
+
+  // Initialize persistent auth & instant 0ms cached profile hydration
+  let urlRoomCode = '';
+  let hasUrlAuthCallback = false;
   try {
     const url = new URL(window.location.href);
     const paramCode =
       url.searchParams.get('room') ||
       (url.hash.startsWith('#room=') ? url.hash.slice(6) : '');
-    const normalized = normalizeRoomCode(paramCode);
-    if (normalized.length >= 4) {
-      dom.roomCodeInput.value = normalized;
-      joinOnlineRoom(normalized);
-    }
+    urlRoomCode = normalizeRoomCode(paramCode);
+    hasUrlAuthCallback =
+      url.searchParams.has('token_hash') ||
+      url.searchParams.has('code') ||
+      url.hash.includes('access_token=') ||
+      url.hash.includes('refresh_token=');
   } catch {
     // ignore
+  }
+
+  authManager.subscribe(applyAuthState);
+  const authReady = authManager.init({
+    getLocalFallback: () => ({
+      nickname: app.myName,
+      avatar: app.myAvatar,
+      botPace: app.botPace,
+    }),
+    onNotice: (text, variant) => showToast(text, variant),
+  });
+
+  // Deep-link auto-join via ?room=XXXX, #room=XXXX, or post-OAuth return room
+  const tryAutoJoinRoom = (code) => {
+    const normalized = normalizeRoomCode(code);
+    if (normalized.length >= 4 && !app.channel && !app.viewState) {
+      dom.roomCodeInput.value = normalized;
+      joinOnlineRoom(normalized);
+      return true;
+    }
+    return false;
+  };
+
+  if (hasUrlAuthCallback) {
+    authReady.finally(() => {
+      if (!tryAutoJoinRoom(urlRoomCode)) {
+        tryAutoJoinRoom(authManager.consumePendingOAuthRoom());
+      }
+    });
+  } else if (!tryAutoJoinRoom(urlRoomCode)) {
+    authReady.finally(() => {
+      tryAutoJoinRoom(authManager.consumePendingOAuthRoom());
+    });
   }
 }
 

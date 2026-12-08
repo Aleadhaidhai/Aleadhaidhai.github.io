@@ -21,6 +21,12 @@
    - 同设备多标签页额外通过 BroadcastChannel 零延迟直连。
    - 房主可随时添加或移除电脑玩家补位，也支持离线单人快速开局。
 
+3. 多方式账号登录与长效持久化
+   - 接入 Supabase Auth 与 Postgres 行级安全资料表，支持 GitHub 账号、Google 账号以及免备案邮箱密码与邮箱免密登录。
+   - 本地内置双层持久化存储，同时写入 localStorage 与分片第一方 Cookie，400 天滑动续期并在切回前台与恢复联网时自动刷新令牌，避免频繁登录。
+   - 登录后自动跨设备同步昵称、头像、人机节奏偏好及对局战绩，并绑定固定座位编号方便断线重连。
+   - 第三方 OAuth 统一回调地址：https://slrrukgeotpyexvlquxd.supabase.co/auth/v1/callback
+
 ## 本地预览
 
 ```bash
