@@ -5,13 +5,69 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:10:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:24:55 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
+      <link>https://github.com/openai/codex/issues/64701</link>
+      <guid isPermaLink="false">211756cd0c08d2be</guid>
+      <pubDate>Tue, 08 Dec 2026 03:16:58 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows</title>
       <link>https://github.com/openai/codex/issues/66277</link>
       <guid isPermaLink="false">55f37c46b53c869d</guid>
-      <pubDate>Tue, 08 Dec 2026 01:54:19 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 03:16:40 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66143 Codex completely unusable for $200/month Pro subscriber — persistent model capacity errors across multiple models and infinite retry loops</title>
+      <link>https://github.com/openai/codex/issues/66143</link>
+      <guid isPermaLink="false">9be893faa5ea8ddf</guid>
+      <pubDate>Tue, 08 Dec 2026 03:06:47 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Description I am a $200/month ChatGPT Pro subscriber. Since approximately 11:00 AM (UTC+8) on December 7, 2026, Codex has been effectively unusable for over five hours. Almost every request repeatedly encounters the following error: Selected model is at capacity. Please try a different model. Switching to a different model does not resolve the issue. Affected Models - GPT-6.2…</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 推广] ccmax 0.6, gemini ultra 0.5, 自营号池, 0 注入非反代, 满智力, 人越多价格越便宜</title>
+      <link>https://www.v2ex.com/t/1262992</link>
+      <guid isPermaLink="false">35282baa6127ba45</guid>
+      <pubDate>Tue, 08 Dec 2026 03:04:31 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | 自建了一个中转站, 都是自己养的号池, claude 都是 max, gemini 也都是 ultra 每个账号都内置有 5 元的体验金, 有兴趣的兄弟可以来体验一下, 支持国内直连 自带 harness, 目前是只支持 MyHarness 官网: https://www.myharnessai.com/ 可惜目前是只支持 windows, 如果反响不错的话, 后续也会推出 ios 以及 linux 感兴趣的用 ios 和 linux 的兄弟也可以先入群观望一下, 多多交流, 互利共赢 目前的价格是 claude 0.6x, gemini 0.5x, gpt 0.09x 然后人多起来的话, 后续也也会继续降价 目前是刚刚起步, 感谢大家的支持与理解</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 程序员] 非得 cli? 是 SaaS 版不香吗？还是只会跟桌面端去对比？</title>
+      <link>https://www.v2ex.com/t/1262991</link>
+      <guid isPermaLink="false">f69eb64208ed3eca</guid>
+      <pubDate>Tue, 08 Dec 2026 03:02:48 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 用 Agent 也不短时间了，从最早补全版 copilot 到 cline roocode 只留，再到 claude code、Codex，以及后来的 Codex 桌面版、pi 之类。最终停留在了 pi-web、dsh，以及最近用上的 Gemini 网页版上。 是的，最终停留的三个，都是网页版，都做了网络打通，都是任意设备可随时访问。特别是 Gemini, 那是真的香，智力、速度都在线，特别是额度很高，中等强度用，那是根本用不完。 别陷入舒适区出不来了，cli 只是 claude code 在 Agent 早期为了试错、快速迭代而选择的一个程序员可接受的做法而已，并不是多了不得的选择。 没发现吗： 1. 类似 cc 这种终端形态的 Agent，将人锁死在了一台固定的服务器上； 2. Codex 桌面版这种形态的 Aegnt(eg: WorkBudd…</description>
+    </item>
+    <item>
+      <title>[claude-code,gemini][V2EX · AI Agent 智能体] GPT 在审美上真的是一言难尽，最近结婚让 GPT 做一些视频剪辑和图册，难看的要死</title>
+      <link>https://www.v2ex.com/t/1262982</link>
+      <guid isPermaLink="false">c0489f5a4b98465d</guid>
+      <pubDate>Tue, 08 Dec 2026 02:45:00 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Gemini 最近完全打破我以前的刻板印象，用 antigravity 剪辑视频比 GPT sol 强不少，最强感觉还是 Claude，但是 antigravity 里 Opus 额度太少，一个视频没剪完就没额度了，太痛苦。</description>
+    </item>
+    <item>
+      <title>[claude-code][V2EX · 推广] 坦诚说：哪些情况别用 Claude 中转，送 10 美元</title>
+      <link>https://www.v2ex.com/t/1262981</link>
+      <guid isPermaLink="false">8abc9777675de9ea</guid>
+      <pubDate>Tue, 08 Dec 2026 02:35:33 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 直接说结论：aicoding.inc 不是所有人和所有场景都该用。 一个月就几十次请求的量，注册加群这套流程对你是负担，用官方订阅省事；公司有硬性合规要求、必须走官方采购链路，那更轮不到中转来顶。 适合的是另一拨人：每天拿 Claude Code、Cursor、Cline 真干活，网络一抖上下文全丢，时间比 token 贵。国内直连，改个 Base URL 接上就行，消耗按官方 1.9 折、2.9 折、4.9 折三档扣，支付宝微信都能充，后台每笔都对得上。 不确定自己算哪拨？进群 @ 我，先给 10 美元额度，拿你手上的活跑，别拿 demo 测。 https://aicoding.inc</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 推广] 高价收 Claude、GPT、Gemini、AWS、Azure 官方 API Key</title>
+      <link>https://www.v2ex.com/t/1262980</link>
+      <guid isPermaLink="false">dbe1422c19618f40</guid>
+      <pubDate>Tue, 08 Dec 2026 02:34:59 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 长期收 OpenAI、Claude、Gemini 等平台的 API Key 和额度，按实际用量结算。有稳定货源请私聊我，附平台、模型和可供额度。 Looking for long-term suppliers of API keys and credits for OpenAI, Claude, Gemini, and other platforms. We pay based on actual usage. DM me with your platform, models, and available quota. TG：@menglliyu</description>
+    </item>
+    <item>
+      <title>[gemini][V2EX · 问与答] 今天 antigravity 的 neon carbon 怎么消耗这么快？</title>
+      <link>https://www.v2ex.com/t/1262974</link>
+      <guid isPermaLink="false">38fc55e9ab3623b4</guid>
+      <pubDate>Tue, 08 Dec 2026 02:25:05 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 感觉偷偷降低额度了，pro5 小时 之前可以用很久，今天几个问题就没了</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
@@ -238,13 +294,6 @@
       <description>分类: subscription,billing | 严重度: high | What version of Codex CLI is running? codex-cli 0.174.0-alpha.17 What subscription do you have? Business-Workspace, pay-as-you-go Which model were you using? GPT-6-Astra Low What platform is your computer? Linux 6.6.87.2-microsoft-standard-WSL2 x86_64 x86_64 inside of Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? VS Cod…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #66143 Codex completely unusable for $200/month Pro subscriber — persistent model capacity errors across multiple models and infinite retry loops</title>
-      <link>https://github.com/openai/codex/issues/66143</link>
-      <guid isPermaLink="false">9be893faa5ea8ddf</guid>
-      <pubDate>Mon, 07 Dec 2026 16:15:13 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description I am a $200/month ChatGPT Pro subscriber. Since approximately 11:00 AM (UTC+8) on December 7, 2026, Codex has been effectively unusable for over five hours. Almost every request repeatedly encounters the following error: Selected model is at capacity. Please try a different model. Switching to a different model does not resolve the issue. Affected Models - GPT-6.2…</description>
-    </item>
-    <item>
       <title>[claude-code][GitHub · anthropics/claude-code] #114878 Model deviated from user&#x27;s explicit workbench definition and repeatedly refused user&#x27;s instruction to file complaints, wasting user&#x27;s time and quota</title>
       <link>https://github.com/anthropics/claude-code/issues/114878</link>
       <guid isPermaLink="false">e2285bd4e09e07da</guid>
@@ -376,55 +425,6 @@
       <guid isPermaLink="false">5ce8c827fc883016</guid>
       <pubDate>Mon, 07 Dec 2026 12:48:40 +0000</pubDate>
       <description>分类: subscription | 严重度: medium | If you&#x27;d told me a month ago that I&#x27;d cancel my Claude Max subscription and subscribe to Gemini Ultra, I never would&#x27;ve believed you. Yet here we are...</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #65794 Account-specific persistent &quot;Selected model is at capacity&quot; (300-360s retry loop) across all models/tiers despite 99% remaining Plus quota</title>
-      <link>https://github.com/openai/codex/issues/65794</link>
-      <guid isPermaLink="false">57d5d334d5fa3734</guid>
-      <pubDate>Mon, 07 Dec 2026 12:46:30 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1123.92249 (bundled codex-cli 0.173.0-alpha.4.1) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 27.0.0 arm64 arm What issue are you seeing? Feedback ID: no-active-thread-01a23a30-7569-7311-bc29-391be156f09b One specific ChatGPT Plus account (chatgpt_acc…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64598 [bug] HTTP 200 then stream closed with &quot;Selected model is at capacity&quot;, ~300s retry delay, 46% success over six days</title>
-      <link>https://github.com/openai/codex/issues/64598</link>
-      <guid isPermaLink="false">918fa9535570dbc7</guid>
-      <pubDate>Mon, 07 Dec 2026 12:28:30 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Summary ------- On Codex desktop, many sampling requests receive HTTP 200 and then the stream closes before any completion, with the client reporting &quot;Selected model is at capacity. Please try a different model.&quot; It then waits roughly 300 seconds before the next automatic retry. Over 2026-11-24 to 2026-11-29 this produced a 46.3% request success rate (143 of 309 requests). The…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #79773 [BUG] Max 20x upgrade not reflected in weekly limits — depleting at Max 5x rate or worse (upgraded July 16, 2026)</title>
-      <link>https://github.com/anthropics/claude-code/issues/79773</link>
-      <guid isPermaLink="false">423a2e85b0297dca</guid>
-      <pubDate>Mon, 07 Dec 2026 12:11:53 +0000</pubDate>
-      <description>分类: quota | 严重度: high | I upgraded from Max 5x ($100) to Max 20x ($200) on Thursday, July 16, 2026 (prorated charge confirmed, plan shows Max 20x in settings). Since the upgrade, my weekly usage limits deplete dramatically faster than they did on Max 5x — not 20x more capacity, but effectively less than my previous plan. What Should Happen? After upgrading to Max 20x, weekly usage limits should immed…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #114767 MCP 2026-07-28: no re-listen after a cleanly closed subscriptions/listen stream, and ttlMs on tools/list is ignored</title>
-      <link>https://github.com/anthropics/claude-code/issues/114767</link>
-      <guid isPermaLink="false">d6ded83b6d93989d</guid>
-      <pubDate>Mon, 07 Dec 2026 12:11:28 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude Code version: 2.1.331 (Linux), HTTP MCP server, protocol negotiated as 2026-07-28 When a server is redeployed, Claude Code never learns that its tool list may have changed. Two behaviours combine to cause this: 1. No re-listen after a clean close. When the server exits on SIGTERM, which is what docker compose up / docker stop send on a redeploy, the subscriptions/listen…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #112217 [BUG] Ultra: 54% of weekly limit in ~36h with ~5 cloud sessions; same workload peaked at 92% for a full week last month</title>
-      <link>https://github.com/anthropics/claude-code/issues/112217</link>
-      <guid isPermaLink="false">01cbf46731d8e3cf</guid>
-      <pubDate>Mon, 07 Dec 2026 12:09:58 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | On the Ultra plan, my weekly &quot;all models&quot; limit reached 54% about 36 hours after the Tuesday 2:00 AM (UTC+2) reset, using ~5 Claude Code cloud sessions. For the past month I ran the same development cycles (parallel cloud sessions, same project, same prompt structure, same models) and my worst week was 92% after a full 7 days of sessions running around the clock. One Opus 5.5…</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · Claude Code] Claude 防封号教学指南</title>
-      <link>https://www.v2ex.com/t/1262859</link>
-      <guid isPermaLink="false">f559b6f387b582c5</guid>
-      <pubDate>Mon, 07 Dec 2026 10:47:14 +0000</pubDate>
-      <description>分类: subscription,billing,account | 严重度: high | 写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务 A➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。 总结重点： 1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有效期的海外驾驶证，支付使用当地的商业银行的 visa/mastercard 储蓄卡或者信用卡（必须和 KYC 人信息一致！！！）。 2.网络 IPv4、IPv…</description>
-    </item>
-    <item>
-      <title>[claude-code,codex][V2EX · 程序员] Claude Team 是啥？稳不稳？</title>
-      <link>https://www.v2ex.com/t/1262850</link>
-      <guid isPermaLink="false">af55ebd1697a0059</guid>
-      <pubDate>Mon, 07 Dec 2026 10:15:40 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | 最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？</description>
     </item>
   </channel>
 </rss>
