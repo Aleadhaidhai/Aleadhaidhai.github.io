@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:10:32 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows</title>
+      <link>https://github.com/openai/codex/issues/66277</link>
+      <guid isPermaLink="false">55f37c46b53c869d</guid>
+      <pubDate>Tue, 08 Dec 2026 01:54:19 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #43337 Account-specific capacity errors across Codex models despite a fully available weekly allowance</title>
+      <link>https://github.com/openai/codex/issues/43337</link>
+      <guid isPermaLink="false">9da30f74b4baa1f6</guid>
+      <pubDate>Tue, 08 Dec 2026 01:18:34 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | Environment - Subscription: ChatGPT Pro 20x - Verified CLI version: codex-cli 0.153.4, bundled with the desktop app - Minimal reproduction platform: macOS, Apple Silicon - Models: gpt-6-astra, gpt-5.6-luna, both at low reasoning - Latest verified reproduction: September 7, 2026, approximately 10:58–10:59 UTC+8 Problem One of my Pro 20x accounts repeatedly receives: A second ac…</description>
+    </item>
+    <item>
+      <title>[claude-code,gemini][V2EX · 分享创造] 嫌调 API 跑 Agent 太烧钱？我做了个 AI 堡垒机 WingGate，把服务器、Chrome 和手机用 MCP 接进了 Gemini 网页版</title>
+      <link>https://www.v2ex.com/t/1262936</link>
+      <guid isPermaLink="false">da8acd4e4bd1b671</guid>
+      <pubDate>Tue, 08 Dec 2026 01:09:18 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | 平时用 Claude Code、Cursor 按 Token 调 API 跑 Agent，花销确实不小；反观手里开的 Gemini 网页版会员，额度给得很宽裕，日常只是聊聊天、中强度使用根本用不完。 这个项目叫 WingGate（ https://winggate.wweir.fun ），前前后后打磨了半年多。最初是想做一个面向个人和小团队的 AI 原生堡垒机，把分散在各处的服务器、NAS 和本地设备收口到同一个受控网关里。最近自己日常用下来已经比较顺手，通过 MCP 接进 Gemini 网页版后，相当于直接把闲置的网页版额度变成了顺手的运维和自动化入口，发出来和大家交流一下。 接进 Gemini 网页版后能做什么 - Linux 服务器与代码库：执行受控的 shell 和类型化文件检索（find / grep / read / edit），查线上…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66251 Pro 500: &quot;Selected model is at capacity&quot; across 3 models with 307–373 s retry delays on Windows</title>
+      <link>https://github.com/openai/codex/issues/66251</link>
+      <guid isPermaLink="false">425caebff9b9fd9e</guid>
+      <pubDate>Tue, 08 Dec 2026 00:56:41 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? codex-cli 0.174.0 What subscription do you have? PRO 500 What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex is effectively unusable, with individual tool calls and responses taking 30–60 minutes. On December 7, the Codex client logged 21 capacity rejecti…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65768 Recurring cybersecurity false positives block legitimate software development in Codex App – ChatGPT Plus / Windows / Daybreak ineligible</title>
+      <link>https://github.com/openai/codex/issues/65768</link>
+      <guid isPermaLink="false">40a013098d84368d</guid>
+      <pubDate>Tue, 08 Dec 2026 00:43:14 +0000</pubDate>
+      <description>分类: subscription | 严重度: medium | What version of the Codex App are you using (From “About Codex” dialog)? Powered by Codex &amp; OWL Versão 26.1123.101703 Lançado em Dec 2, 2026 What subscription do you have? ChatGPT Plus – Paid subscription What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? I am a paying ChatGPT Plus subscriber and the director of a technology and bu…</description>
+    </item>
     <item>
       <title>[claude-code][V2EX · 推广] [自搭] 自搭自用中转站推荐 saveapi.cc Deepseek 5 折 GPT 3 折</title>
       <link>https://www.v2ex.com/t/1262929</link>
@@ -26,13 +61,6 @@
       <guid isPermaLink="false">e210326f5de2300c</guid>
       <pubDate>Mon, 07 Dec 2026 23:47:26 +0000</pubDate>
       <description>分类: reset,quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Astra What subscription do you have? Business What platform is your computer? MAC OS What issue are you seeing? Hello OpenAI Support, I am a ChatGPT Business customer and have been purchasing additional workspace credits regularly to support my company&#x27;s operations through ChatGPT Work and Codex. I have g…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66251 Pro 500: &quot;Selected model is at capacity&quot; across 3 models with 307–373 s retry delays on Windows</title>
-      <link>https://github.com/openai/codex/issues/66251</link>
-      <guid isPermaLink="false">425caebff9b9fd9e</guid>
-      <pubDate>Mon, 07 Dec 2026 23:43:23 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? codex-cli 0.174.0 What subscription do you have? PRO 500 What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Codex is effectively unusable, with individual tool calls and responses taking 30–60 minutes. On December 7, the Codex client logged 21 capacity rejecti…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #65743 [macOS] Show the next automatic weekly reset in the Codex usage popover</title>
@@ -397,34 +425,6 @@
       <guid isPermaLink="false">af55ebd1697a0059</guid>
       <pubDate>Mon, 07 Dec 2026 10:15:40 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | 最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？</description>
-    </item>
-    <item>
-      <title>[claude-code][X.com] It replaced like crazy… I sometimes use Claude to review the output, but I’ll definitely be moving away from my Claude Max subscription once it expires. Pro is more than enough for me now.</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DTkdkMWptcDZ0d1lHWGR0WmNnTUNCdkVPMGI1N0VFRVlsbmZoTEdsemU2enhzWVByeXBLZnh1TWZBUFFhakdfeF90Sm94RFlaaGtoSks5eEpPTE94?oc=5</link>
-      <guid isPermaLink="false">0cbdea04cfa4f56c</guid>
-      <pubDate>Mon, 07 Dec 2026 10:15:24 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | It replaced like crazy… I sometimes use Claude to review the output, but I’ll definitely be moving away from my Claude Max subscription once it expires. Pro is more than enough for me now.</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #81078 [BUG][Billing] Claude Code auto-created an API key + workspace after re-auth, silently routing subscription usage to pay-per-use API; runaway 8h+ session billed $104.25</title>
-      <link>https://github.com/anthropics/claude-code/issues/81078</link>
-      <guid isPermaLink="false">46dc4042974b50fb</guid>
-      <pubDate>Mon, 07 Dec 2026 10:11:39 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | I had been using Claude Code in VS Code authenticated against my Claude Team subscription, and had changed no billing or authentication settings. On 21 July 2026 Claude Code prompted me to re-authenticate. After that: 1. A workspace named &quot;Claude Code&quot; was created automatically in my Console (timestamp 21 Jul 2026, 10:59). I did not create it. 2. An API key was created automat…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #104116 Personal Pro subscription blocked in Claude Code with “organization has disabled Claude subscription access” — affects all projects/sessions, not isolated to one dir</title>
-      <link>https://github.com/anthropics/claude-code/issues/104116</link>
-      <guid isPermaLink="false">41428a59a375f69d</guid>
-      <pubDate>Mon, 07 Dec 2026 10:09:43 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | Claude Code fails on every project and every session with: &quot;Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access&quot; This is not scoped to a single directory or session — it reproduces across every project I open, including both locally on Windows and when connected via Remote-SSH to a sep…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #102989 Expose per-model (scoped weekly) rate-limit windows in the status line and $.session.usage(); put model and reset time in the rate_limit refusal</title>
-      <link>https://github.com/anthropics/claude-code/issues/102989</link>
-      <guid isPermaLink="false">2acc2bbc909e799f</guid>
-      <pubDate>Mon, 07 Dec 2026 10:08:31 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Version: Claude Code 2.1.301, Linux (Omarchy), Max subscription, two logins. What happened A session on Fable 5.1 was refused with: At that moment the status line&#x27;s rate_limits read five_hour.used_percentage 27 and seven_day.used_percentage 60. A watcher script that reads those two windows (to move a session to the other login before a limit is hit) had no way to see the model…</description>
     </item>
   </channel>
 </rss>
