@@ -3,6 +3,7 @@ import {
   MAX_PLAYERS,
   MIN_PLAYERS,
   TARGET_SCORE,
+  cardLabel,
   createMatchState,
   startRound,
   chooseOpeningColor,
@@ -41,7 +42,75 @@ const TYPE_ORDER = { number: 0, skip: 1, reverse: 2, draw2: 3, wild: 4, wild4: 5
 const STORAGE_NAME = 'uno_player_name';
 const STORAGE_AVATAR = 'uno_player_avatar';
 const STORAGE_BROKER = 'uno_custom_broker';
+const STORAGE_BOT_PACE = 'uno_bot_pace';
 const SESSION_PLAYER_ID = 'uno_player_id';
+
+const BOT_PACE_ORDER = ['normal', 'slow', 'fast'];
+const BOT_PACES = {
+  normal: {
+    label: '节奏:标准',
+    name: '标准',
+    roundStartMs: 2200,
+    playMs: 1900,
+    jitterMs: 350,
+    drawnDecisionMs: 1400,
+    impactExtraMs: 850,
+    unoWindowMs: 3200,
+    handoffMs: 650,
+  },
+  slow: {
+    label: '节奏:舒缓',
+    name: '舒缓',
+    roundStartMs: 3000,
+    playMs: 2750,
+    jitterMs: 450,
+    drawnDecisionMs: 1950,
+    impactExtraMs: 1200,
+    unoWindowMs: 3800,
+    handoffMs: 850,
+  },
+  fast: {
+    label: '节奏:偏快',
+    name: '偏快',
+    roundStartMs: 1300,
+    playMs: 1150,
+    jitterMs: 200,
+    drawnDecisionMs: 850,
+    impactExtraMs: 450,
+    unoWindowMs: 2600,
+    handoffMs: 420,
+  },
+};
+
+const IMPACT_EVENT_KINDS = new Set([
+  'skip',
+  'reverse',
+  'draw2',
+  'wild',
+  'wild4',
+  'draw4',
+  'challenge_win',
+  'challenge_fail',
+  'catch',
+]);
+
+const CARD_PLAY_EVENT_KINDS = new Set([
+  'play',
+  'skip',
+  'reverse',
+  'draw2',
+  'wild',
+  'wild4',
+  'round_start',
+]);
+
+const SELF_PENALTY_KINDS = new Set([
+  'skip',
+  'reverse',
+  'draw2',
+  'draw4',
+  'challenge_fail',
+]);
 
 function getOrCreatePlayerId() {
   try {
@@ -88,6 +157,7 @@ const app = {
   myAvatar: loadSaved(STORAGE_AVATAR, AVATARS[Math.floor(Math.random() * AVATARS.length)]),
   homeMode: 'points500',
   customBroker: loadSaved(STORAGE_BROKER, ''),
+  botPace: BOT_PACES[loadSaved(STORAGE_BOT_PACE, 'normal')] ? loadSaved(STORAGE_BOT_PACE, 'normal') : 'normal',
   isSolo: false,
   isHost: false,
   roomCode: '',
@@ -98,7 +168,16 @@ const app = {
   pendingWildCard: null, // Card awaiting color selection
   pendingOpeningWild: false,
   lastEventSeqSeen: 0,
+  justAnimatedEventSeq: 0,
   lastVerdictIdSeen: 0,
+  handoffSettling: false,
+  handoffTimer: null,
+  autoDrawTimer: null,
+  autoDrawScheduledSeq: -1,
+  autoDrawTriggeredSeq: -1,
+  lastDrawWasAuto: false,
+  lastSelfDrawnCardId: null,
+  justScrolledDrawnId: null,
   pendingActions: new Map(), // actionId -> { timer, retries, payload }
   joinTimeout: null,
   heartbeatTimer: null,
@@ -147,6 +226,7 @@ const dom = {
   tableNetDot: $('tableNetDot'),
   tableRoomLabel: $('tableRoomLabel'),
   tableModeLabel: $('tableModeLabel'),
+  botSpeedBtn: $('botSpeedBtn'),
   tableSoundBtn: $('tableSoundBtn'),
   tableRulesBtn: $('tableRulesBtn'),
   opponentsArea: $('opponentsArea'),
@@ -157,6 +237,9 @@ const dom = {
   drawPileBtn: $('drawPileBtn'),
   drawCountTag: $('drawCountTag'),
   discardStack: $('discardStack'),
+  lastActionBar: $('lastActionBar'),
+  lastActionText: $('lastActionText'),
+  historyPopover: $('historyPopover'),
   turnBanner: $('turnBanner'),
   passDrawnBtn: $('passDrawnBtn'),
   unoCallBtn: $('unoCallBtn'),
@@ -170,6 +253,7 @@ const dom = {
   selfScoreText: $('selfScoreText'),
   selfCountText: $('selfCountText'),
   sortHandBtn: $('sortHandBtn'),
+  handScroll: $('handScroll'),
   handTray: $('handTray'),
 
   colorModal: $('colorModal'),
@@ -218,6 +302,28 @@ function showToast(text, variant = '') {
   setTimeout(() => {
     el.remove();
   }, 2600);
+}
+
+function getBotPace() {
+  return BOT_PACES[app.botPace] || BOT_PACES.normal;
+}
+
+function syncBotSpeedButton() {
+  if (!dom.botSpeedBtn) return;
+  dom.botSpeedBtn.textContent = getBotPace().label;
+}
+
+function cycleBotPace() {
+  const idx = BOT_PACE_ORDER.indexOf(app.botPace);
+  app.botPace = BOT_PACE_ORDER[(idx + 1) % BOT_PACE_ORDER.length];
+  saveValue(STORAGE_BOT_PACE, app.botPace);
+  syncBotSpeedButton();
+  sfx.play('tap');
+  const pace = getBotPace();
+  showToast(`人机出牌节奏已切为${pace.name}`);
+  if (app.isHost && app.hostState) {
+    scheduleBotAutomation();
+  }
 }
 
 function syncSoundButtons() {
@@ -305,6 +411,20 @@ function clearTimers() {
     clearTimeout(app.botCatchTimer);
     app.botCatchTimer = null;
   }
+  if (app.handoffTimer) {
+    clearTimeout(app.handoffTimer);
+    app.handoffTimer = null;
+  }
+  app.handoffSettling = false;
+  if (app.autoDrawTimer) {
+    clearTimeout(app.autoDrawTimer);
+    app.autoDrawTimer = null;
+  }
+  app.autoDrawScheduledSeq = -1;
+  app.autoDrawTriggeredSeq = -1;
+  app.lastDrawWasAuto = false;
+  app.lastSelfDrawnCardId = null;
+  app.justScrolledDrawnId = null;
   for (const pending of app.pendingActions.values()) {
     clearTimeout(pending.timer);
   }
@@ -328,6 +448,7 @@ function leaveCurrentRoom(silent = false) {
   app.pendingWildCard = null;
   app.pendingOpeningWild = false;
   app.lastEventSeqSeen = 0;
+  app.justAnimatedEventSeq = 0;
   app.lastVerdictIdSeen = 0;
 
   dom.colorModal.classList.add('hidden');
@@ -335,6 +456,7 @@ function leaveCurrentRoom(silent = false) {
   dom.verdictModal.classList.add('hidden');
   dom.resultModal.classList.add('hidden');
   dom.tableEmojiBar.classList.add('hidden');
+  dom.historyPopover.classList.add('hidden');
 
   updateUrlRoom('');
   switchScreen('home');
@@ -586,7 +708,22 @@ function scheduleBotAutomation() {
   const active = st.players[st.currentPlayerIndex];
   if (!active || !active.isBot) return;
 
-  const baseDelay = hasVulnerable ? 3000 : st.phase === 'DRAWN_DECISION' ? 750 : 950;
+  const pace = getBotPace();
+  const lastKind = st.lastEvent?.kind;
+  const isOpening = Boolean(st.lastEvent?.isOpening) || lastKind === 'round_start';
+  let baseDelay;
+  if (isOpening) {
+    baseDelay = pace.roundStartMs;
+  } else if (hasVulnerable) {
+    baseDelay = pace.unoWindowMs;
+  } else if (st.phase === 'DRAWN_DECISION') {
+    baseDelay = pace.drawnDecisionMs;
+  } else {
+    const jitter = Math.floor(Math.random() * pace.jitterMs);
+    const impactExtra = IMPACT_EVENT_KINDS.has(lastKind) ? pace.impactExtraMs : 0;
+    baseDelay = pace.playMs + jitter + impactExtra;
+  }
+
   const expectedSeq = st.seq;
   app.botTimer = setTimeout(() => {
     if (!app.hostState || app.hostState.seq !== expectedSeq) return;
@@ -935,22 +1072,75 @@ function hostReturnToLobby() {
 function applyViewState(state) {
   app.viewState = state;
 
+  const ev = state.lastEvent;
+  const isNewEvent = Boolean(ev && ev.seq > app.lastEventSeqSeen);
+
   // Trigger audio feedback and key toasts for fresh game events
-  if (state.lastEvent && state.lastEvent.seq > app.lastEventSeqSeen) {
-    app.lastEventSeqSeen = state.lastEvent.seq;
-    sfx.play(state.lastEvent.kind);
-    if (state.lastEvent.kind === 'uno') {
-      showToast(state.lastEvent.text, 'uno');
-    } else if (state.lastEvent.kind === 'catch') {
-      showToast(state.lastEvent.text, 'error');
+  if (isNewEvent) {
+    app.lastEventSeqSeen = ev.seq;
+    sfx.play(ev.kind);
+    if (ev.kind === 'uno') {
+      showToast(ev.text, 'uno');
+    } else if (ev.kind === 'catch') {
+      showToast(ev.text, 'error');
+    } else if (ev.targetId === app.myId && SELF_PENALTY_KINDS.has(ev.kind)) {
+      showToast(ev.text, 'uno');
+    } else if (ev.kind === 'draw' && ev.drawerId === app.myId) {
+      const me = state.players.find((p) => p.id === app.myId);
+      const drawnCard = me && me.hand && me.hand.length > 0 ? me.hand[me.hand.length - 1] : null;
+      app.lastSelfDrawnCardId = drawnCard ? drawnCard.id : null;
+      const prefix = app.lastDrawWasAuto ? '无牌可出，已自动摸到' : '已摸到';
+      app.lastDrawWasAuto = false;
+      if (drawnCard) {
+        if (ev.playable) {
+          showToast(`${prefix}${cardLabel(drawnCard)}，可立即打出`, 'success');
+        } else {
+          showToast(`${prefix}${cardLabel(drawnCard)}，无法打出`);
+        }
+      }
+    }
+
+    if (ev.kind !== 'draw' && ev.kind !== 'uno') {
+      app.lastSelfDrawnCardId = null;
+      app.justScrolledDrawnId = null;
+    }
+
+    // Add a brief settle beat when an opponent's move hands the turn back to you
+    const myIndex = state.players.findIndex((p) => p.id === app.myId);
+    const isNowMyPlay = myIndex === state.currentPlayerIndex && state.phase === 'PLAYING';
+    const cameFromOpponent = Boolean(ev.actorId && ev.actorId !== app.myId);
+
+    if (app.handoffTimer) {
+      clearTimeout(app.handoffTimer);
+      app.handoffTimer = null;
+    }
+
+    if (isNowMyPlay && cameFromOpponent) {
+      const pace = getBotPace();
+      const targetSeq = state.seq;
+      app.handoffSettling = true;
+      app.handoffTimer = setTimeout(() => {
+        app.handoffTimer = null;
+        if (!app.handoffSettling) return;
+        app.handoffSettling = false;
+        if (app.viewState && app.viewState.seq === targetSeq && app.viewState.phase === 'PLAYING') {
+          sfx.play('your_turn');
+          renderTable(app.viewState);
+        }
+      }, pace.handoffMs);
+    } else {
+      app.handoffSettling = false;
     }
   }
 
   if (state.phase === 'LOBBY') {
+    app.handoffSettling = false;
+    cancelAutoDraw();
     dom.colorModal.classList.add('hidden');
     dom.wild4Modal.classList.add('hidden');
     dom.verdictModal.classList.add('hidden');
     dom.resultModal.classList.add('hidden');
+    dom.historyPopover.classList.add('hidden');
     switchScreen('lobby');
     renderLobby(state);
     return;
@@ -958,6 +1148,66 @@ function applyViewState(state) {
 
   switchScreen('table');
   renderTable(state);
+  scheduleAutoDraw(state);
+}
+
+function cancelAutoDraw() {
+  if (app.autoDrawTimer) {
+    clearTimeout(app.autoDrawTimer);
+    app.autoDrawTimer = null;
+  }
+  app.autoDrawScheduledSeq = -1;
+}
+
+function scheduleAutoDraw(state) {
+  if (!state || state.phase !== 'PLAYING') {
+    cancelAutoDraw();
+    return;
+  }
+  const myIndex = state.players.findIndex((p) => p.id === app.myId);
+  if (myIndex === -1 || myIndex !== state.currentPlayerIndex) {
+    cancelAutoDraw();
+    return;
+  }
+  const checkState = { ...state, discardPile: state.discardTop || [] };
+  const playable = getPlayableCards(checkState, myIndex);
+  if (playable.length > 0 || app.autoDrawTriggeredSeq === state.seq) {
+    cancelAutoDraw();
+    return;
+  }
+  if (app.autoDrawTimer && app.autoDrawScheduledSeq === state.seq) {
+    return;
+  }
+
+  cancelAutoDraw();
+  const lastKind = state.lastEvent?.kind;
+  const isOpening = Boolean(state.lastEvent?.isOpening) || lastKind === 'round_start';
+  let delayMs;
+  if (state.unoVulnerablePlayerId) {
+    delayMs = 2600;
+  } else if (isOpening) {
+    delayMs = 1400;
+  } else {
+    delayMs = (app.handoffSettling ? getBotPace().handoffMs : 0) + 850;
+  }
+
+  const targetSeq = state.seq;
+  app.autoDrawScheduledSeq = targetSeq;
+  app.autoDrawTimer = setTimeout(() => {
+    app.autoDrawTimer = null;
+    app.autoDrawScheduledSeq = -1;
+    if (!app.viewState || app.viewState.seq !== targetSeq || app.viewState.phase !== 'PLAYING') {
+      return;
+    }
+    const idx = app.viewState.players.findIndex((p) => p.id === app.myId);
+    if (idx === -1 || idx !== app.viewState.currentPlayerIndex) return;
+    const cs = { ...app.viewState, discardPile: app.viewState.discardTop || [] };
+    if (getPlayableCards(cs, idx).length > 0) return;
+
+    app.autoDrawTriggeredSeq = targetSeq;
+    app.lastDrawWasAuto = true;
+    dispatchPlayerAction('DRAW_CARD');
+  }, delayMs);
 }
 
 function renderLobby(state) {
@@ -1035,11 +1285,15 @@ function renderTable(state) {
   const myIndex = state.players.findIndex((p) => p.id === app.myId);
   const me = state.players[myIndex];
   const isMyTurn = myIndex === state.currentPlayerIndex;
+  const isMyTurnInteractive = isMyTurn && !app.handoffSettling;
   const checkState = { ...state, discardPile: state.discardTop || [] };
+  const lastEv = state.lastEvent || null;
 
   // HUD
-  const modeSuffix = state.mode === 'single' ? '单局' : `${TARGET_SCORE}分制`;
-  dom.tableModeLabel.textContent = `第 ${state.roundNumber} 局 ${modeSuffix}`;
+  dom.tableModeLabel.textContent = `第${state.roundNumber}局`;
+  const hasBots = state.players.some((p) => p.isBot);
+  dom.botSpeedBtn.classList.toggle('hidden', !(app.isHost && hasBots));
+  syncBotSpeedButton();
 
   // Opponents arranged in clockwise seating order after me
   dom.opponentsArea.innerHTML = '';
@@ -1057,6 +1311,15 @@ function renderTable(state) {
         ? `<span class="opp-uno-pill${isVuln ? ' danger' : ''}">${isVuln ? '未喊!' : 'UNO'}</span>`
         : '';
 
+    let actionPillHtml = '';
+    if (isActive) {
+      actionPillHtml = `<span class="opp-action-pill thinking">${p.isBot ? '思考中...' : '出牌中...'}</span>`;
+    } else if (lastEv && lastEv.targetId === p.id && lastEv.targetTag) {
+      actionPillHtml = `<span class="opp-action-pill hit">${escapeHtml(lastEv.targetTag)}</span>`;
+    } else if (lastEv && lastEv.actorId === p.id && lastEv.actorTag) {
+      actionPillHtml = `<span class="opp-action-pill acted">${escapeHtml(lastEv.actorTag)}</span>`;
+    }
+
     seat.innerHTML = `
       <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
       ${unoBadgeHtml}
@@ -1066,6 +1329,7 @@ function renderTable(state) {
         <div class="opp-score">${p.score} 分</div>
       </div>
       <div class="opp-cards-badge" aria-label="剩余 ${count} 张">${count}</div>
+      ${actionPillHtml}
     `;
     seat.querySelector('.opp-name').textContent = p.name;
     dom.opponentsArea.appendChild(seat);
@@ -1082,7 +1346,7 @@ function renderTable(state) {
 
   // Draw Pile
   const playableCards = me ? getPlayableCards(checkState, myIndex) : [];
-  const canDraw = isMyTurn && state.phase === 'PLAYING';
+  const canDraw = isMyTurnInteractive && state.phase === 'PLAYING';
   dom.drawPileBtn.disabled = !canDraw;
   dom.drawPileBtn.classList.toggle('must-draw', canDraw && playableCards.length === 0);
   dom.drawCountTag.textContent = `摸牌 ${state.drawPileCount}`;
@@ -1090,23 +1354,62 @@ function renderTable(state) {
   // Discard Pile stack
   dom.discardStack.innerHTML = '';
   const topStack = state.discardTop || [];
+  const shouldAnimateTop = Boolean(
+    lastEv &&
+    lastEv.seq !== app.justAnimatedEventSeq &&
+    CARD_PLAY_EVENT_KINDS.has(lastEv.kind)
+  );
+  if (shouldAnimateTop && lastEv) {
+    app.justAnimatedEventSeq = lastEv.seq;
+  }
   topStack.forEach((card, i) => {
     const el = createCardElement(card, 'card-md');
     const isLatest = i === topStack.length - 1;
     const angle = isLatest ? Math.round(hashAngle(card.id) * 0.5) : hashAngle(card.id);
     const shiftX = (i - (topStack.length - 1)) * 2;
-    el.style.transform = `translate(${shiftX}px, 0) rotate(${angle}deg)`;
+    el.style.setProperty('--card-x', `${shiftX}px`);
+    el.style.setProperty('--card-rot', `${angle}deg`);
+    if (isLatest && shouldAnimateTop) {
+      el.classList.add('card-landing');
+    }
     dom.discardStack.appendChild(el);
   });
 
+  // Persistent recent action feed & history popover (never overwritten by your-turn prompt)
+  dom.lastActionText.textContent = lastEv?.text || state.statusText || '准备发牌';
+  const logs = (state.recentLogs || []).slice().reverse();
+  if (logs.length === 0) {
+    dom.historyPopover.innerHTML = `<div class="history-title">本局出牌记录</div><div class="history-item">暂无记录</div>`;
+  } else {
+    dom.historyPopover.innerHTML =
+      `<div class="history-title">最近 ${logs.length} 步出牌记录</div>` +
+      logs
+        .map(
+          (entry, idx) =>
+            `<div class="history-item${idx === 0 ? ' latest' : ''}">${idx === 0 ? '最新：' : ''}${escapeHtml(entry.text)}</div>`
+        )
+        .join('');
+  }
+
   // Turn Banner & Action Buttons
   const activePlayer = state.players[state.currentPlayerIndex];
-  if (isMyTurn && state.phase === 'PLAYING') {
-    dom.turnBanner.textContent =
-      playableCards.length > 0 ? '轮到你出牌，点击高亮手牌' : '无牌可出，请点摸牌堆摸 1 张';
+  if (isMyTurn && state.phase === 'PLAYING' && playableCards.length === 0) {
+    if (state.unoVulnerablePlayerId && state.unoVulnerablePlayerId !== app.myId) {
+      dom.turnBanner.textContent = '无牌可出，可先点抓漏，即将自动摸牌...';
+    } else if (app.handoffSettling) {
+      dom.turnBanner.textContent = '对手已出牌，无牌可出即将自动摸牌...';
+    } else {
+      dom.turnBanner.textContent = '无牌可出，正在为你自动摸牌...';
+    }
+    dom.turnBanner.classList.remove('my-turn');
+  } else if (isMyTurn && state.phase === 'PLAYING' && app.handoffSettling) {
+    dom.turnBanner.textContent = '对手已出牌，即将轮到你...';
+    dom.turnBanner.classList.remove('my-turn');
+  } else if (isMyTurn && state.phase === 'PLAYING') {
+    dom.turnBanner.textContent = '轮到你出牌，点击高亮手牌';
     dom.turnBanner.classList.add('my-turn');
   } else if (isMyTurn && state.phase === 'DRAWN_DECISION') {
-    dom.turnBanner.textContent = '摸到的牌符合条件，可立即打出或结束回合';
+    dom.turnBanner.textContent = '已摸到可出牌，点击高亮新牌打出或结束回合';
     dom.turnBanner.classList.add('my-turn');
   } else if (isMyTurn && state.phase === 'OPENING_WILD_COLOR') {
     dom.turnBanner.textContent = '开局翻出变色牌，请选择起始颜色';
@@ -1114,9 +1417,13 @@ function renderTable(state) {
   } else if (isMyTurn && state.phase === 'WILD4_CHALLENGE') {
     dom.turnBanner.textContent = '对手打出王牌 +4，请选择是否质疑';
     dom.turnBanner.classList.add('my-turn');
+  } else if (activePlayer) {
+    dom.turnBanner.textContent = activePlayer.isBot
+      ? `轮到 ${activePlayer.name} 思考出牌...`
+      : `等待 ${activePlayer.name} 行动`;
+    dom.turnBanner.classList.remove('my-turn');
   } else {
-    dom.turnBanner.textContent =
-      state.statusText || (activePlayer ? `等待 ${activePlayer.name} 行动` : '');
+    dom.turnBanner.textContent = state.statusText || '';
     dom.turnBanner.classList.remove('my-turn');
   }
 
@@ -1157,27 +1464,47 @@ function renderTable(state) {
     dom.handTray.innerHTML = '';
     dom.handTray.style.setProperty('--overlap', `${overlap}px`);
 
+    let drawnBtnToScroll = null;
     ordered.forEach((card) => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      const playable = canPlayCard(checkState, myIndex, card);
+      const playable = isMyTurnInteractive && canPlayCard(checkState, myIndex, card);
       const isDrawn = state.phase === 'DRAWN_DECISION' && card.id === state.drawnCardId;
+      const isJustDrawn = Boolean(app.lastSelfDrawnCardId && card.id === app.lastSelfDrawnCardId);
       let cls = 'hand-card-btn';
-      if (isMyTurn && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION')) {
+      if (isMyTurnInteractive && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION')) {
         cls += playable ? ' playable' : ' dimmed';
       } else {
         cls += ' waiting';
       }
       if (isDrawn) cls += ' drawn-highlight';
+      if (isJustDrawn) cls += ' just-drawn';
       btn.className = cls;
       btn.disabled = !playable;
       btn.setAttribute('aria-label', `${COLOR_LABELS[card.color]} ${card.value ?? card.type}`);
       btn.appendChild(createCardElement(card, 'card-hand'));
+      if (isJustDrawn || isDrawn) {
+        const tag = document.createElement('span');
+        tag.className = 'new-card-tag';
+        tag.textContent = '新摸';
+        btn.appendChild(tag);
+        if (app.justScrolledDrawnId !== card.id) {
+          drawnBtnToScroll = { btn, id: card.id };
+        }
+      }
       if (playable) {
         btn.addEventListener('click', () => handleHandCardClick(card, state, me));
       }
       dom.handTray.appendChild(btn);
     });
+
+    if (drawnBtnToScroll && dom.handScroll) {
+      app.justScrolledDrawnId = drawnBtnToScroll.id;
+      const targetBtn = drawnBtnToScroll.btn;
+      requestAnimationFrame(() => {
+        targetBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+    }
   }
 
   // Opening Wild Color Picker Modal
@@ -1233,6 +1560,7 @@ function renderTable(state) {
 }
 
 function handleHandCardClick(card, state, me) {
+  dom.historyPopover.classList.add('hidden');
   const isLastCard = me.hand.length === 1;
   if (card.color === 'wild' && !isLastCard) {
     app.pendingWildCard = card;
@@ -1317,6 +1645,7 @@ function init() {
   dom.nicknameInput.value = app.myName;
   dom.customBrokerInput.value = app.customBroker;
   syncSoundButtons();
+  syncBotSpeedButton();
 
   // Render avatar buttons
   dom.avatarPicker.innerHTML = '';
@@ -1381,7 +1710,35 @@ function init() {
     }
   });
   dom.drawPileBtn.addEventListener('click', () => {
+    dom.historyPopover.classList.add('hidden');
+    cancelAutoDraw();
+    if (app.viewState) {
+      app.autoDrawTriggeredSeq = app.viewState.seq;
+    }
+    app.lastDrawWasAuto = false;
     dispatchPlayerAction('DRAW_CARD');
+  });
+  dom.botSpeedBtn.addEventListener('click', cycleBotPace);
+  dom.lastActionBar.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dom.historyPopover.classList.toggle('hidden');
+    dom.tableEmojiBar.classList.add('hidden');
+  });
+  document.addEventListener('click', (e) => {
+    if (
+      !dom.historyPopover.classList.contains('hidden') &&
+      !dom.historyPopover.contains(e.target) &&
+      e.target !== dom.lastActionBar
+    ) {
+      dom.historyPopover.classList.add('hidden');
+    }
+    if (
+      !dom.tableEmojiBar.classList.contains('hidden') &&
+      !dom.tableEmojiBar.contains(e.target) &&
+      e.target !== dom.tableEmojiToggleBtn
+    ) {
+      dom.tableEmojiBar.classList.add('hidden');
+    }
   });
   dom.passDrawnBtn.addEventListener('click', () => {
     dispatchPlayerAction('PASS_DRAWN');

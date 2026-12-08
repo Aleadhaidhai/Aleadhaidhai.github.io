@@ -117,6 +117,10 @@ class SoundFX {
         this._tone(494, 0.07, { delay: 0.06, volume: 0.06 });
         this._tone(587, 0.12, { delay: 0.12, volume: 0.07 });
         break;
+      case 'your_turn':
+        this._tone(587, 0.07, { type: 'sine', volume: 0.055 });
+        this._tone(784, 0.11, { type: 'sine', delay: 0.07, volume: 0.055 });
+        break;
       case 'win':
         this._tone(523, 0.12, { delay: 0, volume: 0.09 });
         this._tone(659, 0.12, { delay: 0.1, volume: 0.09 });

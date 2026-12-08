@@ -113,6 +113,7 @@ export function createMatchState({ roomCode, hostId, mode = 'points500', players
     matchWinnerId: null,
     statusText: '等待玩家加入房间',
     lastEvent: { seq: 0, kind: 'init', text: '房间已创建' },
+    recentLogs: [],
     players: players.map((p) => ({
       id: p.id,
       name: p.name,
@@ -131,6 +132,19 @@ export function createMatchState({ roomCode, hostId, mode = 'points500', players
 function recordEvent(state, kind, text, extra = {}) {
   const nextSeq = (state.lastEvent?.seq || 0) + 1;
   state.lastEvent = { seq: nextSeq, kind, text, ts: Date.now(), ...extra };
+  if (!Array.isArray(state.recentLogs)) state.recentLogs = [];
+  state.recentLogs.push({
+    seq: nextSeq,
+    kind,
+    text,
+    actorId: extra.actorId || null,
+    actorTag: extra.actorTag || '',
+    targetId: extra.targetId || null,
+    targetTag: extra.targetTag || '',
+  });
+  if (state.recentLogs.length > 8) {
+    state.recentLogs.shift();
+  }
   state.statusText = text;
   state.seq += 1;
 }
@@ -237,6 +251,7 @@ export function startRound(state, rng = Math.random, options = {}) {
   state.lastChallengeResult = null;
   state.roundSummary = null;
   state.matchWinnerId = null;
+  state.recentLogs = [];
 
   const deck = options.fixedDeck ? [...options.fixedDeck] : shuffle(createClassicDeck(), rng);
   state.drawPile = deck;
@@ -289,7 +304,8 @@ export function startRound(state, rng = Math.random, options = {}) {
     recordEvent(
       state,
       'skip',
-      `第 ${state.roundNumber} 局翻出${cardLabel(top)}，${firstPlayer.name} 跳过，轮到 ${starter.name}`
+      `第 ${state.roundNumber} 局翻出${cardLabel(top)}，${firstPlayer.name} 跳过，轮到 ${starter.name}`,
+      { isOpening: true, targetId: firstPlayer.id, targetTag: '开局跳过' }
     );
   } else if (top.type === 'reverse') {
     state.currentColor = top.color;
@@ -299,7 +315,8 @@ export function startRound(state, rng = Math.random, options = {}) {
       recordEvent(
         state,
         'reverse',
-        `第 ${state.roundNumber} 局翻出${cardLabel(top)}，两人局等同跳过，由 ${dealerPlayer.name} 先出`
+        `第 ${state.roundNumber} 局翻出${cardLabel(top)}，两人局等同跳过，由 ${dealerPlayer.name} 先出`,
+        { isOpening: true, targetId: firstPlayer.id, targetTag: '开局跳过' }
       );
     } else {
       state.direction = -1;
@@ -307,7 +324,8 @@ export function startRound(state, rng = Math.random, options = {}) {
       recordEvent(
         state,
         'reverse',
-        `第 ${state.roundNumber} 局翻出${cardLabel(top)}，改为逆时针，由 ${dealerPlayer.name} 先出`
+        `第 ${state.roundNumber} 局翻出${cardLabel(top)}，改为逆时针，由 ${dealerPlayer.name} 先出`,
+        { isOpening: true }
       );
     }
   } else if (top.type === 'draw2') {
@@ -319,7 +337,8 @@ export function startRound(state, rng = Math.random, options = {}) {
     recordEvent(
       state,
       'draw2',
-      `第 ${state.roundNumber} 局翻出${cardLabel(top)}，${firstPlayer.name} 罚摸 2 张并跳过，轮到 ${starter.name}`
+      `第 ${state.roundNumber} 局翻出${cardLabel(top)}，${firstPlayer.name} 罚摸 2 张并跳过，轮到 ${starter.name}`,
+      { isOpening: true, targetId: firstPlayer.id, targetTag: '开局 +2' }
     );
   } else {
     state.currentColor = top.color;
@@ -328,7 +347,8 @@ export function startRound(state, rng = Math.random, options = {}) {
     recordEvent(
       state,
       'round_start',
-      `第 ${state.roundNumber} 局开始，起始牌 ${cardLabel(top)}，轮到 ${firstPlayer.name}`
+      `第 ${state.roundNumber} 局开始，起始牌 ${cardLabel(top)}，轮到 ${firstPlayer.name}`,
+      { isOpening: true }
     );
   }
 
@@ -348,7 +368,10 @@ export function chooseOpeningColor(state, playerId, color) {
   }
   state.currentColor = color;
   state.phase = 'PLAYING';
-  recordEvent(state, 'wild', `${active.name} 指定起始颜色为${COLOR_LABELS[color]}，继续出牌`);
+  recordEvent(state, 'wild', `${active.name} 指定起始颜色为${COLOR_LABELS[color]}，继续出牌`, {
+    actorId: active.id,
+    actorTag: `选${COLOR_LABELS[color]}`,
+  });
   return { ok: true, state, event: state.lastEvent };
 }
 
@@ -475,7 +498,10 @@ export function playCard(
   if (card.type === 'number') {
     state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, n, 1);
     state.phase = 'PLAYING';
-    recordEvent(state, 'play', `${player.name} 打出${cardLabel(card)}${unoSuffix}`);
+    recordEvent(state, 'play', `${player.name} 打出${cardLabel(card)}${unoSuffix}`, {
+      actorId: player.id,
+      actorTag: `出 ${cardLabel(card)}`,
+    });
   } else if (card.type === 'skip') {
     const skipped = state.players[nextPlayerIndex(pIdx, state.direction, n, 1)];
     state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, n, 2);
@@ -483,7 +509,13 @@ export function playCard(
     recordEvent(
       state,
       'skip',
-      `${player.name} 打出${cardLabel(card)}${unoSuffix}，${skipped.name} 跳过回合`
+      `${player.name} 打出${cardLabel(card)}${unoSuffix}，${skipped.name} 跳过回合`,
+      {
+        actorId: player.id,
+        actorTag: `出 ${cardLabel(card)}`,
+        targetId: skipped.id,
+        targetTag: '被跳过',
+      }
     );
   } else if (card.type === 'reverse') {
     if (n === 2) {
@@ -493,7 +525,13 @@ export function playCard(
       recordEvent(
         state,
         'reverse',
-        `${player.name} 打出${cardLabel(card)}${unoSuffix}，${skipped.name} 跳过回合`
+        `${player.name} 打出${cardLabel(card)}${unoSuffix}，${skipped.name} 跳过回合`,
+        {
+          actorId: player.id,
+          actorTag: '反转跳过',
+          targetId: skipped.id,
+          targetTag: '被跳过',
+        }
       );
     } else {
       state.direction *= -1;
@@ -503,7 +541,11 @@ export function playCard(
       recordEvent(
         state,
         'reverse',
-        `${player.name} 打出${cardLabel(card)}${unoSuffix}，改为${dirText}`
+        `${player.name} 打出${cardLabel(card)}${unoSuffix}，改为${dirText}`,
+        {
+          actorId: player.id,
+          actorTag: state.direction === 1 ? '反转 ↻' : '反转 ↺',
+        }
       );
     }
   } else if (card.type === 'draw2') {
@@ -515,7 +557,13 @@ export function playCard(
     recordEvent(
       state,
       'draw2',
-      `${player.name} 打出${cardLabel(card)}${unoSuffix}，${victim.name} 罚摸 ${drawn.length} 张并跳过`
+      `${player.name} 打出${cardLabel(card)}${unoSuffix}，${victim.name} 罚摸 ${drawn.length} 张并跳过`,
+      {
+        actorId: player.id,
+        actorTag: `出 ${cardLabel(card)}`,
+        targetId: victim.id,
+        targetTag: `罚摸 +${drawn.length}`,
+      }
     );
   } else if (card.type === 'wild') {
     state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, n, 1);
@@ -523,7 +571,11 @@ export function playCard(
     recordEvent(
       state,
       'wild',
-      `${player.name} 打出变色牌，改为${COLOR_LABELS[resolvedColor]}${unoSuffix}`
+      `${player.name} 打出变色牌，改为${COLOR_LABELS[resolvedColor]}${unoSuffix}`,
+      {
+        actorId: player.id,
+        actorTag: `变${COLOR_LABELS[resolvedColor]}`,
+      }
     );
   } else if (card.type === 'wild4') {
     const victimIdx = nextPlayerIndex(pIdx, state.direction, n, 1);
@@ -545,7 +597,13 @@ export function playCard(
     recordEvent(
       state,
       'wild4',
-      `${player.name} 打出王牌 +4 指定${COLOR_LABELS[resolvedColor]}${unoSuffix}，等待 ${victim.name} 选择是否质疑`
+      `${player.name} 打出王牌 +4 指定${COLOR_LABELS[resolvedColor]}${unoSuffix}，等待 ${victim.name} 选择是否质疑`,
+      {
+        actorId: player.id,
+        actorTag: `+4 变${COLOR_LABELS[resolvedColor]}`,
+        targetId: victim.id,
+        targetTag: '被 +4',
+      }
     );
   }
 
@@ -588,7 +646,13 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     recordEvent(
       state,
       'draw4',
-      `${victim.name} 接受罚摸 ${drawn.length} 张并跳过回合`
+      `${victim.name} 接受罚摸 ${drawn.length} 张并跳过回合`,
+      {
+        actorId: victim.id,
+        actorTag: `摸 ${drawn.length} 张`,
+        targetId: victim.id,
+        targetTag: `罚摸 +${drawn.length}`,
+      }
     );
     return { ok: true, state, event: state.lastEvent };
   }
@@ -612,7 +676,13 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     recordEvent(
       state,
       'challenge_win',
-      `${victim.name} 质疑成功，${source.name} 手中有${COLOR_LABELS[pending.previousColor]}牌，改罚摸 ${drawn.length} 张`
+      `${victim.name} 质疑成功，${source.name} 手中有${COLOR_LABELS[pending.previousColor]}牌，改罚摸 ${drawn.length} 张`,
+      {
+        actorId: victim.id,
+        actorTag: '质疑成功',
+        targetId: source.id,
+        targetTag: `偷跑 +${drawn.length}`,
+      }
     );
   } else {
     // Challenge FAILS: +4 was legal -> victim draws 6 and skips turn!
@@ -633,7 +703,13 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     recordEvent(
       state,
       'challenge_fail',
-      `${victim.name} 质疑失败，${source.name} 合法出牌，${victim.name} 罚摸 ${drawn.length} 张并跳过`
+      `${victim.name} 质疑失败，${source.name} 合法出牌，${victim.name} 罚摸 ${drawn.length} 张并跳过`,
+      {
+        actorId: victim.id,
+        actorTag: '质疑失败',
+        targetId: victim.id,
+        targetTag: `罚摸 +${drawn.length}`,
+      }
     );
   }
 
@@ -672,6 +748,8 @@ export function drawCardAction(state, playerId, rng = Math.random) {
     state.phase = 'DRAWN_DECISION';
     state.drawnCardId = card.id;
     recordEvent(state, 'draw', `${player.name} 摸了 1 张牌，可立即打出或结束回合`, {
+      actorId: player.id,
+      actorTag: '摸 1 张',
       drawerId: player.id,
       playable: true,
     });
@@ -680,6 +758,8 @@ export function drawCardAction(state, playerId, rng = Math.random) {
     state.drawnCardId = null;
     state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, state.players.length, 1);
     recordEvent(state, 'draw', `${player.name} 摸了 1 张牌，无法打出并结束回合`, {
+      actorId: player.id,
+      actorTag: '摸牌 过',
       drawerId: player.id,
       playable: false,
     });
@@ -700,7 +780,10 @@ export function passAfterDraw(state, playerId) {
   state.drawnCardId = null;
   state.phase = 'PLAYING';
   state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, state.players.length, 1);
-  recordEvent(state, 'pass', `${player.name} 保留摸到的牌并结束回合`);
+  recordEvent(state, 'pass', `${player.name} 保留摸到的牌并结束回合`, {
+    actorId: player.id,
+    actorTag: '保留 过',
+  });
   return { ok: true, state, event: state.lastEvent };
 }
 
@@ -714,7 +797,11 @@ export function callUno(state, playerId) {
     state.unoVulnerablePlayerId = null;
     player.unoSafe = true;
     player.unoArmed = false;
-    recordEvent(state, 'uno', `${player.name} 喊出了 UNO`, { playerId: player.id });
+    recordEvent(state, 'uno', `${player.name} 喊出了 UNO`, {
+      actorId: player.id,
+      actorTag: '喊 UNO',
+      playerId: player.id,
+    });
     return { ok: true, state, event: state.lastEvent };
   }
 
@@ -728,7 +815,11 @@ export function callUno(state, playerId) {
       return { ok: true, state, event: state.lastEvent };
     }
     player.unoArmed = true;
-    recordEvent(state, 'uno', `${player.name} 预喊了 UNO`, { playerId: player.id });
+    recordEvent(state, 'uno', `${player.name} 预喊了 UNO`, {
+      actorId: player.id,
+      actorTag: '预喊 UNO',
+      playerId: player.id,
+    });
     return { ok: true, state, event: state.lastEvent };
   }
 
@@ -757,7 +848,13 @@ export function catchUno(state, catcherId, rng = Math.random) {
     state,
     'catch',
     `${catcher.name} 抓到 ${target.name} 忘记喊 UNO，罚摸 ${drawn.length} 张`,
-    { catcherId: catcher.id, targetId: target.id }
+    {
+      actorId: catcher.id,
+      actorTag: `抓漏 +${drawn.length}`,
+      catcherId: catcher.id,
+      targetId: target.id,
+      targetTag: `漏喊 +${drawn.length}`,
+    }
   );
   return { ok: true, state, event: state.lastEvent };
 }
@@ -899,6 +996,7 @@ export function sanitizeStateForBroadcast(state) {
     matchWinnerId: state.matchWinnerId,
     statusText: state.statusText,
     lastEvent: state.lastEvent,
+    recentLogs: state.recentLogs || [],
     players: state.players.map((p) => ({
       id: p.id,
       name: p.name,

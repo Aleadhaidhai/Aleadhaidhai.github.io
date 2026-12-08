@@ -191,6 +191,7 @@
         </div>
         <div class="hud-right">
           <span id="tableModeLabel" class="hud-meta">第 1 局</span>
+          <button id="botSpeedBtn" type="button" class="hud-btn hidden" title="切换人机出牌节奏">节奏:标准</button>
           <button id="tableSoundBtn" type="button" class="hud-btn icon-btn" aria-label="切换音效">🔊</button>
           <button id="tableRulesBtn" type="button" class="hud-btn">规则</button>
         </div>
@@ -233,6 +234,11 @@
 
       <!-- Action & Prompt Strip -->
       <section class="action-strip">
+        <button id="lastActionBar" type="button" class="last-action-bar" aria-label="查看最近出牌记录">
+          <span id="lastActionText" class="last-action-text">准备发牌</span>
+          <span class="last-action-more">记录</span>
+        </button>
+        <div id="historyPopover" class="history-popover hidden" role="region" aria-label="本局出牌记录"></div>
         <div id="turnBanner" class="turn-banner">准备发牌</div>
         <div class="action-buttons">
           <button id="passDrawnBtn" type="button" class="btn btn-ink-solid btn-sm hidden">
