@@ -1372,6 +1372,18 @@ body {
   cursor: pointer;
 }
 
+.opp-seat.is-skipped {
+  border-color: #ff922b;
+  background: rgba(44, 24, 14, 0.78);
+  animation: skipSeatShake 0.44s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+.opp-seat.is-one-card.is-skipped {
+  border-color: #ff3b3b;
+  background: var(--seat-bg);
+  animation: skipSeatShake 0.44s cubic-bezier(0.36, 0.07, 0.19, 0.97), oneCardBorderGlow 1.3s ease-in-out 0.44s infinite alternate;
+}
+
 .opp-seat.is-throwing {
   animation: seatThrowPop 0.48s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1408,6 +1420,44 @@ body {
   }
   100% {
     filter: brightness(1);
+  }
+}
+
+@keyframes skipSeatShake {
+  0%,
+  100% {
+    transform: translateY(var(--seat-y, 0px)) translateX(0);
+  }
+  20% {
+    transform: translateY(var(--seat-y, 0px)) translateX(-5px);
+  }
+  40% {
+    transform: translateY(var(--seat-y, 0px)) translateX(5px);
+  }
+  60% {
+    transform: translateY(var(--seat-y, 0px)) translateX(-3.5px);
+  }
+  80% {
+    transform: translateY(var(--seat-y, 0px)) translateX(2.5px);
+  }
+}
+
+@keyframes selfSkipShake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
   }
 }
 
@@ -1682,6 +1732,15 @@ body {
   border: 1.5px solid #ffffff;
 }
 
+.opp-action-pill.is-skip-call {
+  background: linear-gradient(135deg, #ff5a36, #d92626);
+  color: #ffffff;
+  border: 1.5px solid #fff3bf;
+  font-size: 11.5px;
+  padding: 2.5px 9px;
+  box-shadow: 0 0 0 2px rgba(255, 90, 54, 0.32), 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
 @keyframes actionPillIn {
   from {
     opacity: 0;
@@ -1932,6 +1991,21 @@ body {
   fill: #ffd43b;
   stroke: #ffffff;
   stroke-width: 2;
+}
+
+.turn-pointer-group.is-skip-hold .turn-pointer-beam {
+  stroke: rgba(255, 90, 54, 0.78);
+  stroke-dasharray: 7 5;
+}
+
+.turn-pointer-group.is-skip-hold .turn-pointer-tip {
+  fill: #ff5a36;
+  stroke: #fff3bf;
+}
+
+.turn-pointer-group.is-skip-hold .turn-pointer-pivot {
+  fill: #ff5a36;
+  stroke: #fff3bf;
 }
 
 .turn-compass.reverse-flash .turn-compass-svg {
@@ -2292,6 +2366,12 @@ body {
   color: var(--ink);
 }
 
+.turn-banner.skip-announcing {
+  background: rgba(66, 26, 10, 0.9);
+  border-color: #ff922b;
+  color: #ffe8cc;
+}
+
 .action-buttons {
   display: flex;
   align-items: center;
@@ -2401,6 +2481,36 @@ body {
   border-color: #ff3b3b;
   box-shadow: 0 0 0 2px #ff3b3b, 0 0 0 6px rgba(255, 59, 59, 0.46), 0 8px 20px rgba(0, 0, 0, 0.44);
   animation: oneCardActiveBorderGlow 1.3s ease-in-out infinite alternate;
+}
+
+.self-bar.is-skipped {
+  border-color: #ff922b;
+  background: rgba(44, 24, 14, 0.78);
+  animation: selfSkipShake 0.44s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+.self-bar.is-one-card.is-skipped {
+  border-color: #ff3b3b;
+  animation: selfSkipShake 0.44s cubic-bezier(0.36, 0.07, 0.19, 0.97), oneCardBorderGlow 1.3s ease-in-out 0.44s infinite alternate;
+}
+
+.self-skip-tag {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2.5px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 900;
+  line-height: 1.25;
+  white-space: nowrap;
+  z-index: 9;
+  background: linear-gradient(135deg, #ff5a36, #d92626);
+  color: #ffffff;
+  border: 1.5px solid #fff3bf;
+  box-shadow: 0 0 0 2px rgba(255, 90, 54, 0.32), 0 4px 10px rgba(0, 0, 0, 0.5);
+  animation: actionPillIn 0.2s ease-out;
 }
 
 .self-identity {
