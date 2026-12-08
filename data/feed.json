@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T04:37:44Z",
+  "generated_at": "2026-12-08T05:40:18Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 110,
+    "last_24h": 106,
     "by_product": {
       "claude-code": 136,
-      "codex": 165,
-      "gemini": 58
+      "codex": 166,
+      "gemini": 59
     },
     "by_source": {
       "x": 32,
-      "github": 201,
+      "github": 200,
       "status": 0,
       "hn": 0,
-      "v2ex": 79,
+      "v2ex": 80,
       "news": 8
     },
     "by_category": {
       "reset": 37,
-      "quota": 213,
-      "subscription": 200,
-      "billing": 49,
+      "quota": 214,
+      "subscription": 199,
+      "billing": 50,
       "account": 19
     },
     "by_severity": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-08T04:37:38Z",
+      "updated_at": "2026-12-08T05:40:11Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 56,
+      "count": 55,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 33,
+      "count": 31,
       "errors": []
     },
     "official_status": {
@@ -94,16 +94,123 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 8,
+      "count": 7,
       "errors": []
     },
     "tech_news": {
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "dae3adcf79ab7bc0",
+      "title": "#60379 Intermittent zero cached_tokens on a persistent Codex WebSocket with stable requests; cache diagnostics always unavailable",
+      "summary": "What version of Codex CLI is running? 0.167.0-alpha.3.2, invoked through codex app-server --stdio. Additional comparisons used Pi 1.5.0 and a custom locally developed harness. What subscription do you have? ChatGPT subscription authentication. No API-key billing was used for the direct Codex reproduction. Which model were you using? gpt-6.1-sol, gpt-6.1-terra, and gpt-6-luna,…",
+      "url": "https://github.com/openai/codex/issues/60379",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Killow1998",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 8,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "CLI",
+        "app-server"
+      ],
+      "published_at": "2026-12-08T05:33:16Z",
+      "collected_at": "2026-12-08T05:40:09Z"
+    },
+    {
+      "id": "55f37c46b53c869d",
+      "title": "#66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…",
+      "url": "https://github.com/openai/codex/issues/66277",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "sunjh2222",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 3,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-08T05:11:42Z",
+      "collected_at": "2026-12-08T05:40:09Z"
+    },
+    {
+      "id": "60373c7e2332ab3f",
+      "title": "[开源] QuotaBar：写了个极简的 macOS 菜单栏工具，顺手看 Codex & Antigravity 额度（纯 AppKit，极低占用）",
+      "summary": "平时主要用 Codex 和 Google Antigravity（Gemini / Claude / GPT），每次想看还剩多少额度都得切终端或网页，有点麻烦，就顺手写了个自用的 macOS 菜单栏小工具 QuotaBar。 先叠个甲：纯属自用顺手开源，无意跟那些大而全的集大成工具 PK。我的诉求很简单——只监控自己真正在用的两个工具，越轻、越省心越好。 特点 - 极低资源占用：纯 Swift + AppKit 编写，零第三方依赖，没有 Electron / WebView，也没有常驻后台服务。弹出面板按需创建、关闭即释放，闲置 CPU 接近 0，通用安装包只有 ~1.4MB。 - 一目了然：菜单栏一个小仪表盘直接反映 5h 剩余额度；点开看 5h / 1w 进度条和重置倒计时，支持定时后台刷新和浅色 / 深色模式。 - 克制、安全： - Code…",
+      "url": "https://www.v2ex.com/t/1263022",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 分享创造",
+      "author": "quietjosen",
+      "products": [
+        "claude-code",
+        "codex",
+        "gemini"
+      ],
+      "categories": [
+        "quota",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-08T04:55:47Z",
+      "collected_at": "2026-12-08T05:40:13Z"
+    },
+    {
+      "id": "a72152149202fd1e",
+      "title": "#66178 Always selected model is at capatity. Please try a dfferent model.",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? pro 200 What platform is your computer? macOS, Linux What issue are you seeing? Always “selected model is at capatity. Please try a dfferent model.”. Every model reports this error. I am unable to work. I just made a payment, but now it’s not working at all. An…",
+      "url": "https://github.com/openai/codex/issues/66178",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "zrayzhou",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 4,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app",
+        "Linux"
+      ],
+      "published_at": "2026-12-08T04:46:12Z",
+      "collected_at": "2026-12-08T05:40:09Z"
+    },
     {
       "id": "2cbdb27db4ee5c54",
       "title": "#57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed",
@@ -128,7 +235,7 @@
         "app"
       ],
       "published_at": "2026-12-08T04:35:51Z",
-      "collected_at": "2026-12-08T04:37:35Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "ef5595f62f9956ad",
@@ -153,7 +260,7 @@
         "app"
       ],
       "published_at": "2026-12-08T04:28:17Z",
-      "collected_at": "2026-12-08T04:37:35Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "ea2976378edf69f1",
@@ -180,7 +287,7 @@
         "area:cli"
       ],
       "published_at": "2026-12-08T04:07:53Z",
-      "collected_at": "2026-12-08T04:37:33Z"
+      "collected_at": "2026-12-08T05:40:08Z"
     },
     {
       "id": "b740a8a2eb08e25a",
@@ -208,7 +315,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-08T03:34:22Z",
-      "collected_at": "2026-12-08T04:37:35Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "b646874a3398beec",
@@ -234,7 +341,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-08T03:28:12Z",
-      "collected_at": "2026-12-08T04:37:35Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "211756cd0c08d2be",
@@ -261,34 +368,7 @@
         "app"
       ],
       "published_at": "2026-12-08T03:16:58Z",
-      "collected_at": "2026-12-08T04:37:35Z"
-    },
-    {
-      "id": "55f37c46b53c869d",
-      "title": "#66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…",
-      "url": "https://github.com/openai/codex/issues/66277",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "sunjh2222",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-08T03:16:40Z",
-      "collected_at": "2026-12-08T04:37:35Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "9be893faa5ea8ddf",
@@ -336,7 +416,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T03:04:31Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "f69eb64208ed3eca",
@@ -356,10 +436,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 2,
+      "engagement": 5,
       "tags": [],
       "published_at": "2026-12-08T03:02:48Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "c0489f5a4b98465d",
@@ -381,7 +461,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:45:00Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "8abc9777675de9ea",
@@ -403,7 +483,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:35:33Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "dbe1422c19618f40",
@@ -426,7 +506,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:34:59Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "38fc55e9ab3623b4",
@@ -474,7 +554,7 @@
         "Linux"
       ],
       "published_at": "2026-12-08T01:18:34Z",
-      "collected_at": "2026-12-08T04:37:34Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "da8acd4e4bd1b671",
@@ -551,7 +631,7 @@
         "safety-check"
       ],
       "published_at": "2026-12-08T00:43:14Z",
-      "collected_at": "2026-12-08T04:37:34Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "b2124038373944ac",
@@ -622,7 +702,7 @@
         "app"
       ],
       "published_at": "2026-12-07T23:47:26Z",
-      "collected_at": "2026-12-08T04:37:34Z"
+      "collected_at": "2026-12-08T05:40:09Z"
     },
     {
       "id": "bbd1ca3f15ea9553",
@@ -675,7 +755,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T23:10:08Z",
-      "collected_at": "2026-12-08T04:37:32Z"
+      "collected_at": "2026-12-08T05:40:07Z"
     },
     {
       "id": "a321283a66577b3c",
@@ -720,7 +800,7 @@
         "area:cli"
       ],
       "published_at": "2026-12-07T22:55:05Z",
-      "collected_at": "2026-12-08T04:37:33Z"
+      "collected_at": "2026-12-08T05:40:08Z"
     },
     {
       "id": "84ea337c85d94c41",
@@ -746,7 +826,7 @@
         "area:core"
       ],
       "published_at": "2026-12-07T22:54:26Z",
-      "collected_at": "2026-12-08T04:37:32Z"
+      "collected_at": "2026-12-08T05:40:07Z"
     },
     {
       "id": "b990904eb3e8abb3",
@@ -773,7 +853,7 @@
         "area:cowork"
       ],
       "published_at": "2026-12-07T22:15:46Z",
-      "collected_at": "2026-12-08T04:37:33Z"
+      "collected_at": "2026-12-08T05:40:08Z"
     },
     {
       "id": "bf74c76d82741a13",
@@ -1057,7 +1137,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T20:30:00Z",
-      "collected_at": "2026-12-08T04:37:29Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "ecc9e6b1e2720501",
@@ -1158,34 +1238,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T18:51:00Z",
-      "collected_at": "2026-12-08T04:37:29Z"
-    },
-    {
-      "id": "a72152149202fd1e",
-      "title": "#66178 Always selected model is at capatity. Please try a dfferent model.",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? pro 200 What platform is your computer? macOS, Linux What issue are you seeing? Always “selected model is at capatity. Please try a dfferent model.”. Every model reports this error. I am unable to work. I just made a payment, but now it’s not working at all. An…",
-      "url": "https://github.com/openai/codex/issues/66178",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "zrayzhou",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app",
-        "Linux"
-      ],
-      "published_at": "2026-12-07T17:07:04Z",
-      "collected_at": "2026-12-07T18:00:32Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "897895224194d25c",
@@ -1753,7 +1806,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T12:48:40Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -1951,7 +2004,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T10:15:24Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -2132,7 +2185,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:58:11Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "478b5974949e475c",
@@ -2197,7 +2250,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -2489,7 +2542,7 @@
       "engagement": 48,
       "tags": [],
       "published_at": "2026-12-07T08:36:19Z",
-      "collected_at": "2026-12-08T04:37:39Z"
+      "collected_at": "2026-12-08T05:40:13Z"
     },
     {
       "id": "95550bd9363ecd1e",
@@ -2628,7 +2681,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -2769,7 +2822,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -3141,7 +3194,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:20:42Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -3718,7 +3771,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T18:50:29Z",
-      "collected_at": "2026-12-07T18:00:26Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "63af6ab8cefa1e56",
@@ -3900,7 +3953,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -3921,7 +3974,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-08T04:37:29Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -4637,7 +4690,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -4771,7 +4824,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -4793,7 +4846,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -4815,7 +4868,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -4836,7 +4889,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -5117,7 +5170,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-08T04:37:31Z"
+      "collected_at": "2026-12-08T05:40:06Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -5139,7 +5192,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-08T04:37:29Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -5160,7 +5213,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-08T04:37:29Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "555551834c115432",
@@ -5232,7 +5285,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-08T04:37:31Z"
+      "collected_at": "2026-12-08T05:40:06Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -5301,7 +5354,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-08T04:37:31Z"
+      "collected_at": "2026-12-08T05:40:06Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -5400,7 +5453,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-08T04:37:31Z"
+      "collected_at": "2026-12-08T05:40:06Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -6209,7 +6262,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-08T04:37:44Z"
+      "collected_at": "2026-12-08T05:40:17Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -6625,7 +6678,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-08T04:37:31Z"
+      "collected_at": "2026-12-08T05:40:06Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -7004,7 +7057,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -7272,7 +7325,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-08T04:37:29Z"
+      "collected_at": "2026-12-08T05:40:04Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -7538,7 +7591,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-08T04:37:26Z"
+      "collected_at": "2026-12-08T05:40:02Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7945,55 +7998,6 @@
       "tags": [],
       "published_at": "2026-12-04T08:44:51Z",
       "collected_at": "2026-12-04T11:44:28Z"
-    },
-    {
-      "id": "8992922ce5d977ed",
-      "title": "#65657 Pro $100 weekly allowance exhausted after approximately 11 hours of GPT-6.2 Astra High usage",
-      "summary": "What issue are you seeing? 01a23ef4-c84b-7cb3-9124-2d434d739b4d I am a ChatGPT Pro ($100/month) subscriber who uses Work/Codex for academic research and software development. On December 3, 2026, my remaining weekly allowance was exhausted after approximately 11 hours of active execution using GPT-6.2 Astra at High reasoning effort and Standard speed, not Max, Ultra, or Fast.…",
-      "url": "https://github.com/openai/codex/issues/65657",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "y27725449",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "bug",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-04T08:44:07Z",
-      "collected_at": "2026-12-04T12:55:33Z"
-    },
-    {
-      "id": "5827d452171e83ab",
-      "title": "#89171 [BUG] Stale Apple subscription state blocks web billing after cancellation — account shows Free but backend shows active Pro",
-      "summary": "What's happening My Claude account is currently shown as Free in the Claude.ai web interface, but Anthropic's own support system confirms that the account still has an active Pro plan under my Organization. This stale/inconsistent subscription state prevents me from adding a payment card and subscribing through claude.ai. The previous subscription was provided through an Apple…",
-      "url": "https://github.com/anthropics/claude-code/issues/89171",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "whitedemong",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "subscription",
-        "billing"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 25,
-      "tags": [
-        "bug"
-      ],
-      "published_at": "2026-12-04T08:40:03Z",
-      "collected_at": "2026-12-04T10:40:11Z"
     }
   ]
 }

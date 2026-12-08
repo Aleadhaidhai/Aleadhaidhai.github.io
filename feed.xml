@@ -5,7 +5,35 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:37:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:40:18 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #60379 Intermittent zero cached_tokens on a persistent Codex WebSocket with stable requests; cache diagnostics always unavailable</title>
+      <link>https://github.com/openai/codex/issues/60379</link>
+      <guid isPermaLink="false">dae3adcf79ab7bc0</guid>
+      <pubDate>Tue, 08 Dec 2026 05:33:16 +0000</pubDate>
+      <description>分类: quota,subscription,billing | 严重度: high | What version of Codex CLI is running? 0.167.0-alpha.3.2, invoked through codex app-server --stdio. Additional comparisons used Pi 1.5.0 and a custom locally developed harness. What subscription do you have? ChatGPT subscription authentication. No API-key billing was used for the direct Codex reproduction. Which model were you using? gpt-6.1-sol, gpt-6.1-terra, and gpt-6-luna,…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows</title>
+      <link>https://github.com/openai/codex/issues/66277</link>
+      <guid isPermaLink="false">55f37c46b53c869d</guid>
+      <pubDate>Tue, 08 Dec 2026 05:11:42 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…</description>
+    </item>
+    <item>
+      <title>[claude-code,codex,gemini][V2EX · 分享创造] [开源] QuotaBar：写了个极简的 macOS 菜单栏工具，顺手看 Codex &amp; Antigravity 额度（纯 AppKit，极低占用）</title>
+      <link>https://www.v2ex.com/t/1263022</link>
+      <guid isPermaLink="false">60373c7e2332ab3f</guid>
+      <pubDate>Tue, 08 Dec 2026 04:55:47 +0000</pubDate>
+      <description>分类: quota,billing | 严重度: high | 平时主要用 Codex 和 Google Antigravity（Gemini / Claude / GPT），每次想看还剩多少额度都得切终端或网页，有点麻烦，就顺手写了个自用的 macOS 菜单栏小工具 QuotaBar。 先叠个甲：纯属自用顺手开源，无意跟那些大而全的集大成工具 PK。我的诉求很简单——只监控自己真正在用的两个工具，越轻、越省心越好。 特点 - 极低资源占用：纯 Swift + AppKit 编写，零第三方依赖，没有 Electron / WebView，也没有常驻后台服务。弹出面板按需创建、关闭即释放，闲置 CPU 接近 0，通用安装包只有 ~1.4MB。 - 一目了然：菜单栏一个小仪表盘直接反映 5h 剩余额度；点开看 5h / 1w 进度条和重置倒计时，支持定时后台刷新和浅色 / 深色模式。 - 克制、安全： - Code…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66178 Always selected model is at capatity. Please try a dfferent model.</title>
+      <link>https://github.com/openai/codex/issues/66178</link>
+      <guid isPermaLink="false">a72152149202fd1e</guid>
+      <pubDate>Tue, 08 Dec 2026 04:46:12 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? pro 200 What platform is your computer? macOS, Linux What issue are you seeing? Always “selected model is at capatity. Please try a dfferent model.”. Every model reports this error. I am unable to work. I just made a payment, but now it’s not working at all. An…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
       <link>https://github.com/openai/codex/issues/57854</link>
@@ -47,13 +75,6 @@
       <guid isPermaLink="false">211756cd0c08d2be</guid>
       <pubDate>Tue, 08 Dec 2026 03:16:58 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1120.50957 (Released Nov 24, 2026) What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 25.6.0 x86_64 i386 What issue are you seeing? Environment - Subscription: ChatGPT Plus - Platform: macOS, Intel MacBook Pro - Application: Codex / ChatGPT Work - Observation period: Mor…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66277 Account-specific Codex capacity errors: ChatGPT Web and API work normally, but Codex fails after the first request on macOS and Windows</title>
-      <link>https://github.com/openai/codex/issues/66277</link>
-      <guid isPermaLink="false">55f37c46b53c869d</guid>
-      <pubDate>Tue, 08 Dec 2026 03:16:40 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? ChatGPT Pro What platform is your computer? macOS and Windows. The same issue is reproducible on two separate computers using different networks and VPN environments. What issue are you seeing? Issue description Since December 6, 2026, my ChatGPT Pro account ha…</description>
     </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66143 Codex completely unusable for $200/month Pro subscriber — persistent model capacity errors across multiple models and infinite retry loops</title>
@@ -301,13 +322,6 @@
       <description>分类: quota | 严重度: high | If your Codex quota is disappearing too quickly, check which models your subagents are using. GPT-6.2 Astra can consume significantly more credits than Sol or Luna. By default, subagents can also inh…</description>
     </item>
     <item>
-      <title>[codex][GitHub · openai/codex] #66178 Always selected model is at capatity. Please try a dfferent model.</title>
-      <link>https://github.com/openai/codex/issues/66178</link>
-      <guid isPermaLink="false">a72152149202fd1e</guid>
-      <pubDate>Mon, 07 Dec 2026 17:07:04 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? 26.1201.41126 What subscription do you have? pro 200 What platform is your computer? macOS, Linux What issue are you seeing? Always “selected model is at capatity. Please try a dfferent model.”. Every model reports this error. I am unable to work. I just made a payment, but now it’s not working at all. An…</description>
-    </item>
-    <item>
       <title>[codex][GitHub · openai/codex] #41220 [Meta] Abnormal Codex usage/quota depletion and usage-accounting inconsistencies — cross-report tracker</title>
       <link>https://github.com/openai/codex/issues/41220</link>
       <guid isPermaLink="false">897895224194d25c</guid>
@@ -411,20 +425,6 @@
       <guid isPermaLink="false">5673f74578e83177</guid>
       <pubDate>Mon, 07 Dec 2026 14:00:41 +0000</pubDate>
       <description>分类: reset,quota | 严重度: high | Once weekly usage passes 75%, Claude Code shows &quot;You&#x27;ve used 75% of your weekly limit · resets in Xd&quot; and it stays there until the limit resets. Closing it only lasts for the current session, and there&#x27;s no setting or env var to turn it off. If you regularly use most of your allowance, that&#x27;s several days every week with a warning on screen that you already know about. It sits…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #64618 [Windows][Codex Desktop] Repeated capacity errors and server-directed 329–359s retry delays despite available Plus quota, reproduced over native HTTP/SSE</title>
-      <link>https://github.com/openai/codex/issues/64618</link>
-      <guid isPermaLink="false">f2809b652893634f</guid>
-      <pubDate>Mon, 07 Dec 2026 13:40:35 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Environment - OS: Windows 11 x64 - Subscription: ChatGPT Plus - Codex Desktop version: 26.1120.50957 - Windows package version: 26.1120.6357.0 - Desktop embedded Codex core: 0.171.0-alpha.13.2 - Standalone Codex CLI: 0.164.0 - Affected models: gpt-6.2-sol (High reasoning), gpt-6-luna (Low and Medium reasoning) - Service tier: Default - Authentication: ChatGPT subscription - Ne…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #63861 gpt-6.2-astra: concurrent threads stall on silent multi-minute 429 back-offs (shared retry deadline) on 0.172.0</title>
-      <link>https://github.com/openai/codex/issues/63861</link>
-      <guid isPermaLink="false">1f18941a8674c26b</guid>
-      <pubDate>Mon, 07 Dec 2026 13:11:39 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
     </item>
   </channel>
 </rss>
