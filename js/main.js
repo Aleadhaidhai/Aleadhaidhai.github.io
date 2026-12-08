@@ -1,0 +1,1527 @@
+import {
+  COLOR_LABELS,
+  MAX_PLAYERS,
+  MIN_PLAYERS,
+  TARGET_SCORE,
+  createMatchState,
+  startRound,
+  chooseOpeningColor,
+  playCard,
+  resolveWild4Challenge,
+  drawCardAction,
+  passAfterDraw,
+  callUno,
+  catchUno,
+  canPlayCard,
+  getPlayableCards,
+  hasMatchingColor,
+  computeBotMove,
+  sanitizeStateForBroadcast,
+} from './engine.js';
+import { RoomChannel, generateRoomCode, normalizeRoomCode, makeMsgId } from './net.js';
+import { sfx } from './sfx.js';
+
+const AVATARS = ['🦁', '🦊', '🐼', '🐸', '🐙', '🦋', '🐯', '🐧'];
+const BOT_PROFILES = [
+  { name: '电脑阿福', avatar: '🤖' },
+  { name: '电脑小橘', avatar: '🐱' },
+  { name: '电脑灰狼', avatar: '🐺' },
+  { name: '电脑企鹅', avatar: '🐧' },
+  { name: '电脑柴犬', avatar: '🐶' },
+];
+const SUIT_PIPS = {
+  red: '●',
+  yellow: '▲',
+  green: '■',
+  blue: '◆',
+};
+const COLOR_ORDER = { red: 0, yellow: 1, green: 2, blue: 3, wild: 4 };
+const TYPE_ORDER = { number: 0, skip: 1, reverse: 2, draw2: 3, wild: 4, wild4: 5 };
+
+const STORAGE_NAME = 'uno_player_name';
+const STORAGE_AVATAR = 'uno_player_avatar';
+const STORAGE_BROKER = 'uno_custom_broker';
+const SESSION_PLAYER_ID = 'uno_player_id';
+
+function getOrCreatePlayerId() {
+  try {
+    let id = sessionStorage.getItem(SESSION_PLAYER_ID);
+    if (!id) {
+      id = `p_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
+      sessionStorage.setItem(SESSION_PLAYER_ID, id);
+    }
+    return id;
+  } catch {
+    return `p_${Math.random().toString(36).slice(2, 10)}`;
+  }
+}
+
+function loadSaved(key, fallback) {
+  try {
+    return localStorage.getItem(key) || fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function saveValue(key, value) {
+  try {
+    if (value === null || value === '') localStorage.removeItem(key);
+    else localStorage.setItem(key, value);
+  } catch {
+    // ignore
+  }
+}
+
+function hashAngle(str) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) {
+    h = (h * 31 + str.charCodeAt(i)) | 0;
+  }
+  return ((Math.abs(h) % 15) - 7); // -7deg..+7deg deterministic angle
+}
+
+// Application Runtime State
+const app = {
+  myId: getOrCreatePlayerId(),
+  myName: loadSaved(STORAGE_NAME, `玩家${Math.floor(100 + Math.random() * 900)}`),
+  myAvatar: loadSaved(STORAGE_AVATAR, AVATARS[Math.floor(Math.random() * AVATARS.length)]),
+  homeMode: 'points500',
+  customBroker: loadSaved(STORAGE_BROKER, ''),
+  isSolo: false,
+  isHost: false,
+  roomCode: '',
+  channel: null,
+  hostState: null, // Authoritative state when isHost === true
+  viewState: null, // Rendered state (sanitized shape)
+  sortHand: true,
+  pendingWildCard: null, // Card awaiting color selection
+  pendingOpeningWild: false,
+  lastEventSeqSeen: 0,
+  lastVerdictIdSeen: 0,
+  pendingActions: new Map(), // actionId -> { timer, retries, payload }
+  joinTimeout: null,
+  heartbeatTimer: null,
+  botTimer: null,
+  botCatchTimer: null,
+  emojiBubbles: new Map(), // playerId -> { emoji, timer }
+};
+
+// DOM References
+const $ = (id) => document.getElementById(id);
+
+const dom = {
+  toastLayer: $('toastLayer'),
+  homeScreen: $('homeScreen'),
+  lobbyScreen: $('lobbyScreen'),
+  tableScreen: $('tableScreen'),
+
+  nicknameInput: $('nicknameInput'),
+  avatarPicker: $('avatarPicker'),
+  homeModeToggle: $('homeModeToggle'),
+  createRoomBtn: $('createRoomBtn'),
+  roomCodeInput: $('roomCodeInput'),
+  joinRoomBtn: $('joinRoomBtn'),
+  soloPlayBtn: $('soloPlayBtn'),
+  openRulesHomeBtn: $('openRulesHomeBtn'),
+  openNetHomeBtn: $('openNetHomeBtn'),
+  muteHomeBtn: $('muteHomeBtn'),
+
+  leaveLobbyBtn: $('leaveLobbyBtn'),
+  lobbyNetBadge: $('lobbyNetBadge'),
+  lobbyNetText: $('lobbyNetText'),
+  lobbyRulesBtn: $('lobbyRulesBtn'),
+  lobbyRoomCode: $('lobbyRoomCode'),
+  copyInviteBtn: $('copyInviteBtn'),
+  copyCodeBtn: $('copyCodeBtn'),
+  seatCountText: $('seatCountText'),
+  lobbyModeSwitch: $('lobbyModeSwitch'),
+  seatGrid: $('seatGrid'),
+  hostLobbyControls: $('hostLobbyControls'),
+  addBotBtn: $('addBotBtn'),
+  startMatchBtn: $('startMatchBtn'),
+  guestLobbyNotice: $('guestLobbyNotice'),
+
+  exitTableBtn: $('exitTableBtn'),
+  tableRoomBtn: $('tableRoomBtn'),
+  tableNetDot: $('tableNetDot'),
+  tableRoomLabel: $('tableRoomLabel'),
+  tableModeLabel: $('tableModeLabel'),
+  tableSoundBtn: $('tableSoundBtn'),
+  tableRulesBtn: $('tableRulesBtn'),
+  opponentsArea: $('opponentsArea'),
+  orbitRing: $('orbitRing'),
+  directionBadge: $('directionBadge'),
+  activeColorBadge: $('activeColorBadge'),
+  activeColorName: $('activeColorName'),
+  drawPileBtn: $('drawPileBtn'),
+  drawCountTag: $('drawCountTag'),
+  discardStack: $('discardStack'),
+  turnBanner: $('turnBanner'),
+  passDrawnBtn: $('passDrawnBtn'),
+  unoCallBtn: $('unoCallBtn'),
+  catchUnoBtn: $('catchUnoBtn'),
+  tableEmojiToggleBtn: $('tableEmojiToggleBtn'),
+  tableEmojiBar: $('tableEmojiBar'),
+  selfAvatar: $('selfAvatar'),
+  selfName: $('selfName'),
+  selfUnoTag: $('selfUnoTag'),
+  selfEmojiBubble: $('selfEmojiBubble'),
+  selfScoreText: $('selfScoreText'),
+  selfCountText: $('selfCountText'),
+  sortHandBtn: $('sortHandBtn'),
+  handTray: $('handTray'),
+
+  colorModal: $('colorModal'),
+  colorModalTitle: $('colorModalTitle'),
+  wildBluffWarning: $('wildBluffWarning'),
+  cancelColorBtn: $('cancelColorBtn'),
+
+  wild4Modal: $('wild4Modal'),
+  wild4Desc: $('wild4Desc'),
+  challengeWild4Btn: $('challengeWild4Btn'),
+  acceptWild4Btn: $('acceptWild4Btn'),
+
+  verdictModal: $('verdictModal'),
+  verdictTitle: $('verdictTitle'),
+  verdictDesc: $('verdictDesc'),
+  verdictCards: $('verdictCards'),
+  closeVerdictBtn: $('closeVerdictBtn'),
+
+  resultModal: $('resultModal'),
+  resultTitle: $('resultTitle'),
+  resultSubtitle: $('resultSubtitle'),
+  leaderboardList: $('leaderboardList'),
+  resultActions: $('resultActions'),
+  nextRoundBtn: $('nextRoundBtn'),
+  backLobbyResultBtn: $('backLobbyResultBtn'),
+  guestResultWait: $('guestResultWait'),
+
+  rulesModal: $('rulesModal'),
+  closeRulesBtn: $('closeRulesBtn'),
+
+  netModal: $('netModal'),
+  closeNetBtn: $('closeNetBtn'),
+  customBrokerInput: $('customBrokerInput'),
+  clearBrokerBtn: $('clearBrokerBtn'),
+  saveBrokerBtn: $('saveBrokerBtn'),
+};
+
+function showToast(text, variant = '') {
+  const el = document.createElement('div');
+  el.className = `toast ${variant ? 'toast-' + variant : ''}`;
+  el.textContent = text;
+  dom.toastLayer.appendChild(el);
+  while (dom.toastLayer.children.length > 3) {
+    dom.toastLayer.firstChild.remove();
+  }
+  setTimeout(() => {
+    el.remove();
+  }, 2600);
+}
+
+function syncSoundButtons() {
+  const muted = sfx.isMuted();
+  dom.muteHomeBtn.textContent = muted ? '音效已关' : '音效已开';
+  dom.tableSoundBtn.textContent = muted ? '🔇' : '🔊';
+}
+
+function syncProfileInputs() {
+  const raw = dom.nicknameInput.value.trim();
+  if (raw) {
+    app.myName = raw.slice(0, 12);
+    saveValue(STORAGE_NAME, app.myName);
+  }
+  saveValue(STORAGE_AVATAR, app.myAvatar);
+}
+
+function switchScreen(name) {
+  dom.homeScreen.classList.toggle('active', name === 'home');
+  dom.lobbyScreen.classList.toggle('active', name === 'lobby');
+  dom.tableScreen.classList.toggle('active', name === 'table');
+}
+
+function updateUrlRoom(code) {
+  try {
+    const url = new URL(window.location.href);
+    if (code) {
+      url.searchParams.set('room', code);
+    } else {
+      url.searchParams.delete('room');
+    }
+    window.history.replaceState({}, '', url.toString());
+  } catch {
+    // ignore file:// errors
+  }
+}
+
+function getInviteUrl(code) {
+  try {
+    const url = new URL(window.location.href);
+    url.search = '';
+    url.hash = '';
+    url.searchParams.set('room', code);
+    return url.toString();
+  } catch {
+    return `https://aleadhaidhai.github.io/?room=${code}`;
+  }
+}
+
+async function copyText(text, okMsg) {
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast(okMsg, 'success');
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(okMsg, 'success');
+    } catch {
+      showToast(`请手动复制：${text}`);
+    }
+    ta.remove();
+  }
+}
+
+function clearTimers() {
+  if (app.joinTimeout) {
+    clearTimeout(app.joinTimeout);
+    app.joinTimeout = null;
+  }
+  if (app.heartbeatTimer) {
+    clearInterval(app.heartbeatTimer);
+    app.heartbeatTimer = null;
+  }
+  if (app.botTimer) {
+    clearTimeout(app.botTimer);
+    app.botTimer = null;
+  }
+  if (app.botCatchTimer) {
+    clearTimeout(app.botCatchTimer);
+    app.botCatchTimer = null;
+  }
+  for (const pending of app.pendingActions.values()) {
+    clearTimeout(pending.timer);
+  }
+  app.pendingActions.clear();
+}
+
+function leaveCurrentRoom(silent = false) {
+  clearTimers();
+  if (app.channel) {
+    if (!app.isHost && !app.isSolo) {
+      app.channel.send('LEAVE_ROOM', { playerId: app.myId });
+    }
+    app.channel.close();
+    app.channel = null;
+  }
+  app.hostState = null;
+  app.viewState = null;
+  app.roomCode = '';
+  app.isHost = false;
+  app.isSolo = false;
+  app.pendingWildCard = null;
+  app.pendingOpeningWild = false;
+  app.lastEventSeqSeen = 0;
+  app.lastVerdictIdSeen = 0;
+
+  dom.colorModal.classList.add('hidden');
+  dom.wild4Modal.classList.add('hidden');
+  dom.verdictModal.classList.add('hidden');
+  dom.resultModal.classList.add('hidden');
+  dom.tableEmojiBar.classList.add('hidden');
+
+  updateUrlRoom('');
+  switchScreen('home');
+  if (!silent) showToast('已返回首页');
+}
+
+function renderNetStatus(status) {
+  if (app.isSolo) {
+    dom.tableNetDot.className = 'net-dot offline';
+    dom.tableRoomLabel.textContent = '单人练习';
+    return;
+  }
+  const count = status ? status.readyCount : 0;
+  if (count > 0) {
+    dom.lobbyNetBadge.className = 'net-pill online';
+    dom.lobbyNetText.textContent = `云端已连 ${count} 条通道`;
+    dom.tableNetDot.className = 'net-dot online';
+  } else {
+    dom.lobbyNetBadge.className = 'net-pill connecting';
+    dom.lobbyNetText.textContent = '正在连接云端';
+    dom.tableNetDot.className = 'net-dot';
+  }
+  dom.tableRoomLabel.textContent = `房号 ${app.roomCode}`;
+}
+
+function showEmojiBubble(playerId, emoji) {
+  const prev = app.emojiBubbles.get(playerId);
+  if (prev) clearTimeout(prev.timer);
+  const timer = setTimeout(() => {
+    app.emojiBubbles.delete(playerId);
+    renderEmojiBubblesOnly();
+  }, 2200);
+  app.emojiBubbles.set(playerId, { emoji, timer });
+  renderEmojiBubblesOnly();
+}
+
+function renderEmojiBubblesOnly() {
+  const selfEntry = app.emojiBubbles.get(app.myId);
+  if (selfEntry) {
+    dom.selfEmojiBubble.textContent = selfEntry.emoji;
+    dom.selfEmojiBubble.classList.remove('hidden');
+  } else {
+    dom.selfEmojiBubble.classList.add('hidden');
+  }
+
+  document.querySelectorAll('[data-bubble-for]').forEach((el) => {
+    const pid = el.getAttribute('data-bubble-for');
+    const entry = app.emojiBubbles.get(pid);
+    if (entry) {
+      el.textContent = entry.emoji;
+      el.classList.remove('hidden');
+    } else {
+      el.classList.add('hidden');
+    }
+  });
+}
+
+function sendEmoji(emoji) {
+  sfx.play('tap');
+  showEmojiBubble(app.myId, emoji);
+  if (app.channel && !app.isSolo) {
+    app.channel.send('EMOJI_PING', { playerId: app.myId, emoji });
+  }
+  dom.tableEmojiBar.classList.add('hidden');
+}
+
+// Build Authentic UNO Card DOM Node
+function createCardElement(card, sizeClass = 'card-hand') {
+  const wrap = document.createElement('div');
+  const colorClass = card.color === 'wild' ? 'card-wild' : `card-${card.color}`;
+  wrap.className = `uno-card ${colorClass} ${sizeClass}`;
+
+  let cornerText = '';
+  let centerHtml = '';
+  const pip = SUIT_PIPS[card.color] || '';
+
+  if (card.type === 'number') {
+    cornerText = String(card.value);
+    const underline = card.value === 6 || card.value === 9 ? ' underlined' : '';
+    centerHtml = `<span class="card-symbol${underline}">${card.value}</span>`;
+  } else if (card.type === 'skip') {
+    cornerText = '⊘';
+    centerHtml = `
+      <svg class="card-symbol-svg" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="8"/>
+        <line x1="16" y1="48" x2="48" y2="16" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+      </svg>`;
+  } else if (card.type === 'reverse') {
+    cornerText = '⇄';
+    centerHtml = `
+      <svg class="card-symbol-svg" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M18 28 L42 12 L42 21 L50 21 L50 29 L42 29 L42 36 Z" fill="currentColor"/>
+        <path d="M46 36 L22 52 L22 43 L14 43 L14 35 L22 35 L22 28 Z" fill="currentColor"/>
+      </svg>`;
+  } else if (card.type === 'draw2') {
+    cornerText = '+2';
+    centerHtml = `<span class="card-symbol symbol-sm">+2</span>`;
+  } else if (card.type === 'wild') {
+    cornerText = 'W';
+    centerHtml = `<span class="card-symbol symbol-sm">变</span>`;
+  } else if (card.type === 'wild4') {
+    cornerText = '+4';
+    centerHtml = `<span class="card-symbol symbol-sm">+4</span>`;
+  }
+
+  const ovalClass = card.color === 'wild' ? 'card-oval oval-wild' : 'card-oval';
+  const pipHtml = pip ? `<span class="suit-pip">${pip}</span>` : '';
+  const rimColor =
+    card.color === 'red'
+      ? '#d92626'
+      : card.color === 'yellow'
+        ? '#c98f00'
+        : card.color === 'green'
+          ? '#159947'
+          : card.color === 'blue'
+            ? '#1463d6'
+            : '#ffffff';
+
+  wrap.innerHTML = `
+    <div class="card-rim">
+      <span class="card-corner tl">${cornerText}${pipHtml}</span>
+      <div class="${ovalClass}" style="color:${rimColor}">
+        ${centerHtml}
+      </div>
+      <span class="card-corner br">${cornerText}${pipHtml}</span>
+    </div>
+  `;
+  return wrap;
+}
+
+// Host Authoritative Actions & Broadcasting
+function broadcastHostState(meta = {}) {
+  if (!app.isHost || !app.hostState) return;
+  const snapshot = sanitizeStateForBroadcast(app.hostState);
+  applyViewState(snapshot);
+  if (app.channel && !app.isSolo) {
+    app.channel.send('ROOM_STATE', { state: snapshot, ...meta });
+  }
+  scheduleBotAutomation();
+}
+
+function executeActionOnHost(playerId, kind, args = {}, ackActionId = null) {
+  if (!app.isHost || !app.hostState) return;
+  const st = app.hostState;
+  let res = { ok: false, error: '未知操作' };
+
+  if (kind === 'PLAY_CARD') {
+    res = playCard(st, playerId, args.cardId, args.chosenColor, Boolean(args.preCalledUno));
+  } else if (kind === 'DRAW_CARD') {
+    res = drawCardAction(st, playerId);
+  } else if (kind === 'PASS_DRAWN') {
+    res = passAfterDraw(st, playerId);
+  } else if (kind === 'CHOOSE_OPENING_COLOR') {
+    res = chooseOpeningColor(st, playerId, args.color);
+  } else if (kind === 'WILD4_DECISION') {
+    res = resolveWild4Challenge(st, playerId, Boolean(args.challenge));
+  } else if (kind === 'CALL_UNO') {
+    res = callUno(st, playerId);
+  } else if (kind === 'CATCH_UNO') {
+    res = catchUno(st, playerId);
+  }
+
+  if (res.ok) {
+    broadcastHostState(ackActionId ? { ackActionId } : {});
+  } else if (playerId === app.myId) {
+    showToast(res.error || '操作无效', 'error');
+  } else if (app.channel && ackActionId) {
+    app.channel.send('ACTION_ERROR', {
+      targetId: playerId,
+      ackActionId,
+      error: res.error || '操作无效',
+    });
+  }
+}
+
+function dispatchPlayerAction(kind, args = {}) {
+  if (!app.viewState) return;
+  if (app.isHost) {
+    executeActionOnHost(app.myId, kind, args);
+    return;
+  }
+  if (!app.channel) return;
+
+  const actionId = makeMsgId();
+  const payload = { actionId, kind, args };
+  app.channel.send('PLAYER_ACTION', payload);
+
+  const timer = setTimeout(() => {
+    const entry = app.pendingActions.get(actionId);
+    if (!entry) return;
+    if (entry.retries < 2 && app.channel) {
+      entry.retries += 1;
+      app.channel.send('PLAYER_ACTION', entry.payload);
+      entry.timer = setTimeout(() => {
+        app.pendingActions.delete(actionId);
+      }, 1500);
+    } else {
+      app.pendingActions.delete(actionId);
+    }
+  }, 1100);
+
+  app.pendingActions.set(actionId, { timer, retries: 0, payload });
+}
+
+function ackPendingAction(actionId) {
+  if (!actionId) return;
+  const entry = app.pendingActions.get(actionId);
+  if (entry) {
+    clearTimeout(entry.timer);
+    app.pendingActions.delete(actionId);
+  }
+}
+
+function scheduleBotAutomation() {
+  if (!app.isHost || !app.hostState) return;
+  if (app.botTimer) {
+    clearTimeout(app.botTimer);
+    app.botTimer = null;
+  }
+  if (app.botCatchTimer) {
+    clearTimeout(app.botCatchTimer);
+    app.botCatchTimer = null;
+  }
+
+  const st = app.hostState;
+  const activePhases = ['OPENING_WILD_COLOR', 'PLAYING', 'DRAWN_DECISION', 'WILD4_CHALLENGE'];
+  if (!activePhases.includes(st.phase)) return;
+
+  // Give human players a fair reaction window when someone forgets to call UNO
+  const hasVulnerable = Boolean(st.unoVulnerablePlayerId);
+  if (hasVulnerable) {
+    const bots = st.players.filter((p) => p.isBot && p.id !== st.unoVulnerablePlayerId);
+    if (bots.length > 0) {
+      const targetId = st.unoVulnerablePlayerId;
+      app.botCatchTimer = setTimeout(() => {
+        if (!app.hostState || app.hostState.unoVulnerablePlayerId !== targetId) return;
+        const target = app.hostState.players.find((p) => p.id === targetId);
+        // If target is human, bots catch ~55% of the time after 2.6s grace window
+        // If target is a bot, let other bots catch ~35% of the time after 2.8s
+        const prob = target?.isBot ? 0.35 : 0.55;
+        if (Math.random() < prob) {
+          const catcher = bots[Math.floor(Math.random() * bots.length)];
+          executeActionOnHost(catcher.id, 'CATCH_UNO');
+        }
+      }, 2600);
+    }
+  }
+
+  const active = st.players[st.currentPlayerIndex];
+  if (!active || !active.isBot) return;
+
+  const baseDelay = hasVulnerable ? 3000 : st.phase === 'DRAWN_DECISION' ? 750 : 950;
+  const expectedSeq = st.seq;
+  app.botTimer = setTimeout(() => {
+    if (!app.hostState || app.hostState.seq !== expectedSeq) return;
+    const move = computeBotMove(app.hostState, active.id);
+    if (!move) return;
+    executeActionOnHost(active.id, move.kind, move);
+  }, baseDelay);
+}
+
+// Network Room Lifecycle
+function createOnlineRoom() {
+  syncProfileInputs();
+  leaveCurrentRoom(true);
+
+  const code = generateRoomCode(4);
+  app.roomCode = code;
+  app.isHost = true;
+  app.isSolo = false;
+
+  app.hostState = createMatchState({
+    roomCode: code,
+    hostId: app.myId,
+    mode: app.homeMode,
+    players: [{ id: app.myId, name: app.myName, avatar: app.myAvatar, isBot: false }],
+  });
+
+  app.channel = new RoomChannel({
+    roomCode: code,
+    playerId: app.myId,
+    customBrokerUrl: app.customBroker,
+    enableCloud: true,
+    enableBroadcast: true,
+    onMessage: handleHostMessage,
+    onStatusChange: renderNetStatus,
+  });
+  app.channel.connect();
+
+  app.heartbeatTimer = setInterval(() => {
+    if (app.isHost && app.hostState && app.channel) {
+      app.channel.send('ROOM_STATE', {
+        state: sanitizeStateForBroadcast(app.hostState),
+        heartbeat: true,
+      });
+    }
+  }, 4000);
+
+  updateUrlRoom(code);
+  broadcastHostState();
+  sfx.play('tap');
+  showToast(`房间 ${code} 已创建`, 'success');
+}
+
+function joinOnlineRoom(rawCode) {
+  syncProfileInputs();
+  const code = normalizeRoomCode(rawCode);
+  if (code.length < 4) {
+    showToast('请输入 4 位房间号', 'error');
+    return;
+  }
+
+  leaveCurrentRoom(true);
+  app.roomCode = code;
+  app.isHost = false;
+  app.isSolo = false;
+
+  dom.lobbyRoomCode.textContent = code;
+  dom.seatGrid.innerHTML = `<div class="seat-tile empty" style="grid-column:1/-1">正在连接房间 ${code}...</div>`;
+  dom.hostLobbyControls.classList.add('hidden');
+  dom.guestLobbyNotice.classList.remove('hidden');
+  dom.guestLobbyNotice.textContent = `正在寻找房主，请稍候...`;
+  switchScreen('lobby');
+  updateUrlRoom(code);
+
+  let sentInitialJoin = false;
+  const sendJoin = () => {
+    if (!app.channel || app.viewState) return;
+    app.channel.send('JOIN_REQ', {
+      player: { id: app.myId, name: app.myName, avatar: app.myAvatar },
+    });
+  };
+
+  app.channel = new RoomChannel({
+    roomCode: code,
+    playerId: app.myId,
+    customBrokerUrl: app.customBroker,
+    enableCloud: true,
+    enableBroadcast: true,
+    onMessage: handleGuestMessage,
+    onStatusChange: (status) => {
+      renderNetStatus(status);
+      if ((status.readyCount > 0 || status.hasBroadcast) && !app.viewState) {
+        sendJoin();
+        sentInitialJoin = true;
+      }
+    },
+  });
+  app.channel.connect();
+
+  // Retry JOIN_REQ gently while waiting
+  setTimeout(() => {
+    if (!app.viewState && !sentInitialJoin) sendJoin();
+  }, 600);
+  setTimeout(() => {
+    if (!app.viewState) sendJoin();
+  }, 1800);
+  setTimeout(() => {
+    if (!app.viewState) sendJoin();
+  }, 3400);
+
+  app.joinTimeout = setTimeout(() => {
+    if (!app.viewState && app.roomCode === code && !app.isHost) {
+      dom.guestLobbyNotice.textContent = `暂未收到房间 ${code} 的回应，请确认房号正确且房主在线`;
+      showToast(`未找到房间 ${code}，请确认房主在线`, 'error');
+    }
+  }, 6500);
+}
+
+function startSoloGame() {
+  syncProfileInputs();
+  leaveCurrentRoom(true);
+
+  app.roomCode = 'SOLO';
+  app.isHost = true;
+  app.isSolo = true;
+
+  const bots = BOT_PROFILES.slice(0, 3).map((b, i) => ({
+    id: `bot_${i + 1}`,
+    name: b.name,
+    avatar: b.avatar,
+    isBot: true,
+  }));
+
+  app.hostState = createMatchState({
+    roomCode: 'SOLO',
+    hostId: app.myId,
+    mode: app.homeMode,
+    players: [{ id: app.myId, name: app.myName, avatar: app.myAvatar, isBot: false }, ...bots],
+  });
+
+  startRound(app.hostState, Math.random, { resetScores: true });
+  renderNetStatus(null);
+  broadcastHostState();
+}
+
+function handleHostMessage(msg) {
+  if (!app.isHost || !app.hostState) return;
+  const st = app.hostState;
+
+  if (msg.type === 'JOIN_REQ') {
+    const incoming = msg.payload?.player;
+    if (!incoming || !incoming.id) return;
+
+    const existing = st.players.find((p) => p.id === incoming.id);
+    if (existing) {
+      existing.name = String(incoming.name || existing.name).slice(0, 12);
+      existing.avatar = incoming.avatar || existing.avatar;
+      existing.connected = true;
+      broadcastHostState({ ackMsgId: msg.msgId });
+      return;
+    }
+
+    if (st.phase !== 'LOBBY') {
+      app.channel?.send('JOIN_REJECT', {
+        targetId: incoming.id,
+        reason: '该房间对局已开始，请等待本局结束',
+      });
+      return;
+    }
+
+    if (st.players.length >= MAX_PLAYERS) {
+      app.channel?.send('JOIN_REJECT', {
+        targetId: incoming.id,
+        reason: '房间已满，最多支持 6 名玩家',
+      });
+      return;
+    }
+
+    st.players.push({
+      id: incoming.id,
+      name: String(incoming.name || '新玩家').slice(0, 12),
+      avatar: incoming.avatar || '🎴',
+      isBot: false,
+      isHost: false,
+      connected: true,
+      score: 0,
+      hand: [],
+      unoArmed: false,
+      unoSafe: false,
+    });
+    st.seq += 1;
+    sfx.play('tap');
+    showToast(`${incoming.name || '新玩家'} 加入了房间`, 'success');
+    broadcastHostState({ ackMsgId: msg.msgId });
+  } else if (msg.type === 'LEAVE_ROOM') {
+    const pid = msg.payload?.playerId;
+    const idx = st.players.findIndex((p) => p.id === pid);
+    if (idx === -1 || pid === app.myId) return;
+    const leaving = st.players[idx];
+    if (st.phase === 'LOBBY') {
+      st.players.splice(idx, 1);
+      st.seq += 1;
+      showToast(`${leaving.name} 离开了房间`);
+    } else {
+      leaving.isBot = true;
+      leaving.connected = false;
+      leaving.name = `${leaving.name}托管`;
+      st.seq += 1;
+      showToast(`${leaving.name} 已转为电脑托管`);
+    }
+    broadcastHostState();
+  } else if (msg.type === 'SYNC_REQ') {
+    broadcastHostState();
+  } else if (msg.type === 'PLAYER_ACTION') {
+    const { actionId, kind, args } = msg.payload || {};
+    executeActionOnHost(msg.senderId, kind, args, actionId);
+  } else if (msg.type === 'EMOJI_PING') {
+    if (msg.payload?.playerId && msg.payload?.emoji) {
+      showEmojiBubble(msg.payload.playerId, msg.payload.emoji);
+    }
+  }
+}
+
+function handleGuestMessage(msg) {
+  if (app.isHost) return;
+
+  if (msg.type === 'JOIN_REJECT' && msg.payload?.targetId === app.myId) {
+    showToast(msg.payload.reason || '无法加入房间', 'error');
+    leaveCurrentRoom(true);
+    return;
+  }
+
+  if (msg.type === 'ACTION_ERROR' && msg.payload?.targetId === app.myId) {
+    ackPendingAction(msg.payload.ackActionId);
+    showToast(msg.payload.error || '操作无效', 'error');
+    return;
+  }
+
+  if (msg.type === 'EMOJI_PING') {
+    if (msg.payload?.playerId && msg.payload?.emoji) {
+      showEmojiBubble(msg.payload.playerId, msg.payload.emoji);
+    }
+    return;
+  }
+
+  if (msg.type === 'ROOM_STATE' && msg.payload?.state) {
+    const next = msg.payload.state;
+    if (msg.payload.ackActionId) ackPendingAction(msg.payload.ackActionId);
+
+    const amSeated = next.players.some((p) => p.id === app.myId);
+    if (!amSeated) {
+      return;
+    }
+
+    if (app.joinTimeout) {
+      clearTimeout(app.joinTimeout);
+      app.joinTimeout = null;
+    }
+
+    if (app.viewState && next.seq < app.viewState.seq) {
+      return;
+    }
+
+    const wasEmpty = !app.viewState;
+    applyViewState(next);
+    if (wasEmpty) {
+      sfx.play('tap');
+      showToast(`已进入房间 ${next.roomCode}`, 'success');
+    }
+  }
+}
+
+// Host Lobby Management
+function hostAddBot() {
+  if (!app.isHost || !app.hostState || app.hostState.phase !== 'LOBBY') return;
+  if (app.hostState.players.length >= MAX_PLAYERS) {
+    showToast('已达到 6 人上限');
+    return;
+  }
+  const usedNames = new Set(app.hostState.players.map((p) => p.name));
+  const profile = BOT_PROFILES.find((b) => !usedNames.has(b.name)) || {
+    name: `电脑${app.hostState.players.length}`,
+    avatar: '🤖',
+  };
+  app.hostState.players.push({
+    id: `bot_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 5)}`,
+    name: profile.name,
+    avatar: profile.avatar,
+    isBot: true,
+    isHost: false,
+    connected: true,
+    score: 0,
+    hand: [],
+    unoArmed: false,
+    unoSafe: false,
+  });
+  app.hostState.seq += 1;
+  sfx.play('tap');
+  broadcastHostState();
+}
+
+function hostRemoveSeat(playerId) {
+  if (!app.isHost || !app.hostState || app.hostState.phase !== 'LOBBY') return;
+  if (playerId === app.myId) return;
+  const idx = app.hostState.players.findIndex((p) => p.id === playerId);
+  if (idx === -1) return;
+  app.hostState.players.splice(idx, 1);
+  app.hostState.seq += 1;
+  sfx.play('tap');
+  broadcastHostState();
+}
+
+function hostSetMode(mode) {
+  if (!app.isHost || !app.hostState || app.hostState.phase !== 'LOBBY') return;
+  app.hostState.mode = mode === 'single' ? 'single' : 'points500';
+  app.hostState.seq += 1;
+  sfx.play('tap');
+  broadcastHostState();
+}
+
+function hostStartRound(resetScores = false) {
+  if (!app.isHost || !app.hostState) return;
+  const res = startRound(app.hostState, Math.random, { resetScores });
+  if (!res.ok) {
+    showToast(res.error, 'error');
+    return;
+  }
+  broadcastHostState();
+}
+
+function hostReturnToLobby() {
+  if (!app.isHost || !app.hostState) return;
+  if (app.isSolo) {
+    leaveCurrentRoom();
+    return;
+  }
+  app.hostState.phase = 'LOBBY';
+  app.hostState.roundSummary = null;
+  app.hostState.pendingWild4 = null;
+  app.hostState.lastChallengeResult = null;
+  app.hostState.unoVulnerablePlayerId = null;
+  app.hostState.seq += 1;
+  broadcastHostState();
+}
+
+// View Rendering
+function applyViewState(state) {
+  app.viewState = state;
+
+  // Trigger audio feedback and key toasts for fresh game events
+  if (state.lastEvent && state.lastEvent.seq > app.lastEventSeqSeen) {
+    app.lastEventSeqSeen = state.lastEvent.seq;
+    sfx.play(state.lastEvent.kind);
+    if (state.lastEvent.kind === 'uno') {
+      showToast(state.lastEvent.text, 'uno');
+    } else if (state.lastEvent.kind === 'catch') {
+      showToast(state.lastEvent.text, 'error');
+    }
+  }
+
+  if (state.phase === 'LOBBY') {
+    dom.colorModal.classList.add('hidden');
+    dom.wild4Modal.classList.add('hidden');
+    dom.verdictModal.classList.add('hidden');
+    dom.resultModal.classList.add('hidden');
+    switchScreen('lobby');
+    renderLobby(state);
+    return;
+  }
+
+  switchScreen('table');
+  renderTable(state);
+}
+
+function renderLobby(state) {
+  dom.lobbyRoomCode.textContent = state.roomCode;
+  dom.seatCountText.textContent = `${state.players.length} / ${MAX_PLAYERS}`;
+
+  dom.lobbyModeSwitch.querySelectorAll('.mini-mode-btn').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.mode === state.mode);
+    btn.disabled = !app.isHost;
+  });
+
+  dom.seatGrid.innerHTML = '';
+  for (let i = 0; i < MAX_PLAYERS; i++) {
+    const p = state.players[i];
+    const tile = document.createElement('div');
+    if (!p) {
+      tile.className = 'seat-tile empty';
+      tile.textContent = '空座位';
+      dom.seatGrid.appendChild(tile);
+      continue;
+    }
+    tile.className = 'seat-tile';
+    const roleLabel = p.isHost ? '房主' : p.isBot ? '电脑 AI' : p.id === app.myId ? '我自己' : '在线好友';
+    tile.innerHTML = `
+      <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
+      <div class="seat-avatar">${p.avatar}</div>
+      <div class="seat-info">
+        <div class="seat-name"></div>
+        <div class="seat-role">${roleLabel}</div>
+      </div>
+    `;
+    tile.querySelector('.seat-name').textContent = p.name;
+    if (app.isHost && p.id !== app.myId) {
+      const rm = document.createElement('button');
+      rm.type = 'button';
+      rm.className = 'seat-remove';
+      rm.setAttribute('aria-label', `移除 ${p.name}`);
+      rm.textContent = '✕';
+      rm.addEventListener('click', () => hostRemoveSeat(p.id));
+      tile.appendChild(rm);
+    }
+    dom.seatGrid.appendChild(tile);
+  }
+
+  if (app.isHost) {
+    dom.hostLobbyControls.classList.remove('hidden');
+    dom.guestLobbyNotice.classList.add('hidden');
+    dom.addBotBtn.disabled = state.players.length >= MAX_PLAYERS;
+    dom.startMatchBtn.disabled = state.players.length < MIN_PLAYERS;
+    dom.startMatchBtn.textContent =
+      state.players.length < MIN_PLAYERS ? '至少需 2 人开局' : '开始发牌';
+  } else {
+    dom.hostLobbyControls.classList.add('hidden');
+    dom.guestLobbyNotice.classList.remove('hidden');
+    dom.guestLobbyNotice.textContent = '已入座，等待房主开始发牌';
+  }
+
+  renderEmojiBubblesOnly();
+}
+
+function getSortedHand(hand) {
+  if (!app.sortHand) return hand;
+  return [...hand].sort((a, b) => {
+    if (COLOR_ORDER[a.color] !== COLOR_ORDER[b.color]) {
+      return COLOR_ORDER[a.color] - COLOR_ORDER[b.color];
+    }
+    if (TYPE_ORDER[a.type] !== TYPE_ORDER[b.type]) {
+      return TYPE_ORDER[a.type] - TYPE_ORDER[b.type];
+    }
+    return (a.value ?? 0) - (b.value ?? 0);
+  });
+}
+
+function renderTable(state) {
+  const myIndex = state.players.findIndex((p) => p.id === app.myId);
+  const me = state.players[myIndex];
+  const isMyTurn = myIndex === state.currentPlayerIndex;
+  const checkState = { ...state, discardPile: state.discardTop || [] };
+
+  // HUD
+  const modeSuffix = state.mode === 'single' ? '单局' : `${TARGET_SCORE}分制`;
+  dom.tableModeLabel.textContent = `第 ${state.roundNumber} 局 ${modeSuffix}`;
+
+  // Opponents arranged in clockwise seating order after me
+  dom.opponentsArea.innerHTML = '';
+  const n = state.players.length;
+  for (let step = 1; step < n; step++) {
+    const idx = (myIndex + step) % n;
+    const p = state.players[idx];
+    const isActive = idx === state.currentPlayerIndex && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION' || state.phase === 'OPENING_WILD_COLOR' || state.phase === 'WILD4_CHALLENGE');
+    const isVuln = state.unoVulnerablePlayerId === p.id;
+    const seat = document.createElement('div');
+    seat.className = `opp-seat${isActive ? ' is-active' : ''}${isVuln ? ' is-vulnerable' : ''}`;
+    const count = p.hand ? p.hand.length : p.handCount;
+    const unoBadgeHtml =
+      count === 1
+        ? `<span class="opp-uno-pill${isVuln ? ' danger' : ''}">${isVuln ? '未喊!' : 'UNO'}</span>`
+        : '';
+
+    seat.innerHTML = `
+      <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
+      ${unoBadgeHtml}
+      <span class="opp-avatar">${p.avatar}</span>
+      <div class="opp-meta">
+        <div class="opp-name"></div>
+        <div class="opp-score">${p.score} 分</div>
+      </div>
+      <div class="opp-cards-badge" aria-label="剩余 ${count} 张">${count}</div>
+    `;
+    seat.querySelector('.opp-name').textContent = p.name;
+    dom.opponentsArea.appendChild(seat);
+  }
+
+  // Orbit Ring, Direction & Current Color
+  const colorKey = state.currentColor || 'neutral';
+  dom.orbitRing.className = `orbit-ring color-${colorKey}`;
+  dom.directionBadge.textContent = state.direction === 1 ? '顺时针 ↻' : '逆时针 ↺';
+  dom.activeColorBadge.className = `color-badge ${colorKey}`;
+  dom.activeColorName.textContent = state.currentColor
+    ? `当前${COLOR_LABELS[state.currentColor]}`
+    : '等待选色';
+
+  // Draw Pile
+  const playableCards = me ? getPlayableCards(checkState, myIndex) : [];
+  const canDraw = isMyTurn && state.phase === 'PLAYING';
+  dom.drawPileBtn.disabled = !canDraw;
+  dom.drawPileBtn.classList.toggle('must-draw', canDraw && playableCards.length === 0);
+  dom.drawCountTag.textContent = `摸牌 ${state.drawPileCount}`;
+
+  // Discard Pile stack
+  dom.discardStack.innerHTML = '';
+  const topStack = state.discardTop || [];
+  topStack.forEach((card, i) => {
+    const el = createCardElement(card, 'card-md');
+    const isLatest = i === topStack.length - 1;
+    const angle = isLatest ? Math.round(hashAngle(card.id) * 0.5) : hashAngle(card.id);
+    const shiftX = (i - (topStack.length - 1)) * 2;
+    el.style.transform = `translate(${shiftX}px, 0) rotate(${angle}deg)`;
+    dom.discardStack.appendChild(el);
+  });
+
+  // Turn Banner & Action Buttons
+  const activePlayer = state.players[state.currentPlayerIndex];
+  if (isMyTurn && state.phase === 'PLAYING') {
+    dom.turnBanner.textContent =
+      playableCards.length > 0 ? '轮到你出牌，点击高亮手牌' : '无牌可出，请点摸牌堆摸 1 张';
+    dom.turnBanner.classList.add('my-turn');
+  } else if (isMyTurn && state.phase === 'DRAWN_DECISION') {
+    dom.turnBanner.textContent = '摸到的牌符合条件，可立即打出或结束回合';
+    dom.turnBanner.classList.add('my-turn');
+  } else if (isMyTurn && state.phase === 'OPENING_WILD_COLOR') {
+    dom.turnBanner.textContent = '开局翻出变色牌，请选择起始颜色';
+    dom.turnBanner.classList.add('my-turn');
+  } else if (isMyTurn && state.phase === 'WILD4_CHALLENGE') {
+    dom.turnBanner.textContent = '对手打出王牌 +4，请选择是否质疑';
+    dom.turnBanner.classList.add('my-turn');
+  } else {
+    dom.turnBanner.textContent =
+      state.statusText || (activePlayer ? `等待 ${activePlayer.name} 行动` : '');
+    dom.turnBanner.classList.remove('my-turn');
+  }
+
+  dom.passDrawnBtn.classList.toggle('hidden', !(isMyTurn && state.phase === 'DRAWN_DECISION'));
+
+  const canPreCallUno =
+    me &&
+    me.hand.length === 2 &&
+    isMyTurn &&
+    (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION') &&
+    !me.unoArmed &&
+    playableCards.length > 0;
+  const isSelfVulnerable = me && me.hand.length === 1 && state.unoVulnerablePlayerId === me.id;
+  dom.unoCallBtn.classList.toggle('hidden', !(canPreCallUno || isSelfVulnerable));
+  dom.unoCallBtn.classList.toggle('urgent', Boolean(isSelfVulnerable));
+  dom.unoCallBtn.textContent = isSelfVulnerable ? '快喊 UNO!' : '预喊 UNO';
+
+  const canCatchOpponent =
+    Boolean(state.unoVulnerablePlayerId) && state.unoVulnerablePlayerId !== app.myId;
+  dom.catchUnoBtn.classList.toggle('hidden', !canCatchOpponent);
+  if (canCatchOpponent) {
+    const culprit = state.players.find((p) => p.id === state.unoVulnerablePlayerId);
+    dom.catchUnoBtn.textContent = `抓 ${culprit ? culprit.name : ''} (+2)`;
+  }
+
+  // Self Bar & Hand Cards
+  if (me) {
+    dom.selfAvatar.textContent = me.avatar;
+    dom.selfName.textContent = me.name;
+    dom.selfScoreText.textContent = `${me.score} 分`;
+    dom.selfCountText.textContent = `${me.hand.length} 张`;
+    dom.selfUnoTag.classList.toggle('hidden', !(me.unoArmed || (me.hand.length === 1 && me.unoSafe)));
+    dom.selfUnoTag.textContent = me.unoArmed ? '已预喊 UNO' : 'UNO';
+    dom.sortHandBtn.classList.toggle('active', app.sortHand);
+
+    const ordered = getSortedHand(me.hand);
+    const overlap = ordered.length >= 11 ? -32 : ordered.length >= 8 ? -24 : ordered.length >= 6 ? -18 : -10;
+    dom.handTray.innerHTML = '';
+    dom.handTray.style.setProperty('--overlap', `${overlap}px`);
+
+    ordered.forEach((card) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const playable = canPlayCard(checkState, myIndex, card);
+      const isDrawn = state.phase === 'DRAWN_DECISION' && card.id === state.drawnCardId;
+      let cls = 'hand-card-btn';
+      if (isMyTurn && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION')) {
+        cls += playable ? ' playable' : ' dimmed';
+      } else {
+        cls += ' waiting';
+      }
+      if (isDrawn) cls += ' drawn-highlight';
+      btn.className = cls;
+      btn.disabled = !playable;
+      btn.setAttribute('aria-label', `${COLOR_LABELS[card.color]} ${card.value ?? card.type}`);
+      btn.appendChild(createCardElement(card, 'card-hand'));
+      if (playable) {
+        btn.addEventListener('click', () => handleHandCardClick(card, state, me));
+      }
+      dom.handTray.appendChild(btn);
+    });
+  }
+
+  // Opening Wild Color Picker Modal
+  if (isMyTurn && state.phase === 'OPENING_WILD_COLOR') {
+    app.pendingOpeningWild = true;
+    app.pendingWildCard = null;
+    dom.colorModalTitle.textContent = '开局变色牌：选择起始颜色';
+    dom.wildBluffWarning.classList.add('hidden');
+    dom.cancelColorBtn.classList.add('hidden');
+    dom.colorModal.classList.remove('hidden');
+  } else if (app.pendingOpeningWild) {
+    app.pendingOpeningWild = false;
+    dom.colorModal.classList.add('hidden');
+  }
+
+  // Wild +4 Challenge Modal (for victim only)
+  const showWild4 =
+    state.phase === 'WILD4_CHALLENGE' &&
+    state.pendingWild4 &&
+    state.pendingWild4.victimId === app.myId;
+  dom.wild4Modal.classList.toggle('hidden', !showWild4);
+  if (showWild4) {
+    const pw = state.pendingWild4;
+    const prevName = COLOR_LABELS[pw.previousColor] || '上一轮颜色';
+    const nextName = COLOR_LABELS[pw.chosenColor] || '新颜色';
+    dom.wild4Desc.textContent = `${pw.sourceName} 打出王牌 +4 并指定${nextName}。若你怀疑对方手中有${prevName}牌，可以发起质疑查验手牌。`;
+  }
+
+  // Challenge Verdict Proof Modal (when someone actually challenged)
+  const cr = state.lastChallengeResult;
+  if (cr && cr.challenged && cr.id !== app.lastVerdictIdSeen) {
+    app.lastVerdictIdSeen = cr.id;
+    dom.verdictTitle.textContent = cr.success ? '质疑成功' : '质疑失败';
+    const prevColorLabel = COLOR_LABELS[cr.previousColor] || '';
+    dom.verdictDesc.textContent = cr.success
+      ? `${cr.sourceName} 当时手牌里确实有${prevColorLabel}牌，改罚摸 ${cr.penaltyCount} 张，由 ${cr.victimName} 继续出牌。`
+      : `${cr.sourceName} 手牌里没有${prevColorLabel}牌，出牌合法。${cr.victimName} 罚摸 ${cr.penaltyCount} 张并跳过回合。`;
+    dom.verdictCards.innerHTML = '';
+    (cr.snapshotHand || []).forEach((c) => {
+      dom.verdictCards.appendChild(createCardElement(c, 'card-mini'));
+    });
+    dom.verdictModal.classList.remove('hidden');
+  }
+
+  // Round / Match Settlement Modal
+  const isOver = (state.phase === 'ROUND_OVER' || state.phase === 'MATCH_OVER') && state.roundSummary;
+  dom.resultModal.classList.toggle('hidden', !isOver);
+  if (isOver) {
+    renderResultModal(state);
+  }
+
+  renderEmojiBubblesOnly();
+}
+
+function handleHandCardClick(card, state, me) {
+  const isLastCard = me.hand.length === 1;
+  if (card.color === 'wild' && !isLastCard) {
+    app.pendingWildCard = card;
+    app.pendingOpeningWild = false;
+    dom.colorModalTitle.textContent =
+      card.type === 'wild4' ? '打出王牌 +4：选择颜色' : '打出变色牌：选择颜色';
+    const isBluff =
+      card.type === 'wild4' && hasMatchingColor(me.hand, state.currentColor, card.id);
+    dom.wildBluffWarning.classList.toggle('hidden', !isBluff);
+    dom.cancelColorBtn.classList.remove('hidden');
+    dom.colorModal.classList.remove('hidden');
+    sfx.play('tap');
+    return;
+  }
+
+  dispatchPlayerAction('PLAY_CARD', {
+    cardId: card.id,
+    chosenColor: card.color === 'wild' ? state.currentColor || 'red' : null,
+    preCalledUno: Boolean(me.unoArmed),
+  });
+}
+
+function renderResultModal(state) {
+  const sum = state.roundSummary;
+  if (sum.isMatchWin) {
+    dom.resultTitle.textContent = `${sum.winnerName} 获得最终胜利`;
+    dom.resultSubtitle.textContent =
+      state.mode === 'single'
+        ? `本局赢得 ${sum.roundPoints} 分`
+        : `第 ${sum.roundNumber} 局赢下 ${sum.roundPoints} 分，累计 ${sum.winnerTotalScore} 分达成 500 分目标`;
+  } else {
+    dom.resultTitle.textContent = `第 ${sum.roundNumber} 局：${sum.winnerName} 获胜`;
+    dom.resultSubtitle.textContent = `本局获得对手剩余手牌 ${sum.roundPoints} 分，累计 ${sum.winnerTotalScore} / ${TARGET_SCORE} 分`;
+  }
+
+  const sortedPlayers = [...state.players].sort((a, b) => b.score - a.score);
+  dom.leaderboardList.innerHTML = '';
+  sortedPlayers.forEach((p) => {
+    const bd = sum.breakdown.find((x) => x.id === p.id);
+    const pct = Math.min(100, Math.round((p.score / TARGET_SCORE) * 100));
+    const row = document.createElement('div');
+    row.className = `lb-row${p.id === sum.winnerId ? ' winner' : ''}`;
+    const subText =
+      p.id === sum.winnerId
+        ? `本局最先出完手牌，加 ${sum.roundPoints} 分`
+        : `剩余 ${bd?.remainingCount || 0} 张，贡献 ${bd?.pointsContributed || 0} 分`;
+    row.innerHTML = `
+      <div class="lb-head">
+        <span class="lb-player">${p.avatar} ${escapeHtml(p.name)}</span>
+        <span class="lb-score">${p.score} 分</span>
+      </div>
+      ${state.mode === 'points500' ? `<div class="lb-bar"><div class="lb-bar-fill" style="width:${pct}%"></div></div>` : ''}
+      <div class="lb-sub">${subText}</div>
+    `;
+    dom.leaderboardList.appendChild(row);
+  });
+
+  if (app.isHost) {
+    dom.resultActions.classList.remove('hidden');
+    dom.guestResultWait.classList.add('hidden');
+    dom.nextRoundBtn.textContent = sum.isMatchWin ? '再来一场' : '开始下一局';
+    dom.backLobbyResultBtn.textContent = app.isSolo ? '返回首页' : '返回房间大厅';
+  } else {
+    dom.resultActions.classList.add('hidden');
+    dom.guestResultWait.classList.remove('hidden');
+    dom.guestResultWait.textContent = sum.isMatchWin
+      ? '等待房主开启新比赛'
+      : '等待房主开始下一局';
+  }
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+// Event Listeners Initialization
+function init() {
+  dom.nicknameInput.value = app.myName;
+  dom.customBrokerInput.value = app.customBroker;
+  syncSoundButtons();
+
+  // Render avatar buttons
+  dom.avatarPicker.innerHTML = '';
+  AVATARS.forEach((emoji) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `avatar-opt${emoji === app.myAvatar ? ' selected' : ''}`;
+    btn.textContent = emoji;
+    btn.setAttribute('aria-label', `头像 ${emoji}`);
+    btn.addEventListener('click', () => {
+      app.myAvatar = emoji;
+      saveValue(STORAGE_AVATAR, emoji);
+      dom.avatarPicker.querySelectorAll('.avatar-opt').forEach((b) => {
+        b.classList.toggle('selected', b.textContent === emoji);
+      });
+      sfx.play('tap');
+    });
+    dom.avatarPicker.appendChild(btn);
+  });
+
+  dom.nicknameInput.addEventListener('change', syncProfileInputs);
+
+  dom.homeModeToggle.querySelectorAll('.mode-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      app.homeMode = btn.dataset.mode;
+      dom.homeModeToggle.querySelectorAll('.mode-btn').forEach((b) => {
+        b.classList.toggle('active', b === btn);
+      });
+      sfx.play('tap');
+    });
+  });
+
+  dom.createRoomBtn.addEventListener('click', createOnlineRoom);
+  dom.joinRoomBtn.addEventListener('click', () => joinOnlineRoom(dom.roomCodeInput.value));
+  dom.roomCodeInput.addEventListener('input', () => {
+    dom.roomCodeInput.value = normalizeRoomCode(dom.roomCodeInput.value);
+  });
+  dom.roomCodeInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') joinOnlineRoom(dom.roomCodeInput.value);
+  });
+  dom.soloPlayBtn.addEventListener('click', startSoloGame);
+
+  // Lobby events
+  dom.leaveLobbyBtn.addEventListener('click', () => leaveCurrentRoom());
+  dom.copyInviteBtn.addEventListener('click', () =>
+    copyText(getInviteUrl(app.roomCode), '邀请链接已复制，发给好友即可加入')
+  );
+  dom.copyCodeBtn.addEventListener('click', () =>
+    copyText(app.roomCode, `房号 ${app.roomCode} 已复制`)
+  );
+  dom.addBotBtn.addEventListener('click', hostAddBot);
+  dom.startMatchBtn.addEventListener('click', () => hostStartRound(true));
+  dom.lobbyModeSwitch.querySelectorAll('.mini-mode-btn').forEach((btn) => {
+    btn.addEventListener('click', () => hostSetMode(btn.dataset.mode));
+  });
+
+  // Table events
+  dom.exitTableBtn.addEventListener('click', () => leaveCurrentRoom());
+  dom.tableRoomBtn.addEventListener('click', () => {
+    if (!app.isSolo && app.roomCode) {
+      copyText(getInviteUrl(app.roomCode), `邀请链接已复制，房号 ${app.roomCode}`);
+    }
+  });
+  dom.drawPileBtn.addEventListener('click', () => {
+    dispatchPlayerAction('DRAW_CARD');
+  });
+  dom.passDrawnBtn.addEventListener('click', () => {
+    dispatchPlayerAction('PASS_DRAWN');
+  });
+  dom.unoCallBtn.addEventListener('click', () => {
+    dispatchPlayerAction('CALL_UNO');
+  });
+  dom.catchUnoBtn.addEventListener('click', () => {
+    dispatchPlayerAction('CATCH_UNO');
+  });
+  dom.sortHandBtn.addEventListener('click', () => {
+    app.sortHand = !app.sortHand;
+    sfx.play('tap');
+    if (app.viewState) renderTable(app.viewState);
+  });
+
+  // Emoji buttons
+  dom.tableEmojiToggleBtn.addEventListener('click', () => {
+    dom.tableEmojiBar.classList.toggle('hidden');
+  });
+  document.querySelectorAll('.emoji-btn').forEach((btn) => {
+    btn.addEventListener('click', () => sendEmoji(btn.dataset.emoji));
+  });
+
+  // Wild Color Picker
+  dom.colorModal.querySelectorAll('.color-choice').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const color = btn.dataset.color;
+      dom.colorModal.classList.add('hidden');
+      if (app.pendingOpeningWild) {
+        app.pendingOpeningWild = false;
+        dispatchPlayerAction('CHOOSE_OPENING_COLOR', { color });
+      } else if (app.pendingWildCard) {
+        const card = app.pendingWildCard;
+        app.pendingWildCard = null;
+        const me = app.viewState?.players.find((p) => p.id === app.myId);
+        dispatchPlayerAction('PLAY_CARD', {
+          cardId: card.id,
+          chosenColor: color,
+          preCalledUno: Boolean(me?.unoArmed),
+        });
+      }
+    });
+  });
+  dom.cancelColorBtn.addEventListener('click', () => {
+    app.pendingWildCard = null;
+    dom.colorModal.classList.add('hidden');
+  });
+
+  // Wild +4 Challenge Modal
+  dom.challengeWild4Btn.addEventListener('click', () => {
+    dom.wild4Modal.classList.add('hidden');
+    dispatchPlayerAction('WILD4_DECISION', { challenge: true });
+  });
+  dom.acceptWild4Btn.addEventListener('click', () => {
+    dom.wild4Modal.classList.add('hidden');
+    dispatchPlayerAction('WILD4_DECISION', { challenge: false });
+  });
+  dom.closeVerdictBtn.addEventListener('click', () => {
+    dom.verdictModal.classList.add('hidden');
+  });
+
+  // Result Modal
+  dom.nextRoundBtn.addEventListener('click', () => {
+    if (!app.isHost || !app.hostState) return;
+    const isMatchOver = app.hostState.phase === 'MATCH_OVER';
+    hostStartRound(isMatchOver);
+  });
+  dom.backLobbyResultBtn.addEventListener('click', hostReturnToLobby);
+
+  // Rules & Sound & Network Modals
+  const openRules = () => dom.rulesModal.classList.remove('hidden');
+  const closeRules = () => dom.rulesModal.classList.add('hidden');
+  dom.openRulesHomeBtn.addEventListener('click', openRules);
+  dom.lobbyRulesBtn.addEventListener('click', openRules);
+  dom.tableRulesBtn.addEventListener('click', openRules);
+  dom.closeRulesBtn.addEventListener('click', closeRules);
+  dom.rulesModal.addEventListener('click', (e) => {
+    if (e.target === dom.rulesModal) closeRules();
+  });
+
+  const toggleMute = () => {
+    sfx.toggleMute();
+    syncSoundButtons();
+  };
+  dom.muteHomeBtn.addEventListener('click', toggleMute);
+  dom.tableSoundBtn.addEventListener('click', toggleMute);
+
+  dom.openNetHomeBtn.addEventListener('click', () => {
+    dom.customBrokerInput.value = app.customBroker;
+    dom.netModal.classList.remove('hidden');
+  });
+  dom.closeNetBtn.addEventListener('click', () => dom.netModal.classList.add('hidden'));
+  dom.netModal.addEventListener('click', (e) => {
+    if (e.target === dom.netModal) dom.netModal.classList.add('hidden');
+  });
+  dom.clearBrokerBtn.addEventListener('click', () => {
+    app.customBroker = '';
+    dom.customBrokerInput.value = '';
+    saveValue(STORAGE_BROKER, '');
+    showToast('已恢复默认云端通道');
+  });
+  dom.saveBrokerBtn.addEventListener('click', () => {
+    const val = dom.customBrokerInput.value.trim();
+    if (val && !/^wss?:\/\//i.test(val)) {
+      showToast('请输入以 wss:// 开头的有效地址', 'error');
+      return;
+    }
+    app.customBroker = val;
+    saveValue(STORAGE_BROKER, val);
+    dom.netModal.classList.add('hidden');
+    showToast('联机通道设置已保存', 'success');
+  });
+
+  // Automatic wake-up & state resync when returning from background on mobile
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && app.channel && !app.isSolo) {
+      app.channel.wakeUp();
+      if (app.isHost && app.hostState) {
+        broadcastHostState();
+      } else {
+        app.channel.send('SYNC_REQ', { playerId: app.myId });
+      }
+    }
+  });
+
+  // Deep-link auto-join via ?room=XXXX or #room=XXXX
+  try {
+    const url = new URL(window.location.href);
+    const paramCode =
+      url.searchParams.get('room') ||
+      (url.hash.startsWith('#room=') ? url.hash.slice(6) : '');
+    const normalized = normalizeRoomCode(paramCode);
+    if (normalized.length >= 4) {
+      dom.roomCodeInput.value = normalized;
+      joinOnlineRoom(normalized);
+    }
+  } catch {
+    // ignore
+  }
+}
+
+init();

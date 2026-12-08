@@ -1,0 +1,18 @@
+{
+  "name": "UNO 在线联机手游",
+  "short_name": "UNO 联机",
+  "description": "按照官方 108 张标准规则打造的手机端在线联机 UNO 纸牌游戏",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#112620",
+  "theme_color": "#112620",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,49 +1,30 @@
-# 大模型订阅与额度实时雷达 (Codex / Gemini / Claude)
+# UNO 在线联机手游
 
-站点地址: https://aleadhaidhai.github.io
+在线地址：https://aleadhaidhai.github.io
 
-实时搜集 X.com、GitHub 官方仓库、官方服务状态页、Hacker News、V2EX 与中英文科技媒体中关于大模型订阅套餐、重置额度、限额规则、账单扣费与账号封禁的资讯，并在页面上实时刷新。
+面向手机竖屏单手操作设计的纯静态在线联机 UNO 纸牌游戏，托管于 GitHub Pages，无需自建服务器即可与好友跨网络开房对战。
 
-## 实时双引擎架构
+## 游戏特性
 
-1. 浏览器直连实时引擎 (`app.js`)
-   - 页面打开后默认每 60 秒自动向支持 CORS 的实时接口拉取最新订阅与额度情报（可在右上角“实时配置”中调整为 30 秒高频刷新或点击“立即刷新”）：
-     - GitHub Issues Search API：`anthropics/claude-code`、`openai/codex`、`google-gemini/gemini-cli`（仅检索订阅、限额、重置、账单与封禁相关议题）
-     - 官方状态页 API：`status.openai.com`、`status.claude.com`、`status.cloud.google.com`
-     - Hacker News 实时搜索 API：`hn.algolia.com`
-   - 同时直接拉取 `raw.githubusercontent.com` 上的最新 `data/feed.json`，绕过 GitHub Pages CDN 缓存延迟。
-   - 捕获到新条目时自动高亮 `NEW` 标记、顶部弹出提示条，并支持开启浏览器高危桌面通知。
+1. 官方 108 张标准牌组与规则
+   - 四色数字牌 76 张，功能牌 24 张，黑色万能牌 8 张，每人开局发 7 张。
+   - 完整处理开局翻牌特殊情况：王牌 +4 洗回重翻、变色牌首家选色、跳过、反转与罚摸两张。
+   - 两人局反转牌自动等同跳过牌，不支持叠加 +2 或 +4，最后一张允许出功能牌或万能牌。
+   - 无牌可出摸 1 张，摸到可出牌可当场打出或结束回合；摸牌堆耗尽自动保留顶牌重洗弃牌堆。
+   - 完整王牌 +4 质疑机制：支持合法出牌与偷跑，下家可查验出牌者手牌快照。质疑成功改由出牌者摸 4 张且下家继续出牌；质疑失败下家改摸 6 张并跳过。
+   - 喊 UNO 与抓漏罚摸 2 张：剩 2 张可预喊，剩 1 张可补喊，在下家行动前被其他玩家抓到罚摸 2 张。
+   - 支持快速单局与官方 500 分积分赛，数字牌按 0 至 9 计分，功能牌 20 分，万能牌 50 分。
 
-2. GitHub Actions 云端自动采集引擎 (`.github/workflows/collect.yml` + `scripts/collect.py`)
-   - 每 10 分钟自动运行一次，零第三方依赖（仅 Python 标准库）。
-   - 严格过滤通用程序 Bug，仅采集并归类五大主题（重置额度、限额/配额、订阅/套餐、账单/扣费、封号/账号），生成 `data/feed.json` 与 `feed.xml` (RSS 2.0)：
-     - X.com 多级采集：默认零配置通过 Google News `site:x.com` 抓取最新 X 帖子；若配置密钥则自动升级为官方 X API v2 / TwitterAPI.io / 自定义 RSSHub。
-     - GitHub 官方仓库订阅与额度议题（Actions 内自动使用 `GITHUB_TOKEN`）。
-     - OpenAI / Claude / Google Cloud 官方状态页服务健康度与计费/额度事件。
-     - Hacker News、V2EX 社区讨论与中英文科技媒体。
+2. 免后端跨网联机架构
+   - 自研零依赖 MQTT 3.1.1 over WebSocket 客户端，同时连接双云端 TLS 中继并自动对消息去重，在手机 4G 或 5G 对称 NAT 下依然稳定连通。
+   - 支持一键复制邀请链接直连房间，刷新页面或切后台返回自动重连同步牌桌。
+   - 同设备多标签页额外通过 BroadcastChannel 零延迟直连。
+   - 房主可随时添加或移除电脑玩家补位，也支持离线单人快速开局。
 
-3. 可选 Cloudflare Worker 边缘代理 (`worker/worker.js`)
-   - 如需在浏览器端直接秒级拉取 X.com、V2EX 与中文新闻，可将 `worker/` 部署到 Cloudflare Workers 免费套餐，再将 Worker 地址填入页面右上角“实时配置”即可。
-
-## 启用 GitHub Pages 与实时采集
-
-1. 将本地代码推送到 `main` 分支后，在 GitHub 仓库进入 `Settings -> Pages`：
-   - Source 选择 `Deploy from a branch`
-   - Branch 选择 `main`，目录选择 `/ (root)`，保存。
-2. 进入 `Settings -> Actions -> General -> Workflow permissions`：
-   - 确保勾选 `Read and write permissions`，允许定时任务提交更新后的 `data/feed.json` 与 `feed.xml`。
-3. 如需接入更强的 X.com 官方实时流，可在 `Settings -> Secrets and variables -> Actions` 添加以下任一密钥（可选，不配也能直接跑）：
-   - `X_BEARER_TOKEN`：X API v2 Bearer Token
-   - `TWITTERAPI_IO_KEY`：TwitterAPI.io API Key
-   - `RSSHUB_BASE_URL`：自定义 RSSHub / Nitter 搜索 RSS 地址（多个用逗号分隔）
-
-## 本地运行与测试
+## 本地预览
 
 ```bash
-# 1. 手动执行一次全源采集
-python3 scripts/collect.py
-
-# 2. 启动本地预览服务
 python3 -m http.server 8080
-# 打开 http://localhost:8080
 ```
+
+打开 http://127.0.0.1:8080 即可游玩。

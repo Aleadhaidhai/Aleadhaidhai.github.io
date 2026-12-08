@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="UNO 联机手游图标">
+  <rect width="512" height="512" rx="112" fill="#112620"/>
+  <g transform="translate(256 264) rotate(-14)">
+    <rect x="-118" y="-164" width="236" height="328" rx="30" fill="#FFFFFF" stroke="#091512" stroke-width="10"/>
+    <rect x="-102" y="-148" width="204" height="296" rx="20" fill="#1463D6"/>
+    <ellipse cx="0" cy="0" rx="82" ry="126" transform="rotate(24)" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(268 258) rotate(8)">
+    <rect x="-118" y="-164" width="236" height="328" rx="30" fill="#FFFFFF" stroke="#091512" stroke-width="10"/>
+    <rect x="-102" y="-148" width="204" height="296" rx="20" fill="#D92626"/>
+    <ellipse cx="0" cy="0" rx="84" ry="128" transform="rotate(24)" fill="#FFFFFF"/>
+    <text x="0" y="28" text-anchor="middle" font-family="Arial Rounded MT Bold, Rubik, sans-serif" font-weight="900" font-size="94" fill="#E5A900" stroke="#16191D" stroke-width="10" paint-order="stroke" transform="rotate(-12)">UNO</text>
+  </g>
+</svg>
