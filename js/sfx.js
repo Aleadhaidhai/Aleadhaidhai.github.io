@@ -102,6 +102,11 @@ class SoundFX {
         this._tone(587, 0.1, { type: 'triangle', volume: 0.11 });
         this._tone(880, 0.22, { type: 'triangle', delay: 0.09, volume: 0.12 });
         break;
+      case 'uno_alert':
+        this._tone(659, 0.09, { type: 'triangle', delay: 0, volume: 0.11 });
+        this._tone(880, 0.1, { type: 'triangle', delay: 0.08, volume: 0.12 });
+        this._tone(1046, 0.24, { type: 'triangle', delay: 0.17, volume: 0.13 });
+        break;
       case 'catch':
       case 'challenge_fail':
         this._tone(220, 0.14, { type: 'sawtooth', volume: 0.06 });

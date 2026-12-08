@@ -277,6 +277,7 @@ const dom = {
   catchUnoBtn: $('catchUnoBtn'),
   tableEmojiToggleBtn: $('tableEmojiToggleBtn'),
   tableEmojiBar: $('tableEmojiBar'),
+  selfBar: $('selfBar'),
   selfAvatar: $('selfAvatar'),
   selfName: $('selfName'),
   selfUnoTag: $('selfUnoTag'),
@@ -1142,7 +1143,7 @@ function scheduleBotAutomation() {
     baseDelay = pace.drawnDecisionMs;
   } else {
     const jitter = Math.floor(Math.random() * pace.jitterMs);
-    const impactExtra = IMPACT_EVENT_KINDS.has(lastKind) ? pace.impactExtraMs : 0;
+    const impactExtra = isHighImpactEvent(st.lastEvent) ? pace.impactExtraMs : 0;
     baseDelay = pace.playMs + jitter + impactExtra;
   }
 
@@ -1491,6 +1492,10 @@ function hostReturnToLobby() {
   broadcastHostState();
 }
 
+function isHighImpactEvent(ev) {
+  return Boolean(ev && IMPACT_EVENT_KINDS.has(ev.kind));
+}
+
 function hideSkillBanner() {
   if (app.skillBannerTimer) {
     clearTimeout(app.skillBannerTimer);
@@ -1506,7 +1511,8 @@ function showSkillBanner(ev, state) {
   const colorName = COLOR_LABELS[state.currentColor] || '';
   const hitMe = ev.targetId === app.myId;
   let head = '';
-  let sub = ev.text || '';
+  const sub = ev.text || '';
+  const tone = hitMe ? 'tone-danger' : `tone-${state.currentColor || 'yellow'}`;
 
   if (ev.kind === 'skip') {
     head = hitMe ? '⊘ 你被跳过回合!' : '⊘ 跳过回合';
@@ -1530,15 +1536,12 @@ function showSkillBanner(ev, state) {
     head = '质疑成功 · 抓到偷跑!';
   } else if (ev.kind === 'challenge_fail') {
     head = '质疑失败 · 罚摸 6 张!';
-  } else if (ev.kind === 'uno') {
-    head = 'UNO! 仅剩 1 张牌';
   } else if (ev.kind === 'catch') {
     head = hitMe ? '被抓漏喊 UNO · +2!' : '抓漏成功 · 罚摸 2 张!';
   } else {
     return;
   }
 
-  const tone = hitMe ? 'tone-danger' : `tone-${state.currentColor || 'yellow'}`;
   dom.skillBannerHead.textContent = head;
   dom.skillBannerSub.textContent = sub;
   dom.skillBanner.className = `skill-banner ${tone}`;
@@ -1564,12 +1567,13 @@ function applyViewState(state) {
   if (isNewEvent) {
     app.lastEventSeqSeen = ev.seq;
     sfx.play(ev.kind);
-    if (IMPACT_EVENT_KINDS.has(ev.kind) || ev.kind === 'uno') {
+    if (ev.unoAlertPlayerId) {
+      setTimeout(() => sfx.play('uno_alert'), ev.kind === 'play' ? 140 : 200);
+    }
+    if (isHighImpactEvent(ev)) {
       showSkillBanner(ev, state);
     }
-    if (ev.kind === 'uno') {
-      showToast(ev.text, 'uno');
-    } else if (ev.kind === 'catch') {
+    if (ev.kind === 'catch') {
       showToast(ev.text, 'error');
     } else if (ev.targetId === app.myId && SELF_PENALTY_KINDS.has(ev.kind)) {
       showToast(ev.text, 'uno');
@@ -1605,7 +1609,7 @@ function applyViewState(state) {
 
     if (isNowMyPlay && cameFromOpponent) {
       const pace = getBotPace();
-      const settleMs = IMPACT_EVENT_KINDS.has(ev.kind) ? pace.skillHandoffMs : pace.handoffMs;
+      const settleMs = isHighImpactEvent(ev) ? pace.skillHandoffMs : pace.handoffMs;
       const targetSeq = state.seq;
       app.handoffSettling = true;
       app.handoffTimer = setTimeout(() => {
@@ -1645,6 +1649,7 @@ function applyViewState(state) {
     } else {
       app.wild4DelayPendingSeq = -1;
     }
+
   }
 
   if (state.phase === 'LOBBY') {
@@ -1698,7 +1703,7 @@ function scheduleAutoDraw(state) {
   const pace = getBotPace();
   const lastKind = state.lastEvent?.kind;
   const isOpening = Boolean(state.lastEvent?.isOpening) || lastKind === 'round_start';
-  const isSkill = IMPACT_EVENT_KINDS.has(lastKind);
+  const isSkill = isHighImpactEvent(state.lastEvent);
   let delayMs;
   if (state.unoVulnerablePlayerId) {
     delayMs = Math.max(3000, pace.unoWindowMs - 600);
@@ -1904,6 +1909,7 @@ function renderTable(state) {
   const n = state.players.length;
   const oppCount = Math.max(0, n - 1);
   dom.opponentsArea.dataset.oppCount = String(oppCount);
+  dom.tableScreen.dataset.oppRows = oppCount >= 4 ? '2' : '1';
   const nextAfterMeIdx = n > 1 && myIndex !== -1 ? (myIndex + state.direction + n) % n : -1;
 
   for (let step = 1; step < n; step++) {
@@ -1912,21 +1918,27 @@ function renderTable(state) {
     const isActive = idx === state.currentPlayerIndex && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION' || state.phase === 'OPENING_WILD_COLOR' || state.phase === 'WILD4_CHALLENGE');
     const isVuln = state.unoVulnerablePlayerId === p.id;
     const isNextAfterMe = n > 2 && idx === nextAfterMeIdx;
-    const seat = document.createElement('div');
-    seat.className = `opp-seat${isActive ? ' is-active' : ''}${isVuln ? ' is-vulnerable' : ''}`;
     const count = p.hand ? p.hand.length : p.handCount;
-    const unoBadgeHtml =
-      count === 1
-        ? `<span class="opp-uno-pill${isVuln ? ' danger' : ''}">${isVuln ? '未喊!' : 'UNO'}</span>`
-        : '';
+    const isOneCard = count === 1;
+    const isLowCards = count === 2;
+
+    const seat = document.createElement('div');
+    seat.dataset.playerId = p.id;
+    seat.className = `opp-seat${isActive ? ' is-active' : ''}${isOneCard ? ' is-one-card' : isLowCards ? ' is-low-cards' : ''}${isVuln ? ' is-vulnerable' : ''}`;
 
     let actionPillHtml = '';
     if (isActive) {
       actionPillHtml = `<span class="opp-action-pill thinking">${p.isBot ? '思考中...' : '出牌中...'}</span>`;
     } else if (lastEv && lastEv.targetId === p.id && lastEv.targetTag) {
       actionPillHtml = `<span class="opp-action-pill hit">${escapeHtml(lastEv.targetTag)}</span>`;
-    } else if (lastEv && lastEv.actorId === p.id && lastEv.actorTag) {
-      const pillKind = IMPACT_EVENT_KINDS.has(lastEv.kind) ? 'skill' : 'acted';
+    } else if (
+      lastEv &&
+      lastEv.actorId === p.id &&
+      lastEv.actorTag &&
+      lastEv.kind !== 'play' &&
+      lastEv.kind !== 'uno'
+    ) {
+      const pillKind = isHighImpactEvent(lastEv) ? 'skill' : 'acted';
       actionPillHtml = `<span class="opp-action-pill ${pillKind}">${escapeHtml(lastEv.actorTag)}</span>`;
     }
 
@@ -1934,16 +1946,31 @@ function renderTable(state) {
 
     seat.innerHTML = `
       <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
-      ${unoBadgeHtml}
-      <span class="opp-avatar">${p.avatar}</span>
-      <div class="opp-meta">
-        <div class="opp-name"></div>
-        <div class="opp-score">${p.score}分${nextTagHtml}</div>
-      </div>
-      <div class="opp-cards-badge" aria-label="剩余 ${count} 张">${count}</div>
       ${actionPillHtml}
+      <div class="opp-main">
+        <div class="opp-top-row">
+          <span class="opp-avatar">${p.avatar}</span>
+          <div class="opp-name"></div>
+        </div>
+        <div class="opp-bottom-row">
+          <div class="opp-sub-meta">
+            <span class="opp-score">${p.score}分</span>
+            ${nextTagHtml}
+          </div>
+          <div class="opp-cards-badge" aria-label="剩余 ${count} 张">
+            <span class="opp-cards-num">${count}</span>
+            <span class="opp-cards-unit">张</span>
+          </div>
+        </div>
+      </div>
     `;
     seat.querySelector('.opp-name').textContent = p.name;
+    if (isVuln && p.id !== app.myId) {
+      seat.title = '点击抓漏喊 UNO (+2)';
+      seat.setAttribute('role', 'button');
+      seat.setAttribute('tabindex', '0');
+      seat.addEventListener('click', () => dispatchPlayerAction('CATCH_UNO'));
+    }
     dom.opponentsArea.appendChild(seat);
   }
 
@@ -2005,7 +2032,7 @@ function renderTable(state) {
 
   // Persistent recent action feed & history popover (large text, never overwritten by your-turn prompt)
   dom.lastActionText.textContent = lastEv?.text || state.statusText || '准备发牌';
-  const isSkillEvent = Boolean(lastEv && IMPACT_EVENT_KINDS.has(lastEv.kind));
+  const isSkillEvent = isHighImpactEvent(lastEv);
   const accentCls = state.currentColor ? `accent-${state.currentColor}` : '';
   const shouldFlashBar = Boolean(lastEv && lastEv.seq !== app.justFlashedActionSeq);
   dom.lastActionBar.className = `last-action-bar ${accentCls}${isSkillEvent ? ' accent-skill' : ''}`;
@@ -2080,24 +2107,29 @@ function renderTable(state) {
 
   const canCatchOpponent =
     Boolean(state.unoVulnerablePlayerId) && state.unoVulnerablePlayerId !== app.myId;
+  const culprit = canCatchOpponent
+    ? state.players.find((p) => p.id === state.unoVulnerablePlayerId)
+    : null;
   dom.catchUnoBtn.classList.toggle('hidden', !canCatchOpponent);
   if (canCatchOpponent) {
-    const culprit = state.players.find((p) => p.id === state.unoVulnerablePlayerId);
-    dom.catchUnoBtn.textContent = `抓 ${culprit ? culprit.name : ''} (+2)`;
+    dom.catchUnoBtn.textContent = `抓 ${culprit ? culprit.name : ''} 漏喊 +2`;
   }
 
   // Self Bar & Hand Cards
   if (me) {
+    dom.selfBar.classList.toggle('is-one-card', me.hand.length === 1);
     dom.selfAvatar.textContent = me.avatar;
     dom.selfName.textContent = me.name;
     dom.selfScoreText.textContent = `${me.score} 分`;
-    dom.selfCountText.textContent = `${me.hand.length} 张`;
+    dom.selfCountText.innerHTML = `<span class="self-count-label">余牌</span><span class="self-count-num">${me.hand.length}</span><span class="self-count-unit">张</span>`;
+    dom.selfCountText.classList.toggle('is-one-card', me.hand.length === 1);
+    dom.selfCountText.classList.toggle('is-low-cards', me.hand.length === 2);
     dom.selfUnoTag.classList.toggle('hidden', !(me.unoArmed || (me.hand.length === 1 && me.unoSafe)));
     dom.selfUnoTag.textContent = me.unoArmed ? '已预喊 UNO' : 'UNO';
     dom.sortHandBtn.classList.toggle('active', app.sortHand);
 
     const ordered = getSortedHand(me.hand);
-    const overlap = ordered.length >= 11 ? -32 : ordered.length >= 8 ? -24 : ordered.length >= 6 ? -18 : -10;
+    const overlap = ordered.length >= 11 ? -30 : ordered.length >= 8 ? -22 : ordered.length >= 6 ? -13 : -4;
     dom.handTray.innerHTML = '';
     dom.handTray.style.setProperty('--overlap', `${overlap}px`);
 

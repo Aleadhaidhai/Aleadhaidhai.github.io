@@ -467,6 +467,7 @@ export function playCard(
   player.hand.splice(cardIdx, 1);
   state.discardPile.push(card);
 
+
   const snapshotHand = card.type === 'wild4' ? [...player.hand] : [];
 
   // Immediate round win when last card is played
@@ -492,6 +493,16 @@ export function playCard(
     player.unoArmed = false;
   }
 
+  const unoMeta =
+    player.hand.length === 1
+      ? {
+          unoAlertPlayerId: player.id,
+          unoAlertPlayerName: player.name,
+          unoAlertCalled: Boolean(player.unoSafe),
+          unoAlertVulnerable: state.unoVulnerablePlayerId === player.id,
+        }
+      : {};
+
   const n = state.players.length;
   state.currentColor = resolvedColor;
 
@@ -501,6 +512,7 @@ export function playCard(
     recordEvent(state, 'play', `${player.name} 打出${cardLabel(card)}${unoSuffix}`, {
       actorId: player.id,
       actorTag: `出 ${cardLabel(card)}`,
+      ...unoMeta,
     });
   } else if (card.type === 'skip') {
     const skipped = state.players[nextPlayerIndex(pIdx, state.direction, n, 1)];
@@ -515,6 +527,7 @@ export function playCard(
         actorTag: `出 ${cardLabel(card)}`,
         targetId: skipped.id,
         targetTag: '被跳过',
+        ...unoMeta,
       }
     );
   } else if (card.type === 'reverse') {
@@ -531,6 +544,7 @@ export function playCard(
           actorTag: '反转跳过',
           targetId: skipped.id,
           targetTag: '被跳过',
+          ...unoMeta,
         }
       );
     } else {
@@ -545,6 +559,7 @@ export function playCard(
         {
           actorId: player.id,
           actorTag: state.direction === 1 ? '反转 ↻' : '反转 ↺',
+          ...unoMeta,
         }
       );
     }
@@ -563,6 +578,7 @@ export function playCard(
         actorTag: `出 ${cardLabel(card)}`,
         targetId: victim.id,
         targetTag: `罚摸 +${drawn.length}`,
+        ...unoMeta,
       }
     );
   } else if (card.type === 'wild') {
@@ -575,6 +591,7 @@ export function playCard(
       {
         actorId: player.id,
         actorTag: `变${COLOR_LABELS[resolvedColor]}`,
+        ...unoMeta,
       }
     );
   } else if (card.type === 'wild4') {
@@ -603,6 +620,7 @@ export function playCard(
         actorTag: `+4 变${COLOR_LABELS[resolvedColor]}`,
         targetId: victim.id,
         targetTag: '被 +4',
+        ...unoMeta,
       }
     );
   }
