@@ -116,6 +116,19 @@ const SELF_PENALTY_KINDS = new Set([
   'challenge_fail',
 ]);
 
+const ACTIVE_TURN_PHASES = new Set([
+  'PLAYING',
+  'DRAWN_DECISION',
+  'OPENING_WILD_COLOR',
+  'WILD4_CHALLENGE',
+]);
+
+const TURN_END_ACTION_KINDS = new Set([
+  'PLAY_CARD',
+  'PASS_DRAWN',
+  'WILD4_DECISION',
+]);
+
 function getOrCreateGuestPlayerId() {
   try {
     let id = sessionStorage.getItem(SESSION_PLAYER_ID);
@@ -207,6 +220,9 @@ const app = {
   lastPlayedOrigin: null,
   activeFlightCleanups: new Set(),
   justFlashedActionSeq: 0,
+  optimisticTurnEndedSeq: -1,
+  turnReboundPlayerId: null,
+  turnReboundTimer: null,
   pendingActions: new Map(), // actionId -> { timer, retries, payload }
   joinTimeout: null,
   heartbeatTimer: null,
@@ -860,6 +876,12 @@ function clearTimers() {
     app.resultModalTimer = null;
   }
   app.resultDelayPendingSeq = -1;
+  app.optimisticTurnEndedSeq = -1;
+  if (app.turnReboundTimer) {
+    clearTimeout(app.turnReboundTimer);
+    app.turnReboundTimer = null;
+  }
+  app.turnReboundPlayerId = null;
   app.lastPlayedOrigin = null;
   clearActiveFlights();
   stopLobbyPointerLoop();
@@ -894,6 +916,8 @@ function leaveCurrentRoom(silent = false) {
   app.lobbyPointerStep = 0;
   app.lobbyPointerDeg = 180;
 
+  dom.selfBar.classList.remove('is-active');
+  dom.opponentsArea.innerHTML = '';
   dom.colorModal.classList.add('hidden');
   dom.wild4Modal.classList.add('hidden');
   dom.verdictModal.classList.add('hidden');
@@ -1397,7 +1421,19 @@ function dispatchPlayerAction(kind, args = {}) {
 
   const actionId = makeMsgId();
   const payload = { actionId, kind, args };
+  const dispatchedSeq = app.viewState.seq;
+  if (TURN_END_ACTION_KINDS.has(kind)) {
+    app.optimisticTurnEndedSeq = dispatchedSeq;
+    dom.selfBar.classList.remove('is-active');
+  }
   app.channel.send('PLAYER_ACTION', payload);
+
+  const clearExpiredOptimistic = () => {
+    if (TURN_END_ACTION_KINDS.has(kind) && app.optimisticTurnEndedSeq === dispatchedSeq) {
+      app.optimisticTurnEndedSeq = -1;
+      if (app.viewState) renderTable(app.viewState);
+    }
+  };
 
   const timer = setTimeout(() => {
     const entry = app.pendingActions.get(actionId);
@@ -1407,9 +1443,11 @@ function dispatchPlayerAction(kind, args = {}) {
       app.channel.send('PLAYER_ACTION', entry.payload);
       entry.timer = setTimeout(() => {
         app.pendingActions.delete(actionId);
+        clearExpiredOptimistic();
       }, 1500);
     } else {
       app.pendingActions.delete(actionId);
+      clearExpiredOptimistic();
     }
   }, 1100);
 
@@ -1716,6 +1754,10 @@ function handleGuestMessage(msg) {
 
   if (msg.type === 'ACTION_ERROR' && msg.payload?.targetId === app.myId) {
     ackPendingAction(msg.payload.ackActionId);
+    if (app.optimisticTurnEndedSeq !== -1) {
+      app.optimisticTurnEndedSeq = -1;
+      if (app.viewState) renderTable(app.viewState);
+    }
     showToast(msg.payload.error || '操作无效', 'error');
     return;
   }
@@ -1898,10 +1940,34 @@ function applyViewState(state) {
 
   const ev = state.lastEvent;
   const isNewEvent = Boolean(ev && ev.seq > app.lastEventSeqSeen);
+  if (app.optimisticTurnEndedSeq !== -1 && state.seq !== app.optimisticTurnEndedSeq) {
+    app.optimisticTurnEndedSeq = -1;
+  }
 
   // Trigger audio feedback, center skill banner, and key toasts for fresh game events
   if (isNewEvent) {
     app.lastEventSeqSeen = ev.seq;
+    if (app.turnReboundTimer) {
+      clearTimeout(app.turnReboundTimer);
+      app.turnReboundTimer = null;
+    }
+    app.turnReboundPlayerId = null;
+    if (!ev.isOpening && ev.playedCard && ACTIVE_TURN_PHASES.has(state.phase)) {
+      const nextActive = state.players[state.currentPlayerIndex];
+      if (nextActive && ev.actorId && nextActive.id === ev.actorId) {
+        const reboundId = ev.actorId;
+        const targetSeq = state.seq;
+        app.turnReboundPlayerId = reboundId;
+        app.turnReboundTimer = setTimeout(() => {
+          app.turnReboundTimer = null;
+          if (app.turnReboundPlayerId !== reboundId) return;
+          app.turnReboundPlayerId = null;
+          if (app.viewState && app.viewState.seq === targetSeq) {
+            renderTable(app.viewState);
+          }
+        }, 260);
+      }
+    }
     sfx.play(ev.kind);
     if (ev.unoAlertPlayerId) {
       setTimeout(() => sfx.play('uno_alert'), ev.kind === 'play' ? 140 : 200);
@@ -2011,6 +2077,14 @@ function applyViewState(state) {
   if (state.phase === 'LOBBY') {
     app.handoffSettling = false;
     app.resultDelayPendingSeq = -1;
+    app.optimisticTurnEndedSeq = -1;
+    if (app.turnReboundTimer) {
+      clearTimeout(app.turnReboundTimer);
+      app.turnReboundTimer = null;
+    }
+    app.turnReboundPlayerId = null;
+    dom.selfBar.classList.remove('is-active');
+    dom.opponentsArea.innerHTML = '';
     clearActiveFlights();
     cancelAutoDraw();
     hideSkillBanner();
@@ -2254,10 +2328,113 @@ function getTablePointerAngle(relStep, oppCount) {
   return (180 + (relStep * 360) / (oppCount + 1)) % 360;
 }
 
+function createOpponentSeatElement(playerId) {
+  const seat = document.createElement('div');
+  seat.className = 'opp-seat';
+  seat.dataset.playerId = playerId;
+  seat.innerHTML = `
+    <span class="emoji-bubble hidden"></span>
+    <span class="opp-action-pill hidden"></span>
+    <div class="opp-main">
+      <div class="opp-top-row">
+        <span class="opp-avatar"></span>
+        <div class="opp-name"></div>
+      </div>
+      <div class="opp-bottom-row">
+        <div class="opp-sub-meta">
+          <span class="opp-score"></span>
+          <span class="opp-next-tag hidden">下家</span>
+        </div>
+        <div class="opp-cards-badge">
+          <span class="opp-cards-num"></span>
+          <span class="opp-cards-unit">张</span>
+        </div>
+      </div>
+    </div>
+    <div class="recent-cards-rail opp-recent-rail" aria-label="最近出牌"></div>
+  `;
+  seat.querySelector('.emoji-bubble').setAttribute('data-bubble-for', playerId);
+  seat.addEventListener('click', () => {
+    if (seat.dataset.vulnerable === '1') {
+      dispatchPlayerAction('CATCH_UNO');
+    }
+  });
+  seat.addEventListener('keydown', (e) => {
+    if (seat.dataset.vulnerable === '1' && (e.key === 'Enter' || e.key === ' ')) {
+      e.preventDefault();
+      dispatchPlayerAction('CATCH_UNO');
+    }
+  });
+  return seat;
+}
+
+function syncOpponentSeatElement(seat, player, { isActive, isOneCard, isLowCards, isVuln, isNextAfterMe, count, lastEv }) {
+  seat.classList.toggle('is-active', isActive);
+  seat.classList.toggle('is-one-card', isOneCard);
+  seat.classList.toggle('is-low-cards', !isOneCard && isLowCards);
+  seat.classList.toggle('is-vulnerable', isVuln);
+
+  let pillKind = '';
+  let pillText = '';
+  if (isActive) {
+    pillKind = 'thinking';
+    pillText = player.isBot ? '思考中...' : '出牌中...';
+  } else if (lastEv && lastEv.targetId === player.id && lastEv.targetTag) {
+    pillKind = 'hit';
+    pillText = lastEv.targetTag;
+  } else if (
+    lastEv &&
+    lastEv.actorId === player.id &&
+    lastEv.actorTag &&
+    lastEv.kind !== 'play' &&
+    lastEv.kind !== 'uno'
+  ) {
+    pillKind = isHighImpactEvent(lastEv) ? 'skill' : 'acted';
+    pillText = lastEv.actorTag;
+  }
+
+  const pillEl = seat.querySelector('.opp-action-pill');
+  const nextPillKey = pillText ? `${pillKind}|${pillText}` : '';
+  if (pillEl.dataset.pillKey !== nextPillKey) {
+    pillEl.dataset.pillKey = nextPillKey;
+    if (pillText) {
+      pillEl.textContent = pillText;
+      pillEl.className = 'opp-action-pill hidden';
+      void pillEl.offsetWidth;
+      pillEl.className = `opp-action-pill ${pillKind}`;
+    } else {
+      pillEl.textContent = '';
+      pillEl.className = 'opp-action-pill hidden';
+    }
+  }
+
+  seat.querySelector('.opp-avatar').textContent = player.avatar;
+  seat.querySelector('.opp-name').textContent = player.name;
+  seat.querySelector('.opp-score').textContent = `${player.score}分`;
+  seat.querySelector('.opp-next-tag').classList.toggle('hidden', !isNextAfterMe);
+  const badgeEl = seat.querySelector('.opp-cards-badge');
+  badgeEl.setAttribute('aria-label', `剩余 ${count} 张`);
+  seat.querySelector('.opp-cards-num').textContent = String(count);
+  populateRecentCardsRail(seat.querySelector('.opp-recent-rail'), player.playedHistory);
+
+  const canCatch = isVuln && player.id !== app.myId;
+  seat.dataset.vulnerable = canCatch ? '1' : '0';
+  if (canCatch) {
+    seat.title = '点击抓漏喊 UNO (+2)';
+    seat.setAttribute('role', 'button');
+    seat.setAttribute('tabindex', '0');
+  } else {
+    seat.removeAttribute('title');
+    seat.removeAttribute('role');
+    seat.removeAttribute('tabindex');
+  }
+}
+
 function renderTable(state) {
   stopLobbyPointerLoop();
   const myIndex = state.players.findIndex((p) => p.id === app.myId);
   const me = state.players[myIndex];
+  const isActiveTurnPhase = ACTIVE_TURN_PHASES.has(state.phase);
   const isMyTurn = myIndex === state.currentPlayerIndex;
   const isMyTurnInteractive = isMyTurn && !app.handoffSettling;
   const checkState = { ...state, discardPile: state.discardTop || [] };
@@ -2269,77 +2446,53 @@ function renderTable(state) {
   dom.botSpeedBtn.classList.toggle('hidden', !(app.isHost && hasBots));
   syncBotSpeedButton();
 
-  // Opponents arranged in spatial clockwise arch after me
-  dom.opponentsArea.innerHTML = '';
+  // Opponents arranged in spatial clockwise arch after me (reuse DOM nodes so frame transitions run smoothly)
   const n = state.players.length;
   const oppCount = Math.max(0, n - 1);
   dom.opponentsArea.dataset.oppCount = String(oppCount);
   dom.tableScreen.dataset.oppRows = oppCount >= 4 ? '2' : '1';
   const nextAfterMeIdx = n > 1 && myIndex !== -1 ? (myIndex + state.direction + n) % n : -1;
 
+  const oppEntries = [];
   for (let step = 1; step < n; step++) {
     const idx = (myIndex + step) % n;
-    const p = state.players[idx];
-    const isActive = idx === state.currentPlayerIndex && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION' || state.phase === 'OPENING_WILD_COLOR' || state.phase === 'WILD4_CHALLENGE');
+    oppEntries.push({ idx, player: state.players[idx] });
+  }
+
+  const existingSeats = Array.from(dom.opponentsArea.children);
+  const canReuseSeats =
+    existingSeats.length === oppEntries.length &&
+    existingSeats.every((el, i) => el.dataset.playerId === oppEntries[i].player.id);
+
+  if (!canReuseSeats) {
+    dom.opponentsArea.innerHTML = '';
+  }
+
+  oppEntries.forEach(({ idx, player: p }, i) => {
+    const isActive =
+      idx === state.currentPlayerIndex &&
+      isActiveTurnPhase &&
+      app.turnReboundPlayerId !== p.id;
     const isVuln = state.unoVulnerablePlayerId === p.id;
     const isNextAfterMe = n > 2 && idx === nextAfterMeIdx;
     const count = p.hand ? p.hand.length : p.handCount;
     const isOneCard = count === 1;
     const isLowCards = count === 2;
 
-    const seat = document.createElement('div');
-    seat.dataset.playerId = p.id;
-    seat.className = `opp-seat${isActive ? ' is-active' : ''}${isOneCard ? ' is-one-card' : isLowCards ? ' is-low-cards' : ''}${isVuln ? ' is-vulnerable' : ''}`;
-
-    let actionPillHtml = '';
-    if (isActive) {
-      actionPillHtml = `<span class="opp-action-pill thinking">${p.isBot ? '思考中...' : '出牌中...'}</span>`;
-    } else if (lastEv && lastEv.targetId === p.id && lastEv.targetTag) {
-      actionPillHtml = `<span class="opp-action-pill hit">${escapeHtml(lastEv.targetTag)}</span>`;
-    } else if (
-      lastEv &&
-      lastEv.actorId === p.id &&
-      lastEv.actorTag &&
-      lastEv.kind !== 'play' &&
-      lastEv.kind !== 'uno'
-    ) {
-      const pillKind = isHighImpactEvent(lastEv) ? 'skill' : 'acted';
-      actionPillHtml = `<span class="opp-action-pill ${pillKind}">${escapeHtml(lastEv.actorTag)}</span>`;
+    const seat = canReuseSeats ? existingSeats[i] : createOpponentSeatElement(p.id);
+    syncOpponentSeatElement(seat, p, {
+      isActive,
+      isOneCard,
+      isLowCards,
+      isVuln,
+      isNextAfterMe,
+      count,
+      lastEv,
+    });
+    if (!canReuseSeats) {
+      dom.opponentsArea.appendChild(seat);
     }
-
-    const nextTagHtml = isNextAfterMe ? `<span class="opp-next-tag">下家</span>` : '';
-
-    seat.innerHTML = `
-      <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
-      ${actionPillHtml}
-      <div class="opp-main">
-        <div class="opp-top-row">
-          <span class="opp-avatar">${p.avatar}</span>
-          <div class="opp-name"></div>
-        </div>
-        <div class="opp-bottom-row">
-          <div class="opp-sub-meta">
-            <span class="opp-score">${p.score}分</span>
-            ${nextTagHtml}
-          </div>
-          <div class="opp-cards-badge" aria-label="剩余 ${count} 张">
-            <span class="opp-cards-num">${count}</span>
-            <span class="opp-cards-unit">张</span>
-          </div>
-        </div>
-      </div>
-      <div class="recent-cards-rail opp-recent-rail" aria-label="最近出牌"></div>
-    `;
-    seat.querySelector('.opp-name').textContent = p.name;
-    populateRecentCardsRail(seat.querySelector('.opp-recent-rail'), p.playedHistory);
-    if (isVuln && p.id !== app.myId) {
-      seat.title = '点击抓漏喊 UNO (+2)';
-      seat.setAttribute('role', 'button');
-      seat.setAttribute('tabindex', '0');
-      seat.addEventListener('click', () => dispatchPlayerAction('CATCH_UNO'));
-    }
-    dom.opponentsArea.appendChild(seat);
-  }
+  });
 
   // Orbit Ring, Rotating Turn Compass, Direction & Current Color
   const colorKey = state.currentColor || 'neutral';
@@ -2485,6 +2638,12 @@ function renderTable(state) {
 
   // Self Bar & Hand Cards
   if (me) {
+    const isSelfActive =
+      isMyTurn &&
+      isActiveTurnPhase &&
+      app.optimisticTurnEndedSeq !== state.seq &&
+      app.turnReboundPlayerId !== me.id;
+    dom.selfBar.classList.toggle('is-active', isSelfActive);
     dom.selfBar.classList.toggle('is-one-card', me.hand.length === 1);
     dom.selfAvatar.textContent = me.avatar;
     dom.selfName.textContent = me.name;
