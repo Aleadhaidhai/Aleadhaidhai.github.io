@@ -5,7 +5,28 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:42:42 +0000</lastBuildDate>
+    <item>
+      <title>[claude-code][V2EX · 推广] [自搭] 自搭自用中转站推荐 saveapi.cc Deepseek 5 折 GPT 3 折</title>
+      <link>https://www.v2ex.com/t/1262929</link>
+      <guid isPermaLink="false">b2124038373944ac</guid>
+      <pubDate>Tue, 08 Dec 2026 00:33:07 +0000</pubDate>
+      <description>分类: billing | 严重度: high | 🚀 Saveapi 大模型 API 聚合平台 💰 超值折扣：DeepSeek 官价 5 折，Claude 3 折起，GPT 3 折起！ 💵 按量扣费：用多少扣多少，每一份 Token 都不浪费 🔌 多格式兼容：OpenAI / Claude，一个接口，一个 Key，轻松接入 🧠 自部署不降智: 模型状态监测，实时心跳检测，鹈鹕测试 💵 SaveAPI · Save Your Money~ 🌐 欢迎大家来玩儿：saveapi.cc 注册即送$0.2 试用额（12 月 12 日截止） 📮 帮助邮箱support@saveapi.cc 🎁 V 友福利：$2 的兑换码，先到先得，在后台钱包充值处兑换 c585f63bb77215ac26971851aab12ace c81ab568b10df2d1455baab091f385ec 344b7c7373b1e…</description>
+    </item>
+    <item>
+      <title>[codex,gemini][V2EX · 职场话题] Poros - 个性化互联网行业职位（坐班/远程）聚合搜索 MCP</title>
+      <link>https://www.v2ex.com/t/1262926</link>
+      <guid isPermaLink="false">13c7b8fa57b27493</guid>
+      <pubDate>Tue, 08 Dec 2026 00:05:48 +0000</pubDate>
+      <description>分类: quota | 严重度: high | 传统互联网时代，岗位搜索主要依赖人工在各种求职软件/ATS 检索，好一点的可能会提供岗位搜索 API。 后来 LLM 大众化，你可能试过让 ChatGPT 帮你搜寻岗位，输入提示词，等待输出。。。 当下 Agent 时代，各大平台都支持 MCP/Skill，这时，你发现了 Exa，Firecrawel，HiringCafe 。。。可以在 ChatGPT 里使用官方插件，输出结果质量大大提升。 你可能会想，使用单一 Agent 单一模型比如 GPT 6.2 Astra 的结果可能不全面，想让 Cursor Cloud/Grok Bot/Gemini 等多个 Agent 进行多轮查询。 这时，之前的插件你都得在其他 Agent 上重新安装一遍。 这也是开发者本人的经历，所以花了两天时间及 Gemini Neon 周额度开发了这个 MCP： https:…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66261 Request for Investigation — Workspace Credit Consumption, Billing Accuracy, and Usage Limit Reset</title>
+      <link>https://github.com/openai/codex/issues/66261</link>
+      <guid isPermaLink="false">e210326f5de2300c</guid>
+      <pubDate>Mon, 07 Dec 2026 23:47:26 +0000</pubDate>
+      <description>分类: reset,quota,subscription,billing | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Astra What subscription do you have? Business What platform is your computer? MAC OS What issue are you seeing? Hello OpenAI Support, I am a ChatGPT Business customer and have been purchasing additional workspace credits regularly to support my company&#x27;s operations through ChatGPT Work and Codex. I have g…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #66251 Pro 500: &quot;Selected model is at capacity&quot; across 3 models with 307–373 s retry delays on Windows</title>
       <link>https://github.com/openai/codex/issues/66251</link>
@@ -133,7 +154,7 @@
       <description>分类: quota | 严重度: high | If your Codex quota is draining unusually fast, check whether Fast or Ultrafast mode is still enabled. These settings can carry over between sessions, and subagents may also run at higher speed tiers…</description>
     </item>
     <item>
-      <title>[claude-code][V2EX · 问与答] 开发瓶颈? 求 Claude 解决方案</title>
+      <title>[claude-code][V2EX · Claude] 开发瓶颈? 求 Claude 解决方案</title>
       <link>https://www.v2ex.com/t/1262915</link>
       <guid isPermaLink="false">ecc9e6b1e2720501</guid>
       <pubDate>Mon, 07 Dec 2026 19:59:28 +0000</pubDate>
@@ -404,27 +425,6 @@
       <guid isPermaLink="false">2acc2bbc909e799f</guid>
       <pubDate>Mon, 07 Dec 2026 10:08:31 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | Version: Claude Code 2.1.301, Linux (Omarchy), Max subscription, two logins. What happened A session on Fable 5.1 was refused with: At that moment the status line&#x27;s rate_limits read five_hour.used_percentage 27 and seven_day.used_percentage 60. A watcher script that reads those two windows (to move a session to the other login before a limit is hit) had no way to see the model…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #102967 [BUG] Max 20x subscription terminated ~31 minutes after purchase while using Claude Code — no reason given, refund denied by automated replies</title>
-      <link>https://github.com/anthropics/claude-code/issues/102967</link>
-      <guid isPermaLink="false">099299da8a87134e</guid>
-      <pubDate>Mon, 07 Dec 2026 10:08:28 +0000</pubDate>
-      <description>分类: subscription,billing | 严重度: high | I know account decisions are made by Anthropic&#x27;s Trust &amp; Safety team, not in this tracker (as noted in #67069). I&#x27;m filing this here because the subscription stopped working inside Claude Code, the appeal and both support channels I used answered only with templates, and I want the case on public record next to #5088 for others in the same situation. On October 15, 2026, I sub…</description>
-    </item>
-    <item>
-      <title>[claude-code][GitHub · anthropics/claude-code] #102479 I reached my general usage limit, but I still have Fable credits, and Claude do…</title>
-      <link>https://github.com/anthropics/claude-code/issues/102479</link>
-      <guid isPermaLink="false">c6f517fddaac1f9e</guid>
-      <pubDate>Mon, 07 Dec 2026 10:07:41 +0000</pubDate>
-      <description>分类: quota | 严重度: high | What happened I reached my general usage limit, but I still have Fable credits, and Claude doesn&#x27;t let me continue on Fable. Environment - Filed from: Report a problem in Claude Code - Project ID: chan_01982hemCvGvrYStpKNML5HQ - Thread ID: cmsg_01982hemCvGvrYStpKNML5HQD2h7GHnXwhgJVD2t4H8yLs</description>
-    </item>
-    <item>
-      <title>[claude-code][V2EX · 程序员] ClaudeCode 封号之后 还能退款吗？</title>
-      <link>https://www.v2ex.com/t/1262846</link>
-      <guid isPermaLink="false">c397df7a61186782</guid>
-      <pubDate>Mon, 07 Dec 2026 09:58:53 +0000</pubDate>
-      <description>分类: subscription,billing,account | 严重度: high | apple 订阅的 查不多 10 天封号的 但是 apple 不给退了 A 畜也不给退 我靠 有没有佬知道的能不能退啊</description>
     </item>
   </channel>
 </rss>

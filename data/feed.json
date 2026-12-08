@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:45:19Z",
+  "generated_at": "2026-12-08T00:42:42Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 112,
+    "last_24h": 113,
     "by_product": {
-      "claude-code": 133,
+      "claude-code": 132,
       "codex": 165,
       "gemini": 57
     },
     "by_source": {
       "x": 33,
-      "github": 204,
+      "github": 203,
       "status": 0,
       "hn": 0,
-      "v2ex": 73,
+      "v2ex": 74,
       "news": 10
     },
     "by_category": {
       "reset": 39,
-      "quota": 212,
-      "subscription": 203,
-      "billing": 48,
+      "quota": 211,
+      "subscription": 202,
+      "billing": 50,
       "account": 19
     },
     "by_severity": {
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-07T23:45:12Z",
+      "updated_at": "2026-12-08T00:42:36Z",
       "active_incidents": 0
     }
   },
@@ -79,7 +79,7 @@
     },
     "github_issues": {
       "status": "ok",
-      "count": 33,
+      "count": 30,
       "errors": []
     },
     "official_status": {
@@ -94,16 +94,87 @@
     },
     "v2ex": {
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "errors": []
     },
     "tech_news": {
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "b2124038373944ac",
+      "title": "[自搭] 自搭自用中转站推荐 saveapi.cc Deepseek 5 折 GPT 3 折",
+      "summary": "🚀 Saveapi 大模型 API 聚合平台 💰 超值折扣：DeepSeek 官价 5 折，Claude 3 折起，GPT 3 折起！ 💵 按量扣费：用多少扣多少，每一份 Token 都不浪费 🔌 多格式兼容：OpenAI / Claude，一个接口，一个 Key，轻松接入 🧠 自部署不降智: 模型状态监测，实时心跳检测，鹈鹕测试 💵 SaveAPI · Save Your Money~ 🌐 欢迎大家来玩儿：saveapi.cc 注册即送$0.2 试用额（12 月 12 日截止） 📮 帮助邮箱support@saveapi.cc 🎁 V 友福利：$2 的兑换码，先到先得，在后台钱包充值处兑换 c585f63bb77215ac26971851aab12ace c81ab568b10df2d1455baab091f385ec 344b7c7373b1e…",
+      "url": "https://www.v2ex.com/t/1262929",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 推广",
+      "author": "tywinma",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-08T00:33:07Z",
+      "collected_at": "2026-12-08T00:42:38Z"
+    },
+    {
+      "id": "13c7b8fa57b27493",
+      "title": "Poros - 个性化互联网行业职位（坐班/远程）聚合搜索 MCP",
+      "summary": "传统互联网时代，岗位搜索主要依赖人工在各种求职软件/ATS 检索，好一点的可能会提供岗位搜索 API。 后来 LLM 大众化，你可能试过让 ChatGPT 帮你搜寻岗位，输入提示词，等待输出。。。 当下 Agent 时代，各大平台都支持 MCP/Skill，这时，你发现了 Exa，Firecrawel，HiringCafe 。。。可以在 ChatGPT 里使用官方插件，输出结果质量大大提升。 你可能会想，使用单一 Agent 单一模型比如 GPT 6.2 Astra 的结果可能不全面，想让 Cursor Cloud/Grok Bot/Gemini 等多个 Agent 进行多轮查询。 这时，之前的插件你都得在其他 Agent 上重新安装一遍。 这也是开发者本人的经历，所以花了两天时间及 Gemini Neon 周额度开发了这个 MCP： https:…",
+      "url": "https://www.v2ex.com/t/1262926",
+      "source_type": "v2ex",
+      "source_name": "V2EX · 职场话题",
+      "author": "zhyd1997",
+      "products": [
+        "codex",
+        "gemini"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 0,
+      "tags": [],
+      "published_at": "2026-12-08T00:05:48Z",
+      "collected_at": "2026-12-08T00:42:38Z"
+    },
+    {
+      "id": "e210326f5de2300c",
+      "title": "#66261 Request for Investigation — Workspace Credit Consumption, Billing Accuracy, and Usage Limit Reset",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Astra What subscription do you have? Business What platform is your computer? MAC OS What issue are you seeing? Hello OpenAI Support, I am a ChatGPT Business customer and have been purchasing additional workspace credits regularly to support my company's operations through ChatGPT Work and Codex. I have g…",
+      "url": "https://github.com/openai/codex/issues/66261",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "jromo-dev",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "reset",
+        "quota",
+        "subscription",
+        "billing"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-07T23:47:26Z",
+      "collected_at": "2026-12-08T00:42:34Z"
+    },
     {
       "id": "425caebff9b9fd9e",
       "title": "#66251 Pro 500: \"Selected model is at capacity\" across 3 models with 307–373 s retry delays on Windows",
@@ -131,7 +202,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T23:43:23Z",
-      "collected_at": "2026-12-07T23:45:10Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "bbd1ca3f15ea9553",
@@ -159,7 +230,7 @@
         "app"
       ],
       "published_at": "2026-12-07T23:10:09Z",
-      "collected_at": "2026-12-07T23:45:10Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "f1ea8d604e9e8f57",
@@ -184,7 +255,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T23:10:08Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:32Z"
     },
     {
       "id": "a321283a66577b3c",
@@ -202,10 +273,10 @@
       ],
       "severity": "medium",
       "is_subscription_related": true,
-      "engagement": 1,
+      "engagement": 2,
       "tags": [],
       "published_at": "2026-12-07T22:56:36Z",
-      "collected_at": "2026-12-07T23:45:14Z"
+      "collected_at": "2026-12-08T00:42:38Z"
     },
     {
       "id": "e62981cade47343d",
@@ -229,7 +300,7 @@
         "area:cli"
       ],
       "published_at": "2026-12-07T22:55:05Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "84ea337c85d94c41",
@@ -255,7 +326,7 @@
         "area:core"
       ],
       "published_at": "2026-12-07T22:54:26Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:32Z"
     },
     {
       "id": "b990904eb3e8abb3",
@@ -282,7 +353,7 @@
         "area:cowork"
       ],
       "published_at": "2026-12-07T22:15:46Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "bf74c76d82741a13",
@@ -311,7 +382,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T22:11:02Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "8edac8bcceb0ca8d",
@@ -339,7 +410,7 @@
         "api:anthropic"
       ],
       "published_at": "2026-12-07T22:09:25Z",
-      "collected_at": "2026-12-07T23:45:08Z"
+      "collected_at": "2026-12-08T00:42:32Z"
     },
     {
       "id": "7387e648116454a9",
@@ -391,7 +462,7 @@
         "codex-web"
       ],
       "published_at": "2026-12-07T21:49:57Z",
-      "collected_at": "2026-12-07T23:45:10Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "b9453191c88f1a7f",
@@ -418,7 +489,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-07T21:34:22Z",
-      "collected_at": "2026-12-07T23:45:10Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "70a333bd89627e67",
@@ -470,7 +541,7 @@
         "app"
       ],
       "published_at": "2026-12-07T21:07:33Z",
-      "collected_at": "2026-12-07T23:45:10Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "6054facb5030c1fb",
@@ -495,7 +566,7 @@
         "session"
       ],
       "published_at": "2026-12-07T21:07:32Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:33Z"
     },
     {
       "id": "8537068270feb03c",
@@ -520,7 +591,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:42:18Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "c74433b57bec2d1c",
@@ -545,7 +616,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T20:37:43Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "8723557b272de96d",
@@ -566,7 +637,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T20:30:00Z",
-      "collected_at": "2026-12-07T23:45:05Z"
+      "collected_at": "2026-12-08T00:42:29Z"
     },
     {
       "id": "ecc9e6b1e2720501",
@@ -574,7 +645,7 @@
       "summary": "RT, 目前的主力开发机是 m5 pro + 48GB +2TB 的配置, 我大概有 3 个 Claude account, 一个 Personal Ultra, 两个 Team 的, 我现在面临以下瓶颈: 1. 本地开发内存经常不够用, RAM 和 SWAP 全满是日常了, 多个 worktree 2. 多个 Claude 账号用不完 我想知道大家有没有什么好的解决方案, 比如在多个 Claude 账号之间切换是怎么做到传递 context 和进度和不被封号的. 谢谢大家",
       "url": "https://www.v2ex.com/t/1262915",
       "source_type": "v2ex",
-      "source_name": "V2EX · 问与答",
+      "source_name": "V2EX · Claude",
       "author": "Allonsy",
       "products": [
         "claude-code"
@@ -584,10 +655,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 5,
+      "engagement": 7,
       "tags": [],
       "published_at": "2026-12-07T19:59:28Z",
-      "collected_at": "2026-12-07T23:45:14Z"
+      "collected_at": "2026-12-08T00:42:38Z"
     },
     {
       "id": "1ecb704f99be913b",
@@ -618,7 +689,7 @@
         "automations"
       ],
       "published_at": "2026-12-07T19:17:32Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "3039ef2a3a169b31",
@@ -646,7 +717,7 @@
         "session"
       ],
       "published_at": "2026-12-07T18:52:22Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "bae49e9eedaf4884",
@@ -720,7 +791,7 @@
         "rate-limits"
       ],
       "published_at": "2026-12-07T17:03:31Z",
-      "collected_at": "2026-12-07T23:45:09Z"
+      "collected_at": "2026-12-08T00:42:34Z"
     },
     {
       "id": "8fac023bbd18e376",
@@ -951,7 +1022,7 @@
       "engagement": 5,
       "tags": [],
       "published_at": "2026-12-07T15:26:09Z",
-      "collected_at": "2026-12-07T23:45:14Z"
+      "collected_at": "2026-12-08T00:42:38Z"
     },
     {
       "id": "1fa06d8fb7315ba1",
@@ -1083,7 +1154,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T14:20:03Z",
-      "collected_at": "2026-12-07T23:45:14Z"
+      "collected_at": "2026-12-08T00:42:38Z"
     },
     {
       "id": "5673f74578e83177",
@@ -1487,7 +1558,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T10:15:24Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -1668,7 +1739,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:58:11Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "478b5974949e475c",
@@ -1761,7 +1832,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -2192,7 +2263,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -2333,7 +2404,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -2705,7 +2776,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:20:42Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -3516,7 +3587,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -3537,7 +3608,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-07T23:45:05Z"
+      "collected_at": "2026-12-08T00:42:29Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -4253,7 +4324,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -4387,7 +4458,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -4409,7 +4480,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -4431,7 +4502,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -4452,7 +4523,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -4760,7 +4831,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-07T23:45:07Z"
+      "collected_at": "2026-12-08T00:42:31Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -4782,7 +4853,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-07T23:45:05Z"
+      "collected_at": "2026-12-08T00:42:29Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -4803,7 +4874,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-07T23:45:05Z"
+      "collected_at": "2026-12-08T00:42:29Z"
     },
     {
       "id": "555551834c115432",
@@ -4875,7 +4946,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-07T23:45:07Z"
+      "collected_at": "2026-12-08T00:42:31Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -4944,7 +5015,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-07T23:45:07Z"
+      "collected_at": "2026-12-08T00:42:31Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -5043,7 +5114,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-07T23:45:07Z"
+      "collected_at": "2026-12-08T00:42:31Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -5852,7 +5923,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -6320,7 +6391,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-07T23:45:07Z"
+      "collected_at": "2026-12-08T00:42:31Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -6726,7 +6797,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -6994,7 +7065,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-07T23:45:05Z"
+      "collected_at": "2026-12-08T00:42:29Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -7239,7 +7310,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-07T23:45:02Z"
+      "collected_at": "2026-12-08T00:42:27Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7838,7 +7909,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T06:43:45Z",
-      "collected_at": "2026-12-07T23:45:19Z"
+      "collected_at": "2026-12-08T00:42:42Z"
     },
     {
       "id": "022d9601727444f6",
@@ -7929,82 +8000,6 @@
       "tags": [],
       "published_at": "2026-12-04T05:28:26Z",
       "collected_at": "2026-12-04T19:55:08Z"
-    },
-    {
-      "id": "329044c46c5ef5fe",
-      "title": "做了两个互相打通的 AI 开发者工具：全网大模型/渠道比价站（aiplans.dev）+ 支持表格/双栏/OCR 的文档转 Markdown MCP 服务（toolkit.fun）",
-      "summary": "最近半年自己在做 Agent 和 RAG 开发，遇到三个特别烦的日常痛点： 1. 比价太分裂：同一个模型（比如 DeepSeek / Claude / Gemini / GLM / Qwen），官方 API、OpenRouter、火山方舟、阿里云百炼、硅基流动的价格、币种、缓存折扣和国内支付方式全散在几十个网页里，经常还混着 per 1k / batch 陷阱。 2. 订阅套餐值不值全靠猜：Claude Pro、Codex、国产 Coding Plan 每月花几十到几百块，到底能跑出多少等值 API 额度没人实测。 3. 复杂 PDF / 网页喂大模型太废 Token：自己维护 MinerU / Docling / Playwright 环境折腾半天，普通解析遇到双栏论文、合并表格、扫描件直接乱码，不预处理又白烧 40%+ 输入 Token。 于是…",
-      "url": "https://www.v2ex.com/t/1262137",
-      "source_type": "v2ex",
-      "source_name": "V2EX · 分享创造",
-      "author": "hd264",
-      "products": [
-        "claude-code",
-        "codex",
-        "gemini"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [],
-      "published_at": "2026-12-04T05:19:10Z",
-      "collected_at": "2026-12-04T06:39:51Z"
-    },
-    {
-      "id": "e02ee083a8dabf62",
-      "title": "#45908 Monthly Codex allowance can remain unreachable because of weekly caps, even after full resets",
-      "summary": "What feature would you like to see? I would like the Codex usage limits to be aligned so that the monthly allowance can realistically be consumed within the monthly period. My current Usage dashboard shows the following example (Sep 16, 2026): - Monthly usage: 31 / 100 used (69% remaining), resets Oct 1 - 5-hour usage: 56% remaining - Weekly usage: 55% remaining, resets Sep 22…",
-      "url": "https://github.com/openai/codex/issues/45908",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Teng-Huang21",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 1,
-      "tags": [
-        "enhancement",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-04T04:40:01Z",
-      "collected_at": "2026-12-04T08:12:41Z"
-    },
-    {
-      "id": "6b2db327291f327d",
-      "title": "#113935 [BUG] Remote Control: web returns 429 on session events and WS subscribe for every session, while mobile app works on same account and IP",
-      "summary": "Preflight - I searched existing issues and found no report of this (searched: \"remote control 429\", \"WebSocket handshake 429 subscribe\", \"sessions events 429\"). - This is a single bug report. - Claude Code version is 2.1.336. I have not verified that this is the newest release. On claude.ai/code (web), no Remote Control session can be opened. Every session shows: Connection lo…",
-      "url": "https://github.com/anthropics/claude-code/issues/113935",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "Chilisauce1212",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 0,
-      "tags": [
-        "bug",
-        "platform:windows",
-        "area:claude-code-web",
-        "area:networking"
-      ],
-      "published_at": "2026-12-04T04:20:55Z",
-      "collected_at": "2026-12-04T09:37:56Z"
     }
   ]
 }
