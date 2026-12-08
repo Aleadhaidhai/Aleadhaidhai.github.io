@@ -50,35 +50,38 @@ const BOT_PACES = {
   normal: {
     label: '节奏:标准',
     name: '标准',
-    roundStartMs: 2200,
-    playMs: 1900,
+    roundStartMs: 2400,
+    playMs: 2000,
     jitterMs: 350,
-    drawnDecisionMs: 1400,
-    impactExtraMs: 850,
-    unoWindowMs: 3200,
-    handoffMs: 650,
+    drawnDecisionMs: 1500,
+    impactExtraMs: 1850,
+    unoWindowMs: 3800,
+    handoffMs: 750,
+    skillHandoffMs: 1900,
   },
   slow: {
     label: '节奏:舒缓',
     name: '舒缓',
-    roundStartMs: 3000,
-    playMs: 2750,
+    roundStartMs: 3200,
+    playMs: 2800,
     jitterMs: 450,
-    drawnDecisionMs: 1950,
-    impactExtraMs: 1200,
-    unoWindowMs: 3800,
-    handoffMs: 850,
+    drawnDecisionMs: 2100,
+    impactExtraMs: 2500,
+    unoWindowMs: 4600,
+    handoffMs: 950,
+    skillHandoffMs: 2500,
   },
   fast: {
     label: '节奏:偏快',
     name: '偏快',
-    roundStartMs: 1300,
-    playMs: 1150,
+    roundStartMs: 1500,
+    playMs: 1250,
     jitterMs: 200,
-    drawnDecisionMs: 850,
-    impactExtraMs: 450,
-    unoWindowMs: 2600,
-    handoffMs: 420,
+    drawnDecisionMs: 950,
+    impactExtraMs: 1250,
+    unoWindowMs: 3000,
+    handoffMs: 480,
+    skillHandoffMs: 1200,
   },
 };
 
@@ -184,6 +187,10 @@ const app = {
   lobbyPointerStep: 0,
   lobbyPointerDeg: 180,
   lobbySlotCount: 3,
+  skillBannerTimer: null,
+  wild4ModalTimer: null,
+  wild4DelayPendingSeq: -1,
+  justFlashedActionSeq: 0,
   pendingActions: new Map(), // actionId -> { timer, retries, payload }
   joinTimeout: null,
   heartbeatTimer: null,
@@ -238,6 +245,9 @@ const dom = {
   tableRulesBtn: $('tableRulesBtn'),
   opponentsArea: $('opponentsArea'),
   orbitRing: $('orbitRing'),
+  skillBanner: $('skillBanner'),
+  skillBannerHead: $('skillBannerHead'),
+  skillBannerSub: $('skillBannerSub'),
   turnCompass: $('turnCompass'),
   turnPointerGroup: $('turnPointerGroup'),
   directionBadge: $('directionBadge'),
@@ -434,6 +444,15 @@ function clearTimers() {
   app.lastDrawWasAuto = false;
   app.lastSelfDrawnCardId = null;
   app.justScrolledDrawnId = null;
+  if (app.skillBannerTimer) {
+    clearTimeout(app.skillBannerTimer);
+    app.skillBannerTimer = null;
+  }
+  if (app.wild4ModalTimer) {
+    clearTimeout(app.wild4ModalTimer);
+    app.wild4ModalTimer = null;
+  }
+  app.wild4DelayPendingSeq = -1;
   stopLobbyPointerLoop();
   for (const pending of app.pendingActions.values()) {
     clearTimeout(pending.timer);
@@ -459,6 +478,7 @@ function leaveCurrentRoom(silent = false) {
   app.pendingOpeningWild = false;
   app.lastEventSeqSeen = 0;
   app.justAnimatedEventSeq = 0;
+  app.justFlashedActionSeq = 0;
   app.lastVerdictIdSeen = 0;
   app.tablePointerDeg = 180;
   app.lastDirectionSeen = 1;
@@ -471,6 +491,7 @@ function leaveCurrentRoom(silent = false) {
   dom.resultModal.classList.add('hidden');
   dom.tableEmojiBar.classList.add('hidden');
   dom.historyPopover.classList.add('hidden');
+  dom.skillBanner.classList.add('hidden');
 
   updateUrlRoom('');
   switchScreen('home');
@@ -699,30 +720,32 @@ function scheduleBotAutomation() {
   const activePhases = ['OPENING_WILD_COLOR', 'PLAYING', 'DRAWN_DECISION', 'WILD4_CHALLENGE'];
   if (!activePhases.includes(st.phase)) return;
 
-  // Give human players a fair reaction window when someone forgets to call UNO
+  const pace = getBotPace();
+
+  // Give human players a generous reaction window when someone forgets to call UNO
   const hasVulnerable = Boolean(st.unoVulnerablePlayerId);
   if (hasVulnerable) {
     const bots = st.players.filter((p) => p.isBot && p.id !== st.unoVulnerablePlayerId);
     if (bots.length > 0) {
       const targetId = st.unoVulnerablePlayerId;
+      const catchDelay = Math.max(3400, pace.unoWindowMs - 300);
       app.botCatchTimer = setTimeout(() => {
         if (!app.hostState || app.hostState.unoVulnerablePlayerId !== targetId) return;
         const target = app.hostState.players.find((p) => p.id === targetId);
-        // If target is human, bots catch ~55% of the time after 2.6s grace window
-        // If target is a bot, let other bots catch ~35% of the time after 2.8s
+        // If target is human, bots catch ~55% of the time after generous grace window
+        // If target is a bot, let other bots catch ~35% of the time
         const prob = target?.isBot ? 0.35 : 0.55;
         if (Math.random() < prob) {
           const catcher = bots[Math.floor(Math.random() * bots.length)];
           executeActionOnHost(catcher.id, 'CATCH_UNO');
         }
-      }, 2600);
+      }, catchDelay);
     }
   }
 
   const active = st.players[st.currentPlayerIndex];
   if (!active || !active.isBot) return;
 
-  const pace = getBotPace();
   const lastKind = st.lastEvent?.kind;
   const isOpening = Boolean(st.lastEvent?.isOpening) || lastKind === 'round_start';
   let baseDelay;
@@ -1083,6 +1106,68 @@ function hostReturnToLobby() {
   broadcastHostState();
 }
 
+function hideSkillBanner() {
+  if (app.skillBannerTimer) {
+    clearTimeout(app.skillBannerTimer);
+    app.skillBannerTimer = null;
+  }
+  if (dom.skillBanner) {
+    dom.skillBanner.classList.add('hidden');
+  }
+}
+
+function showSkillBanner(ev, state) {
+  if (!dom.skillBanner || !ev) return;
+  const colorName = COLOR_LABELS[state.currentColor] || '';
+  const hitMe = ev.targetId === app.myId;
+  let head = '';
+  let sub = ev.text || '';
+
+  if (ev.kind === 'skip') {
+    head = hitMe ? '⊘ 你被跳过回合!' : '⊘ 跳过回合';
+  } else if (ev.kind === 'reverse') {
+    if (state.players.length === 2) {
+      head = hitMe ? '⇄ 反转跳过!' : '⇄ 反转跳过';
+    } else {
+      head = state.direction === 1 ? '⇄ 方向反转 · 顺时针 ↻' : '⇄ 方向反转 · 逆时针 ↺';
+    }
+  } else if (ev.kind === 'draw2') {
+    head = hitMe ? '+2 你被罚摸两张!' : '+2 罚摸两张';
+  } else if (ev.kind === 'wild') {
+    head = colorName ? `变色 · 改为${colorName}!` : '打出变色牌';
+  } else if (ev.kind === 'wild4') {
+    head = hitMe
+      ? `王牌 +4 · 改为${colorName}!`
+      : `王牌 +4 · 改为${colorName}`;
+  } else if (ev.kind === 'draw4') {
+    head = hitMe ? '+4 你罚摸四张并跳过' : '+4 罚摸四张';
+  } else if (ev.kind === 'challenge_win') {
+    head = '质疑成功 · 抓到偷跑!';
+  } else if (ev.kind === 'challenge_fail') {
+    head = '质疑失败 · 罚摸 6 张!';
+  } else if (ev.kind === 'uno') {
+    head = 'UNO! 仅剩 1 张牌';
+  } else if (ev.kind === 'catch') {
+    head = hitMe ? '被抓漏喊 UNO · +2!' : '抓漏成功 · 罚摸 2 张!';
+  } else {
+    return;
+  }
+
+  const tone = hitMe ? 'tone-danger' : `tone-${state.currentColor || 'yellow'}`;
+  dom.skillBannerHead.textContent = head;
+  dom.skillBannerSub.textContent = sub;
+  dom.skillBanner.className = `skill-banner ${tone}`;
+  void dom.skillBanner.offsetWidth;
+
+  if (app.skillBannerTimer) clearTimeout(app.skillBannerTimer);
+  const pace = getBotPace();
+  const durationMs = Math.min(3500, Math.max(2400, pace.playMs + 950));
+  app.skillBannerTimer = setTimeout(() => {
+    app.skillBannerTimer = null;
+    dom.skillBanner.classList.add('hidden');
+  }, durationMs);
+}
+
 // View Rendering
 function applyViewState(state) {
   app.viewState = state;
@@ -1090,10 +1175,13 @@ function applyViewState(state) {
   const ev = state.lastEvent;
   const isNewEvent = Boolean(ev && ev.seq > app.lastEventSeqSeen);
 
-  // Trigger audio feedback and key toasts for fresh game events
+  // Trigger audio feedback, center skill banner, and key toasts for fresh game events
   if (isNewEvent) {
     app.lastEventSeqSeen = ev.seq;
     sfx.play(ev.kind);
+    if (IMPACT_EVENT_KINDS.has(ev.kind) || ev.kind === 'uno') {
+      showSkillBanner(ev, state);
+    }
     if (ev.kind === 'uno') {
       showToast(ev.text, 'uno');
     } else if (ev.kind === 'catch') {
@@ -1132,6 +1220,7 @@ function applyViewState(state) {
 
     if (isNowMyPlay && cameFromOpponent) {
       const pace = getBotPace();
+      const settleMs = IMPACT_EVENT_KINDS.has(ev.kind) ? pace.skillHandoffMs : pace.handoffMs;
       const targetSeq = state.seq;
       app.handoffSettling = true;
       app.handoffTimer = setTimeout(() => {
@@ -1142,15 +1231,41 @@ function applyViewState(state) {
           sfx.play('your_turn');
           renderTable(app.viewState);
         }
-      }, pace.handoffMs);
+      }, settleMs);
     } else {
       app.handoffSettling = false;
+    }
+
+    // Give victim 1.2s to see the +4 card land and read the skill banner before covering screen with modal
+    if (app.wild4ModalTimer) {
+      clearTimeout(app.wild4ModalTimer);
+      app.wild4ModalTimer = null;
+    }
+    if (
+      state.phase === 'WILD4_CHALLENGE' &&
+      state.pendingWild4 &&
+      state.pendingWild4.victimId === app.myId
+    ) {
+      const targetSeq = state.seq;
+      app.wild4DelayPendingSeq = targetSeq;
+      app.wild4ModalTimer = setTimeout(() => {
+        app.wild4ModalTimer = null;
+        if (app.wild4DelayPendingSeq === targetSeq) {
+          app.wild4DelayPendingSeq = -1;
+          if (app.viewState && app.viewState.seq === targetSeq) {
+            renderTable(app.viewState);
+          }
+        }
+      }, 1200);
+    } else {
+      app.wild4DelayPendingSeq = -1;
     }
   }
 
   if (state.phase === 'LOBBY') {
     app.handoffSettling = false;
     cancelAutoDraw();
+    hideSkillBanner();
     dom.colorModal.classList.add('hidden');
     dom.wild4Modal.classList.add('hidden');
     dom.verdictModal.classList.add('hidden');
@@ -1195,15 +1310,19 @@ function scheduleAutoDraw(state) {
   }
 
   cancelAutoDraw();
+  const pace = getBotPace();
   const lastKind = state.lastEvent?.kind;
   const isOpening = Boolean(state.lastEvent?.isOpening) || lastKind === 'round_start';
+  const isSkill = IMPACT_EVENT_KINDS.has(lastKind);
   let delayMs;
   if (state.unoVulnerablePlayerId) {
-    delayMs = 2600;
+    delayMs = Math.max(3000, pace.unoWindowMs - 600);
   } else if (isOpening) {
-    delayMs = 1400;
+    delayMs = isSkill ? pace.roundStartMs + 600 : 1600;
+  } else if (isSkill) {
+    delayMs = (app.handoffSettling ? pace.skillHandoffMs : 0) + 1250;
   } else {
-    delayMs = (app.handoffSettling ? getBotPace().handoffMs : 0) + 850;
+    delayMs = (app.handoffSettling ? pace.handoffMs : 0) + 900;
   }
 
   const targetSeq = state.seq;
@@ -1422,7 +1541,8 @@ function renderTable(state) {
     } else if (lastEv && lastEv.targetId === p.id && lastEv.targetTag) {
       actionPillHtml = `<span class="opp-action-pill hit">${escapeHtml(lastEv.targetTag)}</span>`;
     } else if (lastEv && lastEv.actorId === p.id && lastEv.actorTag) {
-      actionPillHtml = `<span class="opp-action-pill acted">${escapeHtml(lastEv.actorTag)}</span>`;
+      const pillKind = IMPACT_EVENT_KINDS.has(lastEv.kind) ? 'skill' : 'acted';
+      actionPillHtml = `<span class="opp-action-pill ${pillKind}">${escapeHtml(lastEv.actorTag)}</span>`;
     }
 
     const nextTagHtml = isNextAfterMe ? `<span class="opp-next-tag">下家</span>` : '';
@@ -1498,8 +1618,17 @@ function renderTable(state) {
     dom.discardStack.appendChild(el);
   });
 
-  // Persistent recent action feed & history popover (never overwritten by your-turn prompt)
+  // Persistent recent action feed & history popover (large text, never overwritten by your-turn prompt)
   dom.lastActionText.textContent = lastEv?.text || state.statusText || '准备发牌';
+  const isSkillEvent = Boolean(lastEv && IMPACT_EVENT_KINDS.has(lastEv.kind));
+  const accentCls = state.currentColor ? `accent-${state.currentColor}` : '';
+  const shouldFlashBar = Boolean(lastEv && lastEv.seq !== app.justFlashedActionSeq);
+  dom.lastActionBar.className = `last-action-bar ${accentCls}${isSkillEvent ? ' accent-skill' : ''}`;
+  if (shouldFlashBar && lastEv) {
+    app.justFlashedActionSeq = lastEv.seq;
+    void dom.lastActionBar.offsetWidth;
+    dom.lastActionBar.classList.add('action-bar-flash');
+  }
   const logs = (state.recentLogs || []).slice().reverse();
   if (logs.length === 0) {
     dom.historyPopover.innerHTML = `<div class="history-title">本局出牌记录</div><div class="history-item">暂无记录</div>`;
@@ -1643,11 +1772,12 @@ function renderTable(state) {
     dom.colorModal.classList.add('hidden');
   }
 
-  // Wild +4 Challenge Modal (for victim only)
+  // Wild +4 Challenge Modal (for victim only, after brief 1.2s landing reveal)
   const showWild4 =
     state.phase === 'WILD4_CHALLENGE' &&
     state.pendingWild4 &&
-    state.pendingWild4.victimId === app.myId;
+    state.pendingWild4.victimId === app.myId &&
+    app.wild4DelayPendingSeq !== state.seq;
   dom.wild4Modal.classList.toggle('hidden', !showWild4);
   if (showWild4) {
     const pw = state.pendingWild4;
