@@ -5,7 +5,42 @@
     <link>https://aleadhaidhai.github.io</link>
     <description>实时追踪 X.com、GitHub、官方状态页与开发者社区关于大模型订阅套餐、重置额度、限额规则、账单扣费与封号动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:24:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:37:44 +0000</lastBuildDate>
+    <item>
+      <title>[codex][GitHub · openai/codex] #57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed</title>
+      <link>https://github.com/openai/codex/issues/57854</link>
+      <guid isPermaLink="false">2cbdb27db4ee5c54</guid>
+      <pubDate>Tue, 08 Dec 2026 04:35:51 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex &amp; OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #58319 [Feature request] Opt-in beta channel with isolated test credits, preserved workspace, and in-app feedback</title>
+      <link>https://github.com/openai/codex/issues/58319</link>
+      <guid isPermaLink="false">ef5595f62f9956ad</guid>
+      <pubDate>Tue, 08 Dec 2026 04:28:17 +0000</pubDate>
+      <description>分类: quota | 严重度: high | Proposal Offer Codex users a voluntary beta-testing mode alongside a dependable stable channel. Paying customers should be able to use the stable product without implicitly becoming beta testers. Those who actively choose to test experimental functionality could help improve Codex in a clearly identified, structured program. Suggested experience - Explicit opt-in: a Stable / B…</description>
+    </item>
+    <item>
+      <title>[claude-code][GitHub · anthropics/claude-code] #108851 Non-interactive way to list and redeem usage-limit resets (-p / SDK / control protocol)</title>
+      <link>https://github.com/anthropics/claude-code/issues/108851</link>
+      <guid isPermaLink="false">ea2976378edf69f1</guid>
+      <pubDate>Tue, 08 Dec 2026 04:07:53 +0000</pubDate>
+      <description>分类: reset,quota | 严重度: high | Feature request A non-interactive way to read and redeem usage-limit resets, for programs that run Claude Code headless (claude -p, the Agent SDK, or the stream-json control protocol). Why Hosts that run Claude Code on a person&#x27;s machine through -p or the SDK (for example OAR, an open-source adapter that several agent hosts use) can show the person their usage limits, but cann…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #66102 Account-specific persistent &quot;Selected model is at capacity&quot; (300-374s retry loop) across Codex Desktop, CLI &amp; ChatGPT Work despite ~10% Pro quota used</title>
+      <link>https://github.com/openai/codex/issues/66102</link>
+      <guid isPermaLink="false">b740a8a2eb08e25a</guid>
+      <pubDate>Tue, 08 Dec 2026 03:34:22 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…</description>
+    </item>
+    <item>
+      <title>[codex][GitHub · openai/codex] #65823 Selected model is at capacity. Please try a different model.</title>
+      <link>https://github.com/openai/codex/issues/65823</link>
+      <guid isPermaLink="false">b646874a3398beec</guid>
+      <pubDate>Tue, 08 Dec 2026 03:28:12 +0000</pubDate>
+      <description>分类: quota,subscription | 严重度: high | What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…</description>
+    </item>
     <item>
       <title>[codex][GitHub · openai/codex] #64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models</title>
       <link>https://github.com/openai/codex/issues/64701</link>
@@ -390,41 +425,6 @@
       <guid isPermaLink="false">1f18941a8674c26b</guid>
       <pubDate>Mon, 07 Dec 2026 13:11:39 +0000</pubDate>
       <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? codex-cli 0.172.0 (macOS, arm64), driven through codex app-server by a desktop client. Each agent has its own thread. What subscription do you have? Pro 100 Which model were you using? gpt-6.2-astra, reasoning effort xhigh. What platform is your computer? macOS 26.3.1 (arm64) What issue are you seeing? On 2026-11-25, between 07:49 and 08:4…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66165 Codex CLI: systematic 5-hour usage limit exhaustion — 99% in 18 minutes despite 98.77% cache hit rate</title>
-      <link>https://github.com/openai/codex/issues/66165</link>
-      <guid isPermaLink="false">9fe75b91719c51d0</guid>
-      <pubDate>Mon, 07 Dec 2026 13:11:37 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | What version of Codex CLI is running? 0.174.0 What subscription do you have? ChatGPT Plus Which model were you using? GPT-6.1 Terra (reasoning: medium) What platform is your computer? Windows 11 — Microsoft Windows NT 10.0.26300.0 x64 What terminal emulator and version are you using (if applicable)? 5.1.26100.10068 Codex doctor report { &quot;schemaVersion&quot;: 1, &quot;generatedAt&quot;: &quot;1796…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #62938 Stop the December shared ChatGPT/Codex limits: protect paying users and address rising usage costs</title>
-      <link>https://github.com/openai/codex/issues/62938</link>
-      <guid isPermaLink="false">c88604ee58a92468</guid>
-      <pubDate>Mon, 07 Dec 2026 12:57:34 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Enough is enough I am a paying ChatGPT Pro subscriber. I am opening this as a separate customer-impact issue, not just adding another comment to existing discussions. OpenAI plans to combine ChatGPT and Codex usage into one token-based allowance starting in December 2026. That means advanced ChatGPT conversations and Codex/Work tasks will draw on the same pool. OpenAI says Ins…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #58655 [Feedback][Rate-Limits] Do NOT merge ChatGPT Web and Codex quotas in December—it breaks real technical workflows</title>
-      <link>https://github.com/openai/codex/issues/58655</link>
-      <guid isPermaLink="false">6d54633d8751b3d0</guid>
-      <pubDate>Mon, 07 Dec 2026 12:56:53 +0000</pubDate>
-      <description>分类: quota | 严重度: high | Problem Statement / What problem are you trying to solve?（问题描述）： ​Starting in December, OpenAI plans to merge ChatGPT and Codex usage limits into a single shared quota. This severely breaks real-world scientific and engineering workflows. ​In practice, Web Chat and Codex serve two distinct phases: ​Theory &amp; Architecture (Web Chat): Deriving complex physics models, mathematical…</description>
-    </item>
-    <item>
-      <title>[codex][GitHub · openai/codex] #66130 Frequent model congestion errors for ChatGPT Plus users in Codex</title>
-      <link>https://github.com/openai/codex/issues/66130</link>
-      <guid isPermaLink="false">00473ea0ca0adc86</guid>
-      <pubDate>Mon, 07 Dec 2026 12:49:45 +0000</pubDate>
-      <description>分类: quota,subscription | 严重度: high | Description I am a ChatGPT Plus subscriber and frequently encounter a model congestion message in Codex asking me to switch to another model. This repeatedly interrupts my development workflow. 1. Sign in to Codex with a ChatGPT Plus account. 2. Submit a coding request. 3. Observe the recurring model congestion message asking the user to switch models. Codex should process req…</description>
-    </item>
-    <item>
-      <title>[claude-code,gemini][X.com] If you&#x27;d told me a month ago that I&#x27;d cancel my Claude Max subscription and subscribe to Gemini Ultra, I never would&#x27;ve believed you. Yet here we are...</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CN19RTHZTcFZvUnFIZFFrc2RxbDNhTEpHRjNpRzl6VnRacW1LNDZ5RWY1MHZIV1V4UmEzVmN1aE1GaHlWekRobHZMbGMzX1RXSjh4S0piZ3ZrbXF3UWc?oc=5</link>
-      <guid isPermaLink="false">5ce8c827fc883016</guid>
-      <pubDate>Mon, 07 Dec 2026 12:48:40 +0000</pubDate>
-      <description>分类: subscription | 严重度: medium | If you&#x27;d told me a month ago that I&#x27;d cancel my Claude Max subscription and subscribe to Gemini Ultra, I never would&#x27;ve believed you. Yet here we are...</description>
     </item>
   </channel>
 </rss>

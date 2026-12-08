@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T03:24:55Z",
+  "generated_at": "2026-12-08T04:37:44Z",
   "repo": "Aleadhaidhai/Aleadhaidhai.github.io",
   "site_url": "https://aleadhaidhai.github.io",
   "stats": {
     "total": 320,
-    "last_24h": 112,
+    "last_24h": 110,
     "by_product": {
       "claude-code": 136,
       "codex": 165,
@@ -22,7 +22,7 @@
     "by_category": {
       "reset": 37,
       "quota": 213,
-      "subscription": 201,
+      "subscription": 200,
       "billing": 49,
       "account": 19
     },
@@ -55,7 +55,7 @@
       "indicator": "none",
       "description": "All Systems Operational",
       "url": "https://status.cloud.google.com",
-      "updated_at": "2026-12-08T03:24:49Z",
+      "updated_at": "2026-12-08T04:37:38Z",
       "active_incidents": 0
     }
   },
@@ -74,12 +74,12 @@
     },
     "x_gnews": {
       "status": "ok",
-      "count": 54,
+      "count": 56,
       "errors": []
     },
     "github_issues": {
       "status": "ok",
-      "count": 29,
+      "count": 33,
       "errors": []
     },
     "official_status": {
@@ -99,11 +99,143 @@
     },
     "tech_news": {
       "status": "ok",
-      "count": 27,
+      "count": 26,
       "errors": []
     }
   },
   "items": [
+    {
+      "id": "2cbdb27db4ee5c54",
+      "title": "#57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex & OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…",
+      "url": "https://github.com/openai/codex/issues/57854",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "GGBondBlueWhale",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [
+        "bug",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-08T04:35:51Z",
+      "collected_at": "2026-12-08T04:37:35Z"
+    },
+    {
+      "id": "ef5595f62f9956ad",
+      "title": "#58319 [Feature request] Opt-in beta channel with isolated test credits, preserved workspace, and in-app feedback",
+      "summary": "Proposal Offer Codex users a voluntary beta-testing mode alongside a dependable stable channel. Paying customers should be able to use the stable product without implicitly becoming beta testers. Those who actively choose to test experimental functionality could help improve Codex in a clearly identified, structured program. Suggested experience - Explicit opt-in: a Stable / B…",
+      "url": "https://github.com/openai/codex/issues/58319",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Scoob79",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 1,
+      "tags": [
+        "enhancement",
+        "rate-limits",
+        "app"
+      ],
+      "published_at": "2026-12-08T04:28:17Z",
+      "collected_at": "2026-12-08T04:37:35Z"
+    },
+    {
+      "id": "ea2976378edf69f1",
+      "title": "#108851 Non-interactive way to list and redeem usage-limit resets (-p / SDK / control protocol)",
+      "summary": "Feature request A non-interactive way to read and redeem usage-limit resets, for programs that run Claude Code headless (claude -p, the Agent SDK, or the stream-json control protocol). Why Hosts that run Claude Code on a person's machine through -p or the SDK (for example OAR, an open-source adapter that several agent hosts use) can show the person their usage limits, but cann…",
+      "url": "https://github.com/anthropics/claude-code/issues/108851",
+      "source_type": "github",
+      "source_name": "GitHub · anthropics/claude-code",
+      "author": "TennyZhuang",
+      "products": [
+        "claude-code"
+      ],
+      "categories": [
+        "reset",
+        "quota"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 12,
+      "tags": [
+        "enhancement",
+        "area:cost",
+        "area:agent-sdk",
+        "area:cli"
+      ],
+      "published_at": "2026-12-08T04:07:53Z",
+      "collected_at": "2026-12-08T04:37:33Z"
+    },
+    {
+      "id": "b740a8a2eb08e25a",
+      "title": "#66102 Account-specific persistent \"Selected model is at capacity\" (300-374s retry loop) across Codex Desktop, CLI & ChatGPT Work despite ~10% Pro quota used",
+      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…",
+      "url": "https://github.com/openai/codex/issues/66102",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "xltangcs",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 15,
+      "tags": [
+        "bug",
+        "windows-os",
+        "rate-limits",
+        "app",
+        "connectivity"
+      ],
+      "published_at": "2026-12-08T03:34:22Z",
+      "collected_at": "2026-12-08T04:37:35Z"
+    },
+    {
+      "id": "b646874a3398beec",
+      "title": "#65823 Selected model is at capacity. Please try a different model.",
+      "summary": "What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…",
+      "url": "https://github.com/openai/codex/issues/65823",
+      "source_type": "github",
+      "source_name": "GitHub · openai/codex",
+      "author": "Perxenic-Acid",
+      "products": [
+        "codex"
+      ],
+      "categories": [
+        "quota",
+        "subscription"
+      ],
+      "severity": "high",
+      "is_subscription_related": true,
+      "engagement": 5,
+      "tags": [
+        "bug",
+        "extension",
+        "rate-limits"
+      ],
+      "published_at": "2026-12-08T03:28:12Z",
+      "collected_at": "2026-12-08T04:37:35Z"
+    },
     {
       "id": "211756cd0c08d2be",
       "title": "#64701 Progressive agent performance degradation across fresh conversations, premature finalization, and increased resource consumption across multiple Codex models",
@@ -129,7 +261,7 @@
         "app"
       ],
       "published_at": "2026-12-08T03:16:58Z",
-      "collected_at": "2026-12-08T03:24:47Z"
+      "collected_at": "2026-12-08T04:37:35Z"
     },
     {
       "id": "55f37c46b53c869d",
@@ -156,7 +288,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-08T03:16:40Z",
-      "collected_at": "2026-12-08T03:24:47Z"
+      "collected_at": "2026-12-08T04:37:35Z"
     },
     {
       "id": "9be893faa5ea8ddf",
@@ -183,7 +315,7 @@
         "connectivity"
       ],
       "published_at": "2026-12-08T03:06:47Z",
-      "collected_at": "2026-12-08T03:24:47Z"
+      "collected_at": "2026-12-08T04:37:35Z"
     },
     {
       "id": "35282baa6127ba45",
@@ -204,7 +336,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T03:04:31Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "f69eb64208ed3eca",
@@ -224,10 +356,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 0,
+      "engagement": 2,
       "tags": [],
       "published_at": "2026-12-08T03:02:48Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "c0489f5a4b98465d",
@@ -249,7 +381,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:45:00Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "8abc9777675de9ea",
@@ -271,7 +403,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:35:33Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "dbe1422c19618f40",
@@ -294,7 +426,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:34:59Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "38fc55e9ab3623b4",
@@ -315,7 +447,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-08T02:25:05Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "9da30f74b4baa1f6",
@@ -342,7 +474,7 @@
         "Linux"
       ],
       "published_at": "2026-12-08T01:18:34Z",
-      "collected_at": "2026-12-08T03:24:46Z"
+      "collected_at": "2026-12-08T04:37:34Z"
     },
     {
       "id": "da8acd4e4bd1b671",
@@ -419,7 +551,7 @@
         "safety-check"
       ],
       "published_at": "2026-12-08T00:43:14Z",
-      "collected_at": "2026-12-08T03:24:46Z"
+      "collected_at": "2026-12-08T04:37:34Z"
     },
     {
       "id": "b2124038373944ac",
@@ -490,7 +622,7 @@
         "app"
       ],
       "published_at": "2026-12-07T23:47:26Z",
-      "collected_at": "2026-12-08T03:24:46Z"
+      "collected_at": "2026-12-08T04:37:34Z"
     },
     {
       "id": "bbd1ca3f15ea9553",
@@ -518,7 +650,7 @@
         "app"
       ],
       "published_at": "2026-12-07T23:10:09Z",
-      "collected_at": "2026-12-08T03:24:46Z"
+      "collected_at": "2026-12-08T04:37:34Z"
     },
     {
       "id": "f1ea8d604e9e8f57",
@@ -543,7 +675,7 @@
         "area:cost"
       ],
       "published_at": "2026-12-07T23:10:08Z",
-      "collected_at": "2026-12-08T03:24:45Z"
+      "collected_at": "2026-12-08T04:37:32Z"
     },
     {
       "id": "a321283a66577b3c",
@@ -588,7 +720,7 @@
         "area:cli"
       ],
       "published_at": "2026-12-07T22:55:05Z",
-      "collected_at": "2026-12-08T03:24:45Z"
+      "collected_at": "2026-12-08T04:37:33Z"
     },
     {
       "id": "84ea337c85d94c41",
@@ -614,7 +746,7 @@
         "area:core"
       ],
       "published_at": "2026-12-07T22:54:26Z",
-      "collected_at": "2026-12-08T03:24:45Z"
+      "collected_at": "2026-12-08T04:37:32Z"
     },
     {
       "id": "b990904eb3e8abb3",
@@ -641,7 +773,7 @@
         "area:cowork"
       ],
       "published_at": "2026-12-07T22:15:46Z",
-      "collected_at": "2026-12-08T03:24:45Z"
+      "collected_at": "2026-12-08T04:37:33Z"
     },
     {
       "id": "bf74c76d82741a13",
@@ -670,7 +802,7 @@
         "stale"
       ],
       "published_at": "2026-12-07T22:11:02Z",
-      "collected_at": "2026-12-08T03:24:45Z"
+      "collected_at": "2026-12-08T04:37:32Z"
     },
     {
       "id": "8edac8bcceb0ca8d",
@@ -925,7 +1057,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T20:30:00Z",
-      "collected_at": "2026-12-08T03:24:42Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "ecc9e6b1e2720501",
@@ -1026,7 +1158,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T18:51:00Z",
-      "collected_at": "2026-12-07T20:42:29Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "a72152149202fd1e",
@@ -1621,7 +1753,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T12:48:40Z",
-      "collected_at": "2026-12-08T02:10:17Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "57d5d334d5fa3734",
@@ -1819,7 +1951,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T10:15:24Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "46dc4042974b50fb",
@@ -2000,7 +2132,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:58:11Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "478b5974949e475c",
@@ -2046,38 +2178,10 @@
       "collected_at": "2026-12-07T13:14:49Z"
     },
     {
-      "id": "b740a8a2eb08e25a",
-      "title": "#66102 Account-specific persistent \"Selected model is at capacity\" (300-374s retry loop) across Codex Desktop, CLI & ChatGPT Work despite ~10% Pro quota used",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? Codex Desktop 26.1201.5006.0 (bundled app-server 0.173.0-alpha.4.1); also tested Codex CLI 0.162.1 What subscription do you have? ChatGPT Pro What platform is your computer? Microsoft Windows NT 10.0.26200.0 x64 What issue are you seeing? Feedback ID: no-active-thread-01a24e73-29ea-7e00-b18f-851dc1de6e28…",
-      "url": "https://github.com/openai/codex/issues/66102",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "xltangcs",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 8,
-      "tags": [
-        "bug",
-        "windows-os",
-        "rate-limits",
-        "app",
-        "connectivity"
-      ],
-      "published_at": "2026-12-07T09:38:17Z",
-      "collected_at": "2026-12-07T13:14:45Z"
-    },
-    {
       "id": "b4cfadf314462921",
       "title": "My Claude Code subscription has expired, and many of you suggested giving OpenAI Codex a try. Today, I came across an offer for ChatGPT Plus for a month, which also includes access to Codex. I've had…",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Vy1mQ29jcHNUaFN5Wi12bUdiZ2VfMGRyQ3ZYNXNaM1NvT19OckFLSGhUMDRHcWV1cG5ra0Faa1lyWGNIeHhHdVdEcjVkem9oell2N0NxV2RKalBTVXRUT2JqMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fV0hGSmxHNU8xQWNfRmxDWVdtaWhNVGFkTkd1eGVEREhHc2pfSWxhbTN5UUMxcm05dFZyQWMxRnVpNXhhQVQ4NjFFbWN4NXRJNmxheE5VdkFvdTFDZ2YtMUpfbGVZZWE4aW5BZVF3?oc=5",
       "source_type": "x",
       "source_name": "X.com",
       "author": "",
@@ -2093,7 +2197,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T09:30:01Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "35fdaf9d6a17edfe",
@@ -2382,10 +2486,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 41,
+      "engagement": 48,
       "tags": [],
       "published_at": "2026-12-07T08:36:19Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "95550bd9363ecd1e",
@@ -2524,7 +2628,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T06:26:24Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "d2539b49e893d193",
@@ -2665,7 +2769,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T05:11:34Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "79f1a815d7c86956",
@@ -2731,10 +2835,10 @@
       ],
       "severity": "high",
       "is_subscription_related": true,
-      "engagement": 62,
+      "engagement": 63,
       "tags": [],
       "published_at": "2026-12-07T04:39:46Z",
-      "collected_at": "2026-12-08T03:24:50Z"
+      "collected_at": "2026-12-08T04:37:39Z"
     },
     {
       "id": "16d6989e331309b8",
@@ -3037,7 +3141,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-07T02:20:42Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "88ead0a79f4a3fd3",
@@ -3187,32 +3291,6 @@
         "CLI"
       ],
       "published_at": "2026-12-07T00:36:58Z",
-      "collected_at": "2026-12-07T04:58:18Z"
-    },
-    {
-      "id": "2cbdb27db4ee5c54",
-      "title": "#57854 [macOS][Profile][Token activity] Daily usage remains at 0 for hours and the timezone/refresh delay are not disclosed",
-      "summary": "What version of the Codex App are you using (From “About Codex” dialog)? ChatGPT desktop app, Powered by Codex & OWL: 26.1023.51421 (released October 27, 2026) What subscription do you have? ChatGPT Pro What platform is your computer? macOS, Apple Silicon What issue are you seeing? The Token activity calendar on the ChatGPT Profile page can remain severely out of date for the…",
-      "url": "https://github.com/openai/codex/issues/57854",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "GGBondBlueWhale",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 4,
-      "tags": [
-        "bug",
-        "rate-limits",
-        "app"
-      ],
-      "published_at": "2026-12-07T00:16:48Z",
       "collected_at": "2026-12-07T04:58:18Z"
     },
     {
@@ -3522,32 +3600,6 @@
       "collected_at": "2026-12-07T04:58:16Z"
     },
     {
-      "id": "b646874a3398beec",
-      "title": "#65823 Selected model is at capacity. Please try a different model.",
-      "summary": "What version of the IDE extension are you using? 26.51123.101703 What subscription do you have? Plus Which IDE are you using? VS Code What platform is your computer? Microsoft Windows NT 10.0.26300.0 x64 What issue are you seeing? What steps can reproduce the bug? just normally use my codex. What is the expected behavior? _No response_ Additional information Yeah this is dupli…",
-      "url": "https://github.com/openai/codex/issues/65823",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "Perxenic-Acid",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 4,
-      "tags": [
-        "bug",
-        "extension",
-        "rate-limits"
-      ],
-      "published_at": "2026-12-06T21:34:12Z",
-      "collected_at": "2026-12-07T03:45:48Z"
-    },
-    {
       "id": "2d4f0c53d1ff8d30",
       "title": "#66017 Codex unusable for over 24 hours — all models return \"Selected model is at capacity\"",
       "summary": "What version of the Codex App are you using (From “About Codex” dialog)? 26.1205.12249 What subscription do you have? ChatGPT Plus What platform is your computer? Darwin 23.5.0 arm64 arm What issue are you seeing? Since December 5, 2026, the Codex desktop app has been virtually unusable. The issue has persisted throughout the night and continues today, December 6. Every attemp…",
@@ -3848,7 +3900,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:01:00Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "1318646e8babc8d0",
@@ -3869,7 +3921,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T16:00:01Z",
-      "collected_at": "2026-12-08T03:24:42Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "a9ec53ff2e464f19",
@@ -4585,7 +4637,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T09:17:49Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "63219c83c8be62c1",
@@ -4719,7 +4771,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T07:01:36Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "838dcaee39a9ea16",
@@ -4741,7 +4793,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:59:03Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "c3ac99c19ae409a1",
@@ -4763,7 +4815,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:48Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "bfdeb8ef2fc0d237",
@@ -4784,7 +4836,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T06:52:46Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "76530e87263b2ad0",
@@ -5065,7 +5117,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T01:32:17Z",
-      "collected_at": "2026-12-08T03:24:44Z"
+      "collected_at": "2026-12-08T04:37:31Z"
     },
     {
       "id": "fd15345731bdac71",
@@ -5087,7 +5139,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:29:53Z",
-      "collected_at": "2026-12-08T03:24:42Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "13b3f75214bb0dcf",
@@ -5108,7 +5160,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-06T00:20:33Z",
-      "collected_at": "2026-12-08T03:24:42Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "555551834c115432",
@@ -5180,7 +5232,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T23:01:15Z",
-      "collected_at": "2026-12-08T03:24:44Z"
+      "collected_at": "2026-12-08T04:37:31Z"
     },
     {
       "id": "a3af4e8957ec8f13",
@@ -5249,7 +5301,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:16:36Z",
-      "collected_at": "2026-12-08T03:24:44Z"
+      "collected_at": "2026-12-08T04:37:31Z"
     },
     {
       "id": "fd09ed3e316041e9",
@@ -5348,7 +5400,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T22:05:13Z",
-      "collected_at": "2026-12-08T03:24:44Z"
+      "collected_at": "2026-12-08T04:37:31Z"
     },
     {
       "id": "c608ec0f4bd26617",
@@ -6157,7 +6209,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T09:10:00Z",
-      "collected_at": "2026-12-08T03:24:55Z"
+      "collected_at": "2026-12-08T04:37:44Z"
     },
     {
       "id": "fc2f62ddc0f13bfa",
@@ -6573,7 +6625,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-05T01:30:00Z",
-      "collected_at": "2026-12-08T03:24:44Z"
+      "collected_at": "2026-12-08T04:37:31Z"
     },
     {
       "id": "fe1cf566e35d14cf",
@@ -6744,33 +6796,6 @@
         "stale"
       ],
       "published_at": "2026-12-04T22:06:11Z",
-      "collected_at": "2026-12-05T08:59:52Z"
-    },
-    {
-      "id": "ea2976378edf69f1",
-      "title": "#108851 Non-interactive way to list and redeem usage-limit resets (-p / SDK / control protocol)",
-      "summary": "Feature request A non-interactive way to read and redeem usage-limit resets, for programs that run Claude Code headless (claude -p, the Agent SDK, or the stream-json control protocol). Why Hosts that run Claude Code on a person's machine through -p or the SDK (for example OAR, an open-source adapter that several agent hosts use) can show the person their usage limits, but cann…",
-      "url": "https://github.com/anthropics/claude-code/issues/108851",
-      "source_type": "github",
-      "source_name": "GitHub · anthropics/claude-code",
-      "author": "TennyZhuang",
-      "products": [
-        "claude-code"
-      ],
-      "categories": [
-        "reset",
-        "quota"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 11,
-      "tags": [
-        "enhancement",
-        "area:cost",
-        "area:agent-sdk",
-        "area:cli"
-      ],
-      "published_at": "2026-12-04T21:59:36Z",
       "collected_at": "2026-12-05T08:59:52Z"
     },
     {
@@ -6979,7 +7004,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T19:47:25Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "3c650efa47ada540",
@@ -7247,7 +7272,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T15:44:50Z",
-      "collected_at": "2026-12-08T03:24:42Z"
+      "collected_at": "2026-12-08T04:37:29Z"
     },
     {
       "id": "24c6fe9ac7d03d4f",
@@ -7513,7 +7538,7 @@
       "engagement": 0,
       "tags": [],
       "published_at": "2026-12-04T12:27:25Z",
-      "collected_at": "2026-12-08T03:24:39Z"
+      "collected_at": "2026-12-08T04:37:26Z"
     },
     {
       "id": "9380c3a2dd393884",
@@ -7969,34 +7994,6 @@
       ],
       "published_at": "2026-12-04T08:40:03Z",
       "collected_at": "2026-12-04T10:40:11Z"
-    },
-    {
-      "id": "f3f0ff7e6ca327cd",
-      "title": "#65643 Codex — Unsustainable Usage Limits, Engineering Inefficiency and Directive Compliance",
-      "summary": "Product Performance and Engineering Productivity Feedback Background I am a paying subscriber, an enthusiastic supporter of AI technology and a regular contributor of constructive feedback and product suggestions. I regularly collaborate with ChatGPT and Codex on technical projects involving: - Configuration management - Database management and data mining - Software developme…",
-      "url": "https://github.com/openai/codex/issues/65643",
-      "source_type": "github",
-      "source_name": "GitHub · openai/codex",
-      "author": "RajinDragon",
-      "products": [
-        "codex"
-      ],
-      "categories": [
-        "quota",
-        "subscription"
-      ],
-      "severity": "high",
-      "is_subscription_related": true,
-      "engagement": 2,
-      "tags": [
-        "enhancement",
-        "model-behavior",
-        "windows-os",
-        "rate-limits",
-        "safety-check"
-      ],
-      "published_at": "2026-12-04T08:17:55Z",
-      "collected_at": "2026-12-04T10:40:12Z"
     }
   ]
 }
