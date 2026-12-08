@@ -1718,6 +1718,31 @@ body {
   animation: thinkPulse 1.05s ease-in-out infinite alternate;
 }
 
+.opp-action-pill.dealing {
+  background: linear-gradient(135deg, #22b8cf, #1971c2);
+  color: #ffffff;
+  border: 1.5px solid #e3fafc;
+  animation: thinkPulse 0.7s ease-in-out infinite alternate;
+}
+
+.opp-cards-badge.badge-receiving,
+.self-count-pill.badge-receiving {
+  animation: badgeReceivePop 0.38s cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+@keyframes badgeReceivePop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.24);
+    box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.72);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 .opp-action-pill.acted {
   background: var(--paper);
   color: var(--ink);
@@ -1899,11 +1924,13 @@ body {
 }
 
 .turn-compass {
+  --reverse-zoom-scale: 1.25;
   position: absolute;
   inset: 0;
   pointer-events: none;
   z-index: 1;
   color: #d6ebe2;
+  transition: transform 0.36s cubic-bezier(0.22, 1.28, 0.36, 1);
 }
 
 .turn-compass.color-red {
@@ -1931,7 +1958,7 @@ body {
   stroke: currentColor;
   stroke-width: 2.5;
   opacity: 0.38;
-  transition: stroke 0.25s ease;
+  transition: stroke 0.25s ease, fill 0.25s ease, opacity 0.25s ease, stroke-width 0.25s ease;
 }
 
 .compass-tick-ring {
@@ -1953,8 +1980,14 @@ body {
   animation: compassSpinCCW 8.5s linear infinite;
 }
 
+.compass-arcs-inner {
+  transform-origin: 150px 150px;
+  transform: scaleX(1);
+  transition: transform 0.34s cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
 .turn-compass.dir-ccw .compass-arcs-inner {
-  transform: translate(300px, 0) scale(-1, 1);
+  transform: scaleX(-1);
 }
 
 .compass-dir-arc {
@@ -1963,7 +1996,7 @@ body {
   stroke-width: 6;
   stroke-linecap: round;
   opacity: 0.92;
-  transition: stroke 0.25s ease;
+  transition: stroke 0.25s ease, stroke-width 0.25s ease, opacity 0.25s ease;
 }
 
 .compass-dir-head {
@@ -1974,8 +2007,19 @@ body {
 .turn-pointer-group {
   transform-origin: 150px 150px;
   transform: rotate(180deg);
-  transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
-  filter: drop-shadow(0 2px 7px rgba(0, 0, 0, 0.78));
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.16s ease-out;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.82));
+}
+
+.turn-pointer-group.is-visible {
+  opacity: 1;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.08s ease-out;
+}
+
+.turn-pointer-group.no-sweep {
+  transition: none;
 }
 
 .turn-pointer-beam {
@@ -2014,6 +2058,104 @@ body {
 
 .turn-compass.reverse-flash .turn-compass-svg {
   animation: reverseFlash 0.55s ease-out;
+}
+
+.turn-compass.reverse-stage-zoom {
+  z-index: 32;
+  transform: scale(var(--reverse-zoom-scale));
+}
+
+.turn-compass.reverse-stage-zoom .turn-compass-svg {
+  filter: drop-shadow(0 0 22px currentColor) drop-shadow(0 10px 24px rgba(0, 0, 0, 0.65));
+}
+
+.turn-compass.reverse-stage-zoom .compass-outer-ring {
+  fill: rgba(8, 20, 17, 0.74);
+  stroke-width: 4.5;
+  opacity: 0.94;
+}
+
+.turn-compass.reverse-stage-zoom .compass-dir-arc {
+  stroke-width: 9.5;
+  opacity: 1;
+}
+
+.turn-compass.reverse-stage-zoom.dir-cw .compass-spin-track,
+.turn-compass.reverse-stage-zoom.dir-ccw .compass-spin-track {
+  animation-duration: 1.9s;
+}
+
+.turn-compass.reverse-stage-flip {
+  z-index: 32;
+  animation: compassReverseStageFlip 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.turn-compass.reverse-stage-flip .turn-compass-svg {
+  filter: drop-shadow(0 0 28px #ffd43b) drop-shadow(0 0 18px currentColor);
+}
+
+.turn-compass.reverse-stage-flip .compass-outer-ring {
+  fill: rgba(8, 20, 17, 0.78);
+  stroke: #ffd43b;
+  stroke-width: 5;
+  opacity: 0.96;
+}
+
+.turn-compass.reverse-stage-flip .compass-dir-arc {
+  stroke-width: 10;
+  opacity: 1;
+}
+
+.turn-compass.reverse-stage-flip.dir-cw .compass-spin-track,
+.turn-compass.reverse-stage-flip.dir-ccw .compass-spin-track {
+  animation-duration: 1.05s;
+}
+
+@keyframes compassReverseStageFlip {
+  0% {
+    transform: scale(var(--reverse-zoom-scale));
+  }
+  22% {
+    transform: scale(calc(var(--reverse-zoom-scale) + 0.06));
+  }
+  58% {
+    transform: scale(var(--reverse-zoom-scale));
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.compass-reverse-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(18, 24, 28, 0.94);
+  border: 2px solid #ffd43b;
+  color: #fff3bf;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+  z-index: 34;
+  animation: reverseLabelPop 0.24s cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+@keyframes reverseLabelPop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.72);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
 }
 
 @keyframes compassSpinCW {
@@ -2071,6 +2213,25 @@ body {
   color: #ecf5f1;
 }
 
+.direction-badge.badge-flip-pop {
+  animation: directionBadgePop 0.48s cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+@keyframes directionBadgePop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.18);
+    border-color: #ffd43b;
+    background: rgba(146, 102, 0, 0.92);
+    color: #fff3bf;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 .color-pip {
   width: 10px;
   height: 10px;
@@ -2125,6 +2286,22 @@ body {
 .draw-pile.must-draw .uno-card {
   animation: drawPulse 1s ease-in-out infinite alternate;
   box-shadow: 0 0 0 3px var(--uno-yellow), var(--shadow-card-lift);
+}
+
+.draw-pile.pile-dealing .uno-card {
+  animation: drawDeckKick 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes drawDeckKick {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  35% {
+    transform: translateY(-7px) scale(1.06) rotate(-3deg);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes drawPulse {
@@ -2374,6 +2551,12 @@ body {
   background: rgba(66, 26, 10, 0.9);
   border-color: #ff922b;
   color: #ffe8cc;
+}
+
+.turn-banner.deal-announcing {
+  background: rgba(14, 52, 66, 0.9);
+  border-color: #3bc9db;
+  color: #e3fafc;
 }
 
 .action-buttons {
@@ -2723,6 +2906,25 @@ body {
   box-shadow: 0 0 0 3px var(--uno-yellow), var(--shadow-card-lift);
 }
 
+.hand-card-btn.flight-pending {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hand-card-btn.card-dealt-in {
+  animation: handCardDealtIn 0.26s cubic-bezier(0.22, 1.28, 0.36, 1);
+}
+
+@keyframes handCardDealtIn {
+  0% {
+    opacity: 0.35;
+    transform: translateY(10px) scale(0.88);
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 .new-card-tag {
   position: absolute;
   top: -10px;
@@ -2909,6 +3111,110 @@ body {
   padding: 10px;
   border-radius: 12px;
   background: var(--paper-soft);
+}
+
+/* Auto-dismissing Challenge Verdict Notice */
+.modal-overlay.verdict-overlay {
+  background: transparent;
+  pointer-events: none;
+  z-index: 95;
+}
+
+.verdict-sheet {
+  pointer-events: auto;
+  cursor: pointer;
+  max-width: 364px;
+  padding: 15px 16px 13px;
+  gap: 10px;
+  border-width: 2.5px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.56);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.verdict-sheet.is-verdict-win {
+  border-color: var(--uno-green);
+}
+
+.verdict-sheet.is-verdict-win .modal-title {
+  color: #0f7a38;
+}
+
+.verdict-sheet.is-verdict-win .verdict-timer-bar {
+  background: var(--uno-green);
+}
+
+.verdict-sheet.is-verdict-fail {
+  border-color: var(--uno-red);
+}
+
+.verdict-sheet.is-verdict-fail .modal-title {
+  color: #c81e1e;
+}
+
+.verdict-sheet.is-verdict-fail .verdict-timer-bar {
+  background: var(--uno-red);
+}
+
+.verdict-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.verdict-auto-hint {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  background: var(--paper-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.verdict-sheet .mini-cards-wrap {
+  padding: 8px;
+  gap: 5px;
+  max-height: 136px;
+  overflow-y: auto;
+}
+
+.verdict-sheet .card-mini {
+  --card-w: 40px;
+  --card-h: 59px;
+}
+
+.verdict-timer-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--paper-soft);
+  overflow: hidden;
+}
+
+.verdict-timer-bar {
+  height: 100%;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--uno-blue);
+  transform-origin: left center;
+}
+
+.verdict-timer-bar.is-running {
+  animation: verdictCountdown var(--verdict-ms, 3200ms) linear forwards;
+}
+
+@keyframes verdictCountdown {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.verdict-overlay.is-closing .verdict-sheet {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.96);
 }
 
 .leaderboard-list {
@@ -3509,6 +3815,9 @@ body {
   .orbit-ring {
     --compass-size: 348px;
   }
+  .turn-compass {
+    --reverse-zoom-scale: 1.32;
+  }
   .screen-table[data-opp-rows="2"] .orbit-ring {
     --compass-size: 300px;
   }
@@ -3722,5 +4031,13 @@ body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+  .verdict-timer-bar.is-running {
+    animation: none !important;
+  }
+  .verdict-overlay.is-closing .verdict-sheet {
+    transform: none !important;
+    opacity: 0;
+    transition: opacity 0.12s linear !important;
   }
 }

@@ -297,6 +297,7 @@
                 <circle cx="150" cy="150" r="7" class="turn-pointer-pivot" />
               </g>
             </svg>
+            <div id="compassReverseLabel" class="compass-reverse-label hidden"></div>
           </div>
 
           <div class="orbit-status">
@@ -432,13 +433,18 @@
       </div>
     </div>
 
-    <!-- MODAL: CHALLENGE VERDICT / PROOF -->
-    <div id="verdictModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="verdictTitle">
-      <div class="paper-card modal-sheet">
-        <h2 id="verdictTitle" class="modal-title">查验结果</h2>
+    <!-- CHALLENGE VERDICT / PROOF AUTO-DISMISS NOTICE -->
+    <div id="verdictModal" class="modal-overlay verdict-overlay hidden" role="status" aria-live="polite" aria-labelledby="verdictTitle">
+      <div id="verdictSheet" class="paper-card modal-sheet verdict-sheet">
+        <div class="verdict-head">
+          <h2 id="verdictTitle" class="modal-title">查验结果</h2>
+          <span class="verdict-auto-hint">自动消失</span>
+        </div>
         <p id="verdictDesc" class="modal-desc"></p>
         <div id="verdictCards" class="mini-cards-wrap"></div>
-        <button id="closeVerdictBtn" type="button" class="btn btn-blue btn-lg btn-block">继续对局</button>
+        <div class="verdict-timer-track" aria-hidden="true">
+          <div id="verdictTimerBar" class="verdict-timer-bar"></div>
+        </div>
       </div>
     </div>
 

@@ -76,7 +76,11 @@ class SoundFX {
         this._tone(340, 0.08, { endFreq: 560, type: 'triangle', volume: 0.09 });
         break;
       case 'draw':
-        this._tone(240, 0.07, { endFreq: 190, type: 'sine', volume: 0.07 });
+        this._tone(280, 0.08, { endFreq: 470, type: 'triangle', volume: 0.08 });
+        this._tone(210, 0.05, { delay: 0.03, type: 'sine', volume: 0.045 });
+        break;
+      case 'card_land':
+        this._tone(520, 0.055, { endFreq: 660, type: 'sine', volume: 0.05 });
         break;
       case 'skip':
         this._tone(520, 0.08, { type: 'square', volume: 0.04 });
@@ -86,6 +90,13 @@ class SoundFX {
         this._tone(392, 0.08, { delay: 0, volume: 0.07 });
         this._tone(523, 0.08, { delay: 0.06, volume: 0.07 });
         this._tone(392, 0.09, { delay: 0.12, volume: 0.06 });
+        break;
+      case 'reverse_zoom':
+        this._tone(330, 0.16, { endFreq: 523, type: 'triangle', volume: 0.065 });
+        break;
+      case 'reverse_flip':
+        this._tone(659, 0.08, { endFreq: 440, type: 'triangle', volume: 0.08 });
+        this._tone(523, 0.16, { delay: 0.07, endFreq: 880, type: 'triangle', volume: 0.09 });
         break;
       case 'draw2':
       case 'draw4':

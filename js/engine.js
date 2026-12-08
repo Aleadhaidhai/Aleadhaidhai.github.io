@@ -313,6 +313,7 @@ export function startRound(state, rng = Math.random, options = {}) {
     state.currentColor = top.color;
     state.phase = 'PLAYING';
     if (n === 2) {
+      state.direction = -1;
       state.currentPlayerIndex = state.dealerIndex;
       recordEvent(
         state,
@@ -555,6 +556,7 @@ export function playCard(
   } else if (card.type === 'reverse') {
     if (n === 2) {
       const skipped = state.players[nextPlayerIndex(pIdx, state.direction, n, 1)];
+      state.direction *= -1;
       state.currentPlayerIndex = pIdx;
       state.phase = 'PLAYING';
       recordEvent(
@@ -678,7 +680,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     const drawn = giveCards(state, victim, 4, rng);
     state.currentPlayerIndex = nextPlayerIndex(pending.victimIndex, state.direction, n, 1);
     state.lastChallengeResult = {
-      id: Date.now(),
+      id: Date.now() * 1000 + ((state.seq + 1) % 1000),
       challenged: false,
       success: false,
       sourceId: source.id,
@@ -709,7 +711,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     const drawn = giveCards(state, source, 4, rng);
     state.currentPlayerIndex = pending.victimIndex;
     state.lastChallengeResult = {
-      id: Date.now(),
+      id: Date.now() * 1000 + ((state.seq + 1) % 1000),
       challenged: true,
       success: true,
       sourceId: source.id,
@@ -737,7 +739,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
     const drawn = giveCards(state, victim, 6, rng);
     state.currentPlayerIndex = nextPlayerIndex(pending.victimIndex, state.direction, n, 1);
     state.lastChallengeResult = {
-      id: Date.now(),
+      id: Date.now() * 1000 + ((state.seq + 1) % 1000),
       challenged: true,
       success: false,
       sourceId: source.id,
@@ -829,6 +831,7 @@ export function passAfterDraw(state, playerId) {
   }
   const player = state.players[pIdx];
   state.drawnCardId = null;
+  state.lastChallengeResult = null;
   state.phase = 'PLAYING';
   state.currentPlayerIndex = nextPlayerIndex(pIdx, state.direction, state.players.length, 1);
   recordEvent(state, 'pass', `${player.name} 保留摸到的牌并结束回合`, {
