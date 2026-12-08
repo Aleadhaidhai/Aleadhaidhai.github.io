@@ -238,6 +238,7 @@ body {
 }
 
 .link-btn {
+  display: inline-block;
   background: none;
   border: none;
   padding: 6px 8px;
@@ -623,7 +624,10 @@ body {
 
 .home-utility {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
+  gap: 4px;
   padding-top: 4px;
   border-top: 1px solid var(--paper-border);
 }
