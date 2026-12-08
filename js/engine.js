@@ -377,7 +377,7 @@ export function chooseOpeningColor(state, playerId, color) {
   return { ok: true, state, event: state.lastEvent };
 }
 
-function finalizeRoundWin(state, winner) {
+function finalizeRoundWin(state, winner, playedCard = null) {
   const breakdown = state.players.map((p) => {
     const pts = p.id === winner.id ? 0 : calculateHandPoints(p.hand);
     return {
@@ -414,7 +414,13 @@ function finalizeRoundWin(state, winner) {
   const msg = isMatchWin
     ? `${winner.name} 赢得整场比赛，累计 ${winner.score} 分`
     : `${winner.name} 赢下第 ${state.roundNumber} 局，获得 ${roundPoints} 分`;
-  recordEvent(state, 'win', msg, { winnerId: winner.id, roundPoints, isMatchWin });
+  recordEvent(state, 'win', msg, {
+    actorId: winner.id,
+    winnerId: winner.id,
+    playedCard,
+    roundPoints,
+    isMatchWin,
+  });
   return { ok: true, state, event: state.lastEvent };
 }
 
@@ -487,7 +493,7 @@ export function playCard(
   // Immediate round win when last card is played
   if (player.hand.length === 0) {
     state.currentColor = resolvedColor;
-    return finalizeRoundWin(state, player);
+    return finalizeRoundWin(state, player, playedEntry);
   }
 
   // UNO 1-card check
@@ -526,6 +532,7 @@ export function playCard(
     recordEvent(state, 'play', `${player.name} 打出${cardLabel(card)}${unoSuffix}`, {
       actorId: player.id,
       actorTag: `出 ${cardLabel(card)}`,
+      playedCard: playedEntry,
       ...unoMeta,
     });
   } else if (card.type === 'skip') {
@@ -541,6 +548,7 @@ export function playCard(
         actorTag: `出 ${cardLabel(card)}`,
         targetId: skipped.id,
         targetTag: '被跳过',
+        playedCard: playedEntry,
         ...unoMeta,
       }
     );
@@ -558,6 +566,7 @@ export function playCard(
           actorTag: '反转跳过',
           targetId: skipped.id,
           targetTag: '被跳过',
+          playedCard: playedEntry,
           ...unoMeta,
         }
       );
@@ -573,6 +582,7 @@ export function playCard(
         {
           actorId: player.id,
           actorTag: state.direction === 1 ? '反转 ↻' : '反转 ↺',
+          playedCard: playedEntry,
           ...unoMeta,
         }
       );
@@ -592,6 +602,8 @@ export function playCard(
         actorTag: `出 ${cardLabel(card)}`,
         targetId: victim.id,
         targetTag: `罚摸 +${drawn.length}`,
+        playedCard: playedEntry,
+        drawnCount: drawn.length,
         ...unoMeta,
       }
     );
@@ -605,6 +617,7 @@ export function playCard(
       {
         actorId: player.id,
         actorTag: `变${COLOR_LABELS[resolvedColor]}`,
+        playedCard: playedEntry,
         ...unoMeta,
       }
     );
@@ -634,6 +647,7 @@ export function playCard(
         actorTag: `+4 变${COLOR_LABELS[resolvedColor]}`,
         targetId: victim.id,
         targetTag: '被 +4',
+        playedCard: playedEntry,
         ...unoMeta,
       }
     );
@@ -684,6 +698,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
         actorTag: `摸 ${drawn.length} 张`,
         targetId: victim.id,
         targetTag: `罚摸 +${drawn.length}`,
+        drawnCount: drawn.length,
       }
     );
     return { ok: true, state, event: state.lastEvent };
@@ -714,6 +729,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
         actorTag: '质疑成功',
         targetId: source.id,
         targetTag: `偷跑 +${drawn.length}`,
+        drawnCount: drawn.length,
       }
     );
   } else {
@@ -741,6 +757,7 @@ export function resolveWild4Challenge(state, playerId, challenge, rng = Math.ran
         actorTag: '质疑失败',
         targetId: victim.id,
         targetTag: `罚摸 +${drawn.length}`,
+        drawnCount: drawn.length,
       }
     );
   }
@@ -783,6 +800,7 @@ export function drawCardAction(state, playerId, rng = Math.random) {
       actorId: player.id,
       actorTag: '摸 1 张',
       drawerId: player.id,
+      drawnCount: 1,
       playable: true,
     });
   } else {
@@ -793,6 +811,7 @@ export function drawCardAction(state, playerId, rng = Math.random) {
       actorId: player.id,
       actorTag: '摸牌 过',
       drawerId: player.id,
+      drawnCount: 1,
       playable: false,
     });
   }
@@ -886,6 +905,7 @@ export function catchUno(state, catcherId, rng = Math.random) {
       catcherId: catcher.id,
       targetId: target.id,
       targetTag: `漏喊 +${drawn.length}`,
+      drawnCount: drawn.length,
     }
   );
   return { ok: true, state, event: state.lastEvent };

@@ -51,38 +51,38 @@ const BOT_PACES = {
   normal: {
     label: '节奏:标准',
     name: '标准',
-    roundStartMs: 2400,
-    playMs: 2000,
-    jitterMs: 350,
-    drawnDecisionMs: 1500,
-    impactExtraMs: 1850,
-    unoWindowMs: 3800,
-    handoffMs: 750,
-    skillHandoffMs: 1900,
+    roundStartMs: 3400,
+    playMs: 3300,
+    jitterMs: 550,
+    drawnDecisionMs: 2400,
+    impactExtraMs: 2200,
+    unoWindowMs: 4800,
+    handoffMs: 1250,
+    skillHandoffMs: 2400,
   },
   slow: {
     label: '节奏:舒缓',
     name: '舒缓',
-    roundStartMs: 3200,
-    playMs: 2800,
-    jitterMs: 450,
-    drawnDecisionMs: 2100,
-    impactExtraMs: 2500,
-    unoWindowMs: 4600,
-    handoffMs: 950,
-    skillHandoffMs: 2500,
+    roundStartMs: 4500,
+    playMs: 4500,
+    jitterMs: 650,
+    drawnDecisionMs: 3200,
+    impactExtraMs: 2900,
+    unoWindowMs: 6000,
+    handoffMs: 1600,
+    skillHandoffMs: 3100,
   },
   fast: {
     label: '节奏:偏快',
     name: '偏快',
-    roundStartMs: 1500,
-    playMs: 1250,
-    jitterMs: 200,
-    drawnDecisionMs: 950,
-    impactExtraMs: 1250,
-    unoWindowMs: 3000,
-    handoffMs: 480,
-    skillHandoffMs: 1200,
+    roundStartMs: 2200,
+    playMs: 2100,
+    jitterMs: 300,
+    drawnDecisionMs: 1500,
+    impactExtraMs: 1500,
+    unoWindowMs: 3600,
+    handoffMs: 900,
+    skillHandoffMs: 1650,
   },
 };
 
@@ -202,6 +202,10 @@ const app = {
   skillBannerTimer: null,
   wild4ModalTimer: null,
   wild4DelayPendingSeq: -1,
+  resultModalTimer: null,
+  resultDelayPendingSeq: -1,
+  lastPlayedOrigin: null,
+  activeFlightCleanups: new Set(),
   justFlashedActionSeq: 0,
   pendingActions: new Map(), // actionId -> { timer, retries, payload }
   joinTimeout: null,
@@ -268,6 +272,7 @@ const dom = {
   drawPileBtn: $('drawPileBtn'),
   drawCountTag: $('drawCountTag'),
   discardStack: $('discardStack'),
+  cardFlightLayer: $('cardFlightLayer'),
   lastActionBar: $('lastActionBar'),
   lastActionText: $('lastActionText'),
   historyPopover: $('historyPopover'),
@@ -800,6 +805,16 @@ async function copyText(text, okMsg) {
   }
 }
 
+function clearActiveFlights() {
+  for (const cleanup of Array.from(app.activeFlightCleanups)) {
+    cleanup(false);
+  }
+  app.activeFlightCleanups.clear();
+  if (dom.cardFlightLayer) {
+    dom.cardFlightLayer.innerHTML = '';
+  }
+}
+
 function clearTimers() {
   if (app.joinTimeout) {
     clearTimeout(app.joinTimeout);
@@ -840,6 +855,13 @@ function clearTimers() {
     app.wild4ModalTimer = null;
   }
   app.wild4DelayPendingSeq = -1;
+  if (app.resultModalTimer) {
+    clearTimeout(app.resultModalTimer);
+    app.resultModalTimer = null;
+  }
+  app.resultDelayPendingSeq = -1;
+  app.lastPlayedOrigin = null;
+  clearActiveFlights();
   stopLobbyPointerLoop();
   for (const pending of app.pendingActions.values()) {
     clearTimeout(pending.timer);
@@ -1065,6 +1087,258 @@ function populateRecentCardsRail(container, history) {
       slot.setAttribute('aria-hidden', 'true');
       container.appendChild(slot);
     }
+  }
+}
+
+function prefersReducedMotion() {
+  try {
+    return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  } catch {
+    return false;
+  }
+}
+
+function findOpponentSeatElement(playerId) {
+  if (!dom.opponentsArea || !playerId) return null;
+  const seats = dom.opponentsArea.querySelectorAll('.opp-seat');
+  for (const el of seats) {
+    if (el.dataset.playerId === playerId) return el;
+  }
+  return null;
+}
+
+function triggerDiscardImpact() {
+  if (!dom.discardStack) return;
+  dom.discardStack.classList.remove('pile-impact');
+  void dom.discardStack.offsetWidth;
+  dom.discardStack.classList.add('pile-impact');
+  setTimeout(() => {
+    dom.discardStack?.classList.remove('pile-impact');
+  }, 380);
+}
+
+function launchCardPlayAnimation(ev) {
+  if (prefersReducedMotion() || !dom.cardFlightLayer || !dom.discardStack || !ev?.playedCard) {
+    return;
+  }
+  const actorId = ev.actorId || ev.winnerId;
+  const destRect = dom.discardStack.getBoundingClientRect();
+  if (!destRect || destRect.width === 0 || destRect.height === 0) return;
+
+  let originRect = null;
+  let seatEl = null;
+  if (actorId === app.myId) {
+    const saved = app.lastPlayedOrigin;
+    if (saved && saved.cardId === ev.playedCard.id && Date.now() - saved.ts < 15000) {
+      originRect = saved.rect;
+      app.lastPlayedOrigin = null;
+    } else if (dom.handScroll) {
+      originRect = dom.handScroll.getBoundingClientRect();
+    }
+  } else {
+    seatEl = findOpponentSeatElement(actorId);
+    if (seatEl) {
+      const anchor = seatEl.querySelector('.opp-cards-badge') || seatEl;
+      originRect = anchor.getBoundingClientRect();
+      seatEl.classList.remove('is-throwing');
+      void seatEl.offsetWidth;
+      seatEl.classList.add('is-throwing');
+      const throwingSeat = seatEl;
+      setTimeout(() => throwingSeat.classList.remove('is-throwing'), 650);
+    }
+  }
+
+  if (!originRect || originRect.width === 0 || originRect.height === 0) return;
+
+  const landedEl = dom.discardStack.lastElementChild;
+  if (landedEl) {
+    landedEl.classList.add('flight-pending');
+  }
+
+  const flyer = createCardElement(ev.playedCard, 'card-md');
+  flyer.classList.add('flying-card');
+  flyer.style.left = `${destRect.left}px`;
+  flyer.style.top = `${destRect.top}px`;
+  flyer.style.width = `${destRect.width}px`;
+  flyer.style.height = `${destRect.height}px`;
+  flyer.style.setProperty('--card-w', `${destRect.width}px`);
+  flyer.style.setProperty('--card-h', `${destRect.height}px`);
+  dom.cardFlightLayer.appendChild(flyer);
+
+  const dx = originRect.left + originRect.width / 2 - (destRect.left + destRect.width / 2);
+  const dy = originRect.top + originRect.height / 2 - (destRect.top + destRect.height / 2);
+  const startScale = actorId === app.myId ? 0.92 : 0.56;
+  const startRot = dx < -20 ? -18 : dx > 20 ? 18 : -8;
+  const targetRot = Math.round(hashAngle(ev.playedCard.id) * 0.5);
+
+  let done = false;
+  let anim = null;
+  let fallbackTimer = null;
+
+  const finish = (fromFinish = true) => {
+    if (done) return;
+    done = true;
+    if (fallbackTimer) {
+      clearTimeout(fallbackTimer);
+      fallbackTimer = null;
+    }
+    if (!fromFinish && anim) {
+      try {
+        anim.cancel();
+      } catch {
+        // ignore
+      }
+    }
+    flyer.remove();
+    if (landedEl && landedEl.isConnected) {
+      landedEl.classList.remove('flight-pending');
+    }
+    app.activeFlightCleanups.delete(finish);
+    if (fromFinish) {
+      triggerDiscardImpact();
+    }
+  };
+
+  app.activeFlightCleanups.add(finish);
+
+  if (typeof flyer.animate !== 'function') {
+    finish(true);
+    return;
+  }
+
+  anim = flyer.animate(
+    [
+      {
+        offset: 0,
+        opacity: 0.92,
+        transform: `translate(${dx}px, ${dy}px) scale(${startScale}) rotate(${startRot}deg)`,
+        boxShadow: '0 10px 22px rgba(0, 0, 0, 0.42)',
+      },
+      {
+        offset: 0.44,
+        opacity: 1,
+        transform: `translate(${dx * 0.36}px, ${dy * 0.36 - 26}px) scale(1.14) rotate(${startRot * 0.3}deg)`,
+        boxShadow: '0 24px 38px rgba(0, 0, 0, 0.58)',
+      },
+      {
+        offset: 1,
+        opacity: 1,
+        transform: `translate(0px, 0px) scale(1) rotate(${targetRot}deg)`,
+        boxShadow: '0 8px 16px rgba(0, 0, 0, 0.38)',
+      },
+    ],
+    {
+      duration: 720,
+      easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      fill: 'forwards',
+    }
+  );
+  anim.onfinish = () => finish(true);
+  anim.oncancel = () => finish(false);
+  fallbackTimer = setTimeout(() => finish(true), 780);
+}
+
+function launchCardDrawAnimation(ev) {
+  if (prefersReducedMotion() || !dom.cardFlightLayer || !dom.drawPileBtn || !ev?.drawnCount) {
+    return;
+  }
+  const sourceCard = dom.drawPileBtn.querySelector('.uno-card') || dom.drawPileBtn;
+  const srcRect = sourceCard.getBoundingClientRect();
+  if (!srcRect || srcRect.width === 0 || srcRect.height === 0) return;
+
+  const targetId = ev.drawerId || ev.targetId || ev.actorId;
+  let dstRect = null;
+  if (targetId === app.myId) {
+    dstRect = dom.handScroll ? dom.handScroll.getBoundingClientRect() : null;
+  } else {
+    const seatEl = findOpponentSeatElement(targetId);
+    if (seatEl) {
+      const anchor = seatEl.querySelector('.opp-cards-badge') || seatEl;
+      dstRect = anchor.getBoundingClientRect();
+    }
+  }
+  if (!dstRect || dstRect.width === 0 || dstRect.height === 0) return;
+
+  const count = Math.max(1, Math.min(3, Number(ev.drawnCount) || 1));
+  const dx = dstRect.left + dstRect.width / 2 - (srcRect.left + srcRect.width / 2);
+  const dy = dstRect.top + dstRect.height / 2 - (srcRect.top + srcRect.height / 2);
+  const endScale = targetId === app.myId ? 0.85 : 0.45;
+
+  for (let i = 0; i < count; i++) {
+    const delay = i * 90;
+    const flyer = document.createElement('div');
+    flyer.className = 'uno-card card-back card-md flying-card';
+    flyer.style.left = `${srcRect.left}px`;
+    flyer.style.top = `${srcRect.top}px`;
+    flyer.style.width = `${srcRect.width}px`;
+    flyer.style.height = `${srcRect.height}px`;
+    flyer.style.setProperty('--card-w', `${srcRect.width}px`);
+    flyer.style.setProperty('--card-h', `${srcRect.height}px`);
+    flyer.innerHTML = `
+      <div class="card-rim">
+        <div class="card-oval back-oval"><span class="card-logo-sm">UNO</span></div>
+      </div>
+    `;
+    dom.cardFlightLayer.appendChild(flyer);
+
+    let done = false;
+    let anim = null;
+    let fallbackTimer = null;
+
+    const finish = (fromFinish = true) => {
+      if (done) return;
+      done = true;
+      if (fallbackTimer) {
+        clearTimeout(fallbackTimer);
+        fallbackTimer = null;
+      }
+      if (!fromFinish && anim) {
+        try {
+          anim.cancel();
+        } catch {
+          // ignore
+        }
+      }
+      flyer.remove();
+      app.activeFlightCleanups.delete(finish);
+    };
+
+    app.activeFlightCleanups.add(finish);
+
+    if (typeof flyer.animate !== 'function') {
+      finish(true);
+      continue;
+    }
+
+    const tilt = (i - (count - 1) / 2) * 10;
+    anim = flyer.animate(
+      [
+        {
+          offset: 0,
+          opacity: 0.96,
+          transform: 'translate(0px, 0px) scale(0.98) rotate(0deg)',
+        },
+        {
+          offset: 0.45,
+          opacity: 1,
+          transform: `translate(${dx * 0.48}px, ${dy * 0.48 - 18}px) scale(0.86) rotate(${tilt}deg)`,
+        },
+        {
+          offset: 1,
+          opacity: 0.2,
+          transform: `translate(${dx}px, ${dy}px) scale(${endScale}) rotate(${tilt * 1.4}deg)`,
+        },
+      ],
+      {
+        duration: 480,
+        delay,
+        easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+        fill: 'both',
+      }
+    );
+    anim.onfinish = () => finish(true);
+    anim.oncancel = () => finish(false);
+    fallbackTimer = setTimeout(() => finish(true), 480 + delay + 80);
   }
 }
 
@@ -1611,7 +1885,7 @@ function showSkillBanner(ev, state) {
 
   if (app.skillBannerTimer) clearTimeout(app.skillBannerTimer);
   const pace = getBotPace();
-  const durationMs = Math.min(3500, Math.max(2400, pace.playMs + 950));
+  const durationMs = Math.min(3800, Math.max(2600, pace.playMs + 500));
   app.skillBannerTimer = setTimeout(() => {
     app.skillBannerTimer = null;
     dom.skillBanner.classList.add('hidden');
@@ -1712,10 +1986,32 @@ function applyViewState(state) {
       app.wild4DelayPendingSeq = -1;
     }
 
+    // Let players watch the winning last card land before covering the screen with settlement modal
+    if (app.resultModalTimer) {
+      clearTimeout(app.resultModalTimer);
+      app.resultModalTimer = null;
+    }
+    if (ev.kind === 'win' && (state.phase === 'ROUND_OVER' || state.phase === 'MATCH_OVER')) {
+      const targetSeq = state.seq;
+      app.resultDelayPendingSeq = targetSeq;
+      app.resultModalTimer = setTimeout(() => {
+        app.resultModalTimer = null;
+        if (app.resultDelayPendingSeq === targetSeq) {
+          app.resultDelayPendingSeq = -1;
+          if (app.viewState && app.viewState.seq === targetSeq) {
+            renderTable(app.viewState);
+          }
+        }
+      }, 1050);
+    } else {
+      app.resultDelayPendingSeq = -1;
+    }
   }
 
   if (state.phase === 'LOBBY') {
     app.handoffSettling = false;
+    app.resultDelayPendingSeq = -1;
+    clearActiveFlights();
     cancelAutoDraw();
     hideSkillBanner();
     dom.colorModal.classList.add('hidden');
@@ -1730,6 +2026,13 @@ function applyViewState(state) {
 
   switchScreen('table');
   renderTable(state);
+  if (isNewEvent && !ev.isOpening) {
+    if (ev.playedCard) {
+      launchCardPlayAnimation(ev);
+    } else if (ev.drawnCount > 0) {
+      launchCardDrawAnimation(ev);
+    }
+  }
   scheduleAutoDraw(state);
 }
 
@@ -1768,13 +2071,13 @@ function scheduleAutoDraw(state) {
   const isSkill = isHighImpactEvent(state.lastEvent);
   let delayMs;
   if (state.unoVulnerablePlayerId) {
-    delayMs = Math.max(3000, pace.unoWindowMs - 600);
+    delayMs = Math.max(3600, pace.unoWindowMs - 600);
   } else if (isOpening) {
-    delayMs = isSkill ? pace.roundStartMs + 600 : 1600;
+    delayMs = isSkill ? pace.roundStartMs + 900 : 2500;
   } else if (isSkill) {
-    delayMs = (app.handoffSettling ? pace.skillHandoffMs : 0) + 1250;
+    delayMs = (app.handoffSettling ? pace.skillHandoffMs : 0) + 2400;
   } else {
-    delayMs = (app.handoffSettling ? pace.handoffMs : 0) + 900;
+    delayMs = (app.handoffSettling ? pace.handoffMs : 0) + 2200;
   }
 
   const targetSeq = state.seq;
@@ -2076,7 +2379,8 @@ function renderTable(state) {
   const shouldAnimateTop = Boolean(
     lastEv &&
     lastEv.seq !== app.justAnimatedEventSeq &&
-    CARD_PLAY_EVENT_KINDS.has(lastEv.kind)
+    CARD_PLAY_EVENT_KINDS.has(lastEv.kind) &&
+    (!lastEv.playedCard || lastEv.isOpening)
   );
   if (shouldAnimateTop && lastEv) {
     app.justAnimatedEventSeq = lastEv.seq;
@@ -2127,7 +2431,7 @@ function renderTable(state) {
     } else if (app.handoffSettling) {
       dom.turnBanner.textContent = '对手已出牌，无牌可出即将自动摸牌...';
     } else {
-      dom.turnBanner.textContent = '无牌可出，正在为你自动摸牌...';
+      dom.turnBanner.textContent = '无牌可出，可点摸牌堆或稍候自动摸牌...';
     }
     dom.turnBanner.classList.remove('my-turn');
   } else if (isMyTurn && state.phase === 'PLAYING' && app.handoffSettling) {
@@ -2227,7 +2531,7 @@ function renderTable(state) {
         }
       }
       if (playable) {
-        btn.addEventListener('click', () => handleHandCardClick(card, state, me));
+        btn.addEventListener('click', (e) => handleHandCardClick(card, state, me, e.currentTarget));
       }
       dom.handTray.appendChild(btn);
     });
@@ -2285,7 +2589,10 @@ function renderTable(state) {
   }
 
   // Round / Match Settlement Modal
-  const isOver = (state.phase === 'ROUND_OVER' || state.phase === 'MATCH_OVER') && state.roundSummary;
+  const isOver =
+    (state.phase === 'ROUND_OVER' || state.phase === 'MATCH_OVER') &&
+    state.roundSummary &&
+    app.resultDelayPendingSeq !== state.seq;
   dom.resultModal.classList.toggle('hidden', !isOver);
   if (isOver) {
     renderResultModal(state);
@@ -2294,8 +2601,18 @@ function renderTable(state) {
   renderEmojiBubblesOnly();
 }
 
-function handleHandCardClick(card, state, me) {
+function handleHandCardClick(card, state, me, btnEl = null) {
   dom.historyPopover.classList.add('hidden');
+  if (btnEl && typeof btnEl.getBoundingClientRect === 'function') {
+    const r = btnEl.getBoundingClientRect();
+    app.lastPlayedOrigin = {
+      cardId: card.id,
+      rect: { left: r.left, top: r.top, width: r.width, height: r.height },
+      ts: Date.now(),
+    };
+  } else {
+    app.lastPlayedOrigin = null;
+  }
   const isLastCard = me.hand.length === 1;
   if (card.color === 'wild' && !isLastCard) {
     app.pendingWildCard = card;

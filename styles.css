@@ -1344,6 +1344,9 @@ body {
   cursor: pointer;
 }
 
+.opp-seat.is-throwing {
+  animation: seatThrowPop 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
 
 .opp-seat.is-vulnerable:focus-visible {
   outline: 2.5px solid #ffffff;
@@ -1359,6 +1362,17 @@ body {
   }
 }
 
+@keyframes seatThrowPop {
+  0% {
+    filter: brightness(1);
+  }
+  35% {
+    filter: brightness(1.18);
+  }
+  100% {
+    filter: brightness(1);
+  }
+}
 
 .opp-main {
   display: flex;
@@ -2033,6 +2047,48 @@ body {
 
 .discard-stack .uno-card.card-landing {
   animation: cardLanding 0.26s cubic-bezier(0.2, 0.85, 0.3, 1);
+}
+
+.discard-stack .uno-card.flight-pending {
+  opacity: 0 !important;
+  animation: none !important;
+}
+
+.discard-stack.pile-impact::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 16px;
+  border: 2.5px solid rgba(255, 232, 130, 0.9);
+  pointer-events: none;
+  animation: pileImpactRing 0.36s ease-out forwards;
+}
+
+@keyframes pileImpactRing {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.18);
+  }
+}
+
+/* Spatial Card Flight Layer */
+.card-flight-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 65;
+  overflow: hidden;
+}
+
+.flying-card {
+  position: absolute;
+  margin: 0;
+  will-change: transform, opacity;
+  pointer-events: none;
 }
 
 @keyframes cardLanding {
