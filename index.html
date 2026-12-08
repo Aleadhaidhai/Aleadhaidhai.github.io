@@ -156,7 +156,34 @@
             </div>
           </div>
 
-          <div id="seatGrid" class="seat-grid"></div>
+          <div id="lobbyRingWrap" class="lobby-ring-wrap" aria-label="环形出牌顺序预览">
+            <div class="lobby-compass" aria-hidden="true">
+              <svg class="lobby-compass-svg" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="74" class="lobby-ring-track" />
+                <g class="lobby-spin-arrows">
+                  <g>
+                    <path d="M 100 26 A 74 74 0 0 1 164.1 63" class="lobby-arc" />
+                    <polygon points="167.6,69.1 167.1,56.1 156.7,62.1" class="lobby-arc-head" />
+                  </g>
+                  <g transform="rotate(120 100 100)">
+                    <path d="M 100 26 A 74 74 0 0 1 164.1 63" class="lobby-arc" />
+                    <polygon points="167.6,69.1 167.1,56.1 156.7,62.1" class="lobby-arc-head" />
+                  </g>
+                  <g transform="rotate(240 100 100)">
+                    <path d="M 100 26 A 74 74 0 0 1 164.1 63" class="lobby-arc" />
+                    <polygon points="167.6,69.1 167.1,56.1 156.7,62.1" class="lobby-arc-head" />
+                  </g>
+                </g>
+                <g id="lobbyPointerGroup" class="lobby-pointer-group">
+                  <line x1="100" y1="108" x2="100" y2="38" class="compass-needle-shaft" />
+                  <polygon points="100,14 89,40 100,34 111,40" class="compass-needle-head" />
+                  <circle cx="100" cy="100" r="20" class="compass-hub" />
+                </g>
+              </svg>
+              <span class="lobby-compass-label">顺时针</span>
+            </div>
+            <div id="seatGrid" class="seat-ring"></div>
+          </div>
 
           <div class="lobby-controls" id="hostLobbyControls">
             <button id="addBotBtn" type="button" class="btn btn-ink-outline">添加电脑玩家</button>
@@ -203,6 +230,34 @@
       <!-- Center Tabletop Arena -->
       <main class="table-center">
         <div id="orbitRing" class="orbit-ring color-neutral">
+          <div id="turnCompass" class="turn-compass dir-cw color-neutral" aria-hidden="true">
+            <svg class="turn-compass-svg" viewBox="0 0 300 300">
+              <circle cx="150" cy="150" r="134" class="compass-outer-ring" />
+              <circle cx="150" cy="150" r="122" class="compass-tick-ring" />
+              <g class="compass-spin-track">
+                <g class="compass-arcs-inner">
+                  <g>
+                    <path d="M 150 16 A 134 134 0 0 1 266.05 83" class="compass-dir-arc" />
+                    <polygon points="271,91.7 269.9,73.8 256.1,81.8" class="compass-dir-head" />
+                  </g>
+                  <g transform="rotate(120 150 150)">
+                    <path d="M 150 16 A 134 134 0 0 1 266.05 83" class="compass-dir-arc" />
+                    <polygon points="271,91.7 269.9,73.8 256.1,81.8" class="compass-dir-head" />
+                  </g>
+                  <g transform="rotate(240 150 150)">
+                    <path d="M 150 16 A 134 134 0 0 1 266.05 83" class="compass-dir-arc" />
+                    <polygon points="271,91.7 269.9,73.8 256.1,81.8" class="compass-dir-head" />
+                  </g>
+                </g>
+              </g>
+              <g id="turnPointerGroup" class="turn-pointer-group">
+                <line x1="150" y1="150" x2="150" y2="28" class="turn-pointer-beam" />
+                <polygon points="150,2 134,33 150,25 166,33" class="turn-pointer-tip" />
+                <circle cx="150" cy="150" r="7" class="turn-pointer-pivot" />
+              </g>
+            </svg>
+          </div>
+
           <div class="orbit-status">
             <span id="directionBadge" class="direction-badge">顺时针 ↻</span>
             <span id="activeColorBadge" class="color-badge neutral">

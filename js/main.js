@@ -178,6 +178,12 @@ const app = {
   lastDrawWasAuto: false,
   lastSelfDrawnCardId: null,
   justScrolledDrawnId: null,
+  tablePointerDeg: 180,
+  lastDirectionSeen: 1,
+  lobbyPointerTimer: null,
+  lobbyPointerStep: 0,
+  lobbyPointerDeg: 180,
+  lobbySlotCount: 3,
   pendingActions: new Map(), // actionId -> { timer, retries, payload }
   joinTimeout: null,
   heartbeatTimer: null,
@@ -215,6 +221,7 @@ const dom = {
   copyCodeBtn: $('copyCodeBtn'),
   seatCountText: $('seatCountText'),
   lobbyModeSwitch: $('lobbyModeSwitch'),
+  lobbyPointerGroup: $('lobbyPointerGroup'),
   seatGrid: $('seatGrid'),
   hostLobbyControls: $('hostLobbyControls'),
   addBotBtn: $('addBotBtn'),
@@ -231,6 +238,8 @@ const dom = {
   tableRulesBtn: $('tableRulesBtn'),
   opponentsArea: $('opponentsArea'),
   orbitRing: $('orbitRing'),
+  turnCompass: $('turnCompass'),
+  turnPointerGroup: $('turnPointerGroup'),
   directionBadge: $('directionBadge'),
   activeColorBadge: $('activeColorBadge'),
   activeColorName: $('activeColorName'),
@@ -425,6 +434,7 @@ function clearTimers() {
   app.lastDrawWasAuto = false;
   app.lastSelfDrawnCardId = null;
   app.justScrolledDrawnId = null;
+  stopLobbyPointerLoop();
   for (const pending of app.pendingActions.values()) {
     clearTimeout(pending.timer);
   }
@@ -450,6 +460,10 @@ function leaveCurrentRoom(silent = false) {
   app.lastEventSeqSeen = 0;
   app.justAnimatedEventSeq = 0;
   app.lastVerdictIdSeen = 0;
+  app.tablePointerDeg = 180;
+  app.lastDirectionSeen = 1;
+  app.lobbyPointerStep = 0;
+  app.lobbyPointerDeg = 180;
 
   dom.colorModal.classList.add('hidden');
   dom.wild4Modal.classList.add('hidden');
@@ -790,7 +804,8 @@ function joinOnlineRoom(rawCode) {
   app.isSolo = false;
 
   dom.lobbyRoomCode.textContent = code;
-  dom.seatGrid.innerHTML = `<div class="seat-tile empty" style="grid-column:1/-1">正在连接房间 ${code}...</div>`;
+  dom.seatGrid.innerHTML = `<div class="seat-tile empty waiting-full">正在连接房间 ${code}...</div>`;
+  stopLobbyPointerLoop();
   dom.hostLobbyControls.classList.add('hidden');
   dom.guestLobbyNotice.classList.remove('hidden');
   dom.guestLobbyNotice.textContent = `正在寻找房主，请稍候...`;
@@ -1210,6 +1225,60 @@ function scheduleAutoDraw(state) {
   }, delayMs);
 }
 
+function stepAngleDirectional(prevDeg, targetNormDeg, preferredDir = 1) {
+  const prevNorm = ((prevDeg % 360) + 360) % 360;
+  const target = ((targetNormDeg % 360) + 360) % 360;
+  let delta = target - prevNorm;
+  if (delta > 180) delta -= 360;
+  if (delta < -180) delta += 360;
+  if (Math.abs(Math.abs(delta) - 180) < 2) {
+    delta = preferredDir >= 0 ? 180 : -180;
+  }
+  return prevDeg + delta;
+}
+
+function stopLobbyPointerLoop() {
+  if (app.lobbyPointerTimer) {
+    clearInterval(app.lobbyPointerTimer);
+    app.lobbyPointerTimer = null;
+  }
+}
+
+function updateLobbyPointerVisual() {
+  if (!dom.lobbyPointerGroup) return;
+  const slotCount = Math.max(3, app.lobbySlotCount || 3);
+  const idx = app.lobbyPointerStep % slotCount;
+  const screenDeg = (90 + idx * (360 / slotCount)) % 360;
+  const svgDeg = (screenDeg + 90) % 360;
+  app.lobbyPointerDeg = stepAngleDirectional(app.lobbyPointerDeg, svgDeg, 1);
+  dom.lobbyPointerGroup.style.transform = `rotate(${app.lobbyPointerDeg}deg)`;
+
+  dom.seatGrid.querySelectorAll('.seat-tile[data-slot-idx]').forEach((el) => {
+    el.classList.toggle('pointer-focus', Number(el.dataset.slotIdx) === idx);
+  });
+}
+
+function ensureLobbyPointerLoop(slotCount, activeSeatCount) {
+  app.lobbySlotCount = slotCount;
+  const cycleCount = activeSeatCount >= 2 ? activeSeatCount : slotCount;
+  if (app.lobbyPointerStep >= cycleCount) {
+    app.lobbyPointerStep = 0;
+  }
+  updateLobbyPointerVisual();
+  if (app.lobbyPointerTimer) return;
+  app.lobbyPointerTimer = setInterval(() => {
+    if (!app.viewState || app.viewState.phase !== 'LOBBY') {
+      stopLobbyPointerLoop();
+      return;
+    }
+    const sc = Math.max(3, app.viewState.players.length);
+    const cc = app.viewState.players.length >= 2 ? app.viewState.players.length : sc;
+    app.lobbySlotCount = sc;
+    app.lobbyPointerStep = (app.lobbyPointerStep + 1) % cc;
+    updateLobbyPointerVisual();
+  }, 1350);
+}
+
 function renderLobby(state) {
   dom.lobbyRoomCode.textContent = state.roomCode;
   dom.seatCountText.textContent = `${state.players.length} / ${MAX_PLAYERS}`;
@@ -1219,19 +1288,33 @@ function renderLobby(state) {
     btn.disabled = !app.isHost;
   });
 
+  const slotCount = Math.max(3, Math.min(MAX_PLAYERS, state.players.length));
+  const rx = slotCount >= 5 ? 34 : 32;
+  const ry = slotCount >= 5 ? 37 : 36;
+
   dom.seatGrid.innerHTML = '';
-  for (let i = 0; i < MAX_PLAYERS; i++) {
+  for (let i = 0; i < slotCount; i++) {
     const p = state.players[i];
+    const screenDeg = 90 + i * (360 / slotCount); // 90deg = bottom (6 o'clock), increasing clockwise
+    const rad = (screenDeg * Math.PI) / 180;
+    const xPct = (50 + rx * Math.cos(rad)).toFixed(2);
+    const yPct = (50 + ry * Math.sin(rad)).toFixed(2);
+
     const tile = document.createElement('div');
+    tile.dataset.slotIdx = String(i);
+    tile.style.setProperty('--seat-x', `${xPct}%`);
+    tile.style.setProperty('--seat-y', `${yPct}%`);
+
     if (!p) {
       tile.className = 'seat-tile empty';
-      tile.textContent = '空座位';
+      tile.innerHTML = `<span class="seat-order-badge">${i + 1}号</span><span>空座位</span>`;
       dom.seatGrid.appendChild(tile);
       continue;
     }
     tile.className = 'seat-tile';
-    const roleLabel = p.isHost ? '房主' : p.isBot ? '电脑 AI' : p.id === app.myId ? '我自己' : '在线好友';
+    const roleLabel = p.isHost ? '房主' : p.isBot ? '电脑 AI' : p.id === app.myId ? '我自己' : '好友';
     tile.innerHTML = `
+      <span class="seat-order-badge">${i + 1}号</span>
       <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
       <div class="seat-avatar">${p.avatar}</div>
       <div class="seat-info">
@@ -1251,6 +1334,8 @@ function renderLobby(state) {
     }
     dom.seatGrid.appendChild(tile);
   }
+
+  ensureLobbyPointerLoop(slotCount, state.players.length);
 
   if (app.isHost) {
     dom.hostLobbyControls.classList.remove('hidden');
@@ -1281,7 +1366,22 @@ function getSortedHand(hand) {
   });
 }
 
+function getTablePointerAngle(relStep, oppCount) {
+  if (relStep === 0) return 180; // straight down toward self
+  const maps = {
+    1: [0],
+    2: [316, 44],
+    3: [296, 0, 64],
+    4: [282, 326, 34, 78],
+    5: [280, 320, 0, 40, 80],
+  };
+  const arr = maps[oppCount];
+  if (arr && arr[relStep - 1] !== undefined) return arr[relStep - 1];
+  return (180 + (relStep * 360) / (oppCount + 1)) % 360;
+}
+
 function renderTable(state) {
+  stopLobbyPointerLoop();
   const myIndex = state.players.findIndex((p) => p.id === app.myId);
   const me = state.players[myIndex];
   const isMyTurn = myIndex === state.currentPlayerIndex;
@@ -1295,14 +1395,19 @@ function renderTable(state) {
   dom.botSpeedBtn.classList.toggle('hidden', !(app.isHost && hasBots));
   syncBotSpeedButton();
 
-  // Opponents arranged in clockwise seating order after me
+  // Opponents arranged in spatial clockwise arch after me
   dom.opponentsArea.innerHTML = '';
   const n = state.players.length;
+  const oppCount = Math.max(0, n - 1);
+  dom.opponentsArea.dataset.oppCount = String(oppCount);
+  const nextAfterMeIdx = n > 1 && myIndex !== -1 ? (myIndex + state.direction + n) % n : -1;
+
   for (let step = 1; step < n; step++) {
     const idx = (myIndex + step) % n;
     const p = state.players[idx];
     const isActive = idx === state.currentPlayerIndex && (state.phase === 'PLAYING' || state.phase === 'DRAWN_DECISION' || state.phase === 'OPENING_WILD_COLOR' || state.phase === 'WILD4_CHALLENGE');
     const isVuln = state.unoVulnerablePlayerId === p.id;
+    const isNextAfterMe = n > 2 && idx === nextAfterMeIdx;
     const seat = document.createElement('div');
     seat.className = `opp-seat${isActive ? ' is-active' : ''}${isVuln ? ' is-vulnerable' : ''}`;
     const count = p.hand ? p.hand.length : p.handCount;
@@ -1320,13 +1425,15 @@ function renderTable(state) {
       actionPillHtml = `<span class="opp-action-pill acted">${escapeHtml(lastEv.actorTag)}</span>`;
     }
 
+    const nextTagHtml = isNextAfterMe ? `<span class="opp-next-tag">下家</span>` : '';
+
     seat.innerHTML = `
       <span class="emoji-bubble hidden" data-bubble-for="${p.id}"></span>
       ${unoBadgeHtml}
       <span class="opp-avatar">${p.avatar}</span>
       <div class="opp-meta">
         <div class="opp-name"></div>
-        <div class="opp-score">${p.score} 分</div>
+        <div class="opp-score">${p.score}分${nextTagHtml}</div>
       </div>
       <div class="opp-cards-badge" aria-label="剩余 ${count} 张">${count}</div>
       ${actionPillHtml}
@@ -1335,9 +1442,25 @@ function renderTable(state) {
     dom.opponentsArea.appendChild(seat);
   }
 
-  // Orbit Ring, Direction & Current Color
+  // Orbit Ring, Rotating Turn Compass, Direction & Current Color
   const colorKey = state.currentColor || 'neutral';
+  const dirClass = state.direction === 1 ? 'dir-cw' : 'dir-ccw';
   dom.orbitRing.className = `orbit-ring color-${colorKey}`;
+  if (dom.turnCompass) {
+    const dirChanged = app.lastDirectionSeen !== state.direction;
+    app.lastDirectionSeen = state.direction;
+    dom.turnCompass.className = `turn-compass ${dirClass} color-${colorKey}`;
+    if (dirChanged) {
+      void dom.turnCompass.offsetWidth;
+      dom.turnCompass.classList.add('reverse-flash');
+    }
+  }
+  if (dom.turnPointerGroup && myIndex !== -1 && n >= 2) {
+    const relStep = (state.currentPlayerIndex - myIndex + n) % n;
+    const targetDeg = getTablePointerAngle(relStep, oppCount);
+    app.tablePointerDeg = stepAngleDirectional(app.tablePointerDeg, targetDeg, state.direction);
+    dom.turnPointerGroup.style.transform = `rotate(${app.tablePointerDeg}deg)`;
+  }
   dom.directionBadge.textContent = state.direction === 1 ? '顺时针 ↻' : '逆时针 ↺';
   dom.activeColorBadge.className = `color-badge ${colorKey}`;
   dom.activeColorName.textContent = state.currentColor
