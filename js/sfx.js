@@ -82,6 +82,9 @@ class SoundFX {
       case 'card_land':
         this._tone(520, 0.055, { endFreq: 660, type: 'sine', volume: 0.05 });
         break;
+      case 'discard_land':
+        this._tone(410, 0.055, { endFreq: 250, type: 'triangle', volume: 0.055 });
+        break;
       case 'skip':
         this._tone(520, 0.08, { type: 'square', volume: 0.04 });
         this._tone(340, 0.12, { type: 'square', delay: 0.08, volume: 0.04 });
@@ -145,6 +148,67 @@ class SoundFX {
         this._tone(659, 0.12, { delay: 0.1, volume: 0.09 });
         this._tone(784, 0.12, { delay: 0.2, volume: 0.1 });
         this._tone(1046, 0.34, { delay: 0.3, volume: 0.11 });
+        break;
+      case 'select':
+        this._tone(620, 0.035, { endFreq: 760, type: 'sine', volume: 0.045 });
+        break;
+      case 'bid':
+        this._tone(440, 0.08, { type: 'triangle', volume: 0.075 });
+        this._tone(587, 0.12, { delay: 0.07, type: 'triangle', volume: 0.085 });
+        break;
+      case 'pass':
+        this._tone(260, 0.06, { endFreq: 190, type: 'sine', volume: 0.055 });
+        break;
+      case 'combo':
+        this._tone(440, 0.075, { delay: 0, type: 'triangle', volume: 0.08 });
+        this._tone(554, 0.075, { delay: 0.055, type: 'triangle', volume: 0.085 });
+        this._tone(659, 0.13, { delay: 0.11, type: 'triangle', volume: 0.095 });
+        break;
+      case 'bomb':
+        this._tone(150, 0.22, { endFreq: 62, type: 'sawtooth', volume: 0.11 });
+        this._tone(330, 0.12, { delay: 0.04, type: 'triangle', volume: 0.085 });
+        this._tone(440, 0.16, { delay: 0.1, type: 'triangle', volume: 0.09 });
+        break;
+      case 'rocket':
+        this._tone(320, 0.18, { endFreq: 1180, type: 'triangle', volume: 0.09 });
+        this._tone(130, 0.28, { delay: 0.14, endFreq: 55, type: 'sawtooth', volume: 0.12 });
+        this._tone(880, 0.22, { delay: 0.18, type: 'triangle', volume: 0.095 });
+        break;
+      case 'alarm':
+        this._tone(740, 0.09, { delay: 0, type: 'triangle', volume: 0.095 });
+        this._tone(988, 0.15, { delay: 0.09, type: 'triangle', volume: 0.105 });
+        break;
+      case 'dice':
+        this._tone(320, 0.035, { delay: 0, endFreq: 250, type: 'triangle', volume: 0.065 });
+        this._tone(440, 0.035, { delay: 0.055, endFreq: 360, type: 'sine', volume: 0.06 });
+        this._tone(540, 0.04, { delay: 0.11, endFreq: 480, type: 'triangle', volume: 0.075 });
+        break;
+      case 'gavel':
+        this._tone(190, 0.09, { delay: 0, endFreq: 110, type: 'triangle', volume: 0.11 });
+        this._tone(620, 0.045, { delay: 0, type: 'sine', volume: 0.045 });
+        this._tone(185, 0.12, { delay: 0.11, endFreq: 105, type: 'triangle', volume: 0.12 });
+        break;
+      case 'cash':
+        this._tone(880, 0.09, { delay: 0, type: 'sine', volume: 0.08 });
+        this._tone(1318, 0.2, { delay: 0.075, type: 'triangle', volume: 0.095 });
+        break;
+      case 'boss_slam':
+        this._tone(140, 0.24, { delay: 0, endFreq: 58, type: 'sawtooth', volume: 0.11 });
+        this._tone(440, 0.14, { delay: 0.03, type: 'triangle', volume: 0.085 });
+        this._tone(554, 0.15, { delay: 0.07, type: 'triangle', volume: 0.085 });
+        this._tone(659, 0.22, { delay: 0.11, type: 'triangle', volume: 0.095 });
+        break;
+      case 'stop_slam':
+        this._tone(587, 0.08, { delay: 0, type: 'square', volume: 0.055 });
+        this._tone(293, 0.18, { delay: 0.075, endFreq: 220, type: 'triangle', volume: 0.095 });
+        break;
+      case 'recruit':
+        this._tone(392, 0.08, { delay: 0, type: 'triangle', volume: 0.08 });
+        this._tone(494, 0.08, { delay: 0.07, type: 'triangle', volume: 0.085 });
+        this._tone(659, 0.18, { delay: 0.14, type: 'triangle', volume: 0.095 });
+        break;
+      case 'travel':
+        this._tone(740, 0.19, { delay: 0, endFreq: 370, type: 'sine', volume: 0.075 });
         break;
       default:
         break;

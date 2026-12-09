@@ -19,11 +19,14 @@ import {
   computeBotMove,
   sanitizeStateForBroadcast,
 } from './engine.js';
-import { RoomChannel, generateRoomCode, normalizeRoomCode, makeMsgId } from './net.js';
-import { sfx } from './sfx.js';
-import { authManager, getProviderLabel, SUPABASE_CALLBACK_URL } from './auth.js';
+import { RoomChannel, generateRoomCode, normalizeRoomCode, makeMsgId } from '../../../js/net.js';
+import { sfx } from '../../../js/sfx.js';
+import {
+  authManager,
+  getProviderLabel,
+  CUSTOM_BROKER_KEY,
+} from '../../../js/auth.js';
 
-const AVATARS = ['🦁', '🦊', '🐼', '🐸', '🐙', '🦋', '🐯', '🐧'];
 const BOT_PROFILES = [
   { name: '电脑阿福', avatar: '🤖' },
   { name: '电脑小橘', avatar: '🐱' },
@@ -37,14 +40,16 @@ const SUIT_PIPS = {
   green: '■',
   blue: '◆',
 };
+const CARD_SHOWCASE_GLOW = {
+  red: 'rgba(255, 72, 72, 0.8)',
+  yellow: 'rgba(255, 212, 59, 0.84)',
+  green: 'rgba(44, 224, 112, 0.78)',
+  blue: 'rgba(77, 156, 255, 0.82)',
+};
 const COLOR_ORDER = { red: 0, yellow: 1, green: 2, blue: 3, wild: 4 };
 const TYPE_ORDER = { number: 0, skip: 1, reverse: 2, draw2: 3, wild: 4, wild4: 5 };
 
-const STORAGE_NAME = 'uno_player_name';
-const STORAGE_AVATAR = 'uno_player_avatar';
-const STORAGE_BROKER = 'uno_custom_broker';
-const STORAGE_BOT_PACE = 'uno_bot_pace';
-const SESSION_PLAYER_ID = 'uno_player_id';
+const STORAGE_BROKER = CUSTOM_BROKER_KEY;
 
 const BOT_PACE_ORDER = ['normal', 'slow', 'fast'];
 const BOT_PACES = {
@@ -144,11 +149,13 @@ const SKIP_TURN_EVENT_KINDS = new Set([
 ]);
 
 const POINTER_SWEEP_HIDE_MS = 580;
+const CARD_PLAY_SHOWCASE_MS = 920;
+const PENALTY_DRAW_DELAY_MS = 780;
 const DRAW_DEAL_FLIGHT_MS = 740;
 const DRAW_DEAL_HOLD_MS = 880;
-const REVERSE_ZOOM_DELAY_MS = 520;
-const REVERSE_FLIP_DELAY_MS = 940;
-const REVERSE_HOLD_END_MS = 1620;
+const REVERSE_ZOOM_DELAY_MS = 860;
+const REVERSE_FLIP_DELAY_MS = 1280;
+const REVERSE_HOLD_END_MS = 1940;
 
 function getSkippedPlayerId(ev, state) {
   if (!ev || !state || state.phase !== 'PLAYING') return null;
@@ -170,24 +177,6 @@ function getSkipPillText(ev) {
     return '⊘ 罚摸+6 跳过';
   }
   return '⊘ 被跳过';
-}
-
-function getOrCreateGuestPlayerId() {
-  try {
-    let id = sessionStorage.getItem(SESSION_PLAYER_ID);
-    if (!id) {
-      id = `p_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
-      sessionStorage.setItem(SESSION_PLAYER_ID, id);
-    }
-    return id;
-  } catch {
-    return `p_${Math.random().toString(36).slice(2, 10)}`;
-  }
-}
-
-function getAccountPlayerId(userId) {
-  const compact = String(userId || '').replace(/-/g, '').slice(0, 12);
-  return compact ? `u_${compact}` : getOrCreateGuestPlayerId();
 }
 
 function loadSaved(key, fallback) {
@@ -216,19 +205,14 @@ function hashAngle(str) {
 }
 
 // Application Runtime State
+const initialSnapshot = authManager.getSnapshot();
 const app = {
-  myId: getOrCreateGuestPlayerId(),
-  myName: loadSaved(STORAGE_NAME, `玩家${Math.floor(100 + Math.random() * 900)}`),
-  myAvatar: loadSaved(STORAGE_AVATAR, AVATARS[Math.floor(Math.random() * AVATARS.length)]),
+  myId: initialSnapshot.player.id,
+  myName: initialSnapshot.player.nickname,
+  myAvatar: initialSnapshot.player.avatar,
   homeMode: 'points500',
   customBroker: loadSaved(STORAGE_BROKER, ''),
-  botPace: BOT_PACES[loadSaved(STORAGE_BOT_PACE, 'normal')] ? loadSaved(STORAGE_BOT_PACE, 'normal') : 'normal',
-  authTab: 'password',
-  authOtpType: 'email',
-  authBusy: false,
-  lastAuthUserId: '',
-  lastAuthHydratedKey: '',
-  hasSeenAuthSnapshot: false,
+  botPace: BOT_PACES[initialSnapshot.player.botPace] ? initialSnapshot.player.botPace : 'normal',
   isSolo: false,
   isHost: false,
   roomCode: '',
@@ -302,8 +286,6 @@ const dom = {
   lobbyScreen: $('lobbyScreen'),
   tableScreen: $('tableScreen'),
 
-  nicknameInput: $('nicknameInput'),
-  avatarPicker: $('avatarPicker'),
   homeModeToggle: $('homeModeToggle'),
   createRoomBtn: $('createRoomBtn'),
   roomCodeInput: $('roomCodeInput'),
@@ -337,6 +319,7 @@ const dom = {
   botSpeedBtn: $('botSpeedBtn'),
   tableSoundBtn: $('tableSoundBtn'),
   tableRulesBtn: $('tableRulesBtn'),
+  tableArena: $('tableArena'),
   opponentsArea: $('opponentsArea'),
   orbitRing: $('orbitRing'),
   skillBanner: $('skillBanner'),
@@ -409,52 +392,15 @@ const dom = {
   clearBrokerBtn: $('clearBrokerBtn'),
   saveBrokerBtn: $('saveBrokerBtn'),
 
-  accountGuestRow: $('accountGuestRow'),
-  openAuthBtn: $('openAuthBtn'),
-  accountUserRow: $('accountUserRow'),
-  accountProviderTag: $('accountProviderTag'),
-  accountSyncHint: $('accountSyncHint'),
-  accountEmailText: $('accountEmailText'),
-  openAccountBtn: $('openAccountBtn'),
+  unoPassAvatar: $('unoPassAvatar'),
+  unoPassName: $('unoPassName'),
+  unoPassBadge: $('unoPassBadge'),
+  unoPassSub: $('unoPassSub'),
+  unoPassActionLink: $('unoPassActionLink'),
+  unoPassStats: $('unoPassStats'),
   statRoundsText: $('statRoundsText'),
   statWinsText: $('statWinsText'),
   statPointsText: $('statPointsText'),
-
-  authModal: $('authModal'),
-  authModalTitle: $('authModalTitle'),
-  closeAuthBtn: $('closeAuthBtn'),
-  authGuestView: $('authGuestView'),
-  oauthGithubBtn: $('oauthGithubBtn'),
-  githubStatusTag: $('githubStatusTag'),
-  oauthGoogleBtn: $('oauthGoogleBtn'),
-  googleStatusTag: $('googleStatusTag'),
-  oauthSetupHint: $('oauthSetupHint'),
-  oauthSetupText: $('oauthSetupText'),
-  copyCallbackUrlBtn: $('copyCallbackUrlBtn'),
-  authEmailModeTabs: $('authEmailModeTabs'),
-  authEmailForm: $('authEmailForm'),
-  authEmailInput: $('authEmailInput'),
-  authPasswordRow: $('authPasswordRow'),
-  authPasswordInput: $('authPasswordInput'),
-  authSubmitBtn: $('authSubmitBtn'),
-  authFeedback: $('authFeedback'),
-  authOtpVerifyBox: $('authOtpVerifyBox'),
-  authOtpHint: $('authOtpHint'),
-  authOtpCodeInput: $('authOtpCodeInput'),
-  verifyOtpBtn: $('verifyOtpBtn'),
-  resendConfirmBtn: $('resendConfirmBtn'),
-
-  authUserView: $('authUserView'),
-  accountModalAvatar: $('accountModalAvatar'),
-  accountModalName: $('accountModalName'),
-  accountModalMeta: $('accountModalMeta'),
-  accountModalPersist: $('accountModalPersist'),
-  modalStatRounds: $('modalStatRounds'),
-  modalStatWins: $('modalStatWins'),
-  modalStatMatches: $('modalStatMatches'),
-  modalStatPoints: $('modalStatPoints'),
-  syncAccountBtn: $('syncAccountBtn'),
-  signOutAccountBtn: $('signOutAccountBtn'),
 };
 
 function showToast(text, variant = '') {
@@ -482,8 +428,7 @@ function syncBotSpeedButton() {
 function cycleBotPace() {
   const idx = BOT_PACE_ORDER.indexOf(app.botPace);
   app.botPace = BOT_PACE_ORDER[(idx + 1) % BOT_PACE_ORDER.length];
-  saveValue(STORAGE_BOT_PACE, app.botPace);
-  authManager.updateProfile({ bot_pace: app.botPace });
+  authManager.updateLocalProfile({ botPace: app.botPace });
   syncBotSpeedButton();
   sfx.play('tap');
   const pace = getBotPace();
@@ -499,338 +444,67 @@ function syncSoundButtons() {
   dom.tableSoundBtn.textContent = muted ? '🔇' : '🔊';
 }
 
-function syncAvatarPickerSelection() {
-  if (!dom.avatarPicker) return;
-  dom.avatarPicker.querySelectorAll('.avatar-opt').forEach((b) => {
-    b.classList.toggle('selected', b.textContent === app.myAvatar);
-  });
-}
-
-function syncProfileInputs() {
-  const raw = dom.nicknameInput.value.trim();
-  if (raw) {
-    app.myName = raw.slice(0, 12);
-    saveValue(STORAGE_NAME, app.myName);
+function updateUnoPassActionHref(loggedIn = authManager.getSnapshot().loggedIn) {
+  if (!dom.unoPassActionLink) return;
+  const params = new URLSearchParams();
+  params.set(loggedIn ? 'account' : 'login', '1');
+  params.set('from', 'uno');
+  const pendingRoom = normalizeRoomCode(dom.roomCodeInput?.value || (app.isSolo ? '' : app.roomCode) || '');
+  if (pendingRoom.length >= 4) {
+    params.set('room', pendingRoom);
   }
-  saveValue(STORAGE_AVATAR, app.myAvatar);
-  authManager.updateProfile({ nickname: app.myName, avatar: app.myAvatar });
+  dom.unoPassActionLink.href = `../../?${params.toString()}`;
 }
 
-function setAuthFeedback(text = '', kind = '') {
-  if (!dom.authFeedback) return;
-  dom.authFeedback.textContent = text;
-  dom.authFeedback.classList.remove('hidden', 'is-error', 'is-success');
-  if (!text) {
-    dom.authFeedback.classList.add('hidden');
-    return;
-  }
-  if (kind === 'error') dom.authFeedback.classList.add('is-error');
-  if (kind === 'success') dom.authFeedback.classList.add('is-success');
-}
-
-function setAuthBusy(busy) {
-  app.authBusy = Boolean(busy);
-  const targets = [
-    dom.oauthGithubBtn,
-    dom.oauthGoogleBtn,
-    dom.authSubmitBtn,
-    dom.verifyOtpBtn,
-    dom.resendConfirmBtn,
-    dom.syncAccountBtn,
-    dom.signOutAccountBtn,
-  ];
-  targets.forEach((btn) => {
-    if (btn) btn.disabled = app.authBusy;
-  });
-}
-
-function setAuthTab(tab) {
-  app.authTab = tab === 'register' || tab === 'otp' ? tab : 'password';
-  if (dom.authEmailModeTabs) {
-    dom.authEmailModeTabs.querySelectorAll('.auth-tab').forEach((btn) => {
-      const isActive = btn.dataset.authTab === app.authTab;
-      btn.classList.toggle('active', isActive);
-      btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
-    });
-  }
-  const needPassword = app.authTab !== 'otp';
-  dom.authPasswordRow.classList.toggle('hidden', !needPassword);
-  dom.authPasswordInput.autocomplete = app.authTab === 'register' ? 'new-password' : 'current-password';
-  if (app.authTab === 'password') {
-    dom.authSubmitBtn.textContent = '立即登录';
-  } else if (app.authTab === 'register') {
-    dom.authSubmitBtn.textContent = '注册并保存资料';
-  } else {
-    dom.authSubmitBtn.textContent = '发送登录邮件';
-  }
-  setAuthFeedback('');
-  dom.authOtpVerifyBox.classList.add('hidden');
-}
-
-function renderAuthUI(snap) {
+function renderUnoPassUI(snap) {
   const loggedIn = Boolean(snap?.loggedIn);
-  const p = snap?.profile;
+  const player = snap?.player || { nickname: app.myName, avatar: app.myAvatar };
   const providerName = getProviderLabel(snap?.provider);
+  const unoStats = authManager.getGameStats('uno');
 
-  dom.accountGuestRow.classList.toggle('hidden', loggedIn);
-  dom.accountUserRow.classList.toggle('hidden', !loggedIn);
+  dom.unoPassAvatar.textContent = player.avatar || app.myAvatar;
+  dom.unoPassName.textContent = player.nickname || app.myName;
+  dom.unoPassBadge.className = `account-badge ${loggedIn ? 'signed' : 'guest'}`;
 
-  dom.authGuestView.classList.toggle('hidden', loggedIn);
-  dom.authUserView.classList.toggle('hidden', !loggedIn);
-  dom.authModalTitle.textContent = loggedIn ? '账号与云端战绩' : '账号登录与云端存档';
-
-  const provLoaded = Boolean(snap?.providers?.loaded);
-  dom.githubStatusTag.classList.toggle('hidden', !provLoaded || Boolean(snap?.providers?.github));
-  dom.googleStatusTag.classList.toggle('hidden', !provLoaded || Boolean(snap?.providers?.google));
-
-  if (loggedIn && p) {
-    dom.accountProviderTag.textContent = `${providerName} 已登录`;
-    dom.accountSyncHint.textContent = snap.syncing
-      ? '同步中'
+  if (loggedIn) {
+    dom.unoPassBadge.textContent = `${providerName} 已登录`;
+    dom.unoPassSub.textContent = snap.syncing
+      ? '正在同步云端账号资料'
       : snap.isCachedOnly
-        ? '离线缓存'
-        : '长效免密';
-    dom.accountSyncHint.classList.toggle('cached', Boolean(snap.isCachedOnly && !snap.syncing));
-    dom.accountEmailText.textContent = snap.email || p.nickname || '已同步云端账号';
-    dom.statRoundsText.textContent = String(p.rounds_played || 0);
-    dom.statWinsText.textContent = String(p.rounds_won || 0);
-    dom.statPointsText.textContent = String(p.total_points || 0);
+        ? '离线持久缓存，联网自动同步'
+        : snap.email || '全站通行证已同步云端';
+    dom.unoPassActionLink.textContent = '账号与战绩';
+  } else {
+    dom.unoPassBadge.textContent = '游客模式';
+    dom.unoPassSub.textContent = '去主页登录或改形象，全站通用';
+    dom.unoPassActionLink.textContent = '去主页登录';
+  }
 
-    dom.accountModalAvatar.textContent = p.avatar || app.myAvatar;
-    dom.accountModalName.textContent = p.nickname || app.myName;
-    dom.accountModalMeta.textContent = snap.email ? `${providerName} · ${snap.email}` : providerName;
-    dom.accountModalPersist.textContent = snap.isCachedOnly
-      ? '当前显示本地持久缓存，联网后自动同步云端'
-      : '双层本地持久化与自动续期运行中';
-    dom.modalStatRounds.textContent = String(p.rounds_played || 0);
-    dom.modalStatWins.textContent = String(p.rounds_won || 0);
-    dom.modalStatMatches.textContent = String(p.matches_won || 0);
-    dom.modalStatPoints.textContent = String(p.total_points || 0);
+  updateUnoPassActionHref(loggedIn);
+
+  const showStats = loggedIn || unoStats.roundsPlayed > 0;
+  dom.unoPassStats.classList.toggle('hidden', !showStats);
+  if (showStats) {
+    dom.statRoundsText.textContent = String(unoStats.roundsPlayed || 0);
+    dom.statWinsText.textContent = String(unoStats.roundsWon || 0);
+    dom.statPointsText.textContent = String(unoStats.totalPoints || 0);
   }
 }
 
 function applyAuthState(snap) {
-  const prevUserId = app.lastAuthUserId;
-  const justSignedIn =
-    app.hasSeenAuthSnapshot &&
-    Boolean(snap?.loggedIn) &&
-    Boolean(snap.userId) &&
-    snap.userId !== prevUserId &&
-    !snap.isCachedOnly;
-
-  app.hasSeenAuthSnapshot = true;
-
-  if (snap?.loggedIn && snap.userId) {
-    if (!app.channel && !app.viewState) {
-      app.myId = getAccountPlayerId(snap.userId);
+  const player = snap?.player;
+  if (player) {
+    app.myName = player.nickname || app.myName;
+    app.myAvatar = player.avatar || app.myAvatar;
+    if (player.botPace && BOT_PACES[player.botPace]) {
+      app.botPace = player.botPace;
+      syncBotSpeedButton();
     }
-    const p = snap.profile;
-    if (p) {
-      const hydrationKey = `${snap.userId}:${p.updated_at || ''}:${snap.isCachedOnly ? 'c' : 's'}`;
-      if (hydrationKey !== app.lastAuthHydratedKey) {
-        app.lastAuthHydratedKey = hydrationKey;
-        if (p.nickname && document.activeElement !== dom.nicknameInput) {
-          app.myName = p.nickname.slice(0, 12);
-          dom.nicknameInput.value = app.myName;
-          saveValue(STORAGE_NAME, app.myName);
-        }
-        if (p.avatar) {
-          app.myAvatar = p.avatar;
-          saveValue(STORAGE_AVATAR, app.myAvatar);
-          syncAvatarPickerSelection();
-        }
-        if (p.bot_pace && BOT_PACES[p.bot_pace]) {
-          app.botPace = p.bot_pace;
-          saveValue(STORAGE_BOT_PACE, app.botPace);
-          syncBotSpeedButton();
-        }
-      }
-    }
-    app.lastAuthUserId = snap.userId;
-
-    if (justSignedIn && !dom.authModal.classList.contains('hidden')) {
-      dom.authModal.classList.add('hidden');
-      setAuthFeedback('');
-      dom.authOtpVerifyBox.classList.add('hidden');
-      dom.oauthSetupHint.classList.add('hidden');
-      showToast('登录成功，已为你保持长期免密登录', 'success');
-    }
-  } else {
-    app.lastAuthUserId = '';
-    app.lastAuthHydratedKey = '';
-    if (!app.channel && !app.viewState) {
-      app.myId = getOrCreateGuestPlayerId();
+    if (!app.channel && !app.viewState && player.id) {
+      app.myId = player.id;
     }
   }
-
-  renderAuthUI(snap);
-}
-
-function openAuthModal() {
-  setAuthFeedback('');
-  dom.oauthSetupHint.classList.add('hidden');
-  renderAuthUI(authManager.getSnapshot());
-  dom.authModal.classList.remove('hidden');
-  authManager.fetchProviderSettings(false);
-}
-
-function closeAuthModal() {
-  dom.authModal.classList.add('hidden');
-}
-
-async function handleOAuthClick(provider) {
-  if (app.authBusy) return;
-  setAuthBusy(true);
-  setAuthFeedback('');
-  dom.oauthSetupHint.classList.add('hidden');
-  try {
-    const pendingRoom = normalizeRoomCode(dom.roomCodeInput.value || app.roomCode || '');
-    const res = await authManager.signInWithOAuth(provider, pendingRoom);
-    if (res.notEnabled) {
-      const label = getProviderLabel(provider);
-      dom.oauthSetupText.textContent = `${label} 登录尚未在 Supabase 后台启用。请先使用下方免备案邮箱账号登录；管理员在后台开启开关并填入客户端密钥后将自动生效，回调地址如下：`;
-      dom.oauthSetupHint.classList.remove('hidden');
-      return;
-    }
-    if (!res.ok) {
-      setAuthFeedback(res.error || '第三方登录发起失败，请重试', 'error');
-      return;
-    }
-    setAuthFeedback('正在跳转到授权页面，请稍候...');
-  } finally {
-    setAuthBusy(false);
-  }
-}
-
-async function handleEmailAuthSubmit(e) {
-  e.preventDefault();
-  if (app.authBusy) return;
-  const email = dom.authEmailInput.value.trim();
-  const password = dom.authPasswordInput.value;
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    setAuthFeedback('请输入有效的邮箱地址', 'error');
-    dom.authEmailInput.focus();
-    return;
-  }
-
-  syncProfileInputs();
-  setAuthBusy(true);
-  setAuthFeedback('');
-
-  try {
-    if (app.authTab === 'password') {
-      if (password.length < 6) {
-        setAuthFeedback('密码长度至少需要 6 位', 'error');
-        dom.authPasswordInput.focus();
-        return;
-      }
-      const res = await authManager.signInWithPassword(email, password);
-      if (!res.ok) {
-        setAuthFeedback(res.error, 'error');
-        if (res.unconfirmed) {
-          app.authOtpType = 'signup';
-          dom.authOtpHint.textContent = '请点击邮件里的确认链接，或输入 6 位验证码完成激活：';
-          dom.resendConfirmBtn.classList.remove('hidden');
-          dom.authOtpVerifyBox.classList.remove('hidden');
-        }
-        return;
-      }
-      dom.authPasswordInput.value = '';
-      closeAuthModal();
-      showToast('登录成功，已为你保持长期免密登录', 'success');
-      return;
-    }
-
-    if (app.authTab === 'register') {
-      if (password.length < 6) {
-        setAuthFeedback('请设置至少 6 位登录密码', 'error');
-        dom.authPasswordInput.focus();
-        return;
-      }
-      const res = await authManager.signUpWithPassword(email, password, {
-        nickname: app.myName,
-        avatar: app.myAvatar,
-      });
-      if (!res.ok) {
-        setAuthFeedback(res.error, 'error');
-        return;
-      }
-      if (res.needsConfirmation) {
-        app.authOtpType = 'signup';
-        setAuthFeedback('注册邮件已发送，请打开邮箱点击确认链接即可自动激活并保持长期登录。', 'success');
-        dom.authOtpHint.textContent = '若邮件中包含 6 位验证码，也可以直接在此输入完成验证：';
-        dom.resendConfirmBtn.classList.remove('hidden');
-        dom.authOtpVerifyBox.classList.remove('hidden');
-      } else {
-        dom.authPasswordInput.value = '';
-        closeAuthModal();
-        showToast('注册并登录成功，资料已同步云端', 'success');
-      }
-      return;
-    }
-
-    // Passwordless email OTP / magic link
-    const res = await authManager.sendMagicLinkOrOtp(email, {
-      nickname: app.myName,
-      avatar: app.myAvatar,
-    });
-    if (!res.ok) {
-      setAuthFeedback(res.error, 'error');
-      return;
-    }
-    app.authOtpType = 'email';
-    setAuthFeedback('登录邮件已发送，点击邮件内链接即可直接免密登录。', 'success');
-    dom.authOtpHint.textContent = '若邮件中包含 6 位数字验证码，也可在此输入验证：';
-    dom.resendConfirmBtn.classList.add('hidden');
-    dom.authOtpVerifyBox.classList.remove('hidden');
-  } finally {
-    setAuthBusy(false);
-  }
-}
-
-async function handleVerifyOtpClick() {
-  if (app.authBusy) return;
-  const email = dom.authEmailInput.value.trim();
-  const code = dom.authOtpCodeInput.value.trim();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    setAuthFeedback('请先填写正确的邮箱地址', 'error');
-    return;
-  }
-  if (!code) {
-    setAuthFeedback('请输入邮件中的验证码', 'error');
-    dom.authOtpCodeInput.focus();
-    return;
-  }
-  setAuthBusy(true);
-  try {
-    const res = await authManager.verifyOtpCode(email, code, app.authOtpType);
-    if (!res.ok) {
-      setAuthFeedback(res.error, 'error');
-      return;
-    }
-    dom.authOtpCodeInput.value = '';
-    dom.authPasswordInput.value = '';
-    closeAuthModal();
-    showToast('验证成功，已开启长期免密登录', 'success');
-  } finally {
-    setAuthBusy(false);
-  }
-}
-
-async function handleResendConfirmClick() {
-  if (app.authBusy) return;
-  const email = dom.authEmailInput.value.trim();
-  setAuthBusy(true);
-  try {
-    const res = await authManager.resendConfirmation(email);
-    if (!res.ok) {
-      setAuthFeedback(res.error, 'error');
-      return;
-    }
-    setAuthFeedback('验证邮件已重新发送，请留意收件箱或垃圾邮件箱。', 'success');
-  } finally {
-    setAuthBusy(false);
-  }
+  renderUnoPassUI(snap);
 }
 
 function switchScreen(name) {
@@ -861,7 +535,7 @@ function getInviteUrl(code) {
     url.searchParams.set('room', code);
     return url.toString();
   } catch {
-    return `https://aleadhaidhai.github.io/?room=${code}`;
+    return `https://aleadhaidhai.github.io/games/uno/?room=${code}`;
   }
 }
 
@@ -1066,7 +740,8 @@ function leaveCurrentRoom(silent = false) {
 
   updateUrlRoom('');
   switchScreen('home');
-  if (!silent) showToast('已返回首页');
+  updateUnoPassActionHref();
+  if (!silent) showToast('已返回 UNO 大厅');
 }
 
 function renderNetStatus(status) {
@@ -1318,7 +993,17 @@ function launchCardPlayAnimation(ev) {
   }
 
   const flyer = createCardElement(ev.playedCard, 'card-md');
-  flyer.classList.add('flying-card');
+  flyer.classList.add('flying-card', 'is-play-showcase');
+  if (
+    ev.playedCard.color === 'wild' &&
+    ev.playedCard.chosenColor &&
+    COLOR_LABELS[ev.playedCard.chosenColor]
+  ) {
+    const wildTag = document.createElement('span');
+    wildTag.className = `flying-wild-tag tag-${ev.playedCard.chosenColor}`;
+    wildTag.textContent = `改${COLOR_LABELS[ev.playedCard.chosenColor]}`;
+    flyer.appendChild(wildTag);
+  }
   flyer.style.left = `${destRect.left}px`;
   flyer.style.top = `${destRect.top}px`;
   flyer.style.width = `${destRect.width}px`;
@@ -1327,11 +1012,39 @@ function launchCardPlayAnimation(ev) {
   flyer.style.setProperty('--card-h', `${destRect.height}px`);
   dom.cardFlightLayer.appendChild(flyer);
 
-  const dx = originRect.left + originRect.width / 2 - (destRect.left + destRect.width / 2);
-  const dy = originRect.top + originRect.height / 2 - (destRect.top + destRect.height / 2);
+  const arenaEl = dom.orbitRing || dom.tableArena || dom.tableScreen;
+  const arenaRect =
+    arenaEl && typeof arenaEl.getBoundingClientRect === 'function'
+      ? arenaEl.getBoundingClientRect()
+      : null;
+  const centerX =
+    arenaRect && arenaRect.width > 0
+      ? arenaRect.left + arenaRect.width / 2
+      : ((typeof window !== 'undefined' && window.innerWidth) || 390) / 2;
+  const centerY =
+    arenaRect && arenaRect.height > 0
+      ? arenaRect.top + arenaRect.height / 2
+      : ((typeof window !== 'undefined' && window.innerHeight) || 844) * 0.44;
+
+  const destCx = destRect.left + destRect.width / 2;
+  const destCy = destRect.top + destRect.height / 2;
+  const startDx = originRect.left + originRect.width / 2 - destCx;
+  const startDy = originRect.top + originRect.height / 2 - destCy;
+  const midDx = centerX - destCx;
+  const midDy = centerY - destCy;
+
+  const targetShowcaseW = Math.min(188, Math.max(126, destRect.width * 1.75));
+  const showcaseScale = Number(
+    Math.min(2.05, Math.max(1.58, targetShowcaseW / destRect.width)).toFixed(3)
+  );
+  const peakScale = Number((showcaseScale * 1.05).toFixed(3));
   const startScale = actorId === app.myId ? 0.92 : 0.56;
-  const startRot = dx < -20 ? -18 : dx > 20 ? 18 : -8;
+  const startRot = startDx < -20 ? -16 : startDx > 20 ? 16 : -6;
+  const tiltRot = startDx < -20 ? -3 : startDx > 20 ? 3 : -2;
   const targetRot = Math.round(hashAngle(ev.playedCard.id) * 0.5);
+  const auraKey =
+    ev.playedCard.color === 'wild' ? ev.playedCard.chosenColor : ev.playedCard.color;
+  const glowColor = CARD_SHOWCASE_GLOW[auraKey] || 'rgba(255, 232, 130, 0.76)';
 
   let done = false;
   let anim = null;
@@ -1358,6 +1071,7 @@ function launchCardPlayAnimation(ev) {
     app.activeFlightCleanups.delete(finish);
     if (fromFinish) {
       triggerDiscardImpact();
+      sfx.play('discard_land');
     }
   };
 
@@ -1372,15 +1086,21 @@ function launchCardPlayAnimation(ev) {
     [
       {
         offset: 0,
-        opacity: 0.92,
-        transform: `translate(${dx}px, ${dy}px) scale(${startScale}) rotate(${startRot}deg)`,
-        boxShadow: '0 10px 22px rgba(0, 0, 0, 0.42)',
+        opacity: 0.94,
+        transform: `translate(${startDx}px, ${startDy}px) scale(${startScale}) rotate(${startRot}deg)`,
+        boxShadow: '0 10px 22px rgba(0, 0, 0, 0.44)',
       },
       {
-        offset: 0.44,
+        offset: 0.34,
         opacity: 1,
-        transform: `translate(${dx * 0.36}px, ${dy * 0.36 - 26}px) scale(1.14) rotate(${startRot * 0.3}deg)`,
-        boxShadow: '0 24px 38px rgba(0, 0, 0, 0.58)',
+        transform: `translate(${midDx}px, ${midDy - 4}px) scale(${peakScale}) rotate(${tiltRot}deg)`,
+        boxShadow: `0 0 0 3.5px rgba(255, 255, 255, 0.96), 0 0 34px ${glowColor}, 0 26px 48px rgba(0, 0, 0, 0.68)`,
+      },
+      {
+        offset: 0.65,
+        opacity: 1,
+        transform: `translate(${midDx}px, ${midDy - 6}px) scale(${showcaseScale}) rotate(0deg)`,
+        boxShadow: `0 0 0 3px rgba(255, 255, 255, 0.94), 0 0 28px ${glowColor}, 0 24px 44px rgba(0, 0, 0, 0.64)`,
       },
       {
         offset: 1,
@@ -1390,14 +1110,14 @@ function launchCardPlayAnimation(ev) {
       },
     ],
     {
-      duration: 720,
+      duration: CARD_PLAY_SHOWCASE_MS,
       easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
       fill: 'forwards',
     }
   );
   anim.onfinish = () => finish(true);
   anim.oncancel = () => finish(false);
-  fallbackTimer = setTimeout(() => finish(true), 780);
+  fallbackTimer = setTimeout(() => finish(true), CARD_PLAY_SHOWCASE_MS + 70);
 }
 
 function launchCardDrawAnimation(ev) {
@@ -1713,8 +1433,8 @@ function scheduleBotAutomation() {
 
 // Network Room Lifecycle
 function createOnlineRoom() {
-  syncProfileInputs();
   leaveCurrentRoom(true);
+  authManager.markGamePlayed('uno');
 
   const code = generateRoomCode(4);
   app.roomCode = code;
@@ -1729,6 +1449,7 @@ function createOnlineRoom() {
   });
 
   app.channel = new RoomChannel({
+    gameId: 'uno',
     roomCode: code,
     playerId: app.myId,
     customBrokerUrl: app.customBroker,
@@ -1755,7 +1476,6 @@ function createOnlineRoom() {
 }
 
 function joinOnlineRoom(rawCode) {
-  syncProfileInputs();
   const code = normalizeRoomCode(rawCode);
   if (code.length < 4) {
     showToast('请输入 4 位房间号', 'error');
@@ -1763,6 +1483,7 @@ function joinOnlineRoom(rawCode) {
   }
 
   leaveCurrentRoom(true);
+  authManager.markGamePlayed('uno');
   app.roomCode = code;
   app.isHost = false;
   app.isSolo = false;
@@ -1785,6 +1506,7 @@ function joinOnlineRoom(rawCode) {
   };
 
   app.channel = new RoomChannel({
+    gameId: 'uno',
     roomCode: code,
     playerId: app.myId,
     customBrokerUrl: app.customBroker,
@@ -1821,8 +1543,8 @@ function joinOnlineRoom(rawCode) {
 }
 
 function startSoloGame() {
-  syncProfileInputs();
   leaveCurrentRoom(true);
+  authManager.markGamePlayed('uno');
 
   app.roomCode = 'SOLO';
   app.isHost = true;
@@ -2460,7 +2182,7 @@ function applyViewState(state) {
             renderTable(app.viewState);
           }
         }
-      }, 1200);
+      }, 1300);
     } else {
       app.wild4DelayPendingSeq = -1;
     }
@@ -2481,7 +2203,7 @@ function applyViewState(state) {
             renderTable(app.viewState);
           }
         }
-      }, 1050);
+      }, 1280);
     } else {
       app.resultDelayPendingSeq = -1;
     }
@@ -2538,7 +2260,7 @@ function applyViewState(state) {
           if (app.viewState && app.viewState.seq === targetSeq) {
             launchCardDrawAnimation(ev);
           }
-        }, 460);
+        }, PENALTY_DRAW_DELAY_MS);
       }
     } else if (ev.drawnCount > 0) {
       launchCardDrawAnimation(ev);
@@ -2764,17 +2486,21 @@ function getSortedHand(hand) {
 }
 
 function getTablePointerAngle(relStep, oppCount) {
-  if (relStep === 0) return 180; // straight down toward self
-  const maps = {
-    1: [0],
-    2: [316, 44],
-    3: [296, 0, 64],
-    4: [282, 326, 34, 78],
-    5: [280, 320, 0, 40, 80],
+  if (relStep === 0) return 180; // straight down toward self (6 o'clock)
+  const total = oppCount + 1;
+  return (180 + (relStep * 360) / total) % 360;
+}
+
+function getOpponentSeatSlot(oppIdx, oppCount) {
+  const slotsByCount = {
+    1: ['top'],
+    2: ['left-upper', 'right-upper'],
+    3: ['left', 'top', 'right'],
+    4: ['left-lower', 'top-left', 'top-right', 'right-lower'],
+    5: ['left-lower', 'left-upper', 'top', 'right-upper', 'right-lower'],
   };
-  const arr = maps[oppCount];
-  if (arr && arr[relStep - 1] !== undefined) return arr[relStep - 1];
-  return (180 + (relStep * 360) / (oppCount + 1)) % 360;
+  const list = slotsByCount[oppCount];
+  return (list && list[oppIdx]) || 'top';
 }
 
 function createOpponentSeatElement(playerId) {
@@ -2916,7 +2642,10 @@ function renderTable(state) {
   const n = state.players.length;
   const oppCount = Math.max(0, n - 1);
   dom.opponentsArea.dataset.oppCount = String(oppCount);
-  dom.tableScreen.dataset.oppRows = oppCount >= 4 ? '2' : '1';
+  if (dom.tableArena) {
+    dom.tableArena.dataset.oppCount = String(oppCount);
+  }
+  dom.tableScreen.dataset.oppRows = oppCount >= 5 ? '2' : '1';
   const nextAfterMeIdx = n > 1 && myIndex !== -1 ? (myIndex + state.direction + n) % n : -1;
 
   const oppEntries = [];
@@ -2953,6 +2682,7 @@ function renderTable(state) {
     const isLowCards = count === 2;
 
     const seat = canReuseSeats ? existingSeats[i] : createOpponentSeatElement(p.id);
+    seat.dataset.seatSlot = getOpponentSeatSlot(i, oppCount);
     syncOpponentSeatElement(seat, p, {
       isActive,
       isSkipped,
@@ -3483,30 +3213,9 @@ function escapeHtml(str) {
 
 // Event Listeners Initialization
 function init() {
-  dom.nicknameInput.value = app.myName;
   dom.customBrokerInput.value = app.customBroker;
   syncSoundButtons();
   syncBotSpeedButton();
-
-  // Render avatar buttons
-  dom.avatarPicker.innerHTML = '';
-  AVATARS.forEach((emoji) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = `avatar-opt${emoji === app.myAvatar ? ' selected' : ''}`;
-    btn.textContent = emoji;
-    btn.setAttribute('aria-label', `头像 ${emoji}`);
-    btn.addEventListener('click', () => {
-      app.myAvatar = emoji;
-      saveValue(STORAGE_AVATAR, emoji);
-      authManager.updateProfile({ avatar: emoji });
-      syncAvatarPickerSelection();
-      sfx.play('tap');
-    });
-    dom.avatarPicker.appendChild(btn);
-  });
-
-  dom.nicknameInput.addEventListener('change', syncProfileInputs);
 
   dom.homeModeToggle.querySelectorAll('.mode-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -3522,6 +3231,10 @@ function init() {
   dom.joinRoomBtn.addEventListener('click', () => joinOnlineRoom(dom.roomCodeInput.value));
   dom.roomCodeInput.addEventListener('input', () => {
     dom.roomCodeInput.value = normalizeRoomCode(dom.roomCodeInput.value);
+    updateUnoPassActionHref();
+  });
+  dom.unoPassActionLink.addEventListener('click', () => {
+    updateUnoPassActionHref();
   });
   dom.roomCodeInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') joinOnlineRoom(dom.roomCodeInput.value);
@@ -3705,54 +3418,9 @@ function init() {
     }
   });
 
-  // Account & Auth Modal Events
-  dom.openAuthBtn.addEventListener('click', openAuthModal);
-  dom.openAccountBtn.addEventListener('click', openAuthModal);
-  dom.closeAuthBtn.addEventListener('click', closeAuthModal);
-  dom.authModal.addEventListener('click', (e) => {
-    if (e.target === dom.authModal) closeAuthModal();
-  });
-  dom.oauthGithubBtn.addEventListener('click', () => handleOAuthClick('github'));
-  dom.oauthGoogleBtn.addEventListener('click', () => handleOAuthClick('google'));
-  dom.copyCallbackUrlBtn.addEventListener('click', () =>
-    copyText(SUPABASE_CALLBACK_URL, '回调地址已复制')
-  );
-  dom.authEmailModeTabs.querySelectorAll('.auth-tab').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      sfx.play('tap');
-      setAuthTab(btn.dataset.authTab);
-    });
-  });
-  dom.authEmailForm.addEventListener('submit', handleEmailAuthSubmit);
-  dom.verifyOtpBtn.addEventListener('click', handleVerifyOtpClick);
-  dom.resendConfirmBtn.addEventListener('click', handleResendConfirmClick);
-  dom.syncAccountBtn.addEventListener('click', async () => {
-    if (app.authBusy) return;
-    setAuthBusy(true);
-    try {
-      syncProfileInputs();
-      const res = await authManager.syncProfileNow();
-      if (res.ok) showToast('云端资料已同步', 'success');
-      else showToast(res.error || '同步失败，请稍后重试', 'error');
-    } finally {
-      setAuthBusy(false);
-    }
-  });
-  dom.signOutAccountBtn.addEventListener('click', async () => {
-    if (app.authBusy) return;
-    setAuthBusy(true);
-    try {
-      const res = await authManager.signOut();
-      closeAuthModal();
-      showToast(res.ok ? '已退出登录，切回游客模式' : res.error || '已清除本地登录态');
-    } finally {
-      setAuthBusy(false);
-    }
-  });
-  setAuthTab('password');
-
-  // Initialize persistent auth & instant 0ms cached profile hydration
+  // Initialize persistent shared auth & instant 0ms cached profile hydration
   let urlRoomCode = '';
+  let autoStartSolo = false;
   let hasUrlAuthCallback = false;
   try {
     const url = new URL(window.location.href);
@@ -3760,6 +3428,11 @@ function init() {
       url.searchParams.get('room') ||
       (url.hash.startsWith('#room=') ? url.hash.slice(6) : '');
     urlRoomCode = normalizeRoomCode(paramCode);
+    if (url.searchParams.get('mode') === 'solo') {
+      autoStartSolo = true;
+      url.searchParams.delete('mode');
+      window.history.replaceState({}, '', url.toString());
+    }
     hasUrlAuthCallback =
       url.searchParams.has('token_hash') ||
       url.searchParams.has('code') ||
@@ -3770,6 +3443,7 @@ function init() {
   }
 
   authManager.subscribe(applyAuthState);
+  applyAuthState(authManager.getSnapshot());
   const authReady = authManager.init({
     getLocalFallback: () => ({
       nickname: app.myName,
@@ -3779,7 +3453,7 @@ function init() {
     onNotice: (text, variant) => showToast(text, variant),
   });
 
-  // Deep-link auto-join via ?room=XXXX, #room=XXXX, or post-OAuth return room
+  // Deep-link auto-join via ?room=XXXX, #room=XXXX, ?mode=solo, or post-OAuth return target
   const tryAutoJoinRoom = (code) => {
     const normalized = normalizeRoomCode(code);
     if (normalized.length >= 4 && !app.channel && !app.viewState) {
@@ -3790,15 +3464,27 @@ function init() {
     return false;
   };
 
+  const tryPendingReturn = () => {
+    const target = authManager.consumePendingReturnTarget();
+    if (target?.roomCode && (!target.gameId || target.gameId === 'uno')) {
+      return tryAutoJoinRoom(target.roomCode);
+    }
+    return false;
+  };
+
   if (hasUrlAuthCallback) {
     authReady.finally(() => {
-      if (!tryAutoJoinRoom(urlRoomCode)) {
-        tryAutoJoinRoom(authManager.consumePendingOAuthRoom());
+      if (!tryAutoJoinRoom(urlRoomCode) && !tryPendingReturn() && autoStartSolo) {
+        startSoloGame();
       }
     });
-  } else if (!tryAutoJoinRoom(urlRoomCode)) {
+  } else if (tryAutoJoinRoom(urlRoomCode)) {
+    // already joining room
+  } else if (autoStartSolo) {
+    startSoloGame();
+  } else {
     authReady.finally(() => {
-      tryAutoJoinRoom(authManager.consumePendingOAuthRoom());
+      tryPendingReturn();
     });
   }
 }

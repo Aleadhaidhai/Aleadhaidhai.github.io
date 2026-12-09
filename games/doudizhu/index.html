@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <title>经典斗地主 - 牌桌游戏中心</title>
+  <meta
+    name="description"
+    content="54 张官方标准规则在线联机斗地主，支持三人跨网建房、电脑补位、叫分抢地主、炸弹王炸与春天翻倍。"
+  />
+  <meta name="theme-color" content="#102821" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icon.svg" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <!-- Toast Stack -->
+    <div id="toastLayer" class="toast-layer" aria-live="polite"></div>
+
+    <!-- SCREEN 1: DOU DIZHU ENTRY -->
+    <section id="homeScreen" class="screen screen-home active" aria-label="斗地主大厅">
+      <div class="home-inner">
+        <nav class="ddz-hub-bar" aria-label="游戏导航">
+          <a href="../../" id="backToHubLink" class="hud-btn back-hub-btn">返回游戏中心</a>
+          <span class="hub-sync-pill">全站通行证已接入</span>
+        </nav>
+
+        <header class="home-hero">
+          <div class="hero-poker-fan" aria-hidden="true">
+            <div class="hero-pcard suit-black hp1">
+              <span class="hpc-corner"><span>2</span><span>♠</span></span>
+              <span class="hpc-center">♠</span>
+            </div>
+            <div class="hero-pcard is-joker-black hp2">
+              <span class="hpc-joker"><span>小</span><span>王</span></span>
+              <span class="hpc-center">🃏</span>
+            </div>
+            <div class="hero-pcard is-joker-red hp3">
+              <span class="hpc-crown">👑 地主</span>
+              <span class="hpc-joker"><span>大</span><span>王</span></span>
+              <span class="hpc-center">👑</span>
+            </div>
+            <div class="hero-pcard suit-red hp4">
+              <span class="hpc-corner"><span>A</span><span>♥</span></span>
+              <span class="hpc-center">♥</span>
+            </div>
+            <div class="hero-pcard suit-red hp5">
+              <span class="hpc-corner"><span>A</span><span>♦</span></span>
+              <span class="hpc-center">♦</span>
+            </div>
+          </div>
+
+          <h1 class="home-title">经典斗地主</h1>
+          <p class="home-subtitle">54 张标准三人规则，支持好友跨网建房、智能配合人机与炸弹翻倍</p>
+        </header>
+
+        <main class="paper-card home-sheet">
+          <!-- Shared Game Center Player Pass -->
+          <div id="ddzPassCard" class="account-card ddz-pass-card" aria-label="全站共享账号状态">
+            <div class="ddz-pass-main">
+              <span id="ddzPassAvatar" class="ddz-pass-avatar" aria-hidden="true">🦁</span>
+              <div class="account-info">
+                <div class="account-title-line">
+                  <strong id="ddzPassName" class="ddz-pass-name">玩家</strong>
+                  <span id="ddzPassBadge" class="account-badge guest">游客模式</span>
+                </div>
+                <p id="ddzPassSub" class="account-hint">去主页登录或改形象，全站通用</p>
+              </div>
+              <a id="ddzPassActionLink" href="../../?login=1&from=doudizhu" class="btn btn-ink-outline btn-sm account-cta">
+                去主页登录
+              </a>
+            </div>
+            <div id="ddzPassStats" class="account-stats-strip hidden">
+              <span class="account-stat-chip">对局 <strong id="statRoundsText">0</strong></span>
+              <span class="account-stat-chip">胜局 <strong id="statWinsText">0</strong></span>
+              <span class="account-stat-chip">积分 <strong id="statPointsText">0</strong></span>
+            </div>
+          </div>
+
+          <div class="mode-row">
+            <span class="field-label">默认赛制</span>
+            <div class="mode-toggle" id="homeModeToggle" role="radiogroup" aria-label="选择赛制">
+              <button type="button" class="mode-btn active" data-mode="classic">积分连战</button>
+              <button type="button" class="mode-btn" data-mode="single">快速单局</button>
+            </div>
+          </div>
+
+          <div class="home-actions">
+            <button id="createRoomBtn" type="button" class="btn btn-red btn-lg btn-block">
+              创建三人房间
+            </button>
+
+            <div class="join-group">
+              <input
+                id="roomCodeInput"
+                class="code-input"
+                type="text"
+                maxlength="6"
+                inputmode="text"
+                autocapitalize="characters"
+                placeholder="输入房号"
+                aria-label="房间号"
+              />
+              <button id="joinRoomBtn" type="button" class="btn btn-blue btn-lg">
+                加入房间
+              </button>
+            </div>
+
+            <button id="soloPlayBtn" type="button" class="btn btn-green btn-lg btn-block">
+              单人快速开局
+            </button>
+          </div>
+
+          <div class="home-utility">
+            <button id="openRulesHomeBtn" type="button" class="link-btn">规则说明</button>
+            <button id="openNetHomeBtn" type="button" class="link-btn">联机通道设置</button>
+            <button id="muteHomeBtn" type="button" class="link-btn">音效已开</button>
+            <a href="../../privacy.html" class="link-btn">隐私政策</a>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: 3-PLAYER WAITING ROOM LOBBY -->
+    <section id="lobbyScreen" class="screen screen-lobby" aria-label="斗地主等待大厅">
+      <div class="lobby-inner">
+        <header class="lobby-topbar">
+          <button id="leaveLobbyBtn" type="button" class="hud-btn">离开房间</button>
+          <div id="lobbyNetBadge" class="net-pill connecting">
+            <span class="net-dot"></span>
+            <span id="lobbyNetText">正在连接云端</span>
+          </div>
+          <button id="lobbyRulesBtn" type="button" class="hud-btn">规则</button>
+        </header>
+
+        <section class="paper-card room-ticket">
+          <span class="ticket-label">三人斗地主房间号</span>
+          <div id="lobbyRoomCode" class="ticket-code">----</div>
+          <div class="ticket-actions">
+            <button id="copyInviteBtn" type="button" class="btn btn-blue">复制邀请链接</button>
+            <button id="copyCodeBtn" type="button" class="btn btn-ink-outline">复制房号</button>
+          </div>
+          <p class="ticket-hint">支持 2 位好友加 1 位电脑同桌开打，或 3 位好友满员对战</p>
+        </section>
+
+        <section class="paper-card seats-panel">
+          <div class="seats-head">
+            <h2>牌桌座位 <span id="seatCountText" class="seat-count">1 / 3</span></h2>
+            <div id="lobbyModeSwitch" class="mini-mode-group">
+              <button type="button" class="mini-mode-btn active" data-mode="classic">积分连战</button>
+              <button type="button" class="mini-mode-btn" data-mode="single">单局</button>
+            </div>
+          </div>
+
+          <div id="seatGrid" class="ddz-seat-grid"></div>
+
+          <div class="lobby-controls" id="hostLobbyControls">
+            <button id="addBotBtn" type="button" class="btn btn-ink-outline">添加电脑补位</button>
+            <button id="startMatchBtn" type="button" class="btn btn-red btn-lg">开始发牌</button>
+          </div>
+
+          <div id="guestLobbyNotice" class="guest-notice hidden">
+            已入座，等待房主开始发牌
+          </div>
+
+          <div class="emoji-strip" aria-label="发送快捷表情">
+            <button type="button" class="emoji-btn" data-emoji="👍">👍</button>
+            <button type="button" class="emoji-btn" data-emoji="😂">😂</button>
+            <button type="button" class="emoji-btn" data-emoji="🔥">🔥</button>
+            <button type="button" class="emoji-btn" data-emoji="😱">😱</button>
+            <button type="button" class="emoji-btn" data-emoji="🎉">🎉</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: 3-PLAYER POKER TABLE (100dvh, zero scroll) -->
+    <section id="tableScreen" class="screen screen-table" aria-label="斗地主对局牌桌">
+      <!-- Top HUD -->
+      <header class="table-hud">
+        <div class="hud-left">
+          <button id="exitTableBtn" type="button" class="hud-btn">退出</button>
+          <button id="tableRoomBtn" type="button" class="hud-chip" title="点击复制邀请链接">
+            <span id="tableNetDot" class="net-dot"></span>
+            <span id="tableRoomLabel">单人练习</span>
+          </button>
+        </div>
+
+        <div class="hud-center-info">
+          <div id="bottomCardsTray" class="bottom-cards-tray" aria-label="地主三张底牌"></div>
+          <div class="multiplier-pills">
+            <span class="meta-pill">底分 <strong id="hudBaseBid">-</strong></span>
+            <span class="meta-pill mult-pill">倍数 <strong id="hudMultiplier">x1</strong></span>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <button id="botSpeedBtn" type="button" class="hud-btn hidden" title="切换人机出牌节奏">节奏:标准</button>
+          <button id="tableSoundBtn" type="button" class="hud-btn icon-btn" aria-label="切换音效">🔊</button>
+          <button id="tableRulesBtn" type="button" class="hud-btn">规则</button>
+        </div>
+      </header>
+
+      <!-- Spatial 3-Player Tabletop Arena -->
+      <main id="tableArena" class="table-arena">
+        <!-- Opponents Row: Left (上家) & Right (下家) -->
+        <div class="opponents-row">
+          <!-- Left Opponent (上家) -->
+          <div class="opp-column opp-left">
+            <article id="leftSeatPanel" class="opp-seat" aria-label="上家信息">
+              <span id="leftEmojiBubble" class="emoji-bubble hidden"></span>
+              <span id="leftAlarmBadge" class="alarm-badge hidden">警报</span>
+              <div class="opp-head">
+                <span id="leftAvatar" class="opp-avatar">🤖</span>
+                <div class="opp-meta">
+                  <div class="opp-name-row">
+                    <span id="leftName" class="opp-name">上家</span>
+                  </div>
+                  <div class="opp-sub-row">
+                    <span id="leftRoleBadge" class="role-badge hidden">农民</span>
+                    <span class="seat-pos-tag">上家</span>
+                    <span id="leftScore" class="opp-score">0 分</span>
+                  </div>
+                </div>
+                <div class="opp-count-box">
+                  <span id="leftCardCount" class="opp-count-num">17</span>
+                  <span class="opp-count-unit">张</span>
+                </div>
+              </div>
+            </article>
+            <div id="leftPlayZone" class="play-zone zone-left" aria-label="上家出牌区"></div>
+          </div>
+
+          <!-- Right Opponent (下家) -->
+          <div class="opp-column opp-right">
+            <article id="rightSeatPanel" class="opp-seat" aria-label="下家信息">
+              <span id="rightEmojiBubble" class="emoji-bubble hidden"></span>
+              <span id="rightAlarmBadge" class="alarm-badge hidden">警报</span>
+              <div class="opp-head">
+                <span id="rightAvatar" class="opp-avatar">🐱</span>
+                <div class="opp-meta">
+                  <div class="opp-name-row">
+                    <span id="rightName" class="opp-name">下家</span>
+                  </div>
+                  <div class="opp-sub-row">
+                    <span id="rightRoleBadge" class="role-badge hidden">农民</span>
+                    <span class="seat-pos-tag">下家</span>
+                    <span id="rightScore" class="opp-score">0 分</span>
+                  </div>
+                </div>
+                <div class="opp-count-box">
+                  <span id="rightCardCount" class="opp-count-num">17</span>
+                  <span class="opp-count-unit">张</span>
+                </div>
+              </div>
+            </article>
+            <div id="rightPlayZone" class="play-zone zone-right" aria-label="下家出牌区"></div>
+          </div>
+        </div>
+
+        <!-- Center Dramatic Impact Banner -->
+        <div id="impactBanner" class="impact-banner hidden" role="status" aria-live="polite">
+          <div id="impactBannerHead" class="impact-banner-head"></div>
+          <div id="impactBannerSub" class="impact-banner-sub"></div>
+        </div>
+
+        <!-- My Current Play Zone + Turn Prompt -->
+        <div class="center-self-zone">
+          <div id="selfPlayZone" class="play-zone zone-self" aria-label="我本轮打出的牌"></div>
+          <div id="turnPrompt" class="turn-prompt" role="status" aria-live="polite">准备发牌</div>
+        </div>
+      </main>
+
+      <!-- Action Control Bar -->
+      <section class="ddz-action-bar" aria-label="操作区">
+        <div id="biddingControls" class="action-group hidden">
+          <button type="button" class="btn btn-ink-solid bid-btn" data-bid="0">不叫</button>
+          <button type="button" class="btn btn-gold bid-btn" data-bid="1">1 分</button>
+          <button type="button" class="btn btn-gold bid-btn" data-bid="2">2 分</button>
+          <button type="button" class="btn btn-red bid-btn" data-bid="3">3 分</button>
+        </div>
+
+        <div id="playingControls" class="action-group hidden">
+          <button id="passBtn" type="button" class="btn btn-ink-solid">不出</button>
+          <button id="clearSelectBtn" type="button" class="btn btn-ink-outline-dark">重选</button>
+          <button id="hintBtn" type="button" class="btn btn-gold">提示</button>
+          <button id="playSelectedBtn" type="button" class="btn btn-red" disabled>出牌</button>
+        </div>
+
+        <button id="tableEmojiToggleBtn" type="button" class="hud-btn btn-emoji-toggle" aria-label="发送表情">
+          😊
+        </button>
+        <div id="tableEmojiBar" class="floating-emoji-bar hidden">
+          <button type="button" class="emoji-btn" data-emoji="👍">👍</button>
+          <button type="button" class="emoji-btn" data-emoji="😂">😂</button>
+          <button type="button" class="emoji-btn" data-emoji="🔥">🔥</button>
+          <button type="button" class="emoji-btn" data-emoji="😱">😱</button>
+          <button type="button" class="emoji-btn" data-emoji="🎉">🎉</button>
+        </div>
+      </section>
+
+      <!-- Player Hand Dock -->
+      <footer id="playerDock" class="player-dock">
+        <div id="selfBar" class="self-bar">
+          <div class="self-identity">
+            <span id="selfRoleBadge" class="role-badge hidden">农民</span>
+            <span id="selfAvatar" class="self-avatar">🦁</span>
+            <span id="selfName" class="self-name">我</span>
+            <span id="selfEmojiBubble" class="emoji-bubble hidden"></span>
+          </div>
+          <span id="selectionPreview" class="selection-preview hidden"></span>
+          <div class="self-stats">
+            <span id="selfScoreText" class="self-pill">0 分</span>
+            <span id="selfCountText" class="self-pill">余 0 张</span>
+          </div>
+        </div>
+
+        <div id="handContainer" class="hand-container" aria-label="你的手牌"></div>
+      </footer>
+    </section>
+
+    <!-- MODAL: ROUND SETTLEMENT -->
+    <div id="resultModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+      <div class="paper-card modal-sheet result-sheet">
+        <h2 id="resultTitle" class="modal-title">本局结算</h2>
+        <p id="resultSubtitle" class="modal-desc"></p>
+        <div id="resultMetaRow" class="result-meta-row"></div>
+        <div id="resultList" class="result-list"></div>
+        <div id="resultActions" class="modal-actions-stack">
+          <button id="nextRoundBtn" type="button" class="btn btn-red btn-lg btn-block">再来一局</button>
+          <button id="backLobbyResultBtn" type="button" class="btn btn-ink-outline btn-block">返回房间大厅</button>
+        </div>
+        <p id="guestResultWait" class="guest-notice hidden">等待房主开启下一局</p>
+      </div>
+    </div>
+
+    <!-- MODAL: OFFICIAL RULES -->
+    <div id="rulesModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="rulesTitle">
+      <div class="paper-card modal-sheet rules-sheet">
+        <div class="modal-head-row">
+          <h2 id="rulesTitle" class="modal-title">经典斗地主规则</h2>
+          <button id="closeRulesBtn" type="button" class="close-x" aria-label="关闭">✕</button>
+        </div>
+        <div class="rules-content">
+          <h3>发牌与叫分抢地主</h3>
+          <p>标准 54 张扑克牌，三人每人发 17 张，留 3 张底牌。玩家轮流叫 1 分、2 分、3 分或不叫，叫 3 分者立即成为地主，否则叫分最高者为地主并公开拿走 3 张底牌率先出牌。三家都不叫时自动重新发牌。</p>
+          <h3>14 种标准牌型</h3>
+          <ul>
+            <li>单张、对子、三不带、三带一、三带一对。</li>
+            <li>顺子（5 张及以上连续单牌，不含 2 和大小王）。</li>
+            <li>连对（3 对及以上连续对子，不含 2 和大小王）。</li>
+            <li>飞机（2 组及以上连续三张，支持不带、带单牌或带对子，不含 2 和大小王）。</li>
+            <li>四带二（四张加两张单牌或两对，属于普通牌型，不能压炸弹）。</li>
+            <li>炸弹（四张同点数，可压任意非王炸牌型，倍数翻倍）。</li>
+            <li>王炸（大王加小王，最大牌型可压一切，倍数翻倍）。</li>
+          </ul>
+          <h3>春天与计分</h3>
+          <p>牌面大小顺序：大王 &gt; 小王 &gt; 2 &gt; A &gt; K &gt; Q &gt; J &gt; 10 &gt; 9 &gt; 8 &gt; 7 &gt; 6 &gt; 5 &gt; 4 &gt; 3。地主出完且农民一张未出为春天，农民获胜且地主仅出过首手牌为反春，均触发倍数翻倍。每局单倍分为底分乘倍数，地主胜负按双倍计算，两位农民各按一倍计算。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: NETWORK SETTINGS -->
+    <div id="netModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="netTitle">
+      <div class="paper-card modal-sheet">
+        <div class="modal-head-row">
+          <h2 id="netTitle" class="modal-title">联机通道设置</h2>
+          <button id="closeNetBtn" type="button" class="close-x" aria-label="关闭">✕</button>
+        </div>
+        <p class="modal-desc">
+          与游戏中心共用双云端 WebSocket 公共中继，手机 4G 或 5G 网络无需自建后端即可稳定联机。
+        </p>
+        <div class="broker-list">
+          <div class="broker-item">主通道一：broker.emqx.io</div>
+          <div class="broker-item">主通道二：test.mosquitto.org</div>
+          <div class="broker-item">备用通道：broker.hivemq.com</div>
+        </div>
+        <div class="profile-row">
+          <label class="field-label" for="customBrokerInput">自定义 WSS 中继地址（可选）</label>
+          <input
+            id="customBrokerInput"
+            class="text-input"
+            type="url"
+            placeholder="wss://example.com:8084/mqtt"
+          />
+        </div>
+        <div class="modal-actions-row">
+          <button id="clearBrokerBtn" type="button" class="btn btn-ink-outline">恢复默认</button>
+          <button id="saveBrokerBtn" type="button" class="btn btn-blue">保存设置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="../../js/vendor/supabase.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

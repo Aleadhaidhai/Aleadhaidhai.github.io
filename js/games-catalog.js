@@ -1,0 +1,80 @@
+/**
+ * 游戏中心统一注册表。
+ * 后续新增游戏只需两步：
+ * 1. 在 games/<id>/ 目录下创建 index.html，并引入 ../../js/auth.js（及可选 net.js、sfx.js）。
+ * 2. 在下方 GAMES_CATALOG 数组中追加一条游戏配置即可自动上架主页。
+ */
+
+export const GAME_CATEGORIES = [
+  { id: 'all', label: '全部游戏' },
+  { id: 'multiplayer', label: '好友联机' },
+  { id: 'cards', label: '卡牌桌游' },
+  { id: 'solo', label: '单人可玩' },
+];
+
+export const GAMES_CATALOG = [
+  {
+    id: 'uno',
+    title: 'UNO 联机牌桌',
+    subtitle: '108 张官方标准规则，支持好友房号直连、+4 质疑与 500 分积分赛',
+    status: 'live',
+    featured: false,
+    path: './games/uno/',
+    soloPath: './games/uno/?mode=solo',
+    supportsRoomJoin: true,
+    playersLabel: '2-6 人',
+    durationLabel: '3-8 分钟/局',
+    categories: ['multiplayer', 'cards', 'solo'],
+    tags: ['免后端跨网联机', '+4 偷跑质疑', '单人陪练'],
+    artwork: 'uno-fan',
+  },
+  {
+    id: 'doudizhu',
+    title: '经典斗地主',
+    subtitle: '54 张标准三人规则，支持叫分抢地主、炸弹王炸翻倍、好友联机与智能农民配合',
+    status: 'live',
+    featured: false,
+    path: './games/doudizhu/',
+    soloPath: './games/doudizhu/?mode=solo',
+    supportsRoomJoin: true,
+    playersLabel: '3 人',
+    durationLabel: '2-5 分钟/局',
+    categories: ['multiplayer', 'cards', 'solo'],
+    tags: ['好友建房联机', '智能出牌提示', '炸弹春天翻倍'],
+    artwork: 'ddz-fan',
+  },
+  {
+    id: 'imtheboss',
+    title: '我是大老板',
+    subtitle: 'Sid Sackson 经典商战谈判桌游，16 格商业版图与 98 张行动卡，支持 3-6 人联机分红、挖角与拍卡篡位',
+    status: 'live',
+    featured: false,
+    path: './games/imtheboss/',
+    soloPath: './games/imtheboss/?mode=solo',
+    supportsRoomJoin: true,
+    playersLabel: '3-6 人',
+    durationLabel: '8-18 分钟/局',
+    categories: ['multiplayer', 'cards', 'solo'],
+    tags: ['3-6人联机谈判', '随时拍卡篡位', '98张官方行动卡'],
+    artwork: 'boss-fan',
+  },
+];
+
+export function getGameById(id) {
+  const cleanId = String(id || '').trim().toLowerCase();
+  return GAMES_CATALOG.find((item) => item.id === cleanId) || null;
+}
+
+export function buildGameUrl(gameId, params = {}) {
+  const game = getGameById(gameId) || GAMES_CATALOG[0];
+  const basePath = game?.path || './games/uno/';
+  const search = new URLSearchParams();
+  if (params.room) {
+    search.set('room', String(params.room).trim().toUpperCase());
+  }
+  if (params.mode) {
+    search.set('mode', String(params.mode).trim().toLowerCase());
+  }
+  const query = search.toString();
+  return query ? `${basePath}?${query}` : basePath;
+}

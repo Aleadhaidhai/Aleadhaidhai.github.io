@@ -8,6 +8,19 @@ export const RECORDED_ROUNDS_KEY = 'uno_recorded_rounds_v1';
 export const OAUTH_RETURN_ROOM_KEY = 'uno_oauth_return_room';
 export const COOKIE_MAX_AGE = 34560000; // 400 days (RFC 6265bis max)
 
+export const AVATARS = ['🦁', '🦊', '🐼', '🐸', '🐙', '🦋', '🐯', '🐧'];
+export const PLAYER_NAME_KEY = 'uno_player_name';
+export const PLAYER_AVATAR_KEY = 'uno_player_avatar';
+export const PLAYER_BOT_PACE_KEY = 'uno_bot_pace';
+export const CUSTOM_BROKER_KEY = 'uno_custom_broker';
+export const SESSION_GUEST_ID_KEY = 'uno_player_id';
+export const GAME_STATS_CACHE_KEY = 'gc_game_stats_v1';
+export const AUTH_RETURN_TARGET_KEY = 'gc_auth_return_v1';
+
+let memoryGuestId = '';
+let memoryDefaultName = '';
+let memoryDefaultAvatar = '';
+
 const DEFAULT_CHUNK_SIZE = 2800;
 const MAX_COOKIE_CHUNKS = 64;
 const PROACTIVE_REFRESH_WINDOW_MS = 10 * 60 * 1000;
@@ -330,15 +343,55 @@ export async function fetchProviderSettingsFromApi(fetchImpl = globalThis.fetch,
   }
 }
 
-function getCleanRedirectUrl() {
+export function getSiteRootUrl() {
+  try {
+    if (typeof import.meta !== 'undefined' && import.meta.url) {
+      const resolved = new URL('../', import.meta.url);
+      if (resolved.protocol === 'http:' || resolved.protocol === 'https:') {
+        return resolved.href;
+      }
+    }
+  } catch {
+    // fallback below
+  }
   if (typeof window === 'undefined') return 'https://aleadhaidhai.github.io/';
   try {
-    const origin = window.location.origin;
-    const pathname = window.location.pathname || '/';
-    return `${origin}${pathname}`;
+    if (window.location?.origin && window.location.origin !== 'null') {
+      return `${window.location.origin}/`;
+    }
   } catch {
-    return 'https://aleadhaidhai.github.io/';
+    // ignore
   }
+  return 'https://aleadhaidhai.github.io/';
+}
+
+function getCleanRedirectUrl() {
+  return getSiteRootUrl();
+}
+
+export function getOrCreateGuestPlayerId() {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      let id = sessionStorage.getItem(SESSION_GUEST_ID_KEY);
+      if (!id) {
+        id = `p_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
+        sessionStorage.setItem(SESSION_GUEST_ID_KEY, id);
+      }
+      memoryGuestId = id;
+      return id;
+    }
+  } catch {
+    // ignore privacy restrictions
+  }
+  if (!memoryGuestId) {
+    memoryGuestId = `p_${Math.random().toString(36).slice(2, 10)}`;
+  }
+  return memoryGuestId;
+}
+
+export function getAccountPlayerId(userId) {
+  const compact = String(userId || '').replace(/-/g, '').slice(0, 12);
+  return compact ? `u_${compact}` : getOrCreateGuestPlayerId();
 }
 
 function extractOAuthDisplayName(user, fallbackName = '玩家') {
@@ -423,16 +476,143 @@ function createAuthManager() {
     },
   };
 
+  function ensureLocalDefaults() {
+    let nickname = String(storage.getItem(PLAYER_NAME_KEY) || '').trim().slice(0, 12);
+    let avatar = String(storage.getItem(PLAYER_AVATAR_KEY) || '').trim().slice(0, 16);
+    const rawPace = String(storage.getItem(PLAYER_BOT_PACE_KEY) || '').trim();
+    const botPace = VALID_BOT_PACES.has(rawPace) ? rawPace : 'normal';
+
+    if (!nickname) {
+      if (!memoryDefaultName) {
+        memoryDefaultName = `玩家${Math.floor(100 + Math.random() * 900)}`;
+      }
+      nickname = memoryDefaultName;
+      storage.setItem(PLAYER_NAME_KEY, nickname);
+    } else {
+      memoryDefaultName = nickname;
+    }
+
+    if (!avatar) {
+      if (!memoryDefaultAvatar) {
+        memoryDefaultAvatar = AVATARS[Math.floor(Math.random() * AVATARS.length)];
+      }
+      avatar = memoryDefaultAvatar;
+      storage.setItem(PLAYER_AVATAR_KEY, avatar);
+    } else {
+      memoryDefaultAvatar = avatar;
+    }
+
+    if (!VALID_BOT_PACES.has(rawPace)) {
+      storage.setItem(PLAYER_BOT_PACE_KEY, botPace);
+    }
+
+    return { nickname, avatar, botPace };
+  }
+
+  function getLocalProfile() {
+    return ensureLocalDefaults();
+  }
+
+  function mirrorProfileToLocal(profile) {
+    if (!profile || typeof profile !== 'object') return;
+    const cleanName = String(profile.nickname || '').trim().slice(0, 12);
+    const cleanAvatar = String(profile.avatar || '').trim().slice(0, 16);
+    const cleanPace = String(profile.bot_pace || profile.botPace || '').trim();
+    if (cleanName) {
+      memoryDefaultName = cleanName;
+      storage.setItem(PLAYER_NAME_KEY, cleanName);
+    }
+    if (cleanAvatar) {
+      memoryDefaultAvatar = cleanAvatar;
+      storage.setItem(PLAYER_AVATAR_KEY, cleanAvatar);
+    }
+    if (VALID_BOT_PACES.has(cleanPace)) {
+      storage.setItem(PLAYER_BOT_PACE_KEY, cleanPace);
+    }
+  }
+
+  function readAllGameStats() {
+    try {
+      const raw = storage.getItem(GAME_STATS_CACHE_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function writeAllGameStats(map) {
+    try {
+      storage.setItem(GAME_STATS_CACHE_KEY, JSON.stringify(map || {}));
+    } catch {
+      // ignore
+    }
+  }
+
+  function normalizeGameStatsEntry(entry) {
+    return {
+      roundsPlayed: Math.max(0, Number(entry?.roundsPlayed) || 0),
+      roundsWon: Math.max(0, Number(entry?.roundsWon) || 0),
+      matchesWon: Math.max(0, Number(entry?.matchesWon) || 0),
+      totalPoints: Math.max(0, Number(entry?.totalPoints) || 0),
+      lastPlayedAt: typeof entry?.lastPlayedAt === 'string' ? entry.lastPlayedAt : '',
+    };
+  }
+
+  function getGameStats(gameId = 'uno') {
+    const cleanId =
+      String(gameId || 'uno')
+        .toLowerCase()
+        .replace(/[^a-z0-9_-]/g, '') || 'uno';
+    const all = readAllGameStats();
+    const entry = normalizeGameStatsEntry(all[cleanId]);
+    if (cleanId === 'uno' && state.profile && (state.user?.id || state.profile.id)) {
+      entry.roundsPlayed = Math.max(entry.roundsPlayed, Math.max(0, Number(state.profile.rounds_played) || 0));
+      entry.roundsWon = Math.max(entry.roundsWon, Math.max(0, Number(state.profile.rounds_won) || 0));
+      entry.matchesWon = Math.max(entry.matchesWon, Math.max(0, Number(state.profile.matches_won) || 0));
+      entry.totalPoints = Math.max(entry.totalPoints, Math.max(0, Number(state.profile.total_points) || 0));
+    }
+    return entry;
+  }
+
+  function getAllGameStats() {
+    const raw = readAllGameStats();
+    const result = {};
+    for (const key of Object.keys(raw)) {
+      result[key] = getGameStats(key);
+    }
+    if (!result.uno && state.profile) {
+      result.uno = getGameStats('uno');
+    }
+    return result;
+  }
+
   function getSnapshot() {
     const userId = state.user?.id || state.profile?.id || '';
+    const loggedIn = Boolean(userId);
+    const localProfile = getLocalProfile();
+    const nickname = (loggedIn && state.profile?.nickname ? state.profile.nickname : localProfile.nickname).slice(0, 12);
+    const avatar = (loggedIn && state.profile?.avatar ? state.profile.avatar : localProfile.avatar).slice(0, 16);
+    const botPace =
+      loggedIn && VALID_BOT_PACES.has(state.profile?.bot_pace)
+        ? state.profile.bot_pace
+        : localProfile.botPace;
     return {
       sdkAvailable: state.sdkAvailable,
       ready: state.ready,
-      loggedIn: Boolean(userId),
+      loggedIn,
       userId,
       email: state.user?.email || state.profile?.email || '',
       provider: state.user?.app_metadata?.provider || state.profile?.provider || 'email',
       profile: state.profile ? { ...state.profile } : null,
+      localProfile,
+      player: {
+        id: loggedIn ? getAccountPlayerId(userId) : getOrCreateGuestPlayerId(),
+        nickname,
+        avatar,
+        botPace,
+      },
       isCachedOnly: state.isCachedOnly,
       syncing: state.syncing,
       providers: { ...state.providers },
@@ -466,6 +646,7 @@ function createAuthManager() {
     if (!profile || !profile.id) return;
     try {
       storage.setItem(PROFILE_CACHE_KEY, JSON.stringify(profile));
+      mirrorProfileToLocal(profile);
     } catch {
       // ignore
     }
@@ -694,12 +875,62 @@ function createAuthManager() {
     });
     window.addEventListener('focus', () => handleWakeUp(false));
     window.addEventListener('online', () => handleWakeUp(true));
+    window.addEventListener('storage', (ev) => {
+      const key = ev?.key || '';
+      if (
+        key !== AUTH_STORAGE_KEY &&
+        key !== PROFILE_CACHE_KEY &&
+        key !== PLAYER_NAME_KEY &&
+        key !== PLAYER_AVATAR_KEY &&
+        key !== PLAYER_BOT_PACE_KEY &&
+        key !== GAME_STATS_CACHE_KEY
+      ) {
+        return;
+      }
+      if (key === AUTH_STORAGE_KEY && !ev.newValue) {
+        state.session = null;
+        state.user = null;
+        state.profile = null;
+        state.isCachedOnly = false;
+        emit();
+        return;
+      }
+      if (key === PROFILE_CACHE_KEY) {
+        const nextCached = readCachedProfile();
+        if (nextCached) {
+          state.profile = nextCached;
+          mirrorProfileToLocal(nextCached);
+        } else if (!hasStoredRefreshToken()) {
+          state.profile = null;
+        }
+      }
+      emit();
+    });
   }
 
   return {
     storage,
     deduper,
     getSnapshot,
+    getLocalProfile,
+    getGameStats,
+    getAllGameStats,
+    markGamePlayed(gameId = 'uno') {
+      const cleanId =
+        String(gameId || 'uno')
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]/g, '') || 'uno';
+      const all = readAllGameStats();
+      const prev = normalizeGameStatsEntry(all[cleanId]);
+      all[cleanId] = {
+        ...prev,
+        lastPlayedAt: new Date().toISOString(),
+      };
+      writeAllGameStats(all);
+      storage.renewCookies([GAME_STATS_CACHE_KEY]);
+      emit();
+      return all[cleanId];
+    },
     subscribe(fn) {
       listeners.add(fn);
       return () => listeners.delete(fn);
@@ -726,13 +957,21 @@ function createAuthManager() {
       }
 
       // Renew sliding cookies immediately on page visit
-      storage.renewCookies([AUTH_STORAGE_KEY, PROFILE_CACHE_KEY]);
+      storage.renewCookies([
+        AUTH_STORAGE_KEY,
+        PROFILE_CACHE_KEY,
+        PLAYER_NAME_KEY,
+        PLAYER_AVATAR_KEY,
+        PLAYER_BOT_PACE_KEY,
+        GAME_STATS_CACHE_KEY,
+      ]);
 
       // Instant 0ms hydration from local dual-layer cache
       const cached = readCachedProfile();
       if (cached && hasStoredRefreshToken()) {
         state.profile = cached;
         state.isCachedOnly = true;
+        mirrorProfileToLocal(cached);
         emit();
       } else if (cached && !hasStoredRefreshToken()) {
         clearCachedProfile();
@@ -1009,9 +1248,40 @@ function createAuthManager() {
       return { ok: true };
     },
 
+    updateLocalProfile(patch = {}) {
+      const next = {};
+      if (typeof patch.nickname === 'string') {
+        const trimmed = patch.nickname.trim().slice(0, 12);
+        if (trimmed) {
+          memoryDefaultName = trimmed;
+          storage.setItem(PLAYER_NAME_KEY, trimmed);
+          next.nickname = trimmed;
+        }
+      }
+      if (typeof patch.avatar === 'string' && patch.avatar.trim()) {
+        const cleanAvatar = patch.avatar.trim().slice(0, 16);
+        memoryDefaultAvatar = cleanAvatar;
+        storage.setItem(PLAYER_AVATAR_KEY, cleanAvatar);
+        next.avatar = cleanAvatar;
+      }
+      const paceVal = typeof patch.botPace === 'string' ? patch.botPace : patch.bot_pace;
+      if (typeof paceVal === 'string' && VALID_BOT_PACES.has(paceVal)) {
+        storage.setItem(PLAYER_BOT_PACE_KEY, paceVal);
+        next.bot_pace = paceVal;
+      }
+      if (Object.keys(next).length === 0) return getLocalProfile();
+
+      const uid = state.user?.id || state.profile?.id;
+      if (uid) {
+        this.updateProfile(next);
+      } else {
+        emit();
+      }
+      return getLocalProfile();
+    },
+
     updateProfile(patch = {}) {
       const uid = state.user?.id || state.profile?.id;
-      if (!uid) return;
       const clean = {};
       if (typeof patch.nickname === 'string') {
         const trimmed = patch.nickname.trim().slice(0, 12);
@@ -1020,10 +1290,17 @@ function createAuthManager() {
       if (typeof patch.avatar === 'string' && patch.avatar.trim()) {
         clean.avatar = patch.avatar.trim().slice(0, 16);
       }
-      if (typeof patch.bot_pace === 'string' && VALID_BOT_PACES.has(patch.bot_pace)) {
-        clean.bot_pace = patch.bot_pace;
+      const paceVal = typeof patch.bot_pace === 'string' ? patch.bot_pace : patch.botPace;
+      if (typeof paceVal === 'string' && VALID_BOT_PACES.has(paceVal)) {
+        clean.bot_pace = paceVal;
       }
       if (Object.keys(clean).length === 0) return;
+
+      mirrorProfileToLocal(clean);
+      if (!uid) {
+        emit();
+        return;
+      }
 
       const base = state.profile || normalizeProfileRow({ id: uid }, state.user, getLocalFallback());
       state.profile = { ...base, ...clean, updated_at: new Date().toISOString() };
@@ -1059,12 +1336,26 @@ function createAuthManager() {
       return { ok: true, profile: loaded };
     },
 
-    async recordRoundResult({ matchKey = 'solo', roundNumber = 1, seq = 0, wonRound = false, wonMatch = false, pointsEarned = 0 } = {}) {
-      const uid = state.user?.id || state.profile?.id;
-      if (!uid) return { recorded: false, reason: 'guest' };
+    async recordGameResult({
+      gameId = 'uno',
+      matchKey = 'solo',
+      roundNumber = 1,
+      seq = 0,
+      wonRound = false,
+      wonMatch = false,
+      pointsEarned = 0,
+    } = {}) {
+      const cleanGameId =
+        String(gameId || 'uno')
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]/g, '') || 'uno';
+      const uid = state.user?.id || state.profile?.id || '';
+      const actorKey = uid || getOrCreateGuestPlayerId();
 
-      const fingerprint = `${uid}:${matchKey || 'solo'}:${roundNumber}:${seq}`;
-      if (deduper.has(fingerprint)) {
+      const fingerprint = `${actorKey}:${cleanGameId}:${matchKey || 'solo'}:${roundNumber}:${seq}`;
+      const legacyFingerprint =
+        cleanGameId === 'uno' && uid ? `${uid}:${matchKey || 'solo'}:${roundNumber}:${seq}` : '';
+      if (deduper.has(fingerprint) || (legacyFingerprint && deduper.has(legacyFingerprint))) {
         return { recorded: false, duplicate: true };
       }
       deduper.mark(fingerprint);
@@ -1072,6 +1363,23 @@ function createAuthManager() {
       const addRoundWin = wonRound ? 1 : 0;
       const addMatchWin = wonMatch ? 1 : 0;
       const addPoints = Math.max(0, Math.round(Number(pointsEarned) || 0));
+
+      const allStats = readAllGameStats();
+      const prevGame = normalizeGameStatsEntry(allStats[cleanGameId]);
+      allStats[cleanGameId] = {
+        roundsPlayed: prevGame.roundsPlayed + 1,
+        roundsWon: prevGame.roundsWon + addRoundWin,
+        matchesWon: prevGame.matchesWon + addMatchWin,
+        totalPoints: prevGame.totalPoints + addPoints,
+        lastPlayedAt: new Date().toISOString(),
+      };
+      writeAllGameStats(allStats);
+      storage.renewCookies([GAME_STATS_CACHE_KEY]);
+
+      if (!uid) {
+        emit();
+        return { recorded: true, synced: false, reason: 'guest' };
+      }
 
       const base = state.profile || normalizeProfileRow({ id: uid }, state.user, getLocalFallback());
       state.profile = {
@@ -1129,6 +1437,74 @@ function createAuthManager() {
       } catch {
         return { recorded: true, synced: false };
       }
+    },
+
+    async recordRoundResult(opts = {}) {
+      return this.recordGameResult({ gameId: 'uno', ...opts });
+    },
+
+    setPendingReturnTarget({ gameId = '', roomCode = '', mode = '' } = {}) {
+      const cleanGame = String(gameId || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
+      const cleanRoom = String(roomCode || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+      const cleanMode = String(mode || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
+      try {
+        if (typeof sessionStorage === 'undefined') return;
+        if (!cleanGame && !cleanRoom && !cleanMode) {
+          sessionStorage.removeItem(AUTH_RETURN_TARGET_KEY);
+          sessionStorage.removeItem(OAUTH_RETURN_ROOM_KEY);
+          return;
+        }
+        sessionStorage.setItem(
+          AUTH_RETURN_TARGET_KEY,
+          JSON.stringify({
+            gameId: cleanGame || 'uno',
+            roomCode: cleanRoom,
+            mode: cleanMode,
+          })
+        );
+        if (cleanRoom) {
+          sessionStorage.setItem(OAUTH_RETURN_ROOM_KEY, cleanRoom);
+        }
+      } catch {
+        // ignore
+      }
+    },
+
+    peekPendingReturnTarget() {
+      try {
+        if (typeof sessionStorage === 'undefined') return null;
+        const raw = sessionStorage.getItem(AUTH_RETURN_TARGET_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object' && (parsed.gameId || parsed.roomCode)) {
+            return {
+              gameId: String(parsed.gameId || 'uno'),
+              roomCode: String(parsed.roomCode || ''),
+              mode: String(parsed.mode || ''),
+            };
+          }
+        }
+        const legacyRoom = sessionStorage.getItem(OAUTH_RETURN_ROOM_KEY) || '';
+        if (legacyRoom) {
+          return { gameId: 'uno', roomCode: legacyRoom, mode: '' };
+        }
+      } catch {
+        // ignore
+      }
+      return null;
+    },
+
+    consumePendingReturnTarget() {
+      const target = this.peekPendingReturnTarget();
+      try {
+        if (typeof sessionStorage !== 'undefined') {
+          sessionStorage.removeItem(AUTH_RETURN_TARGET_KEY);
+          sessionStorage.removeItem(OAUTH_RETURN_ROOM_KEY);
+        }
+      } catch {
+        // ignore
+      }
+      return target;
     },
 
     consumePendingOAuthRoom() {

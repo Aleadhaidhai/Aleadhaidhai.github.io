@@ -1,7 +1,7 @@
 {
-  "name": "UNO 在线联机手游",
-  "short_name": "UNO 联机",
-  "description": "按照官方 108 张标准规则打造的手机端在线联机 UNO 纸牌游戏",
+  "name": "牌桌游戏中心",
+  "short_name": "游戏中心",
+  "description": "在线休闲联机游戏中心，一次登录畅玩 UNO 联机牌桌等全部游戏",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",

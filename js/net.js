@@ -33,10 +33,16 @@ export function makeMsgId() {
 }
 
 export class RoomChannel {
-  constructor(options) {
+  constructor(options = {}) {
+    const gameId =
+      String(options.gameId || 'uno')
+        .toLowerCase()
+        .replace(/[^a-z0-9_-]/g, '') || 'uno';
+    const prefix = options.topicPrefix || `aleadhaidhai/${gameId}/v1/room/`;
+    this.gameId = gameId;
     this.roomCode = normalizeRoomCode(options.roomCode);
     this.playerId = options.playerId;
-    this.topic = `${TOPIC_PREFIX}${this.roomCode}`;
+    this.topic = `${prefix}${this.roomCode}`;
     this.onMessage = options.onMessage || (() => {});
     this.onStatusChange = options.onStatusChange || (() => {});
     this.enableCloud = options.enableCloud !== false;
@@ -57,7 +63,7 @@ export class RoomChannel {
 
     if (this.enableBroadcast && typeof globalThis.BroadcastChannel === 'function') {
       try {
-        this.bc = new globalThis.BroadcastChannel(`uno_room_${this.roomCode}`);
+        this.bc = new globalThis.BroadcastChannel(`${this.gameId}_room_${this.roomCode}`);
         this.bc.onmessage = (ev) => {
           if (typeof ev.data === 'string') {
             this._receiveRaw(ev.data, 'broadcast');

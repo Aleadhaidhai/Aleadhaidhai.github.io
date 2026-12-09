@@ -1,31 +1,68 @@
-# UNO 在线联机手游
+# 牌桌游戏中心
 
 在线地址：https://aleadhaidhai.github.io
 
-面向手机竖屏单手操作设计的纯静态在线联机 UNO 纸牌游戏，托管于 GitHub Pages，无需自建服务器即可与好友跨网络开房对战。
+托管于 GitHub Pages 的纯静态在线休闲与桌面联机游戏中心，采用模块化多游戏架构与统一账号通行证。账号在主页一次登录，站内所有游戏共享身份、昵称、头像、偏好设置与云端战绩。
 
-## 游戏特性
+## 目录结构
 
-1. 官方 108 张标准牌组与规则
-   - 四色数字牌 76 张，功能牌 24 张，黑色万能牌 8 张，每人开局发 7 张。
-   - 完整处理开局翻牌特殊情况：王牌 +4 洗回重翻、变色牌首家选色、跳过、反转与罚摸两张。
-   - 两人局反转牌自动等同跳过牌，不支持叠加 +2 或 +4，最后一张允许出功能牌或万能牌。
-   - 无牌可出摸 1 张，摸到可出牌可当场打出或结束回合；摸牌堆耗尽自动保留顶牌重洗弃牌堆。
-   - 完整王牌 +4 质疑机制：支持合法出牌与偷跑，下家可查验出牌者手牌快照。质疑成功改由出牌者摸 4 张且下家继续出牌；质疑失败下家改摸 6 张并跳过。
-   - 喊 UNO 与抓漏罚摸 2 张：剩 2 张可预喊，剩 1 张可补喊，在下家行动前被其他玩家抓到罚摸 2 张。
-   - 支持快速单局与官方 500 分积分赛，数字牌按 0 至 9 计分，功能牌 20 分，万能牌 50 分。
+```text
+/
+├── index.html                  # 游戏中心主页（统一账号登录、形象设置、游戏大厅）
+├── hub.css                     # 游戏中心主页样式
+├── privacy.html                # 全站隐私权政策与服务说明
+├── manifest.webmanifest        # PWA 应用清单
+├── assets/icon.svg             # 站点图标
+├── js/
+│   ├── auth.js                 # 全站共享账号认证、双层持久化与多游戏战绩同步
+│   ├── games-catalog.js        # 游戏注册表（新增游戏登记入口）
+│   ├── hub.js                  # 游戏中心主页交互逻辑
+│   ├── net.js                  # 全站共享 MQTT over WebSocket 联机房间层（按 gameId 隔离）
+│   ├── mqtt-ws.js              # 零依赖 MQTT 3.1.1 WebSocket 客户端
+│   ├── sfx.js                  # 全站共享 WebAudio 音效与静音状态
+│   └── vendor/supabase.js      # Supabase 前端 SDK
+└── games/
+    ├── uno/                    # UNO 联机牌桌（/games/uno/）
+    │   ├── index.html
+    │   ├── styles.css
+    │   └── js/
+    │       ├── main.js
+    │       └── engine.js
+    ├── doudizhu/               # 经典斗地主（/games/doudizhu/）
+    │   ├── index.html
+    │   ├── styles.css
+    │   └── js/
+    │       ├── main.js
+    │       └── engine.js
+    └── imtheboss/              # 我是大老板（/games/imtheboss/）
+        ├── index.html
+        ├── styles.css
+        └── js/
+            ├── main.js
+            └── engine.js
+```
 
-2. 免后端跨网联机架构
-   - 自研零依赖 MQTT 3.1.1 over WebSocket 客户端，同时连接双云端 TLS 中继并自动对消息去重，在手机 4G 或 5G 对称 NAT 下依然稳定连通。
-   - 支持一键复制邀请链接直连房间，刷新页面或切后台返回自动重连同步牌桌。
-   - 同设备多标签页额外通过 BroadcastChannel 零延迟直连。
-   - 房主可随时添加或移除电脑玩家补位，也支持离线单人快速开局。
+## 平台能力
 
-3. 多方式账号登录与长效持久化
-   - 接入 Supabase Auth 与 Postgres 行级安全资料表，支持 GitHub 账号、Google 账号以及免备案邮箱密码与邮箱免密登录。
-   - 本地内置双层持久化存储，同时写入 localStorage 与分片第一方 Cookie，400 天滑动续期并在切回前台与恢复联网时自动刷新令牌，避免频繁登录。
-   - 登录后自动跨设备同步昵称、头像、人机节奏偏好及对局战绩，并绑定固定座位编号方便断线重连。
-   - 第三方 OAuth 统一回调地址：https://slrrukgeotpyexvlquxd.supabase.co/auth/v1/callback
+1. 一次登录全站共享
+   - 接入 Supabase Auth 与 Postgres 行级安全资料表，支持 GitHub、Google 以及免备案邮箱密码与邮箱免密登录。
+   - 本地内置双层持久化存储（localStorage 与 Path=/ 分片第一方 Cookie），400 天滑动续期，跨页面与跨标签页自动同步登录态与昵称头像。
+   - OAuth 回调地址统一收敛在站点根目录，第三方回调地址：https://slrrukgeotpyexvlquxd.supabase.co/auth/v1/callback
+
+2. 免后端跨网联机通道
+   - RoomChannel 支持按 gameId 自动隔离 MQTT 主题（aleadhaidhai/<gameId>/v1/room/<code>）与同设备 BroadcastChannel，手机 4G 或 5G 对称 NAT 下稳定直连。
+   - 兼容历史 UNO 邀请链接（/?room=XXXX 自动跳转至 /games/uno/?room=XXXX）。
+
+## 已上线游戏
+
+- UNO 联机牌桌（./games/uno/）：官方 108 张标准牌组与规则，2 至 6 人好友开房或单人机器人陪练，支持 +4 质疑查验手牌、喊 UNO 抓漏与 500 分积分赛。
+- 经典斗地主（./games/doudizhu/）：官方 54 张标准三人规则，支持叫分抢地主、14 种完整牌型、炸弹王炸与春天/反春翻倍、智能出牌提示、手机双行叠牌滑动连选、好友跨网建房与电脑自动补位。
+- 我是大老板（./games/imtheboss/）：Sid Sackson 经典商战谈判桌游，16 格商业版图、15 张景气成交卡（第 10 笔起掷骰判定终局）与 98 张官方影响力行动卡，支持 3 至 6 人好友跨网联机分红、猎头招募、旅行卡踢人、拍卡篡位、停止卡反制与 5 秒落槌倒计时。
+
+## 如何接入新游戏
+
+1. 在 games/<game-id>/ 目录下创建独立页面 index.html，引入 ../../js/vendor/supabase.js 与 ../../js/auth.js（联机游戏可复用 ../../js/net.js 并传入 gameId）。
+2. 在 js/games-catalog.js 的 GAMES_CATALOG 数组中添加一条配置，主页将自动展示新游戏卡片并统计该游戏战绩。
 
 ## 本地预览
 
@@ -33,4 +70,4 @@
 python3 -m http.server 8080
 ```
 
-打开 http://127.0.0.1:8080 即可游玩。
+打开 http://127.0.0.1:8080 即可进入游戏中心。

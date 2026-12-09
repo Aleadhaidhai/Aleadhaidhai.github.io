@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <title>我是大老板 - 牌桌游戏中心</title>
+  <meta
+    name="description"
+    content="Sid Sackson 经典商战谈判桌游《我是大老板》(I'm the Boss!) 在线联机版，16 格商业版图、15 张景气成交卡、98 张影响力行动卡，支持 3 至 6 人好友跨网开房与智能大亨陪练。"
+  />
+  <meta name="theme-color" content="#102821" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icon.svg" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <!-- Toast Stack -->
+    <div id="toastLayer" class="toast-layer" aria-live="polite"></div>
+
+    <!-- SCREEN 1: ENTRY -->
+    <section id="homeScreen" class="screen screen-home active" aria-label="我是大老板大厅">
+      <div class="home-inner">
+        <nav class="boss-hub-bar" aria-label="游戏导航">
+          <a href="../../" id="backToHubLink" class="hud-btn back-hub-btn">返回游戏中心</a>
+          <span class="hub-sync-pill">全站通行证已接入</span>
+        </nav>
+
+        <header class="home-hero">
+          <div class="hero-boss-fan" aria-hidden="true">
+            <div class="hero-bcard hb-clan hb1">
+              <span class="hbc-top">C氏</span>
+              <span class="hbc-glyph">🏛️</span>
+              <span class="hbc-foot">家族卡</span>
+            </div>
+            <div class="hero-bcard hb-travel hb2">
+              <span class="hbc-top">旅行</span>
+              <span class="hbc-glyph">✈️</span>
+              <span class="hbc-foot">送去度假</span>
+            </div>
+            <div class="hero-bcard hb-boss hb3">
+              <span class="hbc-crown">👔 BOSS</span>
+              <span class="hbc-top">I'M THE</span>
+              <span class="hbc-title">我是<br/>大老板</span>
+              <span class="hbc-foot">夺权卡</span>
+            </div>
+            <div class="hero-bcard hb-stop hb4">
+              <span class="hbc-top">STOP</span>
+              <span class="hbc-glyph">✋</span>
+              <span class="hbc-foot">停止反制</span>
+            </div>
+            <div class="hero-bcard hb-deal hb5">
+              <span class="hbc-top">$5M</span>
+              <span class="hbc-glyph">💰</span>
+              <span class="hbc-foot">500万/股</span>
+            </div>
+          </div>
+
+          <h1 class="home-title">我是大老板</h1>
+          <p class="home-subtitle">16 格商业版图与 98 张官方行动卡，3 至 6 人联机分红谈判、挖角与拍卡篡位</p>
+        </header>
+
+        <main class="paper-card home-sheet">
+          <!-- Shared Game Center Player Pass -->
+          <div id="bossPassCard" class="account-card boss-pass-card" aria-label="全站共享账号状态">
+            <div class="boss-pass-main">
+              <span id="bossPassAvatar" class="boss-pass-avatar" aria-hidden="true">🦁</span>
+              <div class="account-info">
+                <div class="account-title-line">
+                  <strong id="bossPassName" class="boss-pass-name">玩家</strong>
+                  <span id="bossPassBadge" class="account-badge guest">游客模式</span>
+                </div>
+                <p id="bossPassSub" class="account-hint">去主页登录或改形象，全站通用</p>
+              </div>
+              <a id="bossPassActionLink" href="../../?login=1&from=imtheboss" class="btn btn-ink-outline btn-sm account-cta">
+                去主页登录
+              </a>
+            </div>
+            <div id="bossPassStats" class="account-stats-strip hidden">
+              <span class="account-stat-chip">对局 <strong id="statRoundsText">0</strong></span>
+              <span class="account-stat-chip">胜局 <strong id="statWinsText">0</strong></span>
+              <span class="account-stat-chip">资产分 <strong id="statPointsText">0</strong></span>
+            </div>
+          </div>
+
+          <div class="mode-row">
+            <span class="field-label">单人人数</span>
+            <div class="mode-toggle" id="soloSeatToggle" role="radiogroup" aria-label="选择单人开局人数">
+              <button type="button" class="mode-btn" data-seats="3">3 人</button>
+              <button type="button" class="mode-btn active" data-seats="4">4 人</button>
+              <button type="button" class="mode-btn" data-seats="5">5 人</button>
+              <button type="button" class="mode-btn" data-seats="6">6 人</button>
+            </div>
+          </div>
+
+          <div class="home-actions">
+            <button id="createRoomBtn" type="button" class="btn btn-crimson btn-lg btn-block">
+              创建商战房间
+            </button>
+
+            <div class="join-group">
+              <input
+                id="roomCodeInput"
+                class="code-input"
+                type="text"
+                maxlength="6"
+                inputmode="text"
+                autocapitalize="characters"
+                placeholder="输入房号"
+                aria-label="房间号"
+              />
+              <button id="joinRoomBtn" type="button" class="btn btn-navy btn-lg">
+                加入房间
+              </button>
+            </div>
+
+            <button id="soloPlayBtn" type="button" class="btn btn-brass btn-lg btn-block">
+              单人快速开局
+            </button>
+          </div>
+
+          <div class="home-utility">
+            <button id="openRulesHomeBtn" type="button" class="link-btn">规则说明</button>
+            <button id="openNetHomeBtn" type="button" class="link-btn">联机通道设置</button>
+            <button id="muteHomeBtn" type="button" class="link-btn">音效已开</button>
+            <a href="../../privacy.html" class="link-btn">隐私政策</a>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: 3-6 PLAYER WAITING LOBBY -->
+    <section id="lobbyScreen" class="screen screen-lobby" aria-label="我是大老板等待大厅">
+      <div class="lobby-inner">
+        <header class="lobby-topbar">
+          <button id="leaveLobbyBtn" type="button" class="hud-btn">离开房间</button>
+          <div id="lobbyNetBadge" class="net-pill connecting">
+            <span class="net-dot"></span>
+            <span id="lobbyNetText">正在连接云端</span>
+          </div>
+          <button id="lobbyRulesBtn" type="button" class="hud-btn">规则</button>
+        </header>
+
+        <section class="paper-card room-ticket">
+          <span class="ticket-label">商战谈判房间号</span>
+          <div id="lobbyRoomCode" class="ticket-code">----</div>
+          <div class="ticket-actions">
+            <button id="copyInviteBtn" type="button" class="btn btn-navy">复制邀请链接</button>
+            <button id="copyCodeBtn" type="button" class="btn btn-ink-outline">复制房号</button>
+          </div>
+          <p class="ticket-hint">支持 3 至 6 人开局，好友可随时加入，空位可添加电脑大亨补齐</p>
+        </section>
+
+        <section class="paper-card seats-panel">
+          <div class="seats-head">
+            <h2>董事会席位 <span id="seatCountText" class="seat-count">1 / 6</span></h2>
+            <span class="seats-rule-note">3人各2财团 · 4-6人各1财团</span>
+          </div>
+
+          <div id="seatGrid" class="seat-grid" aria-live="polite"></div>
+
+          <div id="hostLobbyControls" class="host-controls">
+            <div class="bot-btn-pair">
+              <button id="addBotBtn" type="button" class="btn btn-ink-outline btn-sm">
+                添加电脑大亨
+              </button>
+              <button id="removeBotBtn" type="button" class="btn btn-ink-outline btn-sm">
+                移除电脑
+              </button>
+            </div>
+            <button id="startMatchBtn" type="button" class="btn btn-crimson btn-lg btn-block">
+              开始商战（需至少 3 人）
+            </button>
+          </div>
+
+          <p id="guestLobbyNotice" class="guest-notice hidden">
+            已入座董事会，等待房主配置席位并宣布开盘…
+          </p>
+        </section>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: EXECUTIVE BOARDROOM TABLE -->
+    <section id="tableScreen" class="screen screen-table" aria-label="我是大老板牌桌">
+      <!-- Top HUD -->
+      <header class="table-topbar">
+        <div class="topbar-left">
+          <button id="exitTableBtn" type="button" class="hud-btn">退出</button>
+          <button id="tableRoomBtn" type="button" class="hud-btn room-chip" title="点击复制邀请链接">
+            <span id="tableNetDot" class="mini-dot"></span>
+            <span id="tableRoomLabel">单人局</span>
+          </button>
+        </div>
+
+        <div class="topbar-center">
+          <span id="hudDealBadge" class="hud-deal-pill">第 1/15 笔 · 200万/股</span>
+          <span id="hudEndRollBadge" class="hud-roll-pill">第10笔起掷骰终局</span>
+        </div>
+
+        <div class="topbar-right">
+          <button id="botSpeedBtn" type="button" class="hud-btn hud-btn-compact">节奏:标准</button>
+          <button id="tableSoundBtn" type="button" class="hud-btn hud-btn-compact">音效</button>
+          <button id="tableRulesBtn" type="button" class="hud-btn hud-btn-compact">规则</button>
+        </div>
+      </header>
+
+      <!-- 3-6 Tycoon Roster Strip -->
+      <div id="tycoonStrip" class="tycoon-strip" aria-label="玩家席位与资产"></div>
+
+      <!-- Mobile Pane Switcher (< 980px) -->
+      <div id="mobileViewSwitch" class="mobile-view-switch" role="tablist" aria-label="切换桌面视图">
+        <button type="button" class="mview-btn active" data-pane="board" role="tab" aria-selected="true">
+          16格商业版图
+        </button>
+        <button type="button" class="mview-btn" data-pane="desk" role="tab" aria-selected="false">
+          商业谈判桌
+        </button>
+      </div>
+
+      <!-- Main 2-Column Arena -->
+      <main id="tableArena" class="table-arena" data-mobile-pane="board">
+        <!-- Dramatic Center Slam Banner -->
+        <div id="impactBanner" class="impact-banner hidden" aria-live="assertive">
+          <div id="impactBannerHead" class="impact-head">我是大老板！</div>
+          <div id="impactBannerSub" class="impact-sub"></div>
+        </div>
+
+        <!-- Left Pane: 5x5 Perimeter Board (16 spaces) + 3x3 Center Court -->
+        <section id="boardPane" class="board-pane" aria-label="16 格商业版图">
+          <div id="boardGrid" class="board-grid">
+            <div class="board-center">
+              <div class="center-tile-card">
+                <span class="center-kicker">景气成交卡</span>
+                <strong id="centerDealNumber" class="center-deal-num">#1 / 15</strong>
+                <div id="centerSharePrice" class="center-share-price">每股 200万</div>
+                <div id="centerEndRoll" class="center-end-roll">前 9 笔安全</div>
+              </div>
+
+              <div class="center-mid-row">
+                <div id="centerDieBox" class="center-die-box" title="最近一次掷骰点数">
+                  <span class="die-icon">🎲</span>
+                  <span class="die-val">-</span>
+                </div>
+                <div id="centerDeckMeta" class="center-deck-meta">
+                  <span>牌堆 78</span>
+                  <span>弃牌 0</span>
+                </div>
+              </div>
+
+              <div id="centerSideboard" class="center-sideboard"></div>
+              <p id="centerTurnHint" class="center-turn-hint">等待行动…</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Pane: Live Executive Negotiation & Action Desk -->
+        <section id="deskPane" class="desk-pane" aria-label="商业谈判协议台">
+          <div class="paper-card desk-card">
+            <div id="statusBanner" class="desk-status-banner" aria-live="polite">
+              准备开盘…
+            </div>
+
+            <!-- Interrupt slot for pending_stop / closing_countdown / endgame_roll / discard_excess -->
+            <div id="interruptSlot" class="interrupt-slot hidden"></div>
+
+            <!-- Primary Desk Body (Turn choice or Negotiation split contract) -->
+            <div id="deskBody" class="desk-body"></div>
+
+            <!-- Contextual Card Target Picker Drawer -->
+            <div id="cardTargetDrawer" class="card-target-drawer hidden"></div>
+
+            <!-- Compact Business Log -->
+            <details id="deskLogDetails" class="desk-log-details">
+              <summary class="desk-log-summary">商战实况记录</summary>
+              <ul id="recentLogList" class="recent-log-list"></ul>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <!-- Bottom Dock: Self Status + Influence Card Hand -->
+      <footer id="playerDock" class="player-dock">
+        <div id="selfBar" class="self-bar">
+          <div class="self-identity">
+            <span id="selfAvatar" class="self-avatar" aria-hidden="true">🦁</span>
+            <strong id="selfName" class="self-name">我</strong>
+            <span id="selfBossBadge" class="self-boss-badge hidden">👔 大老板</span>
+          </div>
+
+          <div id="selfClansRow" class="self-clans-row" aria-label="我持有的财团总裁牌"></div>
+
+          <div class="self-metrics">
+            <span id="selfCashText" class="self-cash-pill">💰 0万</span>
+            <span id="selfHandCount" class="self-count-pill">5 / 12 张</span>
+            <button id="tableEmojiToggleBtn" type="button" class="hud-btn hud-btn-compact" aria-expanded="false">
+              喊话
+            </button>
+          </div>
+        </div>
+
+        <div id="tableEmojiBar" class="table-emoji-bar hidden" aria-label="快捷谈判喊话">
+          <button type="button" class="bark-btn" data-bark="加 100 万我就签！">加100万就签</button>
+          <button type="button" class="bark-btn" data-bark="选我入局，好商量！">选我入局</button>
+          <button type="button" class="bark-btn" data-bark="别逼我拍卡掀桌！">小心我掀桌</button>
+          <button type="button" class="bark-btn" data-bark="合作共赢，快落槌！">合作共赢</button>
+          <button type="button" class="bark-btn" data-bark="手握停止卡，谁敢乱动？">我有停止卡</button>
+          <button type="button" class="bark-btn" data-bark="哈哈哈，这波稳赚！">这波稳赚</button>
+        </div>
+
+        <div id="handActionHint" class="hand-action-hint">
+          点选手牌查看打出方式，猎头招募需 3 张一组
+        </div>
+
+        <div id="handContainer" class="hand-container" aria-label="我的影响力手牌"></div>
+      </footer>
+    </section>
+
+    <!-- RESULT MODAL -->
+    <div id="resultModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+      <div class="paper-card modal-sheet result-sheet">
+        <h2 id="resultTitle" class="result-title">商战收官</h2>
+        <p id="resultSubtitle" class="result-subtitle"></p>
+        <div id="resultMetaRow" class="result-meta-row"></div>
+        <ol id="resultList" class="result-list"></ol>
+        <div id="resultActions" class="result-actions">
+          <button id="nextMatchBtn" type="button" class="btn btn-crimson btn-lg">再来一局</button>
+          <button id="backLobbyResultBtn" type="button" class="btn btn-ink-outline btn-lg">返回大厅</button>
+        </div>
+        <p id="guestResultWait" class="guest-notice hidden">等待房主开启下一局…</p>
+      </div>
+    </div>
+
+    <!-- RULES MODAL -->
+    <div id="rulesModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="rulesHeading">
+      <div class="paper-card modal-sheet rules-sheet">
+        <div class="modal-head">
+          <h2 id="rulesHeading">《我是大老板》官方规则速查</h2>
+          <button id="closeRulesBtn" type="button" class="btn btn-ink-outline btn-sm">关闭</button>
+        </div>
+        <div class="rules-body">
+          <section class="rule-block">
+            <h3>游戏目标与开局配置</h3>
+            <p>通过拉拢合伙人、谈判分红、猎头挖角与拍卡篡位积累最多现金。终局时现金最高者获胜。</p>
+            <ul>
+              <li>3 人局：每人 2 张财团总裁牌，无待招揽区。</li>
+              <li>4 人局：每人 1 张财团总裁牌，2 张放在中央待招揽区。</li>
+              <li>5 人局：每人 1 张财团总裁牌，1 张放在中央待招揽区。</li>
+              <li>6 人局：每人 1 张财团总裁牌，无待招揽区。</li>
+              <li>起始每人发 5 张影响力卡，手牌上限 12 张。持有字母顺序最靠前财团牌的玩家先手。</li>
+            </ul>
+          </section>
+
+          <section class="rule-block">
+            <h3>回合流程</h3>
+            <ul>
+              <li><strong>不移动直接开谈</strong>：若金钱指示物当前所在格子尚未成交，你可以直接担任大老板发起谈判。</li>
+              <li><strong>掷骰移动</strong>：掷 1 颗骰子顺时针跳过已成交格子前进。落地后可选择发起该格谈判，或者摸 3 张影响力卡并结束回合（若超出 12 张需立刻弃至 12 张）。</li>
+            </ul>
+          </section>
+
+          <section class="rule-block">
+            <h3>分红计算与 5 秒落槌</h3>
+            <p>单笔总分红 = 格子股数 × 当前景气卡每股面额（#1-3 为 200万/股，#4-7 为 300万/股，#8-11 为 400万/股，#12-15 为 500万/股）。</p>
+            <ul>
+              <li><strong>实心徽章</strong>为必选财团，<strong>虚线徽章</strong>为可选池。大老板需凑齐所有必选财团并达到指定总财团数。</li>
+              <li>所有被选入名单的合伙人点击同意后，大老板可拍板进入 5 秒落槌倒计时。倒计时内场外玩家仍可拍卡捣乱或篡位。</li>
+              <li>若谈判破裂宣布流局，未成交的桌面家族卡退回手牌，回合直接结束（不摸 3 张牌）。</li>
+            </ul>
+          </section>
+
+          <section class="rule-block">
+            <h3>98 张影响力行动卡</h3>
+            <ul>
+              <li><strong>家族卡（24 张，6 家族各 4 张）</strong>：谈判中打出作为该家族临时代表入局。成交入选后弃置，未入选或流局退回手牌。</li>
+              <li><strong>旅行卡（21 张，6 家族各 3 张 + 3 通用）</strong>：将指定总裁送去本轮度假，或直接打掉桌面家族卡（双方弃置）。</li>
+              <li><strong>猎头招募卡（33 张）</strong>：必须 3 张一组打出，永久签下 1 张总裁牌。待招揽区有牌时必须优先招募无主财团。</li>
+              <li><strong>我是大老板卡（10 张）</strong>：随时拍桌抢走当前交易的大老板主持权并重新分配分红。</li>
+              <li><strong>停止卡（10 张）</strong>：在反制窗口内立即取消他人刚打出的旅行卡、招募卡或我是大老板卡。停止卡不可取消停止卡。</li>
+            </ul>
+          </section>
+
+          <section class="rule-block">
+            <h3>第 10 至 15 笔终局骰子</h3>
+            <p>前 9 笔成交安全继续。第 10 笔起每成交一笔由大老板掷骰：第 10 笔掷出 1、第 11 笔 1-2、第 12 笔 1-3、第 13 笔 1-4、第 14 笔 1-5 即立刻终局；第 15 笔成交后直接终局。</p>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- NETWORK SETTINGS MODAL -->
+    <div id="netModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="netHeading">
+      <div class="paper-card modal-sheet net-sheet">
+        <div class="modal-head">
+          <h2 id="netHeading">联机通道设置</h2>
+          <button id="closeNetBtn" type="button" class="btn btn-ink-outline btn-sm">关闭</button>
+        </div>
+        <p class="net-desc">默认使用全站共享的双公网 MQTT WebSocket 中继节点，无需部署后端。如需自建中继，可在此填写 wss:// 地址。</p>
+        <input
+          id="customBrokerInput"
+          class="broker-input"
+          type="url"
+          placeholder="wss://your-broker.example:8084/mqtt"
+          aria-label="自定义中继地址"
+        />
+        <div class="net-actions">
+          <button id="clearBrokerBtn" type="button" class="btn btn-ink-outline">恢复默认</button>
+          <button id="saveBrokerBtn" type="button" class="btn btn-navy">保存设置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/vendor/supabase.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
