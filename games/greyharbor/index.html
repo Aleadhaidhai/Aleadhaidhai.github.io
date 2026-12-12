@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d151d" />
+    <title>灰港往事 · Grey Harbor</title>
+    <link rel="icon" href="./assets/mark.svg" />
+    <link rel="preload" href="./assets/harbor.webp" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="../../js/vendor/supabase.js"></script>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <div id="game">
+      <header id="hud"></header>
+      <nav id="rail" aria-label="游戏菜单"></nav>
+      <main id="map" aria-label="灰港地图">
+        <div id="world"></div>
+        <div id="layers"></div>
+        <div class="compass" aria-hidden="true">
+          <b>N</b>
+          <svg viewBox="0 0 72 72" fill="none" stroke="currentColor">
+            <circle cx="36" cy="36" r="24" />
+            <circle cx="36" cy="36" r="27" stroke-dasharray="1 5" />
+            <path d="M15 15l42 42m0-42L15 57M3 36l33-5 33 5-33 5Z" />
+            <path fill="#111b25" d="M36 3 29 36l7 31 7-31Z" />
+            <path fill="currentColor" d="M36 3 29 36l7 5ZM36 41l7-5-7 31Z" />
+          </svg>
+        </div>
+        <div id="zoom"></div>
+        <div id="key"></div>
+      </main>
+      <aside id="intel" aria-label="街区情报和每周剧情"></aside>
+      <footer id="news"></footer>
+    </div>
+    <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>开启 JavaScript 即可进入灰港。</noscript>
+  </body>
+</html>

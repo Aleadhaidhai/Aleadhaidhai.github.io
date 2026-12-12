@@ -73,6 +73,19 @@ export const GAMES_CATALOG = [
     tags: ['同时暗选', '五种猫咪技能', '好友房与人机'],
     artwork: 'catfeast',
   },
+  {
+    id: 'greyharbor',
+    title: '灰港往事',
+    subtitle: '从西区一个街角起家，在帮派、警局与市政厅之间，写下你的七季港城故事。',
+    status: 'live',
+    path: './games/greyharbor/',
+    supportsRoomJoin: false,
+    playersLabel: '单人',
+    durationLabel: '七季 · 可存档',
+    categories: ['solo'],
+    tags: ['回合经营', '分支剧情', '多重结局'],
+    artwork: 'greyharbor',
+  },
 ];
 
 export function getGameById(id) {
