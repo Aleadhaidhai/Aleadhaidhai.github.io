@@ -1,0 +1,22 @@
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="sky" cx=".36" cy=".48" r=".72"><stop stop-color="#422f96"/><stop offset=".54" stop-color="#191748"/><stop offset="1" stop-color="#090b22"/></radialGradient>
+<linearGradient id="pink" x2=".35" y2=".8"><stop stop-color="#ff94ad"/><stop offset=".17" stop-color="#e144b3"/><stop offset=".57" stop-color="#62299c"/><stop offset="1" stop-color="#1b1855"/></linearGradient>
+<linearGradient id="blue" x2=".65" y2="1"><stop stop-color="#81e8ff"/><stop offset=".18" stop-color="#426bea"/><stop offset=".77" stop-color="#35216d"/><stop offset="1" stop-color="#211448"/></linearGradient>
+<linearGradient id="streak"><stop stop-color="#2d8cff"/><stop offset=".66" stop-color="#7e47eb"/><stop offset="1" stop-color="#ff5ac8"/></linearGradient>
+<pattern id="stars" width="283" height="256" patternUnits="userSpaceOnUse"><path d="M18 1h.2M228 36h.3M136 162h.3M140 103h.3M254 218h.2M206 146h.1M47 106h.2M70 125h.1M104 212h.2M89 52h.1" stroke="#d8eeff" stroke-width="2.2" stroke-linecap="round"/><path d="M164 52l1 6 6 1-6 1-1 6-1-6-6-1 6-1Z" fill="#c6bcff"/></pattern>
+</defs>
+<path d="M0 0H1600V900H0Z" fill="url(#sky)"/>
+<path d="M0 0H1600V900H0Z" fill="url(#stars)" opacity=".58"/>
+<g stroke="url(#streak)" transform="rotate(-20 800 450)">
+<ellipse cx="800" cy="450" rx="1134" ry="206" stroke-width="34" opacity=".15"/><ellipse cx="800" cy="450" rx="1134" ry="214" stroke-width="2" opacity=".38"/>
+<ellipse cx="800" cy="450" rx="1134" ry="272" opacity=".45"/><ellipse cx="800" cy="450" rx="1084" ry="240" opacity=".35"/>
+<path d="M-40 560H365M687 260H1840" stroke-width="4" opacity=".5"/>
+</g>
+<circle cx="106" cy="213" r="44" fill="url(#blue)"/><path d="M72 184A67 12 -22 1 0 151 213" stroke="#75d3ff" stroke-width="4" transform="rotate(-5 106 213)"/>
+<circle cx="1578" cy="742" r="183" fill="url(#pink)"/><circle cx="1420" cy="460" r="19" fill="url(#blue)"/>
+<path d="M0 783L264 652L90 781L0 843Z" fill="url(#blue)" opacity=".48"/>
+<path d="M1180 82L1250 48M1241 62L1414-21M-20 488L208 378M8 459L143 395M836 312L948 257M32 822L476 605" stroke="url(#streak)" stroke-width="4" stroke-linecap="round"/>
+<path d="M131 897Q1267 761 1620 267" stroke="url(#streak)" stroke-width="16" opacity=".24"/>
+<path d="M60 900Q1267 759 1620 262" stroke="url(#streak)" stroke-width="1.8" opacity=".81"/>
+</svg>

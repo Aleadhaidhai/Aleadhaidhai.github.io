@@ -1,98 +1,17 @@
-export const COLORS = ['red', 'yellow', 'green', 'blue'];
+import {
+  COLOR_LABELS, TARGET_SCORE, HAND_SIZE, MAX_PLAYERS, MIN_PLAYERS, isValidColor,
+  calculateHandPoints, cardLabel, createClassicDeck, shuffle, nextPlayerIndex,
+  getTopDiscard, drawFromPile, hasMatchingColor, isCardMatch, canPlayCard,
+} from './cards.js';
 
-export const COLOR_LABELS = {
-  red: '红色',
-  yellow: '黄色',
-  green: '绿色',
-  blue: '蓝色',
-  wild: '万能',
-};
-
-export const TARGET_SCORE = 500;
-export const HAND_SIZE = 7;
-export const MAX_PLAYERS = 6;
-export const MIN_PLAYERS = 2;
-
-export function isValidColor(color) {
-  return COLORS.includes(color);
-}
-
-export function cardPoints(card) {
-  if (!card) return 0;
-  if (card.type === 'number') return card.value;
-  if (card.type === 'skip' || card.type === 'reverse' || card.type === 'draw2') return 20;
-  if (card.type === 'wild' || card.type === 'wild4') return 50;
-  return 0;
-}
-
-export function calculateHandPoints(hand) {
-  return (hand || []).reduce((sum, card) => sum + cardPoints(card), 0);
-}
-
-export function cardLabel(card) {
-  if (!card) return '';
-  if (card.type === 'wild') return '变色牌';
-  if (card.type === 'wild4') return '王牌 +4';
-  const colorName = COLOR_LABELS[card.color] || '';
-  if (card.type === 'number') return `${colorName} ${card.value}`;
-  if (card.type === 'skip') return `${colorName} 跳过`;
-  if (card.type === 'reverse') return `${colorName} 反转`;
-  if (card.type === 'draw2') return `${colorName} +2`;
-  return colorName;
-}
-
-export function createClassicDeck() {
-  const deck = [];
-  let seq = 1;
-  const push = (color, type, value = null) => {
-    const id = `c_${seq++}_${color}_${type}${value !== null ? '_' + value : ''}`;
-    deck.push({ id, color, type, value, points: cardPoints({ type, value }) });
-  };
-
-  for (const color of COLORS) {
-    // One 0 card per color (4 total)
-    push(color, 'number', 0);
-    // Two of each 1..9 per color (72 total -> 76 number cards)
-    for (let num = 1; num <= 9; num++) {
-      push(color, 'number', num);
-      push(color, 'number', num);
-    }
-    // Two of each action card per color (24 total)
-    for (let copy = 0; copy < 2; copy++) {
-      push(color, 'skip');
-      push(color, 'reverse');
-      push(color, 'draw2');
-    }
-  }
-
-  // Four Wild and four Wild Draw Four cards (8 total -> 108 total)
-  for (let i = 0; i < 4; i++) {
-    push('wild', 'wild');
-    push('wild', 'wild4');
-  }
-
-  return deck;
-}
-
-export function shuffle(list, rng = Math.random) {
-  const arr = [...list];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    const tmp = arr[i];
-    arr[i] = arr[j];
-    arr[j] = tmp;
-  }
-  return arr;
-}
-
-export function nextPlayerIndex(fromIndex, direction, count, steps = 1) {
-  const offset = (direction * steps) % count;
-  return (fromIndex + offset + count) % count;
-}
+export * from './cards.js';
+export * from './ai.js';
 
 export function createMatchState({ roomCode, hostId, mode = 'points500', players = [] }) {
   return {
     roomCode,
+    // Distinguish independent solo matches even when they end on the same move.
+    matchKey: globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random()}`,
     hostId,
     mode: mode === 'single' ? 'single' : 'points500',
     targetScore: TARGET_SCORE,
@@ -149,30 +68,6 @@ function recordEvent(state, kind, text, extra = {}) {
   state.statusText = text;
   state.seq += 1;
 }
-
-export function getTopDiscard(state) {
-  if (!state.discardPile || state.discardPile.length === 0) return null;
-  return state.discardPile[state.discardPile.length - 1];
-}
-
-export function drawFromPile(state, count, rng = Math.random) {
-  const drawn = [];
-  for (let i = 0; i < count; i++) {
-    if (state.drawPile.length === 0) {
-      if (state.discardPile.length <= 1) {
-        break;
-      }
-      const top = state.discardPile[state.discardPile.length - 1];
-      const recycled = state.discardPile.slice(0, -1);
-      state.discardPile = [top];
-      state.drawPile = shuffle(recycled, rng);
-    }
-    const card = state.drawPile.pop();
-    if (card) drawn.push(card);
-  }
-  return drawn;
-}
-
 function giveCards(state, player, count, rng = Math.random) {
   const drawn = drawFromPile(state, count, rng);
   if (drawn.length > 0) {
@@ -182,46 +77,6 @@ function giveCards(state, player, count, rng = Math.random) {
   }
   return drawn;
 }
-
-export function hasMatchingColor(hand, currentColor, excludeCardId = null) {
-  if (!isValidColor(currentColor)) return false;
-  return (hand || []).some((c) => c.id !== excludeCardId && c.color === currentColor);
-}
-
-export function isCardMatch(card, topCard, currentColor) {
-  if (!card) return false;
-  if (card.color === 'wild') return true;
-  if (isValidColor(currentColor) && card.color === currentColor) return true;
-  if (!topCard) return false;
-  if (card.type === 'number' && topCard.type === 'number' && card.value === topCard.value) {
-    return true;
-  }
-  if (
-    card.type === topCard.type &&
-    (card.type === 'skip' || card.type === 'reverse' || card.type === 'draw2')
-  ) {
-    return true;
-  }
-  return false;
-}
-
-export function canPlayCard(state, playerIndex, card) {
-  if (!state || !card) return false;
-  if (playerIndex !== state.currentPlayerIndex) return false;
-  if (state.phase === 'DRAWN_DECISION') {
-    if (card.id !== state.drawnCardId) return false;
-    return isCardMatch(card, getTopDiscard(state), state.currentColor);
-  }
-  if (state.phase !== 'PLAYING') return false;
-  return isCardMatch(card, getTopDiscard(state), state.currentColor);
-}
-
-export function getPlayableCards(state, playerIndex) {
-  const player = state.players[playerIndex];
-  if (!player) return [];
-  return player.hand.filter((card) => canPlayCard(state, playerIndex, card));
-}
-
 export function startRound(state, rng = Math.random, options = {}) {
   if (state.players.length < MIN_PLAYERS) {
     return { ok: false, error: '至少需要 2 名玩家才能开始发牌' };
@@ -913,112 +768,11 @@ export function catchUno(state, catcherId, rng = Math.random) {
   );
   return { ok: true, state, event: state.lastEvent };
 }
-
-export function pickDominantColor(hand, rng = Math.random) {
-  const counts = { red: 0, yellow: 0, green: 0, blue: 0 };
-  for (const card of hand || []) {
-    if (counts[card.color] !== undefined) counts[card.color] += 1;
-  }
-  let best = COLORS[0];
-  let max = -1;
-  const ties = [];
-  for (const c of COLORS) {
-    if (counts[c] > max) {
-      max = counts[c];
-      best = c;
-      ties.length = 0;
-      ties.push(c);
-    } else if (counts[c] === max) {
-      ties.push(c);
-    }
-  }
-  if (ties.length > 1) {
-    return ties[Math.floor(rng() * ties.length)];
-  }
-  return best;
-}
-
-export function computeBotMove(state, botId, rng = Math.random) {
-  const pIdx = state.players.findIndex((p) => p.id === botId);
-  if (pIdx === -1 || pIdx !== state.currentPlayerIndex) return null;
-  const bot = state.players[pIdx];
-
-  if (state.phase === 'OPENING_WILD_COLOR') {
-    return { kind: 'CHOOSE_OPENING_COLOR', color: pickDominantColor(bot.hand, rng) };
-  }
-
-  if (state.phase === 'WILD4_CHALLENGE' && state.pendingWild4?.victimId === botId) {
-    const source = state.players[state.pendingWild4.sourceIndex];
-    const sourceCards = source ? source.hand.length : 0;
-    // More likely to suspect a bluff when opponent still holds many cards
-    const challengeProb = sourceCards >= 5 ? 0.45 : sourceCards >= 3 ? 0.3 : 0.18;
-    return { kind: 'WILD4_DECISION', challenge: rng() < challengeProb };
-  }
-
-  if (state.phase === 'DRAWN_DECISION') {
-    const drawn = bot.hand.find((c) => c.id === state.drawnCardId);
-    if (drawn && canPlayCard(state, pIdx, drawn)) {
-      const remaining = bot.hand.filter((c) => c.id !== drawn.id);
-      const color = drawn.color === 'wild' ? pickDominantColor(remaining, rng) : null;
-      const preCall = bot.hand.length === 2 && rng() < 0.82;
-      return { kind: 'PLAY_CARD', cardId: drawn.id, chosenColor: color, preCalledUno: preCall };
-    }
-    return { kind: 'PASS_DRAWN' };
-  }
-
-  if (state.phase === 'PLAYING') {
-    const playable = getPlayableCards(state, pIdx);
-    if (playable.length === 0) {
-      return { kind: 'DRAW_CARD' };
-    }
-
-    const nextIdx = nextPlayerIndex(pIdx, state.direction, state.players.length, 1);
-    const nextLow = state.players[nextIdx] && state.players[nextIdx].hand.length <= 2;
-    const hasColor = hasMatchingColor(bot.hand, state.currentColor);
-
-    const nonWilds = playable.filter((c) => c.color !== 'wild');
-    const wilds = playable.filter((c) => c.type === 'wild');
-    const wild4s = playable.filter((c) => c.type === 'wild4');
-
-    let chosen = null;
-
-    if (nonWilds.length > 0) {
-      const sorted = [...nonWilds].sort((a, b) => {
-        const score = (c) => {
-          if (nextLow && (c.type === 'draw2' || c.type === 'skip' || c.type === 'reverse')) {
-            return 100 + c.points;
-          }
-          if (c.type === 'draw2' || c.type === 'skip' || c.type === 'reverse') return 40 + c.points;
-          return c.points;
-        };
-        return score(b) - score(a);
-      });
-      chosen = sorted[0];
-      // Occasional strategic bluff if next player is about to win
-      if (nextLow && wild4s.length > 0 && rng() < 0.16) {
-        chosen = wild4s[0];
-      }
-    } else if (wild4s.length > 0 && (!hasColor || rng() < 0.15)) {
-      chosen = wild4s[0];
-    } else if (wilds.length > 0) {
-      chosen = wilds[0];
-    } else {
-      chosen = playable[0];
-    }
-
-    const remaining = bot.hand.filter((c) => c.id !== chosen.id);
-    const chosenColor = chosen.color === 'wild' ? pickDominantColor(remaining, rng) : null;
-    const preCalledUno = bot.hand.length === 2 && rng() < 0.82;
-    return { kind: 'PLAY_CARD', cardId: chosen.id, chosenColor, preCalledUno };
-  }
-
-  return null;
-}
-
-export function sanitizeStateForBroadcast(state) {
+export function sanitizeStateForBroadcast(state, viewerId = null) {
   const discardTop = state.discardPile.slice(-4);
   return {
     roomCode: state.roomCode,
+    matchKey: state.matchKey,
     hostId: state.hostId,
     mode: state.mode,
     targetScore: state.targetScore,
@@ -1032,7 +786,7 @@ export function sanitizeStateForBroadcast(state) {
     drawPileCount: state.drawPile.length,
     discardTop,
     discardCount: state.discardPile.length,
-    drawnCardId: state.drawnCardId,
+    drawnCardId: state.players[state.currentPlayerIndex]?.id === viewerId ? state.drawnCardId : null,
     unoVulnerablePlayerId: state.unoVulnerablePlayerId,
     pendingWild4: state.pendingWild4
       ? {
@@ -1046,8 +800,15 @@ export function sanitizeStateForBroadcast(state) {
           chosenColor: state.pendingWild4.chosenColor,
         }
       : null,
-    lastChallengeResult: state.lastChallengeResult,
-    roundSummary: state.roundSummary,
+    lastChallengeResult: state.lastChallengeResult && {
+      ...state.lastChallengeResult,
+      snapshotHand: state.lastChallengeResult.victimId === viewerId ? state.lastChallengeResult.snapshotHand : [],
+    },
+    roundSummary: state.roundSummary && {
+      ...state.roundSummary,
+      breakdown: state.roundSummary.breakdown.map(({ id, name, avatar, remainingCount, pointsContributed }) =>
+        ({ id, name, avatar, remainingCount, pointsContributed })),
+    },
     matchWinnerId: state.matchWinnerId,
     statusText: state.statusText,
     lastEvent: state.lastEvent,
@@ -1060,7 +821,7 @@ export function sanitizeStateForBroadcast(state) {
       isHost: p.isHost,
       connected: p.connected,
       score: p.score,
-      hand: p.hand,
+      ...(p.id === viewerId ? { hand: p.hand } : {}),
       handCount: p.hand.length,
       playedHistory: Array.isArray(p.playedHistory) ? p.playedHistory.slice(-5) : [],
       unoArmed: p.unoArmed,
