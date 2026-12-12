@@ -62,20 +62,8 @@
 
 .poker-center, .poker-index:last-child { display: none; }
 
-.hand-card .poker-index:first-child::after {
-  content: '';
-  position: absolute;
-  top: 78cqh;
-  width: 70%;
-  height: 6px;
-  background:
-    radial-gradient(closest-side, #c69950 68%, transparent 72%) center / 6px 6px no-repeat,
-    linear-gradient(to right, #dab880 37%, transparent 37% 63%, #dab880 63%) center / 100% 1px no-repeat;
-}
-
 /* Only full-size faces have room for a centre pip and a mirrored corner. */
 @container face (min-aspect-ratio: 3 / 5) and (min-height: 60px) and (max-aspect-ratio: 4 / 5) {
-  .hand-card .poker-index:first-child::after { display: none; }
   .poker-index {
     inset: 5% auto auto 1%;
     width: 42%;
@@ -166,7 +154,8 @@
   container-type: inline-size;
   display: flex;
   justify-content: center;
-  --step: min(var(--card-w) + 5px, (100cqw - var(--card-w) - 4px) / var(--gaps));
+  /* Keep short hands together. Reserve a tap target on small cards when space allows. */
+  --step: min(max(26px, var(--card-w) * .415), (100cqw - var(--card-w) - 4px) / var(--gaps));
 }
 
 .hand-card {
@@ -175,21 +164,25 @@
   cursor: pointer;
   appearance: none;
   -webkit-tap-highlight-color: transparent;
-  box-shadow: inset 0 -3px 0 #e7dbc4, -2px 2px 5px #1a191626;
+  box-shadow: inset 0 -2px 0 #e7dbc4, -1px 2px 3px #1a19161c;
   transition: translate .16s ease-out, box-shadow .16s ease-out;
 }
 
 .hand-row > .hand-card + .hand-card { margin-left: calc(var(--step) - var(--card-w)); }
-.hand-row > .hand-card:not(:last-child) .card-window { width: min(100%, var(--step) - 2px); }
+
+/* The last card shows its full paper but shares the same index as its neighbours. */
+.hand-row .card-window { width: calc(var(--step) - 2px); }
+.hand-card .poker-index { gap: 1cqh; }
+.hand-card .poker-rank { font-size: min(94cqw, 39cqh); }
+.hand-card.is-ten .poker-rank { transform: scaleX(.82); }
 
 @media (hover: hover) {
   .hand-card:hover { translate: 0 -3px; border-color: #e9ac44; }
 }
 .hand-card.is-selected {
   translate: 0 calc(-1 * var(--lift));
-  background: linear-gradient(135deg, #fffcda, #ffe492);
   border-color: #ffca54;
-  box-shadow: inset 0 0 0 2px #ffcf4c, inset 0 -5px 0 #efa727, 0 0 9px #ffbc3699;
+  box-shadow: inset 0 0 0 1px #ffcf4c, inset 0 -3px 0 #efa727, 0 0 5px #ffbc3666;
 }
 
 .hand-card:focus-visible { outline: 3px solid #80f6dd; outline-offset: -3px; }
