@@ -58,6 +58,21 @@ export const GAMES_CATALOG = [
     tags: ['3-6人联机谈判', '随时拍卡篡位', '98张官方行动卡'],
     artwork: 'boss-fan',
   },
+  {
+    id: 'catfeast',
+    title: '猫猫抢夜宵',
+    subtitle: '跟着爪印猜对手，独享整盘夜宵。小心假动作，还有偷吃的猫！',
+    status: 'live',
+    featured: false,
+    path: './games/catfeast/',
+    soloPath: './games/catfeast/?mode=solo',
+    supportsRoomJoin: true,
+    playersLabel: '2-6 人',
+    durationLabel: '3-5 分钟/局',
+    categories: ['multiplayer', 'cards', 'solo'],
+    tags: ['同时暗选', '五种猫咪技能', '好友房与人机'],
+    artwork: 'catfeast',
+  },
 ];
 
 export function getGameById(id) {

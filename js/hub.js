@@ -483,7 +483,9 @@ function renderGamesGrid() {
             ? buildDdzFanMarkup()
             : game.artwork === 'boss-fan'
               ? buildBossFanMarkup()
-              : `<div class="generic-game-emblem" aria-hidden="true">${escapeHtml(game.icon || '🎲')}</div>`;
+              : game.artwork === 'catfeast'
+                ? '<img class="catfeast-art" src="./games/catfeast/night-market.webp" alt="" />'
+                : `<div class="generic-game-emblem" aria-hidden="true">${escapeHtml(game.icon || '🎲')}</div>`;
 
       const tagsMarkup = (game.tags || [])
         .map((tag) => `<span class="game-tag">${escapeHtml(tag)}</span>`)
