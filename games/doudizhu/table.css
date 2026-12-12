@@ -3,8 +3,8 @@
   --seat-border: #89c29c54;
   --gold: #efbf6d;
   --poker-face: #fffaf0;
-  --suit-red: #c52831;
-  --suit-black: #132c30;
+  --suit-red: #c22937;
+  --suit-black: #162531;
   --font-card: 'Arial', 'Microsoft YaHei UI', sans-serif;
 }
 .screen-table {
@@ -46,13 +46,6 @@
 .hud-chip, .meta-pill, .bottom-cards-tray { border-color: #ead19942; background: #041e1b9e; }
 .meta-pill { font-size: 14px; }
 .meta-pill strong { color: var(--accent); }
-.bottom-mini-card.is-back {
-  background: repeating-linear-gradient(45deg, #ffffff14 0 1px, transparent 1px 5px),
-              repeating-linear-gradient(-45deg, #ffffff14 0 1px, transparent 1px 5px), #962a20;
-  color: transparent;
-  border: 2px solid #ffda93;
-  box-shadow: inset 0 0 0 2px #7d211b;
-}
 .impact-banner { width: fit-content; min-width: min(240px, 78vw); max-width: 84vw; }
 .table-arena { padding-top: clamp(10px, 3vh, 32px); max-width: 1120px; }
 .opp-seat, .self-bar { background: linear-gradient(115deg, #124c41, #052b26); border-color: var(--seat-border); }
@@ -70,8 +63,6 @@
 .opp-count-num, .self-pill { color: #ffe0a3; }
 .role-badge.role-landlord { background: #b43224; color: #fff5dc; }
 .opp-column { gap: 14px; }
-.played-fan { max-width: 100%; flex-wrap: wrap; padding-left: 19px; justify-content: center; }
-.played-fan > .played-card { margin-left: -19px; }
 .turn-prompt { padding: 8px 18px; font-size: 14px; background: #052c26cc; }
 .turn-prompt.is-my-turn { background: #204734; border: 1px solid #e6bc7599; color: #ffe4a8; }
 .ddz-action-bar { padding-block: 8px 14px; }
@@ -82,38 +73,11 @@
 .action-group .btn-ink-outline-dark { border: 1px solid var(--edge); background: #123c32; }
 .player-dock { background: linear-gradient(#092f2bc7,#021817f2); border-top: 1px solid #ebcb8a59; }
 .self-bar { max-width: 960px; }
-.hand-container { max-width: 1080px; }
-.hand-card {
-  --hand-card-w: 82px;
-  --hand-card-h: 116px;
-  box-shadow: inset 0 -3px 0 #e6d6b6, 0 4px 10px #0713124d;
-  background: linear-gradient(155deg,#fff 10%,var(--poker-face));
-  border: 1px solid #e5dac7;
-  padding: 7px 8px;
-  cursor: pointer;
-  overflow: hidden;
-}
-.hand-card + .hand-card {
-  margin-left: min(-13px, calc((100% - 2px - var(--cards) * var(--hand-card-w)) / var(--gaps)));
-}
-.hand-card.is-selected {
-  background: linear-gradient(#ffe8a7,#fff2bf);
-  border-color: #ffcf55;
-  box-shadow: 0 0 0 2px #ffc349, 0 5px 16px #001f1bc9;
-}
-.hc-rank { font: 800 23px/1 var(--font-card); letter-spacing: -.055em; }
-.hc-suit { font: 20px/1 'Segoe UI Symbol', serif; }
-.hc-joker-col { width: 20px; font: 900 17px/1.12 var(--display); }
-.hc-center { font-size: 36px; opacity: .81; }
 .selection-preview { max-width: 40%; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
 #resultModal .paper-card { background: linear-gradient(#fbe8bf,#fffbf1 140px); border: 2px solid #eccd87; }
 #resultTitle { color: #114b41; font-family: var(--display); font-size: 28px; }
 .result-row.is-winner { background: #fff3cf; border-color: #e5ae55; }
 @media (max-width: 820px), (max-height: 680px) {
-  .hand-card { --hand-card-w: 62px; --hand-card-h: 86px; padding: 4px; }
-  .hc-rank { font-size: 18px; }
-  .hc-suit, .hc-joker-col { font-size: 15px; }
-  .hc-center { font-size: 25px; }
   .table-hud { padding: 5px 8px; }
   .table-arena { padding-top: 10px; }
   .action-group { gap: 6px; }
@@ -128,10 +92,6 @@
   .self-avatar { height: 23px; width: 23px; }
 }
 @media (max-width: 639px) {
-  .hand-card { --hand-card-w: 54px; --hand-card-h: clamp(62px, 9.8dvh, 80px); }
-  .hand-card + .hand-card { margin-left: min(-6px, calc((100% - 2px - var(--cards) * var(--hand-card-w)) / var(--gaps))); }
-  .played-fan { padding-left: 20px; }
-  .played-fan > .played-card { margin-left: -20px; }
   .play-zone { min-height: 50px; }
   .meta-pill { font-size: 12px; }
   .self-identity { min-width: 0; }
@@ -150,30 +110,23 @@
   .opp-seat .opp-score, .self-avatar { display: none; }
   .opp-seat .opp-avatar { width: 22px; height: 22px; font-size: 15px; }
   .hud-btn, .hud-chip { padding-inline: 6px; }
-  .hand-card { --hand-card-w: 46px; }
-  .hc-rank { font-size: 16px; }
 }
 @media (max-height: 620px) {
   .table-arena { padding-top: 4px; }
   .opp-seat { padding-block: 3px; }
   .center-self-zone { gap: 1px; }
   .play-zone { min-height: 28px; }
-  .played-card { width: 33px; height: 44px; }
   .meta-pill { font-size: 11px; }
   .turn-prompt { padding-block: 3px; }
-  .bottom-mini-card { height: 29px; width: 23px; }
 }
 @media (max-height: 500px) and (orientation: landscape) {
   .screen-table { min-height: 320px; }
   .table-hud { flex-wrap: nowrap; padding-block: 2px; }
   .hud-center-info { order: 0; width: auto; }
   .hud-btn, .hud-chip { font-size: 11px; padding: 4px 7px; }
-  .hand-card { --hand-card-w: 46px; --hand-card-h: 59px; }
   .player-dock { padding: 2px 8px 4px; gap: 1px; }
-  .hand-container { padding-top: 10px; }
-  .hand-card.is-selected { transform: translateY(-9px); }
   .self-bar { padding: 2px 10px; }
-  .self-avatar, .hc-center { display: none; }
+  .self-avatar { display: none; }
   .impact-banner { padding: 4px 12px; max-width: 45vw; }
   .impact-banner-head { font-size: 17px; }
   .impact-banner-sub { font-size: 11px; }

@@ -1,15 +1,9 @@
-import { classifyCombo, canBeat, getPlayableHints, formatComboSummary, cardDisplayText } from './engine.js';
+import { classifyCombo, canBeat, getPlayableHints, formatComboSummary } from './engine.js';
 import { sfx } from '../../../js/sfx.js';
-import { escapeHtml, showToast } from '../../shared/feedback.js';
+import { showToast } from '../../shared/feedback.js';
 import { dom, app } from './state.js';
 import { dispatchPlayerAction } from './room.js';
-
-export function cardColorClass(card) {
-  if (card.suit === 'joker') {
-    return card.value === 17 ? 'is-joker-red' : 'is-joker-black';
-  }
-  return card.color === 'red' ? 'suit-red' : 'suit-black';
-}
+import { createPokerCard } from './cardView.js';
 
 function getSelectedCardsFromHand(hand) {
   return (hand || []).filter((c) => app.selectedCardIds.has(c.id));
@@ -67,6 +61,13 @@ function updateSelectionControls(state, me) {
   dom.playSelectedBtn.disabled = !isMyTurn;
 }
 
+export function isNarrowHandLayout() {
+  // A short landscape viewport needs a single row to leave room for the table.
+  if (window.matchMedia('(max-height: 500px) and (orientation: landscape)').matches) return false;
+  const width = dom.handContainer.clientWidth || window.innerWidth;
+  return window.innerWidth < 640 || width < 600;
+}
+
 export function renderHand(state, me) {
   const hand = me?.hand || [];
   // Prune any selected IDs no longer in hand
@@ -76,10 +77,8 @@ export function renderHand(state, me) {
   }
 
   dom.handContainer.innerHTML = '';
-  const containerWidth = dom.handContainer.clientWidth || window.innerWidth;
-  const isNarrow = window.innerHeight > 500 && (window.innerWidth < 640 || containerWidth < 600);
   const rows = [];
-  if (isNarrow && hand.length > 10) {
+  if (hand.length > 10 && isNarrowHandLayout()) {
     const splitAt = Math.ceil(hand.length / 2);
     rows.push(hand.slice(0, splitAt), hand.slice(splitAt));
   } else {
@@ -91,31 +90,12 @@ export function renderHand(state, me) {
     rowEl.className = 'hand-row';
     const len = rowCards.length;
     rowEl.style.setProperty('--gaps', Math.max(1, len - 1));
-    rowEl.style.setProperty('--cards', len);
 
     rowCards.forEach((card) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = `hand-card ${cardColorClass(card)}${app.selectedCardIds.has(card.id) ? ' is-selected' : ''}`;
-      btn.dataset.cardId = card.id;
-      btn.setAttribute('aria-label', cardDisplayText(card));
-      btn.setAttribute('aria-pressed', app.selectedCardIds.has(card.id) ? 'true' : 'false');
-
-      if (card.suit === 'joker') {
-        const ch = card.value === 17 ? '大' : '小';
-        btn.innerHTML = `
-          <span class="hc-joker-col"><span>${ch}</span><span>王</span></span>
-          <span class="hc-center" aria-hidden="true">${card.value === 17 ? '👑' : '🃏'}</span>
-        `;
-      } else {
-        btn.innerHTML = `
-          <span class="hc-top">
-            <span class="hc-rank">${escapeHtml(card.rankLabel)}</span>
-            <span class="hc-suit">${escapeHtml(card.suitSymbol)}</span>
-          </span>
-          <span class="hc-center" aria-hidden="true">${escapeHtml(card.suitSymbol)}</span>
-        `;
-      }
+      const btn = createPokerCard(card, 'hand-card');
+      const selected = app.selectedCardIds.has(card.id);
+      btn.classList.toggle('is-selected', selected);
+      btn.setAttribute('aria-pressed', String(selected));
       rowEl.appendChild(btn);
     });
     dom.handContainer.appendChild(rowEl);

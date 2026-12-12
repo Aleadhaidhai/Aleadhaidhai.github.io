@@ -1,24 +1,18 @@
-import { SEAT_COUNT, formatComboSummary, cardDisplayText } from './engine.js';
+import { SEAT_COUNT, formatComboSummary } from './engine.js';
 import { authManager } from '../../../js/auth.js';
 import { escapeHtml } from '../../shared/feedback.js';
 import { dom, app } from './state.js';
 import { syncBotSpeedButton, switchScreen, renderEmojiBubbles } from './ui.js';
-import { cardColorClass, hintsFor, renderHand } from './hand.js';
-
-function createPlayedCardEl(card) {
-  const el = document.createElement('div');
-  el.className = `played-card ${cardColorClass(card)}`;
-  if (card.suit === 'joker') {
-    const ch = card.value === 17 ? '大' : '小';
-    el.innerHTML = `<span class="pc-joker"><span>${ch}</span><span>王</span></span><span class="pc-big-suit">${card.value === 17 ? '👑' : '🃏'}</span>`;
-  } else {
-    el.innerHTML = `<span class="pc-rank">${escapeHtml(card.rankLabel)}</span><span class="pc-suit">${escapeHtml(card.suitSymbol)}</span><span class="pc-big-suit">${escapeHtml(card.suitSymbol)}</span>`;
-  }
-  return el;
-}
+import { hintsFor, renderHand } from './hand.js';
+import { createPokerCard } from './cardView.js';
 
 function renderPlayZone(container, display) {
-  container.innerHTML = '';
+  // A turn update also renders old tricks. Only animate a new set of cards.
+  const cards = display?.kind === 'play' && Array.isArray(display.cards) ? display.cards : [];
+  const play = cards.map(card => card.id).join(',');
+  if (play && container.dataset.play === play) return;
+  container.dataset.play = play || '';
+  container.replaceChildren();
   if (!display || display.kind === 'none') return;
 
   if (display.kind === 'pass') {
@@ -37,35 +31,23 @@ function renderPlayZone(container, display) {
     return;
   }
 
-  if (display.kind === 'play' && Array.isArray(display.cards)) {
+  if (cards.length) {
     const fan = document.createElement('div');
     fan.className = 'played-fan';
-    display.cards.forEach((card) => fan.appendChild(createPlayedCardEl(card)));
+    fan.style.setProperty('--count', cards.length);
+    for (const card of cards) fan.appendChild(createPokerCard(card, 'played-card'));
     container.appendChild(fan);
   }
 }
 
 function renderBottomCards(state) {
-  dom.bottomCardsTray.innerHTML = '';
-  const list = Array.isArray(state.bottomCardsView) && state.bottomCardsView.length === 3
-    ? state.bottomCardsView
-    : [null, null, null];
-
-  list.forEach((card) => {
-    const el = document.createElement('div');
-    if (!card || !state.bottomRevealed) {
-      el.className = 'bottom-mini-card is-back';
-      el.textContent = '?';
-    } else {
-      el.className = `bottom-mini-card ${card.color === 'red' ? 'suit-red' : 'suit-black'}`;
-      if (card.suit === 'joker') {
-        el.innerHTML = `<span>${card.value === 17 ? '大' : '小'}</span><span>王</span>`;
-      } else {
-        el.innerHTML = `<span>${escapeHtml(card.rankLabel)}</span><span>${escapeHtml(card.suitSymbol)}</span>`;
-      }
-    }
-    dom.bottomCardsTray.appendChild(el);
-  });
+  const tray = dom.bottomCardsTray;
+  const cards = state.bottomRevealed && Array.isArray(state.bottomCardsView) && state.bottomCardsView.length === 3
+    ? state.bottomCardsView : [null, null, null];
+  const key = cards.map(card => card?.id ?? '-').join(',');
+  if (tray.dataset.cards === key) return;
+  tray.dataset.cards = key;
+  tray.replaceChildren(...cards.map(card => createPokerCard(card, 'bottom-mini-card')));
 }
 
 function renderRoleBadge(el, role) {
@@ -213,20 +195,17 @@ function renderResultModal(state) {
     div.className = `result-row${isWinRow ? ' is-winner' : ''}`;
     const roleText = row.role === 'landlord' ? '👑 地主' : '🌾 农民';
     const deltaSign = row.delta >= 0 ? `+${row.delta}` : String(row.delta);
-    const remHtml =
-      row.remainingCards.length === 0
-        ? '<span>已出完</span>'
-        : row.remainingCards
-            .map((c) => `<span class="rem-card-tag ${c.color === 'red' ? 'suit-red' : ''}">${escapeHtml(cardDisplayText(c))}</span>`)
-            .join('');
 
     div.innerHTML = `
       <div class="result-row-top">
         <span class="result-player-id">${escapeHtml(row.avatar)} ${escapeHtml(row.name)} <span class="role-badge ${row.role === 'landlord' ? 'role-landlord' : 'role-peasant'}">${roleText}</span></span>
         <span class="result-delta ${row.delta >= 0 ? 'is-pos' : 'is-neg'}">${deltaSign} 分 (总 ${row.score})</span>
       </div>
-      <div class="result-rem-cards">${remHtml}</div>
+      <div class="result-rem-cards"></div>
     `;
+    const remaining = div.querySelector('.result-rem-cards');
+    if (row.remainingCards.length === 0) remaining.textContent = '已出完';
+    for (const card of row.remainingCards) remaining.appendChild(createPokerCard(card, 'rem-card-tag'));
     dom.resultList.appendChild(div);
   });
 

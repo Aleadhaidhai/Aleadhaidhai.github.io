@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 112" fill="none">
+  <defs>
+    <linearGradient id="jade" x2=".35" y2="1">
+      <stop stop-color="#177368"/><stop offset="1" stop-color="#043733"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".6" y2="1">
+      <stop stop-color="#ffd889"/><stop offset=".42" stop-color="#fff1bb"/>
+      <stop offset=".63" stop-color="#d59745"/><stop offset="1" stop-color="#ffdd8d"/>
+    </linearGradient>
+    <pattern id="weave" width="14" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-7 8Q0-1 7 8Q14-1 21 8M0 4Q7-5 14 4" stroke="#bcdabc" stroke-opacity=".22"/>
+    </pattern>
+    <g id="cloud" stroke="url(#gold)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 28V9H71V28M9 19H19V9M71 19H61V9"/>
+      <path d="M13 35H19C11 23 31 19 30 30Q29 36 23 32M67 35H61C69 23 49 19 50 30Q51 36 57 32"/>
+      <path d="M27 23Q39 8 53 23L40 33Z" fill="url(#gold)" stroke="none"/>
+    </g>
+  </defs>
+  <rect x="1.5" y="1.5" width="77" height="109" rx="8" fill="url(#jade)" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="4" y="4" width="72" height="104" rx="6" fill="url(#weave)"/>
+  <path d="M9 28V84M71 28V84" stroke="url(#gold)" stroke-width="2.7"/>
+  <use href="#cloud"/><use href="#cloud" transform="rotate(180 40 56)"/>
+  <path d="M14 56Q40 26 66 56Q40 86 14 56Z" fill="#08352f" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="40" cy="56" r="20" fill="#974132" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="40" cy="56" r="14.5" fill="url(#gold)"/>
+  <path d="M34 50H46V62H34Z" fill="#0c3c35" stroke="#713817" stroke-width="1.8"/>
+</svg>

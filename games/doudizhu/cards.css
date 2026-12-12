@@ -1,0 +1,263 @@
+/* Shared face. Size the details to the exposed paper, including on a fanned hand. */
+.poker-card {
+  position: relative;
+  flex: none;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  box-sizing: border-box;
+  border: 1px solid #b9a986;
+  border-radius: var(--corner, 5px);
+  padding: 0;
+  background: linear-gradient(125deg, #fff 2%, var(--poker-face) 64%, #f2e6d0);
+  box-shadow: inset 0 1px 0 #fff, inset 0 -2px 0 #e7dbc4, 0 2px 4px #00161240;
+  color: var(--suit-black);
+  font: 700 1rem/1 var(--font-card);
+  user-select: none;
+}
+
+.poker-card.suit-red { color: var(--suit-red); }
+.poker-card.is-back {
+  border-color: #eccd8f;
+  background: #084b43 url('./assets/card-back.svg') center / 100% 100% no-repeat;
+  box-shadow: 0 2px 4px #00161255;
+}
+
+.card-window {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 100%;
+  pointer-events: none;
+  container: face / size;
+}
+
+/* Narrow indices are also used on the small bottom and result cards. */
+.poker-index {
+  position: absolute;
+  inset: 7% 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3cqh;
+}
+
+.poker-rank {
+  font-size: min(85cqw, 39cqh);
+  line-height: .96;
+  letter-spacing: -.04em;
+  padding-right: .04em;
+}
+
+.is-ten .poker-rank {
+  letter-spacing: -.08em;
+  padding-right: .08em;
+  transform: scaleX(.88);
+}
+
+.poker-pip {
+  display: block;
+  width: min(57cqw, 30cqh);
+  aspect-ratio: 10 / 11;
+}
+
+.poker-center, .poker-index:last-child { display: none; }
+
+.hand-card .poker-index:first-child::after {
+  content: '';
+  position: absolute;
+  top: 78cqh;
+  width: 70%;
+  height: 6px;
+  background:
+    radial-gradient(closest-side, #c69950 68%, transparent 72%) center / 6px 6px no-repeat,
+    linear-gradient(to right, #dab880 37%, transparent 37% 63%, #dab880 63%) center / 100% 1px no-repeat;
+}
+
+/* Only full-size faces have room for a centre pip and a mirrored corner. */
+@container face (min-aspect-ratio: 3 / 5) and (min-height: 60px) and (max-aspect-ratio: 4 / 5) {
+  .hand-card .poker-index:first-child::after { display: none; }
+  .poker-index {
+    inset: 5% auto auto 1%;
+    width: 42%;
+    gap: 1cqh;
+  }
+  .poker-rank { font-size: min(42cqw, 28cqh); }
+  .poker-index .poker-pip { width: 17cqw; }
+  .poker-index:last-child {
+    display: flex;
+    inset: auto 1% 5% auto;
+    transform: rotate(180deg);
+  }
+  .poker-center {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+  }
+  .poker-center .poker-pip { width: 33cqw; }
+  .poker-center::before {
+    content: '';
+    position: absolute;
+    width: 39cqw;
+    height: 39cqw;
+    border: 1px solid #d8b77799;
+    border-radius: 18%;
+    transform: rotate(45deg);
+  }
+}
+
+.is-joker.suit-red { background: linear-gradient(155deg, #fffef8, #ffe9cb); }
+.is-joker.suit-black { background: linear-gradient(155deg, #fff, #dfe8f0); }
+.joker-title {
+  position: absolute;
+  inset: 7% 0 auto;
+  text-align: center;
+  font: 900 min(43cqw, 23cqh)/1 var(--font-ui);
+  white-space: nowrap;
+}
+
+.joker-cat {
+  position: absolute;
+  inset: auto 0 4%;
+  width: 100%;
+  height: 63%;
+  object-fit: contain;
+}
+
+@container face (max-aspect-ratio: 1 / 2) {
+  .joker-title {
+    writing-mode: vertical-rl;
+    margin: auto;
+    width: 1em;
+    font-size: min(65cqw, 20cqh);
+  }
+  .joker-cat { height: 50%; bottom: 3%; }
+}
+
+@container face (max-width: 27px) and (max-height: 54px) {
+  .joker-title {
+    writing-mode: vertical-rl;
+    margin: auto;
+    width: 1em;
+    inset: 0;
+    font-size: min(80cqw, 40cqh);
+  }
+  .joker-cat { display: none; }
+}
+
+/* Hand overlap is shared by the margins and the readable window. */
+.hand-container {
+  --card-w: calc(var(--card-h) * .712);
+  --card-h: clamp(100px, 12vw, 132px);
+  --lift: 16px;
+  --corner: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--lift) + 3px);
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-block: var(--lift) 2px;
+  touch-action: none;
+  user-select: none;
+}
+
+.hand-row {
+  container-type: inline-size;
+  display: flex;
+  justify-content: center;
+  --step: min(var(--card-w) + 5px, (100cqw - var(--card-w) - 4px) / var(--gaps));
+}
+
+.hand-card {
+  width: var(--card-w);
+  height: var(--card-h);
+  cursor: pointer;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: inset 0 -3px 0 #e7dbc4, -2px 2px 5px #1a191626;
+  transition: translate .16s ease-out, box-shadow .16s ease-out;
+}
+
+.hand-row > .hand-card + .hand-card { margin-left: calc(var(--step) - var(--card-w)); }
+.hand-row > .hand-card:not(:last-child) .card-window { width: min(100%, var(--step) - 2px); }
+
+@media (hover: hover) {
+  .hand-card:hover { translate: 0 -3px; border-color: #e9ac44; }
+}
+.hand-card.is-selected {
+  translate: 0 calc(-1 * var(--lift));
+  background: linear-gradient(135deg, #fffcda, #ffe492);
+  border-color: #ffca54;
+  box-shadow: inset 0 0 0 2px #ffcf4c, inset 0 -5px 0 #efa727, 0 0 9px #ffbc3699;
+}
+
+.hand-card:focus-visible { outline: 3px solid #80f6dd; outline-offset: -3px; }
+
+/* Table cards can wrap when the combination exceeds the seat width. */
+.play-zone { width: 100%; }
+.played-fan {
+  --space: 2px;
+  --min-w: 18px;
+  --max-w: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: inherit;
+  gap: var(--space);
+  width: 100%;
+}
+
+.played-card {
+  width: clamp(var(--min-w), (100% + var(--space)) / var(--count) - var(--space), var(--max-w));
+  aspect-ratio: 5 / 7;
+  min-height: 34px;
+}
+
+.bottom-mini-card { width: 34px; height: 48px; }
+.rem-card-tag { width: 26px; height: 37px; --corner: 4px; box-shadow: 0 1px 2px #502a0a24; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .zone-left { --from-x: -18px; --from-y: -10px; }
+  .zone-right { --from-x: 18px; --from-y: -10px; }
+  .zone-self { --from-x: 0px; --from-y: 18px; }
+  .played-fan { animation: play-cards .24s ease-out; }
+}
+
+@keyframes play-cards {
+  from { opacity: .3; transform: translate(var(--from-x), var(--from-y)) scale(.8); }
+  75% { transform: scale(1.025); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 820px), (max-height: 680px) {
+  .hand-container { --card-w: 68px; --card-h: 94px; --lift: 12px; --corner: 7px; }
+  .played-fan { --max-w: 37px; }
+  .bottom-mini-card { width: 28px; height: 39px; }
+}
+
+@media (max-width: 639px) {
+  .hand-container { --card-w: calc(var(--card-h) * .72); --card-h: clamp(65px, 10.6dvh, 92px); }
+  .played-card { max-height: 46px; }
+}
+
+@media (max-height: 620px) {
+  .hand-container { --card-w: 48px; --card-h: 66px; --lift: 9px; }
+  .played-fan { --max-w: 28px; }
+  .played-card { max-height: 36px; }
+  .bottom-mini-card { width: 23px; height: 32px; }
+}
+
+@media (max-height: 540px) and (orientation: portrait) {
+  .hand-container { --card-w: 43px; --card-h: 58px; --lift: 7px; }
+  .play-zone { padding-block: 1px; }
+  .zone-self:empty { display: none; }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .hand-container { --card-w: 44px; --card-h: 60px; }
+  .bottom-mini-card { width: 22px; height: 30px; }
+  /* The self pile shares the top of the table with the two opponent seats. */
+  .zone-self { max-width: max(24vw, 100vw - 392px); }
+  .played-fan { --space: 1px; --min-w: 16px; --max-w: 24px; }
+  .played-card { min-height: 30px; max-height: 33px; }
+}

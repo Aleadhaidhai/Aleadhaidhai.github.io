@@ -13,7 +13,7 @@ import {
   startSoloGame, hostAddBot, hostSetMode, hostStartRound, hostReturnToLobby,
 } from './room.js';
 import { applyViewState } from './events.js';
-import { renderHand, handleHintClick, handlePlaySelectedClick, bindHandPointerEvents } from './hand.js';
+import { renderHand, isNarrowHandLayout, handleHintClick, handlePlaySelectedClick, bindHandPointerEvents } from './hand.js';
 
 function init() {
   bindRoomView(applyViewState);
@@ -27,10 +27,9 @@ function init() {
   bindHandPointerEvents();
 
   // Recompute hand row split immediately on viewport or container resize
-  let lastNarrowMode = window.innerHeight > 500 && window.innerWidth < 640;
+  let lastNarrowMode = isNarrowHandLayout();
   const refreshHandLayout = () => {
-    const cw = dom.handContainer.clientWidth || window.innerWidth;
-    const nowNarrow = window.innerHeight > 500 && (window.innerWidth < 640 || cw < 600);
+    const nowNarrow = isNarrowHandLayout();
     if (nowNarrow !== lastNarrowMode && app.viewState && app.viewState.phase !== 'LOBBY') {
       lastNarrowMode = nowNarrow;
       const me = app.viewState.players.find((p) => p.id === app.myId);
