@@ -143,6 +143,14 @@ h1 {
   width: min(100%, 480px);
 }
 .menu, #lobby { display: grid; gap: 14px; }
+/* 模块加载时保留布局。首次切换场景后，才允许操作已绑定事件的控件。 */
+.menu { position: relative; }
+#preparing { position: absolute; inset: 0; display: grid; place-items: center; color: var(--gold); }
+[data-screen] #preparing { display: none; }
+body:not([data-screen]) .menu > :not(#preparing),
+body:not([data-screen]) #nav button { visibility: hidden; }
+body:not([data-screen]) #profile { min-height: 46px; }
+@media (scripting: none) { #preparing { display: none; } }
 .menu > button, .sheet form > button:not(.close), #lobby button, #continue, #result > button {
   width: 100%;
   min-height: 51px;
