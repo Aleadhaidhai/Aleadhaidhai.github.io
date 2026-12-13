@@ -1,14 +1,17 @@
 import { authManager } from '../../../js/auth.js';
 import { sfx } from '../../../js/sfx.js';
 import { adjacent, createGame, isSolved, move, restart, undo } from './engine.js';
-import { lastSize, load, save } from './storage.js';
+import { LEVELS, hintTile } from './levels.js';
+import { inCampaign, lastLevel, lastSize, levelRecords, load, loadLevel, save } from './storage.js';
 
 const $ = (id) => document.getElementById(id);
 const board = $('board');
-const dialog = document.querySelector('dialog');
+const dialog = $('panel');
+const picker = $('picker');
 const icons = './assets/icons.svg#';
 const tiles = new Map();
 let game, best, startedAt = null, timer, onConfirm, noticeTimer;
+let level = 0; // 自由棋盘为 0，闯关从第 1 关开始。
 
 function timeText(ms) {
   if (ms == null) return '--:--';
@@ -25,9 +28,9 @@ function notice(message) {
 }
 
 function persist() {
-  const status = save(game, best);
+  const status = save(game, best, level);
   if (status === 'changed') {
-    openBoard(load(game.size), false);
+    openBoard(level ? loadLevel(level) : load(game.size), level, false);
     notice('另一标签页已更新这局游戏，已载入最新进度。');
     return false;
   }
@@ -63,7 +66,7 @@ function pause() {
 }
 
 function resume() {
-  if (startedAt !== null || document.hidden || dialog.open || !game.moves || isSolved(game.board)) return;
+  if (startedAt !== null || document.hidden || dialog.open || picker.open || !game.moves || isSolved(game.board)) return;
   startedAt = performance.now();
   timer = setInterval(updateTime, 200);
 }
@@ -77,6 +80,7 @@ function draw() {
     const col = position % size;
     const row = Math.floor(position / size);
     tile.style.transform = `translate(${col * 100}%, ${row * 100}%)`;
+    tile.classList.remove('suggested');
     if (!value) return;
     const correct = value === position + 1;
     const active = !won && adjacent(position, gap, size);
@@ -89,16 +93,48 @@ function draw() {
   $('best').textContent = timeText(best?.time);
   $('undo').disabled = won || !history.length;
   $('restart').disabled = !moves;
-  $('hint').textContent = won ? '全部归位！重玩本局或换一局挑战' : '按从小到大的顺序排列，右下角留空';
+  $('tip').hidden = !level || won;
+  $('advance').hidden = !level || !won;
+  if (level) {
+    $('hint').textContent = won
+      ? `第 ${level} 关已通过，用了 ${moves} 步`
+      : `第 ${level} 关最少 ${LEVELS[level - 1].steps} 步，按顺序排好 1 到 8`;
+  } else {
+    $('hint').textContent = won ? '全部归位！重玩本局或换一局挑战' : '按从小到大的顺序排列，右下角留空';
+  }
   updateTime();
 }
 
+function showHint() {
+  const value = hintTile(game.board);
+  if (!value) return;
+  const blank = game.board.indexOf(0);
+  const step = blank - game.board.indexOf(value);
+  const [direction, angle] = { 1: ['右', 0], '-1': ['左', 180], 3: ['下', 90], '-3': ['上', -90] }[step];
+  tiles.get(value).classList.add('suggested');
+  const arrow = tiles.get(0);
+  arrow.classList.add('suggested');
+  arrow.style.setProperty('--turn', angle + 'deg');
+  $('hint').textContent = `把数字 ${value} 向${direction}滑一格`;
+  $('live').textContent = $('hint').textContent;
+  sfx.play('select');
+}
+
 // 每个数字对应一个固定节点，滑动时只更新所在位置，保留动画和键盘焦点。
-function openBoard(slot, write = true) {
+function openBoard(slot, number = 0, write = true) {
   stopClock();
+  level = number;
   ({ game, best } = slot);
   for (const button of $('sizes').children) {
-    button.setAttribute('aria-pressed', String(Number(button.dataset.size) === game.size));
+    const active = level ? button.id === 'campaign' : Number(button.dataset.size) === game.size;
+    button.setAttribute('aria-pressed', String(active));
+  }
+  $('freeRecord').hidden = $('shuffle').hidden = Boolean(level);
+  $('chooseLevel').hidden = !level;
+  if (level) {
+    $('level').textContent = `${level} / ${LEVELS.length}`;
+    $('chooseLevel').setAttribute('aria-label', `选关，当前第 ${level} 关，共 ${LEVELS.length} 关`);
+    $('advance').textContent = level === LEVELS.length ? '选关' : '下一关';
   }
   board.setAttribute('aria-label', `${game.size} 行 ${game.size} 列数字棋盘`);
   board.style.setProperty('--size', game.size);
@@ -128,7 +164,7 @@ function showDialog({ title, message = '', action, confirm, rules = false, won =
   $('message').hidden = !message;
   $('rules').hidden = !rules;
   $('records').hidden = !(rules || won);
-  $('recordTitle').textContent = `${game.size} × ${game.size} 本机纪录`;
+  $('recordTitle').textContent = level ? `第 ${level} 关本机纪录` : `${game.size} × ${game.size} 本机纪录`;
   $('recordTime').textContent = '最快 ' + timeText(best?.time);
   $('recordMoves').textContent = `最少 ${best?.moves ?? '--'} 步`;
   dialog.querySelector('.cup').toggleAttribute('hidden', !won);
@@ -148,7 +184,7 @@ dialog.addEventListener('close', () => {
 
 function newGame(retry) {
   const replace = () => {
-    openBoard({ game: retry ? restart(game) : createGame(game.size), best });
+    openBoard({ game: retry ? restart(game) : createGame(game.size), best }, level);
     sfx.play('round_start');
   };
   if (!game.moves || isSolved(game.board)) return replace();
@@ -160,6 +196,54 @@ function newGame(retry) {
   });
 }
 
+function resumeCampaign() {
+  const number = lastLevel();
+  openBoard(loadLevel(number), number);
+}
+
+function selectLevel(number) {
+  const slot = loadLevel(number);
+  // 已过关的棋盘可直接再挑战，未完成的关卡接着上次玩。
+  if (isSolved(slot.game.board)) slot.game = restart(slot.game);
+  openBoard(slot, number);
+  sfx.play('round_start');
+}
+
+function chooseLevel() {
+  pause();
+  const records = levelRecords();
+  $('progress').textContent = `已通过 ${records.filter(Boolean).length} / ${LEVELS.length} 关`;
+  $('levels').replaceChildren();
+  LEVELS.forEach(({ steps }, index) => {
+    const number = index + 1;
+    const button = document.createElement('button');
+    button.value = number;
+    button.disabled = index > 0 && !records[index - 1];
+    button.className = 'key';
+    if (records[index]) button.classList.add('passed');
+    if (number === level) button.setAttribute('aria-current', 'step');
+    const state = button.disabled ? '未解锁' : records[index] ? '已通过' : '已解锁';
+    button.setAttribute('aria-label', `第 ${number} 关，最少 ${steps} 步，${state}`);
+    const lock = button.disabled ? `<svg aria-hidden="true"><use href="${icons}lock" /></svg>` : '';
+    button.innerHTML = `第 ${number} 关<small>${lock}最少 ${steps} 步</small>`;
+    $('levels').append(button);
+  });
+  picker.returnValue = '';
+  picker.showModal();
+  $('levels').querySelector('[aria-current]').focus();
+}
+
+picker.addEventListener('close', () => {
+  const number = Number(picker.returnValue);
+  if (number) selectLevel(number);
+  else resume();
+});
+
+function advance() {
+  if (level === LEVELS.length) chooseLevel();
+  else selectLevel(level + 1);
+}
+
 function finish() {
   stopClock();
   const { elapsed, moves, size, id } = game;
@@ -169,11 +253,12 @@ function finish() {
   draw();
   const points = size * size - 1;
   sfx.play('win');
+  const wonTitle = level === LEVELS.length ? '全部通关！' : `第 ${level} 关通过！`;
   showDialog({
-    title: record ? '通关！新纪录' : '全部归位！',
+    title: level ? wonTitle : record ? '通关！新纪录' : '全部归位！',
     message: `用时 ${timeText(elapsed)}，共 ${moves} 步，获得 ${points} 分。`,
-    action: '再来一局',
-    confirm: () => newGame(false),
+    action: level ? $('advance').textContent : '再来一局',
+    confirm: level ? advance : () => newGame(false),
     won: true,
   });
   authManager.recordGameResult({
@@ -182,7 +267,7 @@ function finish() {
 }
 
 function play(value, rewind = false) {
-  if (dialog.open) return;
+  if (dialog.open || picker.open) return;
   const moved = rewind ? undo(game) : move(game, value);
   if (!moved) return;
   if (isSolved(game.board)) return finish();
@@ -223,7 +308,7 @@ board.addEventListener('click', (event) => {
   if (button) play(Number(button.dataset.tile));
 });
 document.addEventListener('keydown', (event) => {
-  if (dialog.open || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (dialog.open || picker.open || event.altKey || event.ctrlKey || event.metaKey) return;
   const delta = { ArrowUp: game.size, ArrowDown: -game.size, ArrowLeft: 1, ArrowRight: -1 }[event.key];
   if (!delta) return;
   event.preventDefault();
@@ -231,12 +316,16 @@ document.addEventListener('keydown', (event) => {
 });
 
 $('sizes').addEventListener('click', (event) => {
-  const size = Number(event.target.dataset.size);
-  if (!size || size === game.size) return;
+  const button = event.target.closest('button');
+  if (!button || button.getAttribute('aria-pressed') === 'true') return;
   pause();
-  openBoard(load(size));
+  if (button.id === 'campaign') resumeCampaign();
+  else openBoard(load(Number(button.dataset.size)));
   sfx.play('tap');
 });
+$('chooseLevel').addEventListener('click', chooseLevel);
+$('tip').addEventListener('click', showHint);
+$('advance').addEventListener('click', advance);
 $('undo').addEventListener('click', () => play(null, true));
 $('restart').addEventListener('click', () => newGame(true));
 $('shuffle').addEventListener('click', () => newGame(false));
@@ -257,4 +346,5 @@ window.addEventListener('pageshow', resume);
 
 authManager.init().catch(() => {});
 syncSound();
-openBoard(load(lastSize()));
+if (inCampaign()) resumeCampaign();
+else openBoard(load(lastSize()));

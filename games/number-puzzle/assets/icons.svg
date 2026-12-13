@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="flag" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 1h2v1h5v1h6v7H9V9H4v6H2z"/>
+  </symbol>
+  <symbol id="bulb" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 0h6v1h2v2h1v5h-1v2h-2v3H5v-3H3V8H2V3h1V1h2zm1 2v1H4v4h1v2h2v2h2V9h2V7h1V3h-2V2zm0 12h4v2H6z" fill-rule="evenodd"/>
+  </symbol>
+  <symbol id="lock" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M5 1h6v1h1v1h1v4h1v8H2V7h1V3h1V2h1zm1 2v1H5v3h6V4h-1V3zm1 6v3h2V9z"/>
+  </symbol>
   <symbol id="back" viewBox="0 0 16 16">
     <path fill="currentColor" d="M7 2h3v2H8v2H6v1h9v3H6v1h2v2h2v2H7v-2H5v-2H3V9H1V7h2V6h2V4h2Z"/>
   </symbol>

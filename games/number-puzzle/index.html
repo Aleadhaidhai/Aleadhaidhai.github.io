@@ -25,7 +25,8 @@
       </header>
 
       <h1><img src="./assets/title.svg" alt="数字华容道" width="369" height="75" /></h1>
-      <div id="sizes" role="group" aria-label="棋盘尺寸">
+      <div id="sizes" role="group" aria-label="闯关或自由棋盘">
+        <button id="campaign"><svg aria-hidden="true"><use href="./assets/icons.svg#flag" /></svg>闯关</button>
         <button data-size="3">3 × 3</button>
         <button data-size="4">4 × 4</button>
         <button data-size="5">5 × 5</button>
@@ -40,10 +41,14 @@
             <svg aria-hidden="true"><use href="./assets/icons.svg#clock" /></svg>
             <span>用时</span><b id="time" role="timer">00:00</b>
           </div>
-          <div>
+          <div id="freeRecord">
             <svg aria-hidden="true"><use href="./assets/icons.svg#trophy" /></svg>
             <span>最快</span><b id="best">--:--</b>
           </div>
+          <button id="chooseLevel" aria-haspopup="dialog" hidden>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#trophy" /></svg>
+            <span>选关 ▾</span><b id="level"></b>
+          </button>
         </div>
         <div id="board" role="group" aria-describedby="hint"></div>
       </section>
@@ -58,13 +63,17 @@
         <button id="shuffle" class="key gold">
           <svg aria-hidden="true"><use href="./assets/icons.svg#shuffle" /></svg>换一局
         </button>
+        <button id="tip" class="key gold" hidden>
+          <svg aria-hidden="true"><use href="./assets/icons.svg#bulb" /></svg>提示
+        </button>
+        <button id="advance" class="key gold" hidden></button>
       </div>
       <p id="hint">按从小到大的顺序排列，右下角留空</p>
       <p id="live" class="sr-only" role="status"></p>
       <noscript>请开启 JavaScript 后再来玩数字华容道。</noscript>
     </main>
 
-    <dialog aria-labelledby="dialogTitle" aria-describedby="message">
+    <dialog id="panel" aria-labelledby="dialogTitle" aria-describedby="message">
       <form method="dialog">
         <button class="close" value="cancel" aria-label="关闭">
           <svg aria-hidden="true"><use href="./assets/icons.svg#close" /></svg>
@@ -75,7 +84,8 @@
         <div id="rules" hidden>
           <p>点击空格旁的数字，或把它滑向空格。也可以按方向键，数字会沿箭头方向移动。每次只能移动一格。</p>
           <p>从左到右、从上到下排好数字，右下角留空。绿色对勾表示位置正确。</p>
-          <p>第一步开始计时，撤销也计一步。切换尺寸会保留原来的进度。</p>
+          <p>闯关不限步数。卡住时点「提示」，将金色数字沿箭头滑动。点「选关」可以回到之前的关卡。</p>
+          <p>第一步开始计时，撤销也计一步。切换关卡或自由棋盘会保留进度。</p>
         </div>
         <div id="records" hidden>
           <strong id="recordTitle"></strong>
@@ -86,6 +96,16 @@
           <button id="cancel" class="key" value="cancel">取消</button>
           <button id="confirm" class="key gold" value="confirm"></button>
         </div>
+      </form>
+    </dialog>
+    <dialog id="picker" aria-labelledby="pickerTitle">
+      <form method="dialog">
+        <button class="close" value="cancel" aria-label="关闭">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#close" /></svg>
+        </button>
+        <h2 id="pickerTitle">选择关卡</h2>
+        <p id="progress"></p>
+        <div id="levels"></div>
       </form>
     </dialog>
     <aside id="notice" role="alert" hidden></aside>

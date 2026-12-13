@@ -91,14 +91,14 @@ export const GAMES_CATALOG = [
   {
     id: 'number-puzzle',
     title: '数字华容道',
-    subtitle: '滑动数字块，按从小到大的顺序排好，右下角留空。',
+    subtitle: '滑动数字块，按顺序排好。第一关只需 5 步，卡住时点提示。',
     status: 'live',
     path: './games/number-puzzle/',
     supportsRoomJoin: false,
     playersLabel: '单人',
     durationLabel: '不限时',
     categories: ['solo'],
-    tags: ['3×3 至 5×5', '计时计步', '可撤销'],
+    tags: ['12 关挑战', '单步提示', '3×3 至 5×5'],
     cover: './games/number-puzzle/assets/cover.svg',
   },
 ];
