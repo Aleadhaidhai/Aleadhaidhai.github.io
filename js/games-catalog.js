@@ -101,6 +101,20 @@ export const GAMES_CATALOG = [
     tags: ['12 关挑战', '单步提示', '3×3 至 5×5'],
     cover: './games/number-puzzle/assets/cover.svg',
   },
+  {
+    id: 'guandan',
+    title: '掼蛋',
+    subtitle: '用红桃级牌配出同花顺，和对家联手抢下前两名！',
+    status: 'live',
+    path: './games/guandan/',
+    soloPath: './games/guandan/?mode=solo',
+    supportsRoomJoin: true,
+    playersLabel: '4 人',
+    durationLabel: '从 2 打到 A',
+    categories: ['multiplayer', 'cards', 'solo'],
+    tags: ['新手教程', '自动进贡还牌', '电脑补位'],
+    cover: './games/guandan/assets/cover.svg',
+  },
 ];
 
 export function getGameById(id) {

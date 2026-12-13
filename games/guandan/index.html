@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#062e32">
+  <title>掼蛋 · 牌桌游戏中心</title>
+  <link rel="icon" href="../../assets/icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./table.css">
+  <script defer src="../../js/vendor/supabase.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q6 2 2 5v15q4-3 10 0 6-3 10 0V5q-4-3-10 1zm0 0v14"/></symbol>
+    <symbol id="friends" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v2m0-17a4 4 0 0 1 0 8m2 2q4 1 4 7"/></symbol>
+    <symbol id="arrowBack" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="start" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" fill="currentColor"/></symbol>
+    <symbol id="soundOn" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5zm4 4q4 4 0 8m3-11q7 7 0 14"/></symbol>
+    <symbol id="soundOff" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5zm5 5 6 6m0-6-6 6"/></symbol>
+    <symbol id="cards" viewBox="0 0 24 24"><rect x="9" y="3" width="12" height="17" rx="2"/><path d="M5 7H2l4 15 4-1m5-13-2 3 2 3 2-3Z"/></symbol>
+  </svg>
+  <div id="toastLayer" aria-live="polite"></div>
+  <header id="nav">
+    <a id="back" href="../../"><svg><use href="#arrowBack"/></svg><span>游戏大厅</span></a>
+    <div class="score" id="score" hidden></div>
+    <button id="pace" hidden>标准速度</button>
+    <button id="rulesBtn"><svg><use href="#book"/></svg>规则</button>
+    <button id="mute" aria-label="音效" title="音效"><svg><use href="#soundOn"/></svg></button>
+  </header>
+  <main>
+    <section id="home" class="scene">
+      <div class="hero">
+        <img src="./assets/cover.svg" width="800" height="400" alt="">
+        <h1>掼蛋</h1>
+        <p>四人结对，携手过 A</p>
+      </div>
+      <div class="sheet menu">
+        <div id="profile"></div>
+        <button id="solo" class="red"><svg><use href="#start"/></svg>单人练习</button>
+        <button id="learn" class="gold"><svg><use href="#book"/></svg>新手教程 <small>跟着出牌学</small></button>
+        <div class="divider">好友同桌</div>
+        <button id="create"><svg><use href="#friends"/></svg>创建好友房</button>
+        <form id="join">
+          <input id="code" placeholder="输入房号" aria-label="房间号" autocomplete="off" maxlength="6" autocapitalize="characters">
+          <button>加入房间</button>
+        </form>
+        <p class="note">空位可由电脑补齐</p>
+      </div>
+    </section>
+
+    <section id="lobby" class="scene sheet" hidden>
+      <h2>好友房</h2>
+      <strong id="lobbyRoomCode"></strong>
+      <div id="network" class="note" role="status">连接中…</div>
+      <div id="seatGrid"></div>
+      <button id="invite">复制邀请链接</button>
+      <div id="hostLobbyControls">
+        <button class="gold" id="deal">开始发牌</button>
+        <p class="note">按入座顺序排座，对面是队友。空位由电脑补齐。</p>
+      </div>
+      <p id="guestLobbyNotice" class="note">已入座，等待房主发牌</p>
+      <p class="note">中途离开请点「退出」，方便电脑接手。房主退出会解散房间。</p>
+    </section>
+
+    <section id="tutorial" class="scene sheet" aria-label="新手教程" hidden>
+      <div class="lesson-head">
+        <button id="prev" aria-label="上一课">‹</button>
+        <div><b id="lessonStep"></b><div id="dots"></div></div>
+        <button id="next" aria-label="下一课">›</button>
+      </div>
+      <h2 id="lessonTitle"></h2>
+      <p id="explain"></p>
+      <div id="exercise"></div>
+      <p id="question"></p>
+      <div id="practice"></div>
+      <p id="feedback" role="status"></p>
+      <div class="exercise-keys">
+        <button id="tip">提示</button><button id="practicePass">过牌</button>
+        <button class="gold" id="check">出牌</button>
+      </div>
+      <button id="continue" class="gold" hidden>下一课</button>
+    </section>
+
+    <section id="table" class="scene" aria-label="掼蛋牌桌" hidden>
+      <div id="details"><span id="round"></span><button id="tribute" hidden>查看贡还</button><span id="roomTag"></span></div>
+      <div id="felt">
+        <div id="partner" class="seat ally"></div>
+        <div id="left" class="seat"></div>
+        <div id="pile"></div>
+        <div id="right" class="seat"></div>
+      </div>
+      <div id="prompt" role="status"></div>
+      <section id="dock" aria-label="我的手牌">
+        <div id="actions">
+          <button id="pass">过牌</button><button id="clear">重选</button>
+          <button id="hint" class="gold">提示</button><button id="play" class="red">出牌</button>
+        </div>
+        <div class="self">
+          <b id="myCount"></b><span id="preview" aria-live="polite"></span>
+          <button id="sort"><svg><use href="#cards"/></svg>按花色</button>
+        </div>
+        <div id="hand"></div>
+      </section>
+    </section>
+    <noscript>请启用 JavaScript 后进入掼蛋牌桌。</noscript>
+  </main>
+
+  <dialog id="rules" class="sheet" aria-labelledby="rulesTitle">
+    <form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+    <h2 id="rulesTitle">掼蛋怎么玩</h2>
+    <p>两副牌共 108 张，每人 27 张。对面是队友，右边是下家。首副由第一座先出，从打 2 开始。争取第一个走完，再帮队友尽早走完。</p>
+    <h3>轮到我时怎么出？</h3>
+    <p>领出可以出任意合法牌型。跟牌要同型且更大，也可以用炸弹或过牌。过牌后，只要本圈有人再压，轮到你仍可出。其他人都过，最后出牌者重新领出。如果他已走完，由搭档接风。</p>
+    <p>点牌选中，再点取消。点「提示」轮换可出的组合。出现多种牌型时，点手牌上方的牌型切换。金色角标标出级牌，红桃级牌带金底。</p>
+    <h3>牌点与逢人配</h3>
+    <p>大王 ＞ 小王 ＞ 级牌 ＞ A ＞ K ＞ … ＞ 2。红桃级牌单出按级牌算，组合时可代替王以外的牌。例如打 2 时，两张 9 加 ♥2 能当三张 9。本桌两张红桃级牌单独出时算级牌对子。</p>
+    <h3>常用牌型</h3>
+    <dl>
+      <dt>单张、对子、三张</dt><dd>7、88、999。对子也可以是两张相同的王。</dd>
+      <dt>三带对</dt><dd>777 + 44，只比三张的点数。</dd>
+      <dt>顺子</dt><dd>刚好五张，例 34567。</dd>
+      <dt>三连对</dt><dd>连续三对，例 334455。</dd>
+      <dt>钢板</dt><dd>连续两组三张，例 777888。</dd>
+    </dl>
+    <p>连续牌按自然点数，级牌不升点。A 可在最前或最后，如 A2345、10JQKA，不能绕回。普通顺子和同花顺分开比较。</p>
+    <h3>炸弹怎么比？</h3>
+    <p>四张起，同点越多越大，张数相同比点数。从小到大依次为普通牌型、四张炸、五张炸、同花顺、六张及以上炸弹、四大天王（两大王加两小王）。</p>
+    <h3>升级和过 A</h3>
+    <p>头游一方升级。搭档第二名就升 3 级，另外两人双下，本副直接结束。搭档第三升 2 级，最后升 1 级。最高到 A，必须再打 A。打 A 的一方拿头游且搭档不垫底，就赢得整场。</p>
+    <h3>下一副谁先出？</h3>
+    <p>本桌自动贡还。末游把除红桃级牌外最大的牌给头游，头游还最小牌。双下两人都进贡，较大的给头游，一样大则由头游下家贡给头游。贡给头游的人先出。进贡方持有两张大王时抗贡，不交换，头游先出。</p>
+    <form method="dialog"><button class="gold">知道了</button></form>
+  </dialog>
+  <dialog id="result" class="sheet" aria-labelledby="resultTitle">
+    <h2 id="resultTitle"></h2>
+    <div id="summary"></div>
+    <button id="nextDeal" class="gold"></button>
+    <button id="leaveResult">返回掼蛋大厅</button>
+  </dialog>
+  <dialog id="exit" class="sheet" aria-labelledby="exitTitle">
+    <h2 id="exitTitle">离开牌桌？</h2>
+    <p id="exitNote"></p>
+    <form method="dialog" class="exercise-keys"><button>继续玩</button><button value="leave" class="red">离开</button></form>
+  </dialog>
+  <dialog id="gift" class="sheet">
+    <h2>本副贡还</h2><p id="giftNote"></p>
+    <form method="dialog"><button class="gold">知道了</button></form>
+  </dialog>
+</body>
+</html>

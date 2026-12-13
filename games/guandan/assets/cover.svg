@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="paper" x1=".2" x2=".8" y2="1">
+      <stop stop-color="#fffffb"/><stop offset=".55" stop-color="#fff8e5"/><stop offset="1" stop-color="#e1cba8"/>
+    </linearGradient>
+    <linearGradient id="foil" x2="0" y2="1">
+      <stop stop-color="#ffeebf"/><stop offset=".36" stop-color="#d69a41"/><stop offset=".55" stop-color="#ffecac"/><stop offset="1" stop-color="#d89035"/>
+    </linearGradient>
+    <path id="heart" d="M0 39C-4 28-52 6-42-24Q-30-51 0-25Q31-51 42-24C53 6 4 28 0 39Z"/>
+    <path id="spade" d="M0-40C-5-24-58 3-36 24Q-22 36-6 16Q-7 32-17 39H17Q7 32 6 16Q22 36 36 24C58 3 5-24 0-40Z"/>
+    <path id="diamond" d="M0-44L33 0 0 44-33 0z"/>
+    <path id="club" d="M-7-4a20 20 0 1 1 14 0A20 20 0 1 1 6 15Q6 29 16 40H-16Q-6 29-6 15A20 20 0 1 1-7-4"/>
+    <g id="paperCard">
+      <rect x="-85" y="-123" width="170" height="246" rx="15" fill="#041c20" opacity=".5" transform="translate(1 7)"/>
+      <rect x="-85" y="-123" width="170" height="246" rx="15" fill="url(#paper)" stroke="#cbb99a" stroke-width="2"/>
+      <rect x="-78" y="-116" width="156" height="232" rx="10" stroke="#dbbf88" fill="none"/>
+    </g>
+    <g id="ace">
+      <use href="#paperCard"/>
+      <text x="-60" y="-75" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="43">A</text>
+    </g>
+    <path id="glint" fill="#ffe4a1" d="M0-25Q2-2 16 0Q2 2 0 25Q-2 2-16 0Q-2-2 0-25"/>
+    <g id="two" fill="#c73030">
+      <text x="-60" y="-75" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="43">2</text>
+      <use href="#heart" transform="translate(-60 -55) scale(.33)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="url(#foil)">
+    <ellipse cx="400" cy="221" rx="340" ry="110" stroke-width="2" transform="rotate(-10 400 221)"/>
+    <ellipse cx="400" cy="221" rx="332" ry="100" stroke-dasharray="3 10" stroke-width="3" transform="rotate(-10 400 221)"/>
+  </g>
+  <g transform="translate(227 231) rotate(-34)" fill="#c73030">
+    <use href="#ace"/><use href="#diamond" transform="translate(-60 -55) scale(.35)"/><use href="#diamond"/>
+  </g>
+  <g transform="translate(305 183) rotate(-17)" fill="#102530">
+    <use href="#ace"/><use href="#club" transform="translate(-60 -55) scale(.32)"/><use href="#club"/>
+  </g>
+  <g transform="translate(400 169)" fill="#c73030">
+    <use href="#ace"/><use href="#heart" transform="translate(-60 -55) scale(.34)"/><use href="#heart"/>
+  </g>
+  <g transform="translate(495 183) rotate(17)" fill="#102530">
+    <use href="#ace"/><use href="#spade" transform="translate(-60 -55) scale(.35)"/><use href="#spade"/>
+  </g>
+  <g transform="translate(574 231) rotate(34)">
+    <use href="#paperCard"/>
+    <use href="#two"/><use href="#two" transform="rotate(180)"/>
+    <circle r="61" stroke="url(#foil)" stroke-width="4" fill="none"/>
+    <circle r="54" stroke="#c38d38" stroke-width="2" stroke-dasharray="2 4" fill="none"/>
+    <use href="#heart" fill="#c73030"/>
+    <use href="#glint" transform="translate(-18 -17) scale(.43)"/>
+  </g>
+  <use href="#glint" x="166" y="82"/><use href="#glint" x="691" y="126"/>
+  <use href="#glint" transform="translate(131 102) scale(.48)"/><use href="#glint" transform="translate(639 73) scale(.62)"/>
+  <use href="#glint" x="90" y="295"/>
+</svg>

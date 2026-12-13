@@ -34,6 +34,7 @@
     │   └── js/
     │       ├── main.js
     │       └── engine.js
+    ├── guandan/                # 掼蛋、互动教程与好友房（/games/guandan/）
     ├── number-puzzle/          # 数字华容道（/games/number-puzzle/）
     │   ├── index.html
     │   ├── styles.css
@@ -60,6 +61,8 @@
    - 兼容历史 UNO 邀请链接（/?room=XXXX 自动跳转至 /games/uno/?room=XXXX）。
 
 ## 已上线游戏
+
+- [掼蛋](./games/guandan/) 支持四人组队、好友房电脑补位和[单人练习](./games/guandan/?mode=solo)。[七节互动教程](./games/guandan/?mode=tutorial)从跟一对学到配牌和接风。实战可点「提示」轮换出牌建议，下一副自动贡还。详见[设计文档与测试方法](./docs/guandan.md)。
 
 - [数字华容道](./games/number-puzzle/) 从 5 步入门，提供 12 个循序渐进的 3×3 关卡。卡住时点「提示」，按箭头移动金色数字。也可自由挑战 3×3、4×4 和 5×5 随机棋盘。各关和各尺寸分别在当前浏览器保存进度与纪录，通关计入大厅战绩。详见[设计文档](./docs/number-puzzle.md)。在项目根目录运行 `node --test games/number-puzzle/tests/*.mjs` 验证游戏逻辑。
 
