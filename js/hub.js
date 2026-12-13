@@ -423,6 +423,17 @@ function buildBossFanMarkup() {
   `;
 }
 
+function buildGameArtwork(game) {
+  if (game.artwork === 'uno-fan') return buildUnoFanMarkup();
+  if (game.artwork === 'ddz-fan') return buildDdzFanMarkup();
+  if (game.artwork === 'boss-fan') return buildBossFanMarkup();
+  if (game.cover) {
+    const focus = game.coverFocus === 'left' ? ' focus-left' : '';
+    return `<img class="game-cover${focus}" src="${escapeHtml(game.cover)}" alt="" />`;
+  }
+  return `<div class="generic-game-emblem" aria-hidden="true">${escapeHtml(game.icon || '🎲')}</div>`;
+}
+
 function renderRoomGameOptions() {
   if (!dom.quickRoomGameSelect) return;
   const roomGames = GAMES_CATALOG.filter((g) => g.status === 'live' && g.supportsRoomJoin);
@@ -476,25 +487,17 @@ function renderGamesGrid() {
       const article = document.createElement('article');
       article.className = `paper-card game-card${isFeatured ? ' is-featured' : ''}`;
 
-      const artMarkup =
-        game.artwork === 'uno-fan'
-          ? buildUnoFanMarkup()
-          : game.artwork === 'ddz-fan'
-            ? buildDdzFanMarkup()
-            : game.artwork === 'boss-fan'
-              ? buildBossFanMarkup()
-              : game.artwork === 'catfeast' || game.artwork === 'greyharbor'
-                ? `<img class="catfeast-art" src="${game.artwork === 'catfeast' ? './games/catfeast/night-market.webp' : './games/greyharbor/assets/harbor.webp'}" alt="" />`
-                : `<div class="generic-game-emblem" aria-hidden="true">${escapeHtml(game.icon || '🎲')}</div>`;
-
       const tagsMarkup = (game.tags || [])
         .map((tag) => `<span class="game-tag">${escapeHtml(tag)}</span>`)
         .join('');
 
+      const playHint = game.supportsRoomJoin
+        ? '支持好友建房跨网开黑，也可离线单人开局练习'
+        : '单人游玩，进度保存在当前浏览器';
       const progressMarkup =
         stats.roundsPlayed > 0
           ? `你的战绩：已玩 <strong>${stats.roundsPlayed}</strong> 局，获胜 <strong>${stats.roundsWon}</strong> 局，累计 <strong>${stats.totalPoints}</strong> 分`
-          : '支持好友建房跨网开黑，也可离线单人开局练习';
+          : playHint;
 
       const soloBtnMarkup = game.soloPath
         ? `<a href="${escapeHtml(game.soloPath)}" class="btn btn-green btn-lg" data-launch-game="${escapeHtml(game.id)}">单人速开</a>`
@@ -502,7 +505,7 @@ function renderGamesGrid() {
 
       article.innerHTML = `
         <div class="game-stage">
-          ${artMarkup}
+          ${buildGameArtwork(game)}
           <div class="stage-meta-row">
             <span class="stage-pill">${escapeHtml(game.playersLabel || '多人')}</span>
             <span class="stage-pill">${escapeHtml(game.durationLabel || '随时开局')}</span>

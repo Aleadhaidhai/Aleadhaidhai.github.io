@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 144" shape-rendering="crispEdges" preserveAspectRatio="none">
+  <defs>
+    <g id="peak">
+      <path fill="#78a7dd" d="M0 70h8v-4h6v-7h6v-6h5v-7h7v-5h7v-6h6v-9h6v-6h7v-8h6V6h5V0h9v5h6v7h6v9h6v7h6v5h7v7h8v9h7v7h8v5h8v6h6v7H0z"/>
+      <path fill="#9bc5eb" d="M0 70h8v-4h6v-7h6v-6h5v-7h7v-5h7v-6h6v-9h6v-6h7v-8h6V6h5V0h8v22h-6v6h-6v10h-9v6h-6v8h-7v5h10v-4h5v-5h8v-5h5v7h-4v5h-5v7h-8v5h-8v3z"/>
+      <path fill="#eef9ff" d="M39 40v-5h6v-9h6v-6h7v-8h6V6h5V0h9v5h6v7h6v9h6v7h6v5h5v4h-8v-5h-6v-5h-5v6h-5v-5h-6v-6h-6v6h-6v5h-6v-6h-4v4h-7v6h-5v3z"/>
+      <path fill="#c3e7fa" d="M78 5h6v7h6v9h6v7h6v5h5v4h-8v-5h-6v-5h-5v6h-5v-5h-6v-6h-5v-3h6z"/>
+    </g>
+    <g id="fir">
+      <path fill="currentColor" d="M7 0h2v4h2v4h2v3h-2v2h2v3h2v3h-3v2h2v3h2v3H9v5H7v-5H0v-3h2v-3h2v-2H1v-3h2v-3h2v-2H3V8h2V4h2z"/>
+    </g>
+    <pattern id="forest" color="#539fb1" width="33" height="38" patternUnits="userSpaceOnUse">
+      <use href="#fir" x="0" y="4"/><use href="#fir" transform="translate(10 0) scale(1.2)"/>
+      <use href="#fir" transform="translate(22 12) scale(.7)"/>
+      <path fill="currentColor" d="M0 29h33v9H0z"/>
+    </pattern>
+    <g id="tree">
+      <path fill="#255b65" d="M11 0h5v2h3v4h4v5h3v7h2v12h-3v4h-5v2h-4v8h-5v-8H6v-2H2v-5H0V17h2v-6h3V7h3V3h3z"/>
+      <path fill="#239a78" d="M11 1h5v2h3v4h3v5h3v7h2v9h-3v4h-6v2H7v-3H4v-4H1V17h2v-5h3V7h3V4h2z"/>
+      <path fill="#5dcc72" d="M11 1h5v2h2v4h2v4h2v5h-3v4h-4v3h-3v3H6v-2H2v-7h2v-5h2V7h3V4h2z"/>
+      <path fill="#a9eb6a" d="M11 2h5v2h-3v3h-3v5H7V8h2V5h2zm-6 13h3v3H5zm10-4h2v2h-2z"/>
+      <path fill="#206971" d="M25 21h2v8h-4v3h-5v2H9v-2h6v-2h5v-3h4v-4h1z"/>
+      <path fill="#734f45" d="M12 31h3v13h-3z"/>
+    </g>
+    <pattern id="lawn" width="43" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#42b45f" d="M6 1h2v2h2V0h1v4H6zm16 8h3v2h-3zm14-6h2v2h-2zM2 12h5v1H2z"/>
+      <path fill="#b6ea52" d="M17 3h4v1h-4zm14 7h4v2h-4zm-20 1h2v2h-2z"/>
+    </pattern>
+    <g id="daisy">
+      <path fill="#217961" d="M3 5h1v2h2V6h1v2H5v1H3V8H1V6h2z"/>
+      <path fill="currentColor" d="M2 0h3v2h2v2H5v2H2V4H0V2h2z"/>
+      <path fill="#ffb52f" d="M2 2h3v2H2z"/>
+    </g>
+    <g id="bunny">
+      <path fill="#253e5e" d="M4 0h4v2h1v4h2V2h1V1h4v2h1v6h2v2h1v7h-2v2h-2v2h1v3H4v-1H1v-3H0v-4h3v-4h1v-2h1V9H4V6H3V1h1z"/>
+      <path fill="#fff9ee" d="M4 1h3v2h1v4h1v1h2V7h1V3h1V2h2v1h1v7h2v2h1v5h-2v2h-3v3h2v2H5v-1H3v-1H2v-1H1v-3h3v-4h1v-2h1V9H5V6H4z"/>
+      <path fill="#ffc0ab" d="M5 2h1v2h1v4H6V6H5zm8 2h2v4h-2zm-4 12h3v2H9z"/>
+      <path fill="#24385c" d="M12 12h2v3h-2zm6 1h1v2h-1zm-3 3h2v1h-2z"/>
+      <path fill="#c8ccec" d="M3 21h2v1h3v1h4v1H5v-1H3zm2-3h2v2H5zm5 1h6v1h-6z"/>
+      <path fill="#fd685c" d="M7 19h3v1h5v1H9v1H6v-2h1z"/>
+    </g>
+    <g id="house">
+      <path fill="#554268" d="M1 16h3v-4h4V8h4V4h4V0h23v4h3v4h3v4h3v4h3v4h-4v16H4V20H1z"/>
+      <path fill="#ffebbd" d="M6 18h3v-4h4v-4h4V6h2v4h4v4h4v4h3v17H6z"/>
+      <path fill="#f9bb89" d="M29 19h16v16H29z"/>
+      <path fill="#de5257" d="M3 17h3v-4h4V9h4V5h3V1h21v4h3v4h3v4h3v4h2v1H28v-3h-3v-4h-4V7h-5v4h-4v4H8v3H3z"/>
+      <path fill="#ff8855" d="M17 1h21v2H17zm-3 4h6v2h-6zm-4 4h5v2h-5zm16-3h6v1h-6zm6 6h8v1h-8z"/>
+      <path fill="#644365" d="M15 13h6v7h-6zm-5 10h6v7h-6zm9 0h7v12h-7zm14 0h9v7h-9z"/>
+      <path fill="#ffda48" d="M16 14h4v5h-4zm-5 10h4v5h-4zm23 0h3v5h-3zm4 0h3v5h-3z"/>
+      <path fill="#a05e4e" d="M20 24h5v11h-5z"/>
+      <path fill="#ffdd63" d="M21 29h1v1h-1z"/>
+    </g>
+  </defs>
+  <g opacity=".7">
+    <use href="#peak" transform="translate(57 17) scale(.95)"/>
+    <use href="#peak" transform="translate(276 19) scale(1.05)"/>
+  </g>
+  <use href="#peak" x="-32" y="4"/><use href="#peak" x="328" y="0"/>
+  <use href="#peak" transform="translate(410 30) scale(.8)"/>
+  <path fill="#70b8d0" d="M0 57h19v3h18v4h33v-6h21v-5h28v4h21v6h38v-4h36v5h80v-5h40v-6h32v4h13v6h33v-4h40v-5h28v72H0z"/>
+  <path fill="url(#forest)" d="M0 38h480v42H0z"/>
+  <path fill="#50ad98" d="M0 67h25v4h33v-3h26v-3h28v5h23v4h53v-4h64v2h46v-5h47v6h45v-4h22v-6h49v-3h19v78H0z"/>
+  <g color="#238a86">
+    <use href="#fir" transform="translate(16 47) scale(1.4)"/>
+    <use href="#fir" x="37" y="61"/><use href="#fir" x="59" y="57"/>
+    <use href="#fir" x="76" y="62"/><use href="#fir" x="117" y="60"/>
+    <use href="#fir" x="362" y="58"/><use href="#fir" x="376" y="52"/>
+    <use href="#fir" x="427" y="58"/><use href="#fir" x="437" y="51"/>
+  </g>
+  <path fill="#88dc69" d="M0 81h36v-3h38v5h23v4h31v4h30v3h154v-4h26v-4h31v-4h30v-5h41v-3h40v65H0z"/>
+  <path fill="#65c764" d="M0 87h30v-3h38v4h23v3h22v5h47v10h134v-7h36v-5h31v-4h31v-5h28v-5h60v50H0z"/>
+  <path fill="#ffdf92" d="M403 88h5v6h-3v3h-8v4h-5v3h21v4h7v5h-25v-4h-18v-9h9v-4h10v-4h7z"/>
+  <use href="#tree" transform="translate(429 52) scale(.95)"/>
+  <use href="#house" x="382" y="55"/>
+  <use href="#tree" transform="translate(355 62) scale(.83)"/>
+  <use href="#tree" transform="translate(-18 20) scale(2.15)"/>
+  <use href="#tree" transform="translate(23 43) scale(1.5)"/>
+  <use href="#tree" x="58" y="69"/>
+  <use href="#tree" transform="translate(450 32) scale(1.9)"/>
+  <path fill="#33a961" d="M0 93h30v3h27v4h25v5h34v4h30v5h190v-3h31v-5h28v-4h46v-6h39v48H0z"/>
+  <path fill="#b6ed5b" d="M0 99h25v2h32v4h25v5h32v4h30v5h190v-3h33v-5h33v-3h43v-5h37v41H0z"/>
+  <path fill="#7bd449" d="M0 105h25v3h32v3h21v5h27v3h32v5h194v-4h36v-3h32v-3h45v-5h36v35H0z"/>
+  <path fill="url(#lawn)" d="M0 105h25v3h32v3h21v5h27v3h32v5h194v-4h36v-3h32v-3h45v-5h36v35H0z"/>
+  <path fill="#42a35e" d="M74 125h27v3H74z"/>
+  <use href="#bunny" transform="translate(77 98) scale(1.12)"/>
+  <g color="#fffde7">
+    <use href="#daisy" x="12" y="110"/><use href="#daisy" x="46" y="127"/>
+    <use href="#daisy" x="105" y="121"/><use href="#daisy" x="153" y="132"/>
+    <use href="#daisy" x="368" y="124"/><use href="#daisy" x="438" y="116"/>
+    <use href="#daisy" x="463" y="127"/>
+  </g>
+  <g color="#ff7c78">
+    <use href="#daisy" x="22" y="117"/><use href="#daisy" x="52" y="119"/>
+    <use href="#daisy" x="119" y="131"/><use href="#daisy" x="378" y="126"/>
+    <use href="#daisy" x="408" y="120"/><use href="#daisy" x="453" y="111"/>
+  </g>
+</svg>

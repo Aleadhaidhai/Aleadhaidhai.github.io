@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#83d5ff" />
+    <title>数字华容道 · 游戏中心</title>
+    <link rel="icon" href="../../assets/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="../../js/vendor/supabase.js"></script>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="key" href="../../">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#back" /></svg>游戏大厅
+        </a>
+        <button class="key" id="sound" aria-label="音效" aria-pressed="true">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#sound" /></svg>
+        </button>
+        <button class="key" id="help" aria-label="玩法与纪录" title="玩法与纪录">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#help" /></svg>
+        </button>
+      </header>
+
+      <h1><img src="./assets/title.svg" alt="数字华容道" width="369" height="75" /></h1>
+      <div id="sizes" role="group" aria-label="棋盘尺寸">
+        <button data-size="3">3 × 3</button>
+        <button data-size="4">4 × 4</button>
+        <button data-size="5">5 × 5</button>
+      </div>
+      <section class="console" aria-label="本局游戏">
+        <div class="stats">
+          <div>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#steps" /></svg>
+            <span>步数</span><b id="moves">0</b>
+          </div>
+          <div>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#clock" /></svg>
+            <span>用时</span><b id="time" role="timer">00:00</b>
+          </div>
+          <div>
+            <svg aria-hidden="true"><use href="./assets/icons.svg#trophy" /></svg>
+            <span>最快</span><b id="best">--:--</b>
+          </div>
+        </div>
+        <div id="board" role="group" aria-describedby="hint"></div>
+      </section>
+
+      <div class="actions">
+        <button id="undo" class="key" disabled>
+          <svg aria-hidden="true"><use href="./assets/icons.svg#undo" /></svg>撤销
+        </button>
+        <button id="restart" class="key" disabled>
+          <svg aria-hidden="true"><use href="./assets/icons.svg#restart" /></svg>重玩
+        </button>
+        <button id="shuffle" class="key gold">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#shuffle" /></svg>换一局
+        </button>
+      </div>
+      <p id="hint">按从小到大的顺序排列，右下角留空</p>
+      <p id="live" class="sr-only" role="status"></p>
+      <noscript>请开启 JavaScript 后再来玩数字华容道。</noscript>
+    </main>
+
+    <dialog aria-labelledby="dialogTitle" aria-describedby="message">
+      <form method="dialog">
+        <button class="close" value="cancel" aria-label="关闭">
+          <svg aria-hidden="true"><use href="./assets/icons.svg#close" /></svg>
+        </button>
+        <svg class="cup" aria-hidden="true" hidden><use href="./assets/icons.svg#trophy" /></svg>
+        <h2 id="dialogTitle"></h2>
+        <p id="message"></p>
+        <div id="rules" hidden>
+          <p>点击空格旁的数字，或把它滑向空格。也可以按方向键，数字会沿箭头方向移动。每次只能移动一格。</p>
+          <p>从左到右、从上到下排好数字，右下角留空。绿色对勾表示位置正确。</p>
+          <p>第一步开始计时，撤销也计一步。切换尺寸会保留原来的进度。</p>
+        </div>
+        <div id="records" hidden>
+          <strong id="recordTitle"></strong>
+          <span id="recordTime"></span>
+          <span id="recordMoves"></span>
+        </div>
+        <div class="options">
+          <button id="cancel" class="key" value="cancel">取消</button>
+          <button id="confirm" class="key gold" value="confirm"></button>
+        </div>
+      </form>
+    </dialog>
+    <aside id="notice" role="alert" hidden></aside>
+  </body>
+</html>

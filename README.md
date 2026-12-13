@@ -34,6 +34,12 @@
     │   └── js/
     │       ├── main.js
     │       └── engine.js
+    ├── number-puzzle/          # 数字华容道（/games/number-puzzle/）
+    │   ├── index.html
+    │   ├── styles.css
+    │   ├── assets/
+    │   ├── js/
+    │   └── tests/
     └── imtheboss/              # 我是大老板（/games/imtheboss/）
         ├── index.html
         ├── styles.css
@@ -54,6 +60,8 @@
    - 兼容历史 UNO 邀请链接（/?room=XXXX 自动跳转至 /games/uno/?room=XXXX）。
 
 ## 已上线游戏
+
+- [数字华容道](./games/number-puzzle/) 提供 3×3、4×4 和 5×5 三种棋盘。点击、滑动或用方向键移动数字块，按升序排好并在右下角留空即可通关。各尺寸的进度、最快用时和最少步数保存在当前浏览器，通关计入大厅战绩。详见[设计文档](./docs/number-puzzle.md)。在项目根目录运行 `node --test games/number-puzzle/tests/*.mjs` 验证游戏逻辑。
 
 - 灰港往事（[进入游戏](./games/greyharbor/)）为单人回合制经营游戏。七季共 42 周，包含地盘争夺、角色关系、司法与市长选举。进度保存在当前浏览器，终局计入大厅战绩。[设计记录](./GREY_HARBOR_DESIGN.md)。在项目根目录运行 `node --test games/greyharbor/tests/*.mjs` 验证游戏逻辑。
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#72c6ff"/><stop offset="1" stop-color="#d8fbff"/>
+    </linearGradient>
+    <g id="cloud" fill="#fff">
+      <path fill="#dcf5ff" d="M0 58h16V42h26V30h12V12h12V0h40v10h15v20h17v9h24v9h24v10h19v12H0z"/>
+      <path d="M0 58h16V42h26V30h12V12h12V0h40v10h15v20h10v12h27v10h20v6H49v-6H25v6z"/>
+    </g>
+    <path id="star" fill="#ffdc55" stroke="#213361" stroke-width="5" d="M-5-24H5v12h6v6h12V5H11v6H5v12H-5V11h-6V5h-12V-6h12v-6h6z"/>
+    <g id="tile">
+      <rect width="80" height="80" rx="10" fill="#dfb072"/>
+      <rect width="80" height="72" rx="10" fill="#fff6dc"/>
+    </g>
+    <g id="mint">
+      <rect width="80" height="80" rx="10" fill="#27ab79"/>
+      <rect width="80" height="72" rx="10" fill="#7ae6ad"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v360H0z"/>
+  <use href="#cloud" x="-38" y="50"/><use href="#cloud" x="628" y="96"/>
+  <use href="#cloud" transform="translate(145 179) scale(.6)"/>
+  <path fill="#84bbe4" d="M0 134h40v25h34v29h19v22h34v22h86v-26h16v-21h24v-15h304v41h81v-12h57v23h33v-29h30v-16h42v183H0z"/>
+  <path fill="#61b28f" d="M0 240h140v13h60v10h359v-32h41v-12h44v21h80v-17h76v140H0z"/>
+  <path fill="#92df64" d="M0 256h90v11h70v12h57v13h325v-16h93v-14h103v-10h62v108H0z"/>
+  <path fill="#5cc85f" d="M0 271h90v11h70v12h57v13h325v-16h93v-14h103v-10h62v93H0z"/>
+  <use href="#star" x="184" y="127"/><use href="#star" x="619" y="184"/>
+  <use href="#star" transform="translate(572 60) scale(.55)"/><use href="#star" transform="translate(230 64) scale(.55)"/>
+  <g transform="translate(400 175) rotate(-7) translate(-128 -128)">
+    <rect x="-18" y="-10" width="292" height="292" rx="22" fill="#213361"/>
+    <rect x="-16" y="-16" width="288" height="288" rx="22" fill="#4566af" stroke="#213361" stroke-width="7"/>
+    <rect x="-4" y="-4" width="264" height="264" rx="13" fill="#213361"/>
+    <use href="#mint"/><use href="#mint" x="88"/><use href="#tile" x="176"/>
+    <use href="#tile" y="88"/><use href="#tile" x="88" y="88"/>
+    <use href="#tile" y="176"/><use href="#tile" x="88" y="176"/><use href="#tile" x="176" y="176"/>
+    <g fill="#213361" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="54" font-weight="900" text-anchor="middle">
+      <text x="40" y="55">1</text><text x="128" y="55">2</text><text x="216" y="55">6</text>
+      <text x="40" y="143">7</text><text x="128" y="143">3</text>
+      <text x="40" y="231">4</text><text x="128" y="231">5</text><text x="216" y="231">8</text>
+    </g>
+    <path fill="#ffde61" d="M211 110h10v9h9v10h-9v9h-10v-9h-9v-10h9z"/>
+  </g>
+</svg>

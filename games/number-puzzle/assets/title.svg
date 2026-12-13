@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123 25" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff7b5"/><stop offset=".18" stop-color="#ffe369"/>
+      <stop offset=".54" stop-color="#ffda4e"/><stop offset=".55" stop-color="#ffcb3c"/>
+      <stop offset="1" stop-color="#ffb336"/>
+    </linearGradient>
+    <path id="star" d="M2 0h1v2h2v1H3v2H2V3H0V2h2z"/>
+    <g id="type">
+      <path d="M4 0h2v3h3v2H7v1h2v2H7V7H6v2H4V7H3v1H1V6h2V5H0V3h4zM1 0h2v2H1zm6 0h2v2H7zM3 9h2v1h4v2H8v2H7v1h2v2H6v-1H4v1H0v-2h3v-1H1v-2H0v-2h3zm1 3v1h2v-1zM12 0h2v3h3v2h-1v4h-1v3h-1v1h1v1h2v3h-2v-1h-2v-1h-1v1h-1v1H9v-3h2v-2h-1V8H9V5h1V3h1V1h1zm0 5v4h1V5z" fill-rule="evenodd"/>
+      <path transform="translate(20)" d="M7 0h3v2h7v5h-3V4H3v3H0V2h7zM4 5h9v3h-2v1h-1v1h7v2h-7v4H9v1H4v-2h3v-3H0v-2h7V8h2V7H4z"/>
+      <path transform="translate(40)" d="M4 0h3v2H6v1H5v6H2V6H0V3h2V2h1V1h1zM8 0h3v3h2V2h2V1h2v3h-2v1h-2v1h-2v1h4V6h2v3H9V8H8V7H6V5h2zM7 9h3v2h7v2h-7v4H7v-4H0v-2h7z"/>
+      <path transform="translate(60)" fill-rule="evenodd" d="M7 0h3v1h7v4h-2V3H2v2H0V1h7zM4 4h3v2H5v1H3v1H1V6h2V5h1zm6 0h3v1h1v1h2v2h-2V7h-2V6h-2zM7 6h3v1h2v1h2v1h3v2h-2v6H2v-6H0V9h3V8h2V7h2zM7 9v1H6v1h5v-1h-1V9zm-2 4v2h7v-2z"/>
+      <path transform="translate(80)" fill-rule="evenodd" d="M0 0h3v1h1v3H2V3H1V2H0zM0 6h4v8h2v1h11v2H5v-1H3v1H0v-3h2V9H0zM6 0h3v2h3V0h3v2h2v2h-5v1h4v9H6V5h3V4H5V2h2V1H6zm3 7v1h4V7zm0 2v1h4V9zm0 2v1h4v-1z"/>
+    </g>
+  </defs>
+  <g fill="#ffde48" stroke="#233664" stroke-width="1.6" paint-order="stroke">
+    <use href="#star" x="2" y="9"/><use href="#star" x="116" y="9"/>
+  </g>
+  <g fill="#fff">
+    <use href="#star" transform="translate(6 3) scale(.6)"/><use href="#star" transform="translate(114 17) scale(.6)"/>
+  </g>
+  <g transform="translate(13 2)">
+    <use href="#type" y="2" stroke="#213361" stroke-width="3"/>
+    <use href="#type" stroke="#213361" stroke-width="3"/>
+    <use href="#type" y="1" fill="#cf632d"/>
+    <use href="#type" fill="url(#sun)"/>
+  </g>
+</svg>

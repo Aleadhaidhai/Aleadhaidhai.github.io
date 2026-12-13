@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" shape-rendering="crispEdges">
+  <defs>
+    <g id="cloud">
+      <path fill="#ddf7ff" d="M0 22h5v-3h4v-5h6v-2h6V7h3V4h5V1h12v2h5v4h4v6h6v-2h7v2h4v4h9v3h5v3h6v2H0z"/>
+      <path fill="#fff" d="M0 22h5v-3h4v-5h6v-2h6V7h3V4h5V1h12v2h5v4h3v9h-3v2h8v-3h4v-2h5v2h3v5h6v2H25v-2H14v2z"/>
+      <path fill="#c8efff" d="M17 25h52v1H17zm57 2h16v1H74zM6 29h26v1H6z"/>
+    </g>
+    <path id="bird" fill="#407db4" d="M0 0h3v1h2v1h1V1h2V0h3v1H9v1H7v2H4V2H2V1H0z"/>
+    <path id="spark" fill="#fff" d="M2 0h1v2h2v1H3v2H2V3H0V2h2z"/>
+  </defs>
+  <use href="#cloud" x="25" y="40"/>
+  <use href="#cloud" transform="translate(336 23) scale(.66)"/>
+  <use href="#cloud" transform="translate(408 63) scale(1.28)"/>
+  <use href="#cloud" transform="translate(-62 93) scale(1.45)"/>
+  <use href="#cloud" transform="translate(99 101) scale(.65)"/>
+  <use href="#cloud" transform="translate(339 123) scale(.85)"/>
+  <use href="#cloud" transform="translate(28 146) scale(.88)"/>
+  <use href="#bird" x="112" y="44"/>
+  <use href="#bird" transform="translate(127 39) scale(.7)"/>
+  <use href="#bird" transform="translate(392 84) scale(.8)"/>
+  <use href="#bird" transform="translate(377 92) scale(.65)"/>
+  <use href="#spark" x="84" y="22"/>
+  <use href="#spark" x="140" y="75"/>
+  <use href="#spark" x="428" y="53"/>
+  <use href="#spark" x="347" y="65"/>
+  <use href="#spark" x="71" y="114"/>
+  <path fill="#fff" opacity=".72" d="M0 72h40v1H0zm45-1h10v1H45zm50 14h15v1H95zm219-34h27v1h-27zm109 59h62v2h-62zm-20 2h13v1h-13z"/>
+</svg>

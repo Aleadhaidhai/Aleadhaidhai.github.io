@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="back" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M7 2h3v2H8v2H6v1h9v3H6v1h2v2h2v2H7v-2H5v-2H3V9H1V7h2V6h2V4h2Z"/>
+  </symbol>
+  <symbol id="sound" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M1 6h3V4h2V2h2v12H6v-2H4v-2H1zm9-1h2v6h-2zm2-3h2v2h-2zm2 2h2v8h-2zm-2 8h2v2h-2z"/>
+  </symbol>
+  <symbol id="mute" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M1 6h3V4h2V2h2v12H6v-2H4v-2H1zm9-1h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2z"/>
+  </symbol>
+  <symbol id="help" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 1h6v1h2v2h1v3h-2v2h-2v2H7V8h2V6h2V4H5v2H2V3h1V2h2zm2 12h3v3H7z"/>
+  </symbol>
+  <symbol id="undo" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 1h2v4h5v1h2v2h1v4h-1v2h-2v1H6v-2h5v-1h1V9h-1V8H7v4H5v-2H3V8H1V5h2V3h2z"/>
+  </symbol>
+  <symbol id="restart" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M5 1h6v1h2v2h1V1h2v7H9V6h3V5h-1V4H5v1H4v2H3v3h1v1h1v1h6v-1h1v-1h3v2h-2v2h-2v1H5v-1H3v-2H1v-2H0V6h1V4h2V2h2z"/>
+  </symbol>
+  <symbol id="shuffle" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M11 0h1v1h1v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-2V6H9v2H8v2H7v2H6v1H5v1H0v-3h4v-1h1V8h1V6h1V4h1V3h3zM0 3h5v1h1v1H5v2H4V6H0zm9 6h1v2h1V9h2v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-2v-2H9v-1H8v-2h1z"/>
+  </symbol>
+  <symbol id="steps" viewBox="0 0 20 20">
+    <path fill="#ffa072" d="M4 1h3v2h1v6H2V4h1V2h1zm-1 10h5v3H4v-1H3z"/>
+    <path fill="#ffdb79" d="M12 6h4v1h1v2h1v5h-6v-2h-1V8h1zm0 10h5v2h-1v1h-4z"/>
+    <path fill="#fff5cf" d="M4 3h2v2H4zM13 8h2v2h-2z"/>
+  </symbol>
+  <symbol id="clock" viewBox="0 0 20 20">
+    <path fill="#67d9ff" d="M6 1h8v1h2v2h2v2h1v8h-1v2h-2v2h-2v1H6v-1H4v-2H2v-2H1V6h1V4h2V2h2z"/>
+    <path fill="#f6fcff" d="M7 3h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H7v-1H5v-1H4v-2H3V7h1V5h1V4h2z"/>
+    <path fill="#273568" d="M9 5h2v5h3v2H9z"/>
+  </symbol>
+  <symbol id="trophy" viewBox="0 0 20 20">
+    <path fill="#ff9a38" d="M4 2h12v1h4v6h-2v2h-3v1h-2v2h-2v2h4v3H5v-3h4v-2H7v-2H5v-1H2V9H0V3h4zm0 3H2v3h2zm12 0v3h2V5z" fill-rule="evenodd"/>
+    <path fill="#ffda45" d="M4 1h12v7h-1v2h-2v2H7v-2H5V8H4zm5 11h2v4H9zm-3 4h8v1H6z"/>
+    <path fill="#fff6b2" d="M6 3h2v4H6zm2 4h1v2H8z"/>
+  </symbol>
+  <symbol id="close" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M2 2h3v2h2v2h2V4h2V2h3v3h-2v2h-2v2h2v2h2v3h-3v-2H9v-2H7v2H5v2H2v-3h2V9h2V7H4V5H2z"/>
+  </symbol>
+</svg>

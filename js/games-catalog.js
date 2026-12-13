@@ -71,7 +71,8 @@ export const GAMES_CATALOG = [
     durationLabel: '3-5 分钟/局',
     categories: ['multiplayer', 'cards', 'solo'],
     tags: ['同时暗选', '五种猫咪技能', '好友房与人机'],
-    artwork: 'catfeast',
+    cover: './games/catfeast/night-market.webp',
+    coverFocus: 'left',
   },
   {
     id: 'greyharbor',
@@ -84,7 +85,21 @@ export const GAMES_CATALOG = [
     durationLabel: '七季 · 可存档',
     categories: ['solo'],
     tags: ['回合经营', '分支剧情', '多重结局'],
-    artwork: 'greyharbor',
+    cover: './games/greyharbor/assets/harbor.webp',
+    coverFocus: 'left',
+  },
+  {
+    id: 'number-puzzle',
+    title: '数字华容道',
+    subtitle: '滑动数字块，按从小到大的顺序排好，右下角留空。',
+    status: 'live',
+    path: './games/number-puzzle/',
+    supportsRoomJoin: false,
+    playersLabel: '单人',
+    durationLabel: '不限时',
+    categories: ['solo'],
+    tags: ['3×3 至 5×5', '计时计步', '可撤销'],
+    cover: './games/number-puzzle/assets/cover.svg',
   },
 ];
 
