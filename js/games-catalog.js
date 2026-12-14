@@ -115,6 +115,19 @@ export const GAMES_CATALOG = [
     tags: ['新手教程', '自动进贡还牌', '电脑补位'],
     cover: './games/guandan/assets/cover.svg',
   },
+  {
+    id: 'ustc',
+    title: '科大漫游',
+    subtitle: '沿眼镜湖穿过樱花树，去也西湖看倒影，再到高新馆前看晚霞。走遍三校区，收集十五枚风景章。',
+    status: 'live',
+    path: './games/ustc/',
+    supportsRoomJoin: false,
+    playersLabel: '单人',
+    durationLabel: '自由探索',
+    categories: ['solo'],
+    tags: ['第一人称', '三校区漫游', '风景集章'],
+    cover: './games/ustc/art/east.webp',
+  },
 ];
 
 export function getGameById(id) {
