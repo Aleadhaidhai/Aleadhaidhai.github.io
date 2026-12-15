@@ -17,6 +17,11 @@ namespace
         int32 Width = 0;
     };
 
+    FVector ToUnreal(const FVector& V)
+    {
+        return FVector(-V.Z, V.X, V.Y);
+    }
+
     uint32 Word(const uint8* P)
     {
         uint32 Value;
@@ -28,8 +33,7 @@ namespace
     {
         float V[3];
         FMemory::Memcpy(V, Stream.Data + 12 * I, 12);
-        // glTF forward -Z, right X, up Y -> Unreal X, Y, Z.
-        return FVector(-V[2], V[0], V[1]);
+        return FVector(V[0], V[1], V[2]);
     }
 }
 
@@ -76,8 +80,25 @@ bool ReadWalkScene(const FString& File, UProceduralMeshComponent* Geometry, UMat
 
     Geometry->ClearAllMeshSections();
     int32 Section=0;
-    for (const auto& Mesh : Doc->GetArrayField(TEXT("meshes")))
+    // The library export has flat nodes. Trees share meshes but have individual transforms.
+    const FValues& Meshes = Doc->GetArrayField(TEXT("meshes"));
+    for (const auto& Entry : Doc->GetArrayField(TEXT("nodes")))
     {
+        const auto Node = Entry->AsObject();
+        if (!Node->HasField(TEXT("mesh"))) continue;
+        const int32 MeshIndex = Node->GetIntegerField(TEXT("mesh"));
+        if (!Meshes.IsValidIndex(MeshIndex)) return false;
+        const auto& Mesh = Meshes[MeshIndex];
+        FVector Offset = FVector::ZeroVector;
+        FVector Scale = FVector::OneVector;
+        FQuat Rotation = FQuat::Identity;
+        const FValues* Values = nullptr;
+        if (Node->TryGetArrayField(TEXT("translation"), Values) && Values->Num() == 3)
+            Offset = FVector((*Values)[0]->AsNumber(), (*Values)[1]->AsNumber(), (*Values)[2]->AsNumber());
+        if (Node->TryGetArrayField(TEXT("scale"), Values) && Values->Num() == 3)
+            Scale = FVector((*Values)[0]->AsNumber(), (*Values)[1]->AsNumber(), (*Values)[2]->AsNumber());
+        if (Node->TryGetArrayField(TEXT("rotation"), Values) && Values->Num() == 4)
+            Rotation = FQuat((*Values)[0]->AsNumber(), (*Values)[1]->AsNumber(), (*Values)[2]->AsNumber(), (*Values)[3]->AsNumber()).GetNormalized();
         for (const auto& Primitive : Mesh->AsObject()->GetArrayField(TEXT("primitives")))
         {
             auto Part=Primitive->AsObject();
@@ -94,8 +115,8 @@ bool ReadWalkScene(const FString& File, UProceduralMeshComponent* Geometry, UMat
             Triangles.Reserve(Indices.Count);
             for (int32 I=0;I<Points.Count;++I)
             {
-                Vertices.Add(Vec(Points,I)*100.);
-                Directions.Add(Vec(Normals,I));
+                Vertices.Add(ToUnreal(Rotation.RotateVector(Vec(Points,I)*Scale) + Offset)*100.);
+                Directions.Add(ToUnreal(Rotation.RotateVector(Vec(Normals,I)/Scale)).GetSafeNormal());
             }
             for (int32 I=0;I<Indices.Count;++I)
             {

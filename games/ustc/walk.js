@@ -1,6 +1,6 @@
 // Metres in the shared Blender / glTF coordinate system. Positive yaw turns right.
 export function clear(campus, x, z) {
-  if (Math.abs(x) > 49 || Math.abs(z) > 46) return false;
+  if (Math.abs(x) > 70 || z < -90 || z > 49) return false;
   for (const [cx, cz, w, d] of campus.walls)
     if (Math.abs(cx - x) < w / 2 + 0.32 && Math.abs(cz - z) < d / 2 + 0.32) return false;
   for (const [cx, cz, w, d] of campus.lakes)
@@ -26,14 +26,16 @@ export function walk(campus, player, forward, side, dt, fast) {
 export function drawMap(canvas, place, player, target, has) {
   const ctx = canvas.getContext('2d'),
     w = canvas.width;
-  ctx.setTransform(w / 126, 0, 0, w / 126, w / 2, w / 2);
+  const scale = w / 160;
+  ctx.setTransform(scale, 0, 0, scale, w / 2, w / 2 + 20 * scale);
   ctx.fillStyle = '#244d47';
-  ctx.fillRect(-63, -63, 126, 126);
+  ctx.fillRect(-80, -100, 160, 160);
   ctx.fillStyle = '#799884';
-  ctx.fillRect(-51, -49, 102, 98);
+  ctx.fillRect(-70, -90, 140, 139);
   ctx.fillStyle = '#bdc4a7';
-  for (const x of [-29, 0, 29]) ctx.fillRect(x - 2, -46, 4, 92);
-  for (const z of [-22, 22]) ctx.fillRect(-49, z - 2, 98, 4);
+  ctx.fillRect(-8, 0, 16, 49);
+  ctx.fillStyle = '#436b50';
+  for (const [x, z] of place.trees) ctx.fillRect(x - 1, z - 1, 2, 2);
   ctx.fillStyle = '#496769';
   for (const [x, z, a, b] of place.walls) ctx.fillRect(x - a / 2, z - b / 2, a, b);
   ctx.fillStyle = '#467f9d';

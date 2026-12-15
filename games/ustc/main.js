@@ -1,21 +1,19 @@
-import { createWorld } from './world.js';
-import { walk, drawMap } from './walk.js';
+import { createWorld } from './world.js?v=library';
+import { walk, drawMap } from './walk.js?v=library';
 import { sfx } from '../../js/sfx.js';
 import { authManager } from '../../js/auth.js';
 
 const $ = (id) => document.getElementById(id);
 const icon = (name) => '<svg aria-hidden="true"><use href="#' + name + '"/></svg>';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const saveKey = 'ustc.walk.stamps.1';
+const saveKey = 'ustc.walk.library.1';
 let stamps = new Set();
 try {
   const data = JSON.parse(localStorage.getItem(saveKey));
-  if (Array.isArray(data)) stamps = new Set(data.filter((i) => Number.isInteger(i) && i >= 0 && i < 15));
+  if (Array.isArray(data)) stamps = new Set(data.filter((i) => Number.isInteger(i) && i === 0));
 } catch {}
-let tour,
+let campus,
   world,
-  controller,
-  index = 0,
   target = 0,
   near = -1,
   playing = false,
@@ -33,8 +31,8 @@ const player = { x: 0, y: 1.76, z: 0, yaw: 0, pitch: 0.08, fov: 69 };
 const keys = new Set(),
   stick = { x: 0, y: 0 },
   panel = $('panel');
-const place = () => tour[index],
-  has = (i) => stamps.has(index * 5 + i);
+const place = () => campus,
+  has = (i) => stamps.has(i);
 const count = () => place().stops.filter((_, i) => has(i)).length;
 function message(s, ms = 0) {
   clearTimeout(statusTimer);
@@ -43,36 +41,24 @@ function message(s, ms = 0) {
   if (ms) statusTimer = setTimeout(() => message(''), ms);
 }
 function totals() {
-  $('total').textContent = stamps.size + ' / 15';
-  $('journal').lastElementChild.textContent = stamps.size + '/15';
-  $('progress').textContent = count() + '/5';
-}
-function nextTarget() {
-  const order = index === 2 ? [1, 2, 3, 0, 4] : [0, 1, 2, 3, 4];
-  target = order.find((i) => !has(i)) ?? 0;
+  $('total').textContent = stamps.size + ' / 1';
+  $('journal').lastElementChild.textContent = stamps.size + '/1';
+  $('progress').textContent = count() + '/1';
 }
 function cameraPose() {
   const phone = innerWidth / innerHeight < 0.92;
-  const views = phone
-    ? [
-        [0, 3.1, 28, 0, -0.055, 80],
-        [14, 3.2, 27, -0.43, 0.1, 89],
-        [0, 3, 33, 0, 0.13, 90],
-      ]
-    : [
-        [-17, 3.6, 22, 0.024, 0.089, 54],
-        [15, 4, 22, -0.25, 0.224, 65],
-        [0, 3, 30, -0.18, 0.28, 65],
-      ];
-  const [x, y, z, yaw, pitch, fov] = views[index];
-  return { x, y, z, yaw: yaw + (reduced ? 0 : Math.sin(now * 0.14) * 0.021), pitch, fov };
+  return {
+    x: 0, y: 5, z: phone ? 72 : 57,
+    yaw: (phone ? 0 : -0.26) + (reduced ? 0 : Math.sin(now * 0.14) * 0.021),
+    pitch: phone ? 0.21 : 0.39, fov: phone ? 89 : 67,
+  };
 }
 function resetPlayer() {
   [player.x, player.z] = place().spawn;
-  player.pitch = index === 2 ? 0.23 : index === 1 ? 0.15 : 0.085;
-  player.yaw = index === 1 ? -0.18 : 0;
+  player.pitch = 0.49;
+  player.yaw = 0;
   near = -1;
-  nextTarget();
+  target = 0;
   stopMoving();
 }
 function pauseControls() {
@@ -104,36 +90,17 @@ function showGame(on) {
     ambience();
   } else clearTimeout(ambientTimer);
 }
-async function select(i, enter = false) {
-  controller?.abort();
-  controller = new AbortController();
-  const { signal } = controller;
-  const c = tour[i];
-  ready = false;
-  $('start').disabled = true;
-  $('poster').style.backgroundImage = 'url(art/' + c.id + '.webp)';
-  $('poster').style.opacity = '1';
-  document.querySelectorAll('[data-place]').forEach((el, j) => el.setAttribute('aria-pressed', i === j));
-  message('正在前往' + c.name + '…');
-  try {
-    await world.load(c, signal);
-    if (signal.aborted) return;
-    index = i;
-    resetPlayer();
-    totals();
-    showGame(enter);
-    world.render(enter ? player : cameraPose(), 0);
-    ready = true;
-    $('start').disabled = false;
-    $('poster').style.opacity = 0;
-    message('');
-    if (enter) message(place().name + ' · 寻找五枚风景章', 2400);
-  } catch (e) {
-    if (signal.aborted) return;
-    console.error(e);
-    showGame(false);
-    message('场景载入失败，请重新选择校区或刷新重试。');
-  }
+async function loadLibrary() {
+  message('正在前往' + campus.name + '…');
+  await world.load(campus);
+  resetPlayer();
+  totals();
+  showGame(false);
+  world.render(cameraPose(), 0);
+  ready = true;
+  $('start').disabled = false;
+  $('poster').style.opacity = 0;
+  message('');
 }
 function start() {
   if (!ready) return;
@@ -157,7 +124,7 @@ function updateHud() {
     'rotate(' + (Math.atan2(spot[2] - player.x, player.z - spot[3]) - player.yaw) + 'rad)';
   $('guide').children[1].textContent = spot[0];
   $('guide').lastElementChild.textContent = Math.round(distance(spot)) + ' m';
-  $('guide').hidden = count() === 5 && has(target);
+  $('guide').hidden = has(target);
   if (j !== near || (j < 0 && !$('claim').hidden)) {
     near = j;
     $('claim').hidden = j < 0;
@@ -174,68 +141,21 @@ function open(html) {
   panel.scrollTop = 0;
 }
 function journal() {
-  if (!tour) return;
-  const body = tour
-    .map(
-      (c, j) =>
-        '<h3>' +
-        c.name +
-        '</h3><div class="stamps">' +
-        c.stops
-          .map(([name, shape], i) => {
-            const got = stamps.has(j * 5 + i);
-            return (
-              '<button data-stamp="' +
-              (j * 5 + i) +
-              '" class="stamp ' +
-              (got ? 'got' : '') +
-              '" title="' +
-              name +
-              '"><i>' +
-              icon(shape) +
-              '</i>' +
-              {
-                lake: name,
-                gate: '校门',
-                book: '图书馆',
-                food: '食堂',
-                home: '宿舍',
-                ball: j === 0 ? '羽毛球馆' : '体育馆',
-              }[shape] +
-              '</button>'
-            );
-          })
-          .join('') +
-        '</div>',
-    )
-    .join('');
+  if (!ready) return;
+  const got = has(0);
   open(
-    '<h2>风景印章册</h2><p>' +
-      (stamps.size === 15
-        ? '十五枚风景章已集齐，三段旅程都留在这里。'
-        : '已收集 ' + stamps.size + ' / 15 枚 · 选择一枚印章查看景点') +
-      '</p>' +
-      body +
-      '<footer>非官方校园艺术重构 · 进度保存在此浏览器<button id="goBack" class="primary">返回</button></footer>',
+    '<h2>风景印章册</h2><p>' + (got ? '已收集 1 / 1 枚 · 点击回看' : '点击印章，前往图书馆正门') +
+    '</p><h3>' + campus.name + '</h3><div class="stamps"><button id="stamp" class="stamp ' +
+    (got ? 'got' : '') + '"><i>' + icon('book') + '</i>图书馆</button></div>' +
+    '<footer>进度保存在此浏览器<button id="goBack" class="primary">返回</button></footer>',
   );
   $('goBack').onclick = () => panel.close();
-  panel.querySelectorAll('[data-stamp]').forEach(
-    (el) =>
-      (el.onclick = () => {
-        const n = Number(el.dataset.stamp);
-        if (stamps.has(n)) memory(n, false, true);
-        else {
-          panel.close();
-          if (ready && index === Math.floor(n / 5)) {
-            if (!playing) start();
-            track(n % 5);
-          } else
-            select(Math.floor(n / 5), true).then(() => {
-              if (ready && Math.floor(n / 5) === index) track(n % 5);
-            });
-        }
-      }),
-  );
+  $('stamp').onclick = () => {
+    if (got) return memory(0, false, true);
+    panel.close();
+    if (!playing) start();
+    track(0);
+  };
 }
 function track(i) {
   target = i;
@@ -264,7 +184,7 @@ function map() {
             '">直达</button></div>',
         )
         .join('') +
-      '<footer>游戏路线已缩短<button id="switch" class="primary">换校区</button></footer>',
+      '<footer>室外漫游<button id="switch" class="primary">返回首页</button></footer>',
   );
   drawMap($('largeMap'), place(), player, target, has);
   $('switch').onclick = () => {
@@ -283,7 +203,7 @@ function map() {
       (b.onclick = () => {
         const i = +b.dataset.warp;
         const [, , x, z, yaw] = place().stops[i];
-        Object.assign(player, { x, z, yaw, pitch: i === 1 ? (index === 0 ? 0.43 : 0.65) : 0.095 });
+        Object.assign(player, { x, z, yaw, pitch: 0.59 });
         target = i;
         near = -1;
         panel.close();
@@ -294,26 +214,15 @@ function map() {
   );
 }
 function memory(n, fresh, fromJournal = false) {
-  const i = Math.floor(n / 5),
-    c = tour[i],
-    [name, shape, , , , description] = c.stops[n % 5];
-  const full = fresh && count() === 5;
-  const title = full ? (stamps.size === 15 ? '三校区全收集！' : c.name + ' · 五枚集齐') : name;
-  const go = tour.findIndex((v, j) => v.stops.some((_, k) => !stamps.has(j * 5 + k)));
-  const label = fromJournal
-    ? '返回印章册'
-    : full
-      ? go === -1
-        ? '查看印章册'
-        : '前往' + tour[go].name
-      : '继续漫游';
+  const [name, shape, , , , description] = campus.stops[n];
+  const title = fresh ? '已盖章 · ' + name : name;
+  const label = fromJournal ? '返回印章册' : '继续漫游';
   open(
     '<section class="memory"><div class="medal">' +
       icon(shape) +
       '</div><h2>' +
       title +
       '</h2><p>' +
-      (full ? name + ' · ' : '') +
       description +
       '</p><button class="primary" id="resume">' +
       label +
@@ -321,11 +230,8 @@ function memory(n, fresh, fromJournal = false) {
       '</button></section>',
   );
   $('resume').onclick = () => {
-    if (fromJournal || (full && go === -1)) journal();
-    else {
-      panel.close();
-      if (full) select(go, true);
-    }
+    if (fromJournal) journal();
+    else panel.close();
   };
 }
 function collect() {
@@ -335,13 +241,13 @@ function collect() {
     message('走到景点四米内即可盖章', 2000);
     return;
   }
-  const n = index * 5 + near,
+  const n = near,
     fresh = !stamps.has(n);
   if (fresh) {
     stamps.add(n);
     sfx.play('recruit');
     totals();
-    nextTarget();
+    target = 0;
     try {
       localStorage.setItem(saveKey, JSON.stringify([...stamps]));
     } catch {
@@ -460,13 +366,6 @@ panel.onclick = (e) => {
   const b = panel.getBoundingClientRect();
   if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) panel.close();
 };
-document.querySelectorAll('[data-place]').forEach(
-  (el) =>
-    (el.onclick = () => {
-      if (tour && world) select(+el.dataset.place);
-    }),
-);
-
 function frame(ms) {
   requestAnimationFrame(frame);
   if (!ready || panel.open || document.hidden) return;
@@ -506,11 +405,11 @@ function frame(ms) {
 }
 async function boot() {
   try {
-    tour = await (await fetch('./Native/Content/Scenes/tour.json')).json();
+    [campus] = await (await fetch('./Native/Content/Scenes/tour.json?v=library')).json();
     totals();
     world = createWorld(canvas);
     requestAnimationFrame(frame);
-    await select(0);
+    await loadLibrary();
   } catch (e) {
     console.error(e);
     message('无法启动三维场景，请检查网络并使用支持 WebGL 2 的浏览器。');

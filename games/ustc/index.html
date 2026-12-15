@@ -7,10 +7,10 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
     />
     <meta name="theme-color" content="#102f39" />
-    <title>科大漫游 · 合肥三校区风景集</title>
+    <title>科大漫游 · 高新校区图书馆</title>
     <link rel="icon" href="art/mark.svg" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preload" href="art/east.webp" as="image" />
+    <link rel="stylesheet" href="style.css?v=library" />
+    <link rel="preload" href="art/library.webp" as="image" />
   </head>
   <body>
     <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
@@ -81,37 +81,25 @@
         <button id="screen" class="round" title="全屏" aria-label="全屏">
           <svg><use href="#full" /></svg>
         </button>
-        <button id="leave" class="round" hidden title="返回选校区" aria-label="返回选校区">
+        <button id="leave" class="round" hidden title="返回首页" aria-label="返回首页">
           <svg><use href="#close" /></svg>
         </button>
       </nav>
     </header>
     <main id="homeMenu">
       <section class="title">
-        <div class="eyebrow"><i></i>三 校 区 风 景 集</div>
+        <div class="eyebrow"><i></i>高 新 校 区 · 图 书 馆</div>
         <h1>
           科大漫游<span>合<br />肥</span>
         </h1>
-        <p>走过三座校园，收集十五枚风景印章。</p>
+        <p>沿林荫道走到图书馆正门，盖一枚风景章。</p>
         <div class="actions">
           <button id="start" class="primary">
             开始漫游<svg><use href="#go" /></svg>
           </button>
           <button id="openJournal">
-            <svg><use href="#book" /></svg>印章册 <span id="total">0 / 15</span>
+            <svg><use href="#book" /></svg>印章册 <span id="total">0 / 1</span>
           </button>
-        </div>
-      </section>
-      <section id="chooser" aria-label="出发校区">
-        <div class="eyebrow">
-          <svg><use href="#pin" /></svg>选择出发校区
-        </div>
-        <div id="tabs">
-          <button data-place="0" aria-pressed="true">
-            <img src="art/east.webp" alt="" /><span>东校区</span>
-          </button>
-          <button data-place="1"><img src="art/west.webp" alt="" /><span>西校区</span></button>
-          <button data-place="2"><img src="art/gaoxin.webp" alt="" /><span>高新校区</span></button>
         </div>
       </section>
     </main>
@@ -138,6 +126,6 @@
     </dialog>
     <div id="status" role="status">正在准备校园…</div>
     <noscript>此游戏需要 JavaScript 和 WebGL 2。</noscript>
-    <script type="module" src="main.js"></script>
+    <script type="module" src="main.js?v=library"></script>
   </body>
 </html>

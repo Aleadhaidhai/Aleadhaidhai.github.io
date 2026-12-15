@@ -22,9 +22,7 @@ IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, CampusWalk, "CampusWalk");
 namespace
 {
     FString ScenePath(const FString& Name) { return FPaths::ProjectContentDir() / TEXT("Scenes") / Name; }
-    FString SaveFile() { return FPaths::ProjectSavedDir() / TEXT("CampusStamps.txt"); }
-    const TCHAR* Titles[] = { TEXT("East"), TEXT("West"), TEXT("Gaoxin") };
-    const TCHAR* Types[] = { TEXT("Lakeside"), TEXT("Library"), TEXT("Canteen"), TEXT("Residence"), TEXT("Sports hall") };
+    FString SaveFile() { return FPaths::ProjectSavedDir() / TEXT("LibraryStamp.txt"); }
 }
 
 AWalkMode::AWalkMode()
@@ -60,12 +58,12 @@ void AWalkPawn::BeginPlay()
     Super::BeginPlay();
     FString Json, Saved;
     if (!FFileHelper::LoadFileToString(Json,*ScenePath(TEXT("tour.json"))) ||
-        !FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),Tour) || Tour.Num()!=3)
+        !FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),Tour) || Tour.Num()!=1)
     {
         Fail(TEXT("Cannot load Scenes/tour.json"));
         return;
     }
-    if (FFileHelper::LoadFileToString(Saved,*SaveFile())) Stamps=FCString::Atoi(*Saved)&0x7fff;
+    if (FFileHelper::LoadFileToString(Saved,*SaveFile())) Stamps=FCString::Atoi(*Saved)&1;
     Master=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/WalkMaterials/M_Campus.M_Campus"));
     if (!Master)
     {
@@ -102,7 +100,6 @@ void AWalkPawn::UpdateSun()
 void AWalkPawn::SwitchTo(int32 Index)
 {
     if (!Tour.IsValidIndex(Index)) return;
-    LevelIndex=Index;
     Campus=Tour[Index]->AsObject();
     const FString File=Campus->GetStringField(TEXT("id"))+TEXT(".glb");
     if (!ReadWalkScene(ScenePath(File),Geometry,Master))
@@ -113,12 +110,8 @@ void AWalkPawn::SwitchTo(int32 Index)
     const auto& Spawn=Campus->GetArrayField(TEXT("spawn"));
     Position=FVector2D(Spawn[0]->AsNumber(),Spawn[1]->AsNumber());
     TargetIndex=0;
-    for (int32 I=0;I<5;++I)
-    {
-        if (!(Stamps & (1<<(5*Index+I)))) { TargetIndex=I; break; }
-    }
-    Yaw=Index==1?-12:0;
-    Pitch=Index==2?15:7;
+    Yaw=0;
+    Pitch=28;
     UpdateCamera();
 }
 
@@ -127,7 +120,7 @@ void AWalkPawn::GoToSpot()
     const auto& S=Campus->GetArrayField(TEXT("stops"))[TargetIndex]->AsArray();
     Position=FVector2D(S[2]->AsNumber(),S[3]->AsNumber());
     Yaw=FMath::RadiansToDegrees(float(S[4]->AsNumber()));
-    Pitch=TargetIndex==1?29:8;
+    Pitch=34;
 }
 
 void AWalkPawn::UpdateCamera()
@@ -137,7 +130,7 @@ void AWalkPawn::UpdateCamera()
 
 bool AWalkPawn::IsOpen(double X,double Z) const
 {
-    if (FMath::Abs(X)>49 || FMath::Abs(Z)>46) return false;
+    if (FMath::Abs(X)>70 || Z< -90 || Z>49) return false;
     for (const auto& V:Campus->GetArrayField(TEXT("walls")))
     {
         const auto& B=V->AsArray();
@@ -164,12 +157,8 @@ void AWalkPawn::Tick(float DeltaSeconds)
     Super::Tick(DeltaSeconds);
     APlayerController* PC=Cast<APlayerController>(GetController());
     if (!PC || bFatal || !Campus) return;
-    if (PC->WasInputKeyJustPressed(EKeys::One)) SwitchTo(0);
-    if (PC->WasInputKeyJustPressed(EKeys::Two)) SwitchTo(1);
-    if (PC->WasInputKeyJustPressed(EKeys::Three)) SwitchTo(2);
     if (bFatal) return;
     if (PC->WasInputKeyJustPressed(EKeys::T)) { bEvening=!bEvening;UpdateSun(); }
-    if (PC->WasInputKeyJustPressed(EKeys::Tab)) TargetIndex=(TargetIndex+1)%5;
     if (PC->WasInputKeyJustPressed(EKeys::F)) GoToSpot();
     float DX=0,DY=0;
     PC->GetInputMouseDelta(DX,DY);
@@ -190,13 +179,12 @@ void AWalkPawn::Tick(float DeltaSeconds)
     MessageSeconds-=DeltaSeconds;
     if (MessageSeconds<0) Notice.Empty();
     const auto& Stops=Campus->GetArrayField(TEXT("stops"));
-    int32 Total=0;
-    for (int32 I=0;I<15;++I) Total+=(Stamps>>I)&1;
-    for (int32 I=0;I<5;++I)
+    int32 Total=Stamps&1;
+    for (int32 I=0;I<Stops.Num();++I)
     {
         const auto& S=Stops[I]->AsArray();
         const FVector2D To=FVector2D(S[2]->AsNumber(),S[3]->AsNumber())-Position;
-        const int32 Bit=1<<(LevelIndex*5+I);
+        const int32 Bit=1<<I;
         if (To.Size()<=4.2 && PC->WasInputKeyJustPressed(EKeys::E))
         {
             if (!(Stamps&Bit)) ++Total;
@@ -204,21 +192,16 @@ void AWalkPawn::Tick(float DeltaSeconds)
             Notice=S[0]->AsString()+TEXT("   ")+S[5]->AsString();
             if (!FFileHelper::SaveStringToFile(FString::FromInt(Stamps),*SaveFile())) Notice+=TEXT(" (save failed)");
             MessageSeconds=5;
-            for(int32 J=1;J<=5;++J)
-            {
-                const int32 Next=(I+J)%5;
-                if (!(Stamps&(1<<(LevelIndex*5+Next)))) { TargetIndex=Next;break; }
-            }
         }
         if (I==TargetIndex)
         {
             const float Turn=FRotator::NormalizeAxis(FMath::RadiansToDegrees(float(FMath::Atan2(To.X,-To.Y)))-Yaw);
-            Destination=FString::Printf(TEXT("%s   %.0f m    %s    %s"),(I==0&&LevelIndex==2)?TEXT("Gate"):Types[I],To.Size(),
+            Destination=FString::Printf(TEXT("%s   %.0f m    %s    %s"),TEXT("Library"),To.Size(),
                  To.Size()<=4.2?TEXT("[E]"):FMath::Abs(Turn)<10?TEXT("Ahead"):Turn>0?TEXT("Right"):TEXT("Left"),
                  (Stamps&Bit)?TEXT("Collected"):TEXT(""));
         }
     }
-    Status=FString::Printf(TEXT("USTC   /   %s     %d / 15     %s"),Titles[LevelIndex],Total,Total==15?TEXT("Complete!"):TEXT(""));
+    Status=FString::Printf(TEXT("USTC   /   Gaoxin Library     %d / 1     %s"),Total,Total==1?TEXT("Complete!"):TEXT(""));
 }
 
 void AWalkHUD::DrawHUD()
@@ -230,6 +213,6 @@ void AWalkHUD::DrawHUD()
     DrawText(P->Status,FLinearColor::White,42,39,nullptr,1.35f);
     DrawText(P->Destination,FLinearColor(1,.76,.29),42,76,nullptr,1.25f);
     DrawRect(FLinearColor(.01f,.04f,.065f,.76f),0,Canvas->SizeY-54,Canvas->SizeX,54);
-    DrawText(TEXT("WASD  Walk    Shift  Run    1/2/3  Campus    Tab  Target    F  Travel    E  Stamp    T  Light"),FLinearColor::White,30,Canvas->SizeY-38,nullptr,1.1f);
+    DrawText(TEXT("WASD  Walk    Shift  Run    F  Travel    E  Stamp    T  Light"),FLinearColor::White,30,Canvas->SizeY-38,nullptr,1.1f);
     if (!P->Notice.IsEmpty()) DrawText(P->Notice,FLinearColor::White,34,Canvas->SizeY-106,nullptr,1.12f);
 }

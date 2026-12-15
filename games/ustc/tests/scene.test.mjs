@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { walk, clear } from '../walk.js';
 const data = (name) => readFileSync(new URL('../Native/Content/Scenes/' + name, import.meta.url));
 const campuses = JSON.parse(data('tour.json'));
-assert.equal(campuses.length, 3);
+assert.equal(campuses.length, 1);
 for (const c of campuses) {
   const glb = data(c.id + '.glb');
   assert.equal(glb.readUInt32LE(0), 0x46546c67);
@@ -12,9 +12,13 @@ for (const c of campuses) {
   assert.equal(glb.readUInt32LE(8), glb.length);
   const len = glb.readUInt32LE(12);
   const doc = JSON.parse(glb.subarray(20, len + 20));
-  assert.equal(doc.nodes.length, doc.meshes.length);
-  assert.deepEqual(new Set(doc.nodes.map((n) => n.mesh)).size, doc.meshes.length);
-  for (const n of doc.nodes) assert(!n.translation && !n.matrix && !n.rotation && !n.scale);
+  const nodes = doc.nodes.filter((n) => n.mesh !== undefined);
+  assert.equal(new Set(nodes.map((n) => n.mesh)).size, doc.meshes.length);
+  assert.equal(nodes.filter((n) => n.name.startsWith('乔木')).length, c.trees.length);
+  for (const n of nodes) {
+    assert(doc.meshes[n.mesh] && !n.matrix && !n.children);
+    if (n.scale) assert(Math.min(...n.scale) > 0);
+  }
   function buffer(id, scalar) {
     const a = doc.accessors[id],
       v = doc.bufferViews[a.bufferView];
@@ -41,7 +45,7 @@ for (const c of campuses) {
       assert.equal(m.baseColorFactor.length, 4);
       assert(Number.isFinite(m.roughnessFactor) && Number.isFinite(m.metallicFactor));
     }
-  assert.equal(c.stops.length, 5);
+  assert.equal(c.stops.length, 1);
   assert(clear(c, ...c.spawn));
   const seen = new Set([c.spawn.join()]),
     q = [c.spawn];
@@ -64,9 +68,12 @@ for (const c of campuses) {
   for (const [name, , x, z] of c.stops) assert(seen.has([x, z].join()), name + ' unreachable');
   for (const [x, z] of c.lakes) assert(!clear(c, x, z));
   const player = { x: c.spawn[0], z: c.spawn[1], yaw: 0 };
+  const direct = { ...player };
+  for (let i = 0; i < 114; i++) walk(c, direct, 1, 0, 1 / 30, true);
+  assert(Math.hypot(direct.x - c.stops[0][2], direct.z - c.stops[0][3]) <= 4.2);
   for (let i = 0; i < 240; i++) {
     walk(c, player, 1, 0.12, 1 / 30, true);
     assert(clear(c, player.x, player.z));
   }
-  console.log(c.id, triangles, 'triangles,', seen.size, 'walkable 1m grid points, all 5 stops reachable');
+  console.log(c.id, triangles, 'triangles,', seen.size, 'walkable 1m grid points, library reachable');
 }
