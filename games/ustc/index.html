@@ -9,7 +9,7 @@
     <meta name="theme-color" content="#102f39" />
     <title>科大漫游 · 高新校区图书馆</title>
     <link rel="icon" href="art/mark.svg" />
-    <link rel="stylesheet" href="style.css?v=library" />
+    <link rel="stylesheet" href="style.css?v=orbit" />
     <link rel="preload" href="art/library.webp" as="image" />
   </head>
   <body>
@@ -72,6 +72,9 @@
         <svg><use href="#map" /></svg><b id="where"></b><span id="progress"></span>
       </button>
       <nav>
+        <button id="trees" class="round" title="隐藏树木" aria-label="显示树木" aria-pressed="true" disabled>
+          <svg viewBox="0 0 24 24"><path d="M12 2 6 10h2l-5 7h18l-5-7h2zM12 17v5"/><path class="slash" d="m3 3 18 18"/></svg>
+        </button>
         <button id="day" class="round" title="切换黄昏" aria-label="切换黄昏">
           <svg><use href="#moon" /></svg>
         </button>
@@ -92,7 +95,7 @@
         <h1>
           科大漫游<span>合<br />肥</span>
         </h1>
-        <p>沿林荫道走到图书馆正门，盖一枚风景章。</p>
+        <p><span class="mouseHint">拖动旋转 · 滚轮缩放 · 右键平移</span><span class="fingerHint">单指旋转 · 双指缩放或平移</span></p>
         <div class="actions">
           <button id="start" class="primary">
             开始漫游<svg><use href="#go" /></svg>
@@ -103,6 +106,19 @@
         </div>
       </section>
     </main>
+    <div id="viewer" hidden>
+      <div id="viewTools" role="group" aria-label="观赏工具">
+        <button id="zoomIn" aria-label="放大" title="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button id="zoomOut" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+        <button id="resetView" aria-label="复位当前机位" title="复位当前机位 (0)"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></svg></button>
+      </div>
+      <div id="views" role="group" aria-label="选择机位">
+        <button title="1 · 正面仰视" aria-pressed="true" data-v="0"><svg viewBox="0 0 24 24"><path d="M3 21 6 3h12l3 18H3Zm5-1v-3h8v3M5 15h14M10 5h4v4h-4zM10 10.5h4v3h-4z"/></svg>正面仰视</button>
+        <button title="2 · 建筑鸟瞰" aria-pressed="false" data-v="1"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7 9l9-5"/></svg>建筑鸟瞰</button>
+        <button title="3 · 入口近景" aria-pressed="false" data-v="2"><svg viewBox="0 0 24 24"><path d="M3 20h18M4 20V4h16v16M8 20v-9h8v9M12 11v9M3 8h18"/></svg>入口近景</button>
+        <button title="4 · 背面露台" aria-pressed="false" data-v="3"><svg viewBox="0 0 24 24"><path d="M3 21h18V3H3zm0-5h18M7 6v10m3-10v10m3-9h5m-5 3h5m-5 3h5"/></svg>背面露台</button>
+      </div>
+    </div>
     <div id="hud" hidden>
       <button class="pill" id="guide">
         <svg><use href="#direction" /></svg><b></b><span></span>
@@ -126,6 +142,6 @@
     </dialog>
     <div id="status" role="status">正在准备校园…</div>
     <noscript>此游戏需要 JavaScript 和 WebGL 2。</noscript>
-    <script type="module" src="main.js?v=library"></script>
+    <script type="module" src="main.js?v=orbit"></script>
   </body>
 </html>

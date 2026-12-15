@@ -1,5 +1,6 @@
 // Bundle the runtime once for GitHub Pages. Keep the Three.js license with the bundle.
 export {
+  EquirectangularReflectionMapping,
   WebGLRenderer,
   Scene,
   PerspectiveCamera,
@@ -41,3 +42,4 @@ export {
 } from 'three';
 export { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 export { Water } from 'three/addons/objects/Water.js';
+export { OrbitControls } from 'three/addons/controls/OrbitControls.js';

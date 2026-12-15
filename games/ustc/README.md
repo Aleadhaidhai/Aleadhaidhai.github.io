@@ -6,7 +6,11 @@
 
 ## 直接游玩
 
-从大厅打开，使用支持 WebGL 2 的浏览器点击「开始漫游」。
+从大厅打开后默认静止观赏建筑，需要支持 WebGL 2 的浏览器。左键拖动可环绕 360°，右键拖动平移，滚轮缩放。触屏单指旋转，双指缩放或平移。
+
+底部按钮或数字键 1–4 依次切换正面仰视、建筑鸟瞰、入口近景和背面露台。按 0 或点击右侧复位按钮可恢复当前机位。右上角树形按钮切换乔木和树影，漫游时仍保留树干碰撞。
+
+点击「开始漫游」进入步行模式，退出后恢复观赏视角。
 
 | 操作 | 电脑 | 触屏 |
 | --- | --- | --- |
@@ -38,6 +42,6 @@
 
 在仓库根目录运行 `python -m http.server 8193 --bind 127.0.0.1`，访问 [本地游戏页](http://127.0.0.1:8193/games/ustc/)。直接双击 HTML 会受浏览器本地模块限制。
 
-- Node 22.18+ 运行 `node games/ustc/tests/scene.test.mjs` 检查 GLB 数据布局、三角形索引与所有景点的步行可达性。
+- Node 22.18+ 运行 `node games/ustc/tests/scene.test.mjs` 检查 GLB 数据布局、三角形索引与所有景点的步行可达性。运行 `node games/ustc/tests/viewer.test.mjs` 检查默认机位和不同宽高比的视野。
 - 已提交浏览器用的本地运行库。若需重建，在本目录安装 three 0.180.0 与 esbuild 0.28.2 后运行 `npx esbuild art/engine.js --bundle --format=esm --minify --outfile=vendor/engine.js`，保留 [Three.js MIT 许可](vendor/three.LICENSE.txt)。
 - 提交前用桌面和手机视口检查图书馆、地图、昼夜切换、正门盖章和刷新后的进度。原生项目需另行构建检查。

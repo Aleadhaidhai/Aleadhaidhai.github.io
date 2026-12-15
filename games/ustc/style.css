@@ -669,3 +669,82 @@ dialog footer {
     transition: none !important;
   }
 }
+
+#viewTools, #views {
+  position: fixed;
+  display: flex;
+  padding: 5px;
+  border-radius: 24px;
+  border: 1px solid #ffffff45;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+}
+#viewTools {
+  right: var(--edge);
+  top: 46%;
+  translate: 0 -50%;
+  flex-direction: column;
+}
+#viewTools button {
+  width: 38px;
+  height: 42px;
+}
+#viewTools button + button { border-top: 1px solid #ffffff38; }
+#views {
+  bottom: max(3vh, env(safe-area-inset-bottom));
+  left: 50%;
+  translate: -50%;
+  white-space: nowrap;
+}
+#views button {
+  padding: 10px 17px;
+  gap: 7px;
+  font-size: 14px;
+  border-radius: 22px;
+}
+#views svg { width: 18px; height: 18px; }
+#views button[aria-pressed=true] {
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 600;
+}
+#views button:hover, #viewTools button:hover { color: var(--gold); }
+#views button[aria-pressed=true]:hover { color: var(--ink); }
+#trees[aria-pressed=true] .slash, .fingerHint { display: none; }
+#homeMenu { bottom: max(14vh, 91px); }
+#homeMenu .title { pointer-events: none; }
+#homeMenu button { pointer-events: auto; }
+#homeMenu, #shade { transition: opacity .25s; }
+.observing #homeMenu { opacity: .18; }
+.observing #shade { opacity: .35; }
+@media (pointer: coarse) {
+  .fingerHint { display: inline; }
+  .mouseHint { display: none; }
+}
+@media (max-width: 610px) {
+  #views { width: 94%; bottom: max(14px, env(safe-area-inset-bottom)); }
+  #views button { flex: 1; font-size: 13px; padding: 10px 0; }
+  #views svg { display: none; }
+  #homeMenu { bottom: max(84px, calc(env(safe-area-inset-bottom) + 64px)); }
+  #mast { letter-spacing: 0; }
+  #mast small { letter-spacing: .08em; }
+  #viewTools { right: 12px; padding: 3px; top: 41%; }
+}
+@media (max-width: 425px) {
+  header { gap: 6px; left: 12px; right: 12px; }
+  nav { gap: 4px; }
+  #location { font-size: 11px; gap: 4px; padding: 8px; }
+  #location svg { display: none; }
+}
+@media (max-width: 365px) {
+  #mast span, #location span { display: none; }
+  #mast img { display: block; width: 30px; }
+  .round { width: 32px; height: 32px; }
+}
+@media (max-height: 500px) {
+  #homeMenu { bottom: 70px; }
+  #homeMenu .eyebrow, #homeMenu p { display: none; }
+  h1 { font-size: 42px; }
+  #views { bottom: 10px; }
+  #viewTools { top: 50%; }
+}

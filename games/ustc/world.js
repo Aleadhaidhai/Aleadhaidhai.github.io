@@ -1,4 +1,4 @@
-import * as T from './vendor/engine.js';
+import * as T from './vendor/engine.js?v=orbit';
 
 const coarse = matchMedia('(pointer:coarse)').matches;
 const root = './Native/Content/Scenes/';
@@ -18,7 +18,7 @@ function skyReflection() {
   ctx.fillStyle = sky;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   const texture = new T.CanvasTexture(canvas);
-  texture.mapping = 303; // Three.js EquirectangularReflectionMapping
+  texture.mapping = T.EquirectangularReflectionMapping;
   texture.colorSpace = T.SRGBColorSpace;
   return texture;
 }
@@ -82,6 +82,8 @@ export function createWorld(canvas) {
   sun.shadow.bias = -0.00033;
   sun.shadow.normalBias = 0.048;
   scene.add(sky, sun, ambient);
+  const preview = camera.clone();
+  const trees = [];
   let quality = 1;
   function resize() {
     const w = innerWidth,
@@ -90,7 +92,7 @@ export function createWorld(canvas) {
       Math.min(devicePixelRatio, coarse ? 1.45 : 1.75, Math.sqrt(2400000 / (w * h))) * quality,
     );
     renderer.setSize(w, h, false);
-    camera.aspect = w / h;
+    preview.aspect = camera.aspect = w / h;
     camera.updateProjectionMatrix();
   }
   resize();
@@ -98,13 +100,20 @@ export function createWorld(canvas) {
   async function load(campus) {
     const res = await fetch(root + campus.id + '.glb');
     if (!res.ok) throw Error('模型加载失败');
-    const model = (await new T.GLTFLoader().parseAsync(await res.arrayBuffer(), '')).scene;
+    const { scene: model, cameras } = await new T.GLTFLoader().parseAsync(await res.arrayBuffer(), '');
     model.traverse((mesh) => {
+      if (mesh.name.startsWith('乔木')) trees.push(mesh);
       if (!mesh.isMesh) return;
       mesh.castShadow = !mesh.material.transparent;
       mesh.receiveShadow = true;
     });
     scene.add(model);
+    model.updateMatrixWorld(true);
+    renderer.shadowMap.needsUpdate = true;
+    return cameras;
+  }
+  function showTrees(visible) {
+    for (const tree of trees) tree.visible = visible;
     renderer.shadowMap.needsUpdate = true;
   }
   function lighting(dark) {
@@ -118,6 +127,11 @@ export function createWorld(canvas) {
   }
   function render(pos, dt) {
     time.value += dt;
+    if (!pos) {
+      sky.position.copy(preview.position);
+      renderer.render(scene, preview);
+      return;
+    }
     if (camera.fov !== pos.fov) {
       camera.fov = pos.fov;
       camera.updateProjectionMatrix();
@@ -129,6 +143,8 @@ export function createWorld(canvas) {
   }
   return {
     load,
+    preview,
+    showTrees,
     lighting,
     render,
     reduce() {

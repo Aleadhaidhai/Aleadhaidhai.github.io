@@ -1,4 +1,5 @@
-import { createWorld } from './world.js?v=library';
+import { createViewer } from './viewer.js?v=orbit';
+import { createWorld } from './world.js?v=orbit';
 import { walk, drawMap } from './walk.js?v=library';
 import { sfx } from '../../js/sfx.js';
 import { authManager } from '../../js/auth.js';
@@ -19,7 +20,7 @@ let campus,
   playing = false,
   ready = false,
   dark = false;
-let now = 0,
+let viewer,
   previous = 0,
   lastUI = 0,
   statusTimer,
@@ -45,14 +46,6 @@ function totals() {
   $('journal').lastElementChild.textContent = stamps.size + '/1';
   $('progress').textContent = count() + '/1';
 }
-function cameraPose() {
-  const phone = innerWidth / innerHeight < 0.92;
-  return {
-    x: 0, y: 5, z: phone ? 72 : 57,
-    yaw: (phone ? 0 : -0.26) + (reduced ? 0 : Math.sin(now * 0.14) * 0.021),
-    pitch: phone ? 0.21 : 0.39, fov: phone ? 89 : 67,
-  };
-}
 function resetPlayer() {
   [player.x, player.z] = place().spawn;
   player.pitch = 0.49;
@@ -74,6 +67,8 @@ function stopMoving() {
 }
 function showGame(on) {
   playing = on;
+  viewer.enable(!on);
+  message('');
   document.body.classList.toggle('playing', playing);
   for (const id of ['homeMenu', 'backHub', 'mast']) $(id).hidden = on;
   for (const id of ['hud', 'location', 'leave']) $(id).hidden = !on;
@@ -92,11 +87,13 @@ function showGame(on) {
 }
 async function loadLibrary() {
   message('正在前往' + campus.name + '…');
-  await world.load(campus);
+  const cameras = await world.load(campus);
+  viewer = createViewer(canvas, world.preview, cameras, reduced);
+  $('trees').disabled = false;
   resetPlayer();
   totals();
   showGame(false);
-  world.render(cameraPose(), 0);
+  world.render(null, 0);
   ready = true;
   $('start').disabled = false;
   $('poster').style.opacity = 0;
@@ -263,7 +260,11 @@ let drag = null,
   joy = null;
 const keymap = { KeyM: map, KeyE: collect, KeyJ: journal };
 addEventListener('keydown', (e) => {
-  if (!playing || panel.open || !ready || e.ctrlKey || e.altKey || e.metaKey) return;
+  if (panel.open || !ready || e.ctrlKey || e.altKey || e.metaKey) return;
+  if (!playing) {
+    if (!e.repeat) viewer.key(e.key);
+    return;
+  }
   if (e.code === 'Escape') {
     showGame(false);
     return;
@@ -334,10 +335,20 @@ $('audio').onclick = () => {
   ambience();
 };
 soundUI();
+$('trees').onclick = () => {
+  const button = $('trees');
+  const visible = button.getAttribute('aria-pressed') !== 'true';
+  world.showTrees(visible);
+  viewer.invalidate();
+  button.setAttribute('aria-pressed', visible);
+  button.title = visible ? '隐藏树木' : '显示树木';
+  message(visible ? '已显示树木' : '已隐藏树木', 1100);
+};
 $('day').onclick = () => {
   if (!world) return;
   dark = !dark;
   world.lighting(dark);
+  viewer?.invalidate();
   $('day').innerHTML = icon(dark ? 'sun' : 'moon');
   $('day').title = dark ? '切换晴天' : '切换黄昏';
   $('day').setAttribute('aria-label', $('day').title);
@@ -370,10 +381,10 @@ function frame(ms) {
   requestAnimationFrame(frame);
   if (!ready || panel.open || document.hidden) return;
   const raw = (ms - previous) / 1000;
-  if (!playing && raw < 1 / 24) return;
+
   previous = ms;
   const dt = Math.min(raw, 0.1);
-  if (!reduced) now += dt;
+  if (!playing && !viewer.needsRender(ms)) return;
   if (playing) {
     const held = (k) => (keys.has(k) ? 1 : 0);
     const forward = held('KeyW') + held('ArrowUp') - held('KeyS') - held('ArrowDown') - stick.y;
@@ -401,7 +412,7 @@ function frame(ms) {
     }
     if (raw < 0.033) slow = Math.max(0, slow - 1);
   }
-  world.render(playing ? player : cameraPose(), reduced ? 0 : dt);
+  world.render(playing ? player : null, playing && !reduced ? dt : 0);
 }
 async function boot() {
   try {
