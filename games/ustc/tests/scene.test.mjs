@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { walk, clear } from '../walk.js';
 const data = (name) => readFileSync(new URL('../Native/Content/Scenes/' + name, import.meta.url));
 const campuses = JSON.parse(data('tour.json'));
-assert.equal(campuses.length, 1);
+assert.deepEqual(campuses.map((c) => c.id), ['library', 'jinzhai']);
 for (const c of campuses) {
   const glb = data(c.id + '.glb');
   assert.equal(glb.readUInt32LE(0), 0x46546c67);
@@ -69,11 +69,19 @@ for (const c of campuses) {
   for (const [x, z] of c.lakes) assert(!clear(c, x, z));
   const player = { x: c.spawn[0], z: c.spawn[1], yaw: 0 };
   const direct = { ...player };
-  for (let i = 0; i < 114; i++) walk(c, direct, 1, 0, 1 / 30, true);
+  const steps = Math.round((c.spawn[1] - c.stops[0][3]) / (8.4 / 30));
+  for (let i = 0; i < steps; i++) walk(c, direct, 1, 0, 1 / 30, true);
   assert(Math.hypot(direct.x - c.stops[0][2], direct.z - c.stops[0][3]) <= 4.2);
+  if (c.id === 'jinzhai') {
+    for (let i = 0; i < 75; i++) walk(c, direct, 1, 0, 1 / 30, true);
+    assert(direct.z < -10, 'central lane must lead through the gate');
+    for (const [x, z] of [[-8, -2], [8, -2], [-4, -3], [0, -33], [31, 0], [0, 28]]) {
+      assert(!clear(c, x, z));
+    }
+  }
   for (let i = 0; i < 240; i++) {
     walk(c, player, 1, 0.12, 1 / 30, true);
     assert(clear(c, player.x, player.z));
   }
-  console.log(c.id, triangles, 'triangles,', seen.size, 'walkable 1m grid points, library reachable');
+  console.log(c.id, triangles, 'triangles,', seen.size, 'walkable 1m grid points, stamp reachable');
 }

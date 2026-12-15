@@ -58,12 +58,12 @@ void AWalkPawn::BeginPlay()
     Super::BeginPlay();
     FString Json, Saved;
     if (!FFileHelper::LoadFileToString(Json,*ScenePath(TEXT("tour.json"))) ||
-        !FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),Tour) || Tour.Num()!=1)
+        !FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Json),Tour) || Tour.Num()!=2)
     {
         Fail(TEXT("Cannot load Scenes/tour.json"));
         return;
     }
-    if (FFileHelper::LoadFileToString(Saved,*SaveFile())) Stamps=FCString::Atoi(*Saved)&1;
+    if (FFileHelper::LoadFileToString(Saved,*SaveFile())) Stamps=FCString::Atoi(*Saved)&3;
     Master=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/WalkMaterials/M_Campus.M_Campus"));
     if (!Master)
     {
@@ -100,6 +100,8 @@ void AWalkPawn::UpdateSun()
 void AWalkPawn::SwitchTo(int32 Index)
 {
     if (!Tour.IsValidIndex(Index)) return;
+    SceneIndex=Index;
+    Notice.Empty();
     Campus=Tour[Index]->AsObject();
     const FString File=Campus->GetStringField(TEXT("id"))+TEXT(".glb");
     if (!ReadWalkScene(ScenePath(File),Geometry,Master))
@@ -111,7 +113,7 @@ void AWalkPawn::SwitchTo(int32 Index)
     Position=FVector2D(Spawn[0]->AsNumber(),Spawn[1]->AsNumber());
     TargetIndex=0;
     Yaw=0;
-    Pitch=28;
+    Pitch=Index==0 ? 28 : 8;
     UpdateCamera();
 }
 
@@ -120,7 +122,7 @@ void AWalkPawn::GoToSpot()
     const auto& S=Campus->GetArrayField(TEXT("stops"))[TargetIndex]->AsArray();
     Position=FVector2D(S[2]->AsNumber(),S[3]->AsNumber());
     Yaw=FMath::RadiansToDegrees(float(S[4]->AsNumber()));
-    Pitch=34;
+    Pitch=SceneIndex==0 ? 34 : 25;
 }
 
 void AWalkPawn::UpdateCamera()
@@ -130,7 +132,12 @@ void AWalkPawn::UpdateCamera()
 
 bool AWalkPawn::IsOpen(double X,double Z) const
 {
-    if (FMath::Abs(X)>70 || Z< -90 || Z>49) return false;
+    const TArray<TSharedPtr<FJsonValue>>* Bounds = nullptr;
+    if (Campus->TryGetArrayField(TEXT("bounds"), Bounds) && Bounds->Num()==3)
+    {
+        if (FMath::Abs(X)>(*Bounds)[0]->AsNumber() || Z<(*Bounds)[1]->AsNumber() || Z>(*Bounds)[2]->AsNumber()) return false;
+    }
+    else if (FMath::Abs(X)>70 || Z< -90 || Z>49) return false;
     for (const auto& V:Campus->GetArrayField(TEXT("walls")))
     {
         const auto& B=V->AsArray();
@@ -157,6 +164,8 @@ void AWalkPawn::Tick(float DeltaSeconds)
     Super::Tick(DeltaSeconds);
     APlayerController* PC=Cast<APlayerController>(GetController());
     if (!PC || bFatal || !Campus) return;
+    if (SceneIndex!=0 && PC->WasInputKeyJustPressed(EKeys::One)) SwitchTo(0);
+    if (SceneIndex!=1 && PC->WasInputKeyJustPressed(EKeys::Two)) SwitchTo(1);
     if (bFatal) return;
     if (PC->WasInputKeyJustPressed(EKeys::T)) { bEvening=!bEvening;UpdateSun(); }
     if (PC->WasInputKeyJustPressed(EKeys::F)) GoToSpot();
@@ -179,12 +188,14 @@ void AWalkPawn::Tick(float DeltaSeconds)
     MessageSeconds-=DeltaSeconds;
     if (MessageSeconds<0) Notice.Empty();
     const auto& Stops=Campus->GetArrayField(TEXT("stops"));
-    int32 Total=Stamps&1;
+    // Each scene has one stamp. Bit zero remains the existing library save.
+    int32 Total=(Stamps&1)+((Stamps>>1)&1);
+    const TCHAR* Label=SceneIndex==0 ? TEXT("Gaoxin Library") : TEXT("Jinzhai Gate");
     for (int32 I=0;I<Stops.Num();++I)
     {
         const auto& S=Stops[I]->AsArray();
         const FVector2D To=FVector2D(S[2]->AsNumber(),S[3]->AsNumber())-Position;
-        const int32 Bit=1<<I;
+        const int32 Bit=1<<SceneIndex;
         if (To.Size()<=4.2 && PC->WasInputKeyJustPressed(EKeys::E))
         {
             if (!(Stamps&Bit)) ++Total;
@@ -196,12 +207,12 @@ void AWalkPawn::Tick(float DeltaSeconds)
         if (I==TargetIndex)
         {
             const float Turn=FRotator::NormalizeAxis(FMath::RadiansToDegrees(float(FMath::Atan2(To.X,-To.Y)))-Yaw);
-            Destination=FString::Printf(TEXT("%s   %.0f m    %s    %s"),TEXT("Library"),To.Size(),
+            Destination=FString::Printf(TEXT("%s   %.0f m    %s    %s"),Label,To.Size(),
                  To.Size()<=4.2?TEXT("[E]"):FMath::Abs(Turn)<10?TEXT("Ahead"):Turn>0?TEXT("Right"):TEXT("Left"),
                  (Stamps&Bit)?TEXT("Collected"):TEXT(""));
         }
     }
-    Status=FString::Printf(TEXT("USTC   /   Gaoxin Library     %d / 1     %s"),Total,Total==1?TEXT("Complete!"):TEXT(""));
+    Status=FString::Printf(TEXT("USTC   /   %s     %d / 2     %s"),Label,Total,Total==2?TEXT("Complete!"):TEXT(""));
 }
 
 void AWalkHUD::DrawHUD()
@@ -213,6 +224,6 @@ void AWalkHUD::DrawHUD()
     DrawText(P->Status,FLinearColor::White,42,39,nullptr,1.35f);
     DrawText(P->Destination,FLinearColor(1,.76,.29),42,76,nullptr,1.25f);
     DrawRect(FLinearColor(.01f,.04f,.065f,.76f),0,Canvas->SizeY-54,Canvas->SizeX,54);
-    DrawText(TEXT("WASD  Walk    Shift  Run    F  Travel    E  Stamp    T  Light"),FLinearColor::White,30,Canvas->SizeY-38,nullptr,1.1f);
+    DrawText(TEXT("1/2  Scene    WASD  Walk    Shift  Run    F  Travel    E  Stamp    T  Light"),FLinearColor::White,30,Canvas->SizeY-38,nullptr,1.1f);
     if (!P->Notice.IsEmpty()) DrawText(P->Notice,FLinearColor::White,34,Canvas->SizeY-106,nullptr,1.12f);
 }

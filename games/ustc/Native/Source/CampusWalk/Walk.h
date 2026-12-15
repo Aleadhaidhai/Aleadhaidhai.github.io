@@ -40,7 +40,7 @@ private:
     TSharedPtr<FJsonObject> Campus;
     FVector2D Position;
     float Yaw = 0, Pitch = 6, MessageSeconds = 0;
-    int32 TargetIndex = 0, Stamps = 0;
+    int32 SceneIndex = 0, TargetIndex = 0, Stamps = 0;
     bool bEvening = false;
     void SwitchTo(int32 Index);
     void GoToSpot();

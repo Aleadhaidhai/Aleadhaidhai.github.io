@@ -118,14 +118,14 @@ export const GAMES_CATALOG = [
   {
     id: 'ustc',
     title: '科大漫游',
-    subtitle: '沿林荫道走到高新校区图书馆，在正门盖章，抬头看暮色中的玻璃幕墙。',
+    subtitle: '穿过东区金寨路大门，走近高新校区图书馆。切换四个机位，收集两枚风景章。',
     status: 'live',
     path: './games/ustc/',
     supportsRoomJoin: false,
     playersLabel: '单人',
     durationLabel: '自由探索',
     categories: ['solo'],
-    tags: ['第一人称', '高新校区图书馆', '风景集章'],
+    tags: ['第一人称', '高新校区图书馆', '金寨路大门', '风景集章'],
     cover: './games/ustc/art/library.webp',
   },
 ];

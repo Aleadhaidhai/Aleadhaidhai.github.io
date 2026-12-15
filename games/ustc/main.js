@@ -1,18 +1,17 @@
-import { createViewer } from './viewer.js?v=orbit';
-import { createWorld } from './world.js?v=orbit';
-import { walk, drawMap } from './walk.js?v=library';
+import { createViewer } from './viewer.js?v=gate';
+import { createWorld } from './world.js?v=gate';
+import { walk, drawMap } from './walk.js?v=gate';
 import { sfx } from '../../js/sfx.js';
 import { authManager } from '../../js/auth.js';
 
 const $ = (id) => document.getElementById(id);
 const icon = (name) => '<svg aria-hidden="true"><use href="#' + name + '"/></svg>';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const saveKey = 'ustc.walk.library.1';
-let stamps = new Set();
-try {
-  const data = JSON.parse(localStorage.getItem(saveKey));
-  if (Array.isArray(data)) stamps = new Set(data.filter((i) => Number.isInteger(i) && i === 0));
-} catch {}
+// Preserve the original per-scene stamp arrays, including existing library saves.
+const saveKey = (c) => 'ustc.walk.' + c.id + '.1';
+const stamps = new Set();
+const destinations = document.querySelectorAll('[data-scene]');
+let tour, loading = false;
 let campus,
   world,
   target = 0,
@@ -33,7 +32,7 @@ const keys = new Set(),
   stick = { x: 0, y: 0 },
   panel = $('panel');
 const place = () => campus,
-  has = (i) => stamps.has(i);
+  has = (i) => i === 0 && stamps.has(campus.id);
 const count = () => place().stops.filter((_, i) => has(i)).length;
 function message(s, ms = 0) {
   clearTimeout(statusTimer);
@@ -42,13 +41,13 @@ function message(s, ms = 0) {
   if (ms) statusTimer = setTimeout(() => message(''), ms);
 }
 function totals() {
-  $('total').textContent = stamps.size + ' / 1';
-  $('journal').lastElementChild.textContent = stamps.size + '/1';
+  $('total').textContent = stamps.size + ' / ' + tour.length;
+  $('journal').lastElementChild.textContent = stamps.size + '/' + tour.length;
   $('progress').textContent = count() + '/1';
 }
 function resetPlayer() {
   [player.x, player.z] = place().spawn;
-  player.pitch = 0.49;
+  player.pitch = campus.id === 'jinzhai' ? 0.14 : 0.49;
   player.yaw = 0;
   near = -1;
   target = 0;
@@ -70,7 +69,7 @@ function showGame(on) {
   viewer.enable(!on);
   message('');
   document.body.classList.toggle('playing', playing);
-  for (const id of ['homeMenu', 'backHub', 'mast']) $(id).hidden = on;
+  for (const id of ['homeMenu', 'backHub', 'mast', 'destinations']) $(id).hidden = on;
   for (const id of ['hud', 'location', 'leave']) $(id).hidden = !on;
   $('where').textContent = place().name;
   stopMoving();
@@ -85,19 +84,55 @@ function showGame(on) {
     ambience();
   } else clearTimeout(ambientTimer);
 }
-async function loadLibrary() {
-  message('正在前往' + campus.name + '…');
-  const cameras = await world.load(campus);
-  viewer = createViewer(canvas, world.preview, cameras, reduced);
-  $('trees').disabled = false;
-  resetPlayer();
-  totals();
-  showGame(false);
-  world.render(null, 0);
-  ready = true;
-  $('start').disabled = false;
-  $('poster').style.opacity = 0;
-  message('');
+function describe(c) {
+  document.title = '科大漫游 · ' + c.name;
+  document.body.dataset.place = c.id;
+  $('caption').textContent = c.id === 'jinzhai' ? '东 区 · 金 寨 路 大 门' : '高 新 校 区 · 图 书 馆';
+  for (const button of destinations) button.setAttribute('aria-pressed', button.dataset.scene === c.id);
+}
+
+async function loadScene(next) {
+  if (loading || !next) return false;
+  if (campus === next) return true;
+  loading = true;
+  ready = false;
+  if (playing) showGame(false);
+  if (!campus) describe(next);
+  viewer.enable(false);
+  for (const button of destinations) button.disabled = true;
+  $('start').disabled = $('trees').disabled = $('openJournal').disabled = true;
+  message('正在前往' + next.name + '…');
+  try {
+    const cameras = await world.load(next);
+    campus = next;
+    viewer.setScene(campus, cameras);
+    world.showTrees($('trees').getAttribute('aria-pressed') === 'true');
+    resetPlayer();
+    totals();
+    describe(campus);
+    showGame(false);
+    world.render(null, 0);
+    $('poster').style.opacity = 0;
+    const url = new URL(location.href);
+    url.searchParams.set('scene', campus.id);
+    // A restricted web view can deny URL changes without affecting the scene.
+    if (url.href !== location.href) {
+      try {
+        history.replaceState(history.state, '', url);
+      } catch {}
+    }
+    return true;
+  } catch (e) {
+    console.error(e);
+    if (campus) viewer.enable(true);
+    message(next.name + '加载失败，请点击景点重试。', 4200);
+    return false;
+  } finally {
+    loading = false;
+    ready = !!campus;
+    $('start').disabled = $('trees').disabled = $('openJournal').disabled = !ready;
+    for (const button of destinations) button.disabled = false;
+  }
 }
 function start() {
   if (!ready) return;
@@ -139,20 +174,27 @@ function open(html) {
 }
 function journal() {
   if (!ready) return;
-  const got = has(0);
+  const buttons = tour.map((c) =>
+    '<button data-stamp="' + c.id + '" class="stamp ' + (stamps.has(c.id) ? 'got' : '') +
+    '"><i>' + icon(c.stops[0][1]) + '</i>' + c.name +
+    '<small>' + (stamps.has(c.id) ? '回看' : '前往盖章') + '</small></button>',
+  );
   open(
-    '<h2>风景印章册</h2><p>' + (got ? '已收集 1 / 1 枚 · 点击回看' : '点击印章，前往图书馆正门') +
-    '</p><h3>' + campus.name + '</h3><div class="stamps"><button id="stamp" class="stamp ' +
-    (got ? 'got' : '') + '"><i>' + icon('book') + '</i>图书馆</button></div>' +
+    '<h2>风景印章册</h2><p>已收集 ' + stamps.size + ' / ' + tour.length + ' 枚</p>' +
+    '<div class="stamps">' + buttons.join('') + '</div>' +
     '<footer>进度保存在此浏览器<button id="goBack" class="primary">返回</button></footer>',
   );
   $('goBack').onclick = () => panel.close();
-  $('stamp').onclick = () => {
-    if (got) return memory(0, false, true);
-    panel.close();
-    if (!playing) start();
-    track(0);
-  };
+  for (const button of panel.querySelectorAll('[data-stamp]')) {
+    button.onclick = async () => {
+      const next = tour.find((c) => c.id === button.dataset.stamp);
+      if (stamps.has(next.id)) return memory(next, false, true);
+      panel.close();
+      if (!(await loadScene(next))) return;
+      if (!playing) start();
+      track(0);
+    };
+  }
 }
 function track(i) {
   target = i;
@@ -200,7 +242,7 @@ function map() {
       (b.onclick = () => {
         const i = +b.dataset.warp;
         const [, , x, z, yaw] = place().stops[i];
-        Object.assign(player, { x, z, yaw, pitch: 0.59 });
+        Object.assign(player, { x, z, yaw, pitch: campus.id === 'jinzhai' ? 0.43 : 0.59 });
         target = i;
         near = -1;
         panel.close();
@@ -210,8 +252,8 @@ function map() {
       }),
   );
 }
-function memory(n, fresh, fromJournal = false) {
-  const [name, shape, , , , description] = campus.stops[n];
+function memory(c, fresh, fromJournal = false) {
+  const [name, shape, , , , description] = c.stops[0];
   const title = fresh ? '已盖章 · ' + name : name;
   const label = fromJournal ? '返回印章册' : '继续漫游';
   open(
@@ -238,20 +280,19 @@ function collect() {
     message('走到景点四米内即可盖章', 2000);
     return;
   }
-  const n = near,
-    fresh = !stamps.has(n);
+  const fresh = !has(near);
   if (fresh) {
-    stamps.add(n);
+    stamps.add(campus.id);
     sfx.play('recruit');
     totals();
     target = 0;
     try {
-      localStorage.setItem(saveKey, JSON.stringify([...stamps]));
+      localStorage.setItem(saveKey(campus), '[0]');
     } catch {
       message('浏览器禁止存储，进度仅保留到本次离开。', 4000);
     }
   }
-  memory(n, fresh);
+  memory(campus, fresh);
   near = -1;
   updateHud();
 }
@@ -416,11 +457,23 @@ function frame(ms) {
 }
 async function boot() {
   try {
-    [campus] = await (await fetch('./Native/Content/Scenes/tour.json?v=library')).json();
-    totals();
+    const response = await fetch('./Native/Content/Scenes/tour.json?v=gate');
+    if (!response.ok) throw Error('无法读取景点清单');
+    tour = await response.json();
+    for (const c of tour) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(saveKey(c)));
+        if (Array.isArray(saved) && saved.includes(0)) stamps.add(c.id);
+      } catch {}
+    }
     world = createWorld(canvas);
+    viewer = createViewer(canvas, world.preview, reduced);
+    for (const button of destinations) {
+      button.onclick = () => loadScene(tour.find((c) => c.id === button.dataset.scene));
+    }
     requestAnimationFrame(frame);
-    await loadLibrary();
+    const requested = new URLSearchParams(location.search).get('scene');
+    await loadScene(tour.find((c) => c.id === requested) ?? tour[0]);
   } catch (e) {
     console.error(e);
     message('无法启动三维场景，请检查网络并使用支持 WebGL 2 的浏览器。');

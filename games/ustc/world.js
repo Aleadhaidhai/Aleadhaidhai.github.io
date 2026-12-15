@@ -54,6 +54,63 @@ function skyDome(night, time) {
   );
 }
 
+// The gate has metric, baked vertices. Project grain in model space so joints stay
+// crisp without a high-resolution texture or visible seams on the corners.
+function gateFinish(material) {
+  const road = material.name === '沥青';
+  if (!road && !/^(花岗岩|基座|石雕|红石|步道|草坪)/.test(material.name)) return;
+  material.customProgramCacheKey = () => road ? 'asphalt' : 'stone';
+  material.onBeforeCompile = (shader) => {
+    shader.vertexShader = 'varying vec3 surfacePoint;\n' + shader.vertexShader.replace(
+      '#include <begin_vertex>', '#include <begin_vertex>\n surfacePoint = position;',
+    );
+    shader.fragmentShader = `
+      varying vec3 surfacePoint;
+      float fleck(vec2 p) {
+        vec3 a = fract(vec3(p.xyx) * vec3(.1031,.1030,.0973));
+        a += dot(a, a.yzx + 33.33);
+        return fract((a.x+a.y)*a.z);
+      }
+      float grain(vec2 p) {
+        vec2 cell=floor(p), t=smoothstep(0.,1.,fract(p));
+        return mix(mix(fleck(cell),fleck(cell+vec2(1,0)),t.x),
+                   mix(fleck(cell+vec2(0,1)),fleck(cell+vec2(1)),t.x),t.y)-.5;
+      }
+    ` + shader.fragmentShader.replace('#include <color_fragment>', `
+      #include <color_fragment>
+      vec2 coord = surfacePoint.xz + vec2(.29,.86)*surfacePoint.y;
+      float fine = grain(coord*71.)*(1.-smoothstep(.3,2.,length(fwidth(coord))*71.));
+      float specks = grain(coord*19.)*(1.-smoothstep(.3,2.,length(fwidth(coord))*19.));
+      float tone = .42*fine + .21*specks + .1*grain(coord*3.7);
+      diffuseColor.rgb *= 1. + tone;
+      ${road ? 'diffuseColor.rgb *= 1. + .31*grain(coord*.84) + .17*grain(coord*6.);' : ''}
+    `);
+  };
+}
+
+// Group shared tree meshes by 32 m cells. Off-screen groves can still be culled.
+function batchTrees(model) {
+  model.updateMatrixWorld(true);
+  const batches = new Map();
+  for (const tree of [...model.children]) {
+    if (!tree.name.startsWith('乔木')) continue;
+    const cell = [Math.floor(tree.position.x / 32), Math.floor(tree.position.z / 32)];
+    tree.traverse((mesh) => {
+      if (!mesh.isMesh) return;
+      const key = [mesh.geometry.id, mesh.material.id, ...cell].join(':');
+      if (!batches.has(key)) batches.set(key, { mesh, matrices: [] });
+      batches.get(key).matrices.push(mesh.matrixWorld);
+    });
+    model.remove(tree);
+  }
+  for (const { mesh, matrices } of batches.values()) {
+    const group = new T.InstancedMesh(mesh.geometry, mesh.material, matrices.length);
+    group.name = '乔木';
+    matrices.forEach((matrix, i) => group.setMatrixAt(i, matrix));
+    model.add(group);
+  }
+}
+
 export function createWorld(canvas) {
   const renderer = new T.WebGLRenderer({
     canvas,
@@ -83,7 +140,19 @@ export function createWorld(canvas) {
   sun.shadow.normalBias = 0.048;
   scene.add(sky, sun, ambient);
   const preview = camera.clone();
+  let current;
   const trees = [];
+  function release(model) {
+    scene.remove(model);
+    const resources = new Set();
+    model.traverse((mesh) => {
+      if (!mesh.isMesh) return;
+      if (mesh.isInstancedMesh) mesh.dispose();
+      resources.add(mesh.geometry);
+      resources.add(mesh.material);
+    });
+    for (const resource of resources) resource.dispose();
+  }
   let quality = 1;
   function resize() {
     const w = innerWidth,
@@ -101,12 +170,24 @@ export function createWorld(canvas) {
     const res = await fetch(root + campus.id + '.glb');
     if (!res.ok) throw Error('模型加载失败');
     const { scene: model, cameras } = await new T.GLTFLoader().parseAsync(await res.arrayBuffer(), '');
+    if (cameras.length !== (campus.focus?.length ?? 3)) {
+      release(model);
+      throw Error('模型缺少机位');
+    }
+    batchTrees(model);
+    // Keep the old scene intact until the replacement has parsed successfully.
+    if (current) release(current);
+    current = model;
+    trees.length = 0;
+    const materials = new Set();
     model.traverse((mesh) => {
       if (mesh.name.startsWith('乔木')) trees.push(mesh);
       if (!mesh.isMesh) return;
+      materials.add(mesh.material);
       mesh.castShadow = !mesh.material.transparent;
       mesh.receiveShadow = true;
     });
+    if (campus.id === 'jinzhai') materials.forEach(gateFinish);
     scene.add(model);
     model.updateMatrixWorld(true);
     renderer.shadowMap.needsUpdate = true;

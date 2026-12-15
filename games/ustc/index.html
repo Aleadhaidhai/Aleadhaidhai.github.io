@@ -9,8 +9,7 @@
     <meta name="theme-color" content="#102f39" />
     <title>科大漫游 · 高新校区图书馆</title>
     <link rel="icon" href="art/mark.svg" />
-    <link rel="stylesheet" href="style.css?v=orbit" />
-    <link rel="preload" href="art/library.webp" as="image" />
+    <link rel="stylesheet" href="style.css?v=gate" />
   </head>
   <body>
     <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
@@ -89,9 +88,13 @@
         </button>
       </nav>
     </header>
+    <div id="destinations" role="group" aria-label="切换景点">
+      <button data-scene="library" disabled><svg><use href="#book"/></svg>高新校区图书馆</button>
+      <button data-scene="jinzhai" disabled><svg><use href="#gate"/></svg>金寨路大门</button>
+    </div>
     <main id="homeMenu">
       <section class="title">
-        <div class="eyebrow"><i></i>高 新 校 区 · 图 书 馆</div>
+        <div class="eyebrow"><i></i><span id="caption">高 新 校 区 · 图 书 馆</span></div>
         <h1>
           科大漫游<span>合<br />肥</span>
         </h1>
@@ -101,7 +104,7 @@
             开始漫游<svg><use href="#go" /></svg>
           </button>
           <button id="openJournal">
-            <svg><use href="#book" /></svg>印章册 <span id="total">0 / 1</span>
+            <svg><use href="#book" /></svg>印章册 <span id="total">0 / 2</span>
           </button>
         </div>
       </section>
@@ -142,6 +145,6 @@
     </dialog>
     <div id="status" role="status">正在准备校园…</div>
     <noscript>此游戏需要 JavaScript 和 WebGL 2。</noscript>
-    <script type="module" src="main.js?v=orbit"></script>
+    <script type="module" src="main.js?v=gate"></script>
   </body>
 </html>

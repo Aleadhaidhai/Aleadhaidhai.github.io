@@ -96,7 +96,7 @@ svg {
   cursor: grabbing;
 }
 #poster {
-  background: #4180a7 url(art/library.webp) center/cover no-repeat;
+  background: #4180a7 center/cover no-repeat;
   transition: opacity 0.46s;
   pointer-events: none;
 }
@@ -433,7 +433,7 @@ dialog footer {
   display: flex;
   align-items: center;
   gap: 7px;
-  width: 19%;
+  width: 48%;
   font-size: 12px;
   color: #607877;
 }
@@ -747,4 +747,78 @@ dialog footer {
   h1 { font-size: 42px; }
   #views { bottom: 10px; }
   #viewTools { top: 50%; }
+}
+
+body[data-place='library'] #poster { background-image: url(art/library.webp); }
+body[data-place='jinzhai'] #poster { background-image: url(art/jinzhai.webp); }
+#destinations {
+  position: fixed;
+  top: max(4vh, env(safe-area-inset-top));
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  border: 1px solid #ffffff45;
+  border-radius: 30px;
+  padding: 4px;
+  white-space: nowrap;
+}
+#destinations button {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 22px;
+  gap: 7px;
+  font-size: 14px;
+}
+#destinations svg { width: 17px; height: 17px; }
+#destinations [aria-pressed=true] { background: var(--gold); color: var(--ink); font-weight: 600; }
+#destinations button:not([aria-pressed=true]):hover { background: #ffffff20; }
+.stamp small { font-size: 12px; letter-spacing: .06em; }
+body[data-place='jinzhai'] #homeMenu { left: 4%; bottom: max(10vh, 84px); }
+body[data-place='jinzhai'] h1 { font-size: clamp(45px, 5.2vw, 96px); }
+@media (max-width: 1030px) {
+  #destinations { top: max(12vh, 76px); }
+  #destinations button { padding: 0 12px; font-size: 13px; height: 32px; }
+  #status { top: 24%; }
+}
+@media (max-width: 610px) {
+  #destinations { top: max(70px, calc(env(safe-area-inset-top) + 46px)); }
+  body[data-place='jinzhai'] #homeMenu { left: 7%; bottom: max(84px, calc(env(safe-area-inset-bottom) + 64px)); }
+}
+@media (max-height: 500px) {
+  #mast span, #destinations svg { display: none; }
+  #destinations { top: 4vh; left: 45%; }
+  #destinations button { font-size: 12px; height: 28px; padding: 0 9px; }
+  body[data-place='jinzhai'] #homeMenu { bottom: 70px; }
+  body[data-place='jinzhai'] h1 { font-size: 36px; }
+}
+
+@media (min-width: 761px) and (min-height: 501px) {
+  body[data-place='jinzhai'] #homeMenu { bottom: max(3.6vh, 24px); }
+  body[data-place='jinzhai'] .title { padding-bottom: 0; }
+  body[data-place='jinzhai'] .eyebrow { display: none; }
+  body[data-place='jinzhai'] h1 { margin: 0 0 4px; font-size: clamp(34px, 4.8vh, 56px); }
+  body[data-place='jinzhai'] .title p { font-size: 13px; }
+  body[data-place='jinzhai'] .actions { margin-top: 14px; gap: 15px; }
+  body[data-place='jinzhai'] #start { font-size: 15px; padding: 12px 20px; gap: 9px; }
+}
+@media (min-width: 761px) and (max-width: 1130px) and (min-height: 501px) {
+  body[data-place='jinzhai'] #views { left: auto; right: 3%; translate: none; }
+  body[data-place='jinzhai'] #views button { padding: 10px; }
+  body[data-place='jinzhai'] #homeMenu { left: 3%; }
+}
+@media (max-aspect-ratio: 4/5) {
+  body[data-place='jinzhai'] #viewTools { top: max(22%, 144px); flex-direction: row; }
+  body[data-place='jinzhai'] #viewTools button { height: 36px; }
+  body[data-place='jinzhai'] #viewTools button + button { border: none; border-left: 1px solid #ffffff38; }
+}
+
+@media (max-height: 590px) and (orientation: portrait) {
+  body[data-place='jinzhai'] .eyebrow, body[data-place='jinzhai'] .title p { display: none; }
+  body[data-place='jinzhai'] h1 { font-size: 34px; margin-bottom: 0; }
+  body[data-place='jinzhai'] .actions { margin-top: 8px; }
+}
+@media (min-width: 1031px) and (orientation: landscape) {
+  body[data-place='library'] #destinations { left: max(467px, 43%); }
 }

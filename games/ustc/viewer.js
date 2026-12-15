@@ -1,29 +1,29 @@
 import { OrbitControls, Vector3 } from './vendor/engine.js?v=orbit';
 
 // Match the original preview's focus distances and portrait framing.
-export function libraryViews(cameras) {
+export function sceneViews(cameras, focus) {
   const views = cameras.map((camera, i) => {
     const position = camera.getWorldPosition(new Vector3());
-    const target = position.clone().addScaledVector(camera.getWorldDirection(new Vector3()), [48, 197, 16.3][i]);
-    return { position, target, fov: camera.fov };
+    const target = position.clone().addScaledVector(camera.getWorldDirection(new Vector3()), (focus ?? [48, 197, 16.3])[i]);
+    return { position, target, fov: camera.fov, framing: focus ? [1.49, 1.48, 1.59, 1.5][i] : null };
   });
-  views.push({ position: new Vector3(91, 61, -168), target: new Vector3(0, 23.5, -32), fov: 41.2 });
+  if (!focus) views.push({ position: new Vector3(91, 61, -168), target: new Vector3(0, 23.5, -32), fov: 41.2 });
   return views;
 }
 
 export function viewFov(view, index, aspect) {
   const margin = [1.02, 1.13, 1.01, 1.055][index];
-  const width = Math.max(1, (index === 0 ? 1.055 : 1.24) / aspect);
+  const width = Math.max(1, (view.framing ?? (index === 0 ? 1.055 : 1.24)) / aspect);
   return Math.min(121.5, Math.atan(Math.tan(view.fov * Math.PI / 360) * margin * width) * 360 / Math.PI);
 }
 
-export function createViewer(canvas, camera, cameras, reduced) {
+export function createViewer(canvas, camera, reduced) {
   const controls = new OrbitControls(camera, canvas);
   Object.assign(controls, {
     rotateSpeed: 0.63, panSpeed: 0.64, zoomSpeed: 0.79,
     minDistance: 2.1, maxDistance: 360, minPolarAngle: 0.028, maxPolarAngle: Math.PI * 0.79,
   });
-  const views = libraryViews(cameras);
+  let views, gate;
   const buttons = document.querySelectorAll('#views button');
   let index = 0, flight, timer, dirty = true;
   function invalidate() {
@@ -56,7 +56,7 @@ export function createViewer(canvas, camera, cameras, reduced) {
     camera.updateProjectionMatrix();
   }
   function resize() {
-    project(viewFov(views[index], index, camera.aspect));
+    if (views) project(viewFov(views[index], index, camera.aspect));
   }
   addEventListener('resize', resize);
   function select(i, animate = !reduced) {
@@ -83,7 +83,8 @@ export function createViewer(canvas, camera, cameras, reduced) {
     // Sweep around the east side instead of flying through the tower on rear views.
     const a = flight.position, b = view.position;
     camera.position.lerpVectors(a, b, k);
-    if ((a.z < -36) !== (b.z < -36)) camera.position.x += 75 * Math.sin(Math.PI * k);
+    const middle = gate ? -2.8 : -36;
+    if ((a.z < middle) !== (b.z < middle)) camera.position.x += (gate ? 23 : 75) * Math.sin(Math.PI * k);
     controls.target.lerpVectors(flight.target, view.target, k);
     project(flight.fov + (viewFov(view, index, camera.aspect) - flight.fov) * k);
     controls.update();
@@ -99,8 +100,20 @@ export function createViewer(canvas, camera, cameras, reduced) {
   document.getElementById('zoomIn').onclick = () => zoom(0.799);
   document.getElementById('zoomOut').onclick = () => zoom(1.26);
   document.getElementById('resetView').onclick = () => select(index);
-  select(0, false);
   return {
+    setScene(campus, cameras) {
+      gate = campus.id === 'jinzhai';
+      views = sceneViews(cameras, campus.focus);
+      const labels = gate
+        ? ['正面全景', '建筑鸟瞰', '题字近景', '校内回望']
+        : ['正面仰视', '建筑鸟瞰', '入口近景', '背面露台'];
+      buttons.forEach((button, i) => {
+        button.lastChild.textContent = labels[i];
+        button.title = (i + 1) + ' · ' + labels[i];
+      });
+      controls.maxDistance = gate ? 95 : 360;
+      select(0, false);
+    },
     invalidate,
     needsRender(ms) {
       update(ms);
