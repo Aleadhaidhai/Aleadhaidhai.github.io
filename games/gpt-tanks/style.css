@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #eef1f5;
+  color: #192232;
+  margin: 0;
+  font:
+    15px 'Microsoft YaHei',
+    sans-serif;
+}
+main {
+  width: min(96vw, 1200px, max(740px, calc((100dvh - 276px) * 1.57)));
+  margin: 0 auto;
+}
+header,
+section,
+footer,
+#speed,
+.driver {
+  display: flex;
+  align-items: center;
+}
+header {
+  gap: 12px;
+  height: 70px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  font: 32px Arial;
+  padding: 0 6px;
+}
+.logo {
+  background: #ffb126;
+  border: 2px solid;
+  border-radius: 9px;
+  font: 900 26px/32px Arial;
+  text-align: center;
+  width: 36px;
+  transform: rotate(-10deg);
+}
+h1 {
+  margin: 0 auto 0 0;
+  font:
+    900 23px Arial,
+    'Microsoft YaHei',
+    sans-serif;
+  letter-spacing: -0.7px;
+}
+button,
+select {
+  background: white;
+  color: inherit;
+  border: 1px solid #cbd2dc;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover,
+select:hover {
+  border-color: #182437;
+}
+.bar {
+  background: #202735;
+  color: white;
+  padding: 12px 18px 8px;
+  gap: 20px;
+  border-radius: 12px 12px 0 0;
+  font-size: 14px;
+}
+strong,
+#clock {
+  font:
+    bold 17px Consolas,
+    monospace;
+}
+#live {
+  color: #6ae6bb;
+}
+#feed {
+  margin-left: auto;
+  color: #ffd284;
+}
+.field {
+  position: relative;
+}
+canvas {
+  width: 100%;
+  display: block;
+  background: white;
+  border: 5px solid #202735;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+#result {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #202735f5;
+  color: white;
+  text-align: center;
+  padding: 20px 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 35px #13182436;
+  white-space: nowrap;
+  animation: pop 0.32s ease-out;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    top: 55%;
+  }
+}
+#result b {
+  display: block;
+  font-size: 24px;
+  color: #ffc34e;
+  margin-bottom: 6px;
+}
+#drivers {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding: 15px 0;
+  gap: 5px;
+}
+.driver {
+  gap: 9px;
+  justify-content: center;
+  font-weight: bold;
+}
+.driver i {
+  height: 16px;
+  width: 16px;
+  border: 2px solid #222b3c;
+  border-radius: 4px;
+  box-shadow: inset 0 -3px #0002;
+}
+small {
+  display: block;
+  font-weight: 500;
+  color: #526071;
+  margin-top: 3px;
+}
+.out {
+  opacity: 0.5;
+  filter: grayscale(1);
+}
+footer {
+  gap: 10px;
+  border-top: 1px solid #cdd4df;
+  padding: 13px 0 0;
+}
+#play {
+  background: #ffb126;
+  border-color: #df9511;
+  min-width: 108px;
+}
+#speed {
+  background: #dfe4ea;
+  border-radius: 9px;
+  padding: 3px;
+  margin-left: auto;
+}
+#speed button {
+  background: transparent;
+  border-color: transparent;
+  padding: 6px 12px;
+}
+#speed .active {
+  background: #fff;
+  box-shadow: 0 1px 4px #17244422;
+}
+label {
+  cursor: pointer;
+  font-size: 14px;
+}
+input {
+  accent-color: #212836;
+  vertical-align: middle;
+}
+p {
+  color: #596578;
+  font-size: 13px;
+  text-align: center;
+  margin: 10px auto;
+}
+dialog {
+  border: none;
+  border-radius: 15px;
+  width: min(420px, 92vw);
+  padding: 22px;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #17203366;
+}
+form {
+  float: right;
+}
+h2 {
+  margin: 0 0 18px;
+}
+#board div {
+  padding: 10px;
+  border-top: 1px solid #dae1e8;
+}
+@media (max-width: 760px) {
+  header {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 58px;
+    gap: 5px;
+  }
+  h1 {
+    font-size: 16px;
+  }
+  .logo {
+    display: none;
+  }
+  button,
+  select,
+  #speed button {
+    padding: 7px;
+    font-size: 12px;
+  }
+  #drivers {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 14px;
+  }
+  .driver {
+    font-size: 14px;
+  }
+  .bar {
+    font-size: 11px;
+    gap: 7px;
+    padding: 9px;
+  }
+  strong,
+  #clock {
+    font-size: 12px;
+  }
+  footer {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  label {
+    font-size: 12px;
+  }
+  #play {
+    min-width: 75px;
+  }
+  #result {
+    padding: 12px;
+  }
+  #result b {
+    font-size: 18px;
+  }
+}

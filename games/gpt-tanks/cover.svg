@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#f7fafc"/>
+<path d="M0 85H100V0M260 0V90M360 340V245H260M600 260H512V340M380 85H550" fill="none" stroke="#202735" stroke-width="16" stroke-linecap="round"/>
+<g id="tank" stroke="#202735" stroke-width="6"><rect x="-42" y="-38" width="84" height="76" rx="8"/><path d="M-42 -24h84M-42 24h84"/><circle r="23"/><path d="M12 -7h56V7H12Z"/></g>
+<use href="#tank" transform="translate(146 208) rotate(-25)" fill="#ff972a"/><use href="#tank" transform="translate(450 160) rotate(160)" fill="#388cff"/>
+<path d="M0 0h50v50H0Z" fill="#f7fafc"/>
+<g fill="#202735"><circle cx="240" cy="164" r="10"/><circle cx="345" cy="198" r="10"/><circle cx="305" cy="134" r="10"/></g></svg>

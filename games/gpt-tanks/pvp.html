@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>坦克对战 · 好友房</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pvp.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="logo">✜</span>
+        <h1>坦克对战</h1>
+        <button id="scores" hidden>战绩</button
+        ><button id="exit">返回观战</button>
+      </header>
+      <div id="start" class="card">
+        <img src="cover.svg" alt="双车对射" />
+        <h2>进入战场</h2>
+        <button id="solo" class="primary">人机大战 · 1 人迎战 5 辆 AI</button>
+        <button id="create">创建好友房</button>
+        <form id="join">
+          <input
+            id="code"
+            aria-label="房间号"
+            placeholder="输入 6 位房间号"
+            required
+            maxlength="6"
+            pattern="[a-zA-Z0-9]{6}"
+            autocomplete="off"
+          /><button>加入房间</button>
+        </form>
+        <p>2–6 人在线对战 · 公共中继，仅与好友分享房号</p>
+      </div>
+      <div id="lobby" class="card" hidden>
+        <div class="row">
+          <h2 id="number"></h2>
+          <button id="invite">复制邀请</button>
+        </div>
+        <div class="row">
+          <select id="format" aria-label="赛制">
+            <option value="6">自由混战</option>
+            <option value="4t">2 V 2</option>
+            <option value="6t">3 V 3</option>
+          </select>
+          <select id="goal" aria-label="胜利条件">
+            <option value="3">先赢三局</option>
+            <option value="1">一局定胜</option>
+          </select>
+          <label><input type="checkbox" id="fill" checked /> AI 补位</label>
+        </div>
+        <div id="slots"></div>
+        <button id="ready" class="primary"></button>
+        <p id="hint"></p>
+      </div>
+      <div id="arena" hidden>
+        <section class="bar">
+          <strong id="round"></strong><span id="live"></span
+          ><span id="feed"></span><b id="clock"></b>
+        </section>
+        <div class="field">
+          <canvas aria-label="坦克战场"></canvas>
+          <div id="result" hidden></div>
+        </div>
+        <div id="pads">
+          <button id="move"><span>移动</span></button
+          ><button id="aim"><span>瞄准</span></button
+          ><button id="shoot">开火</button>
+        </div>
+        <div class="row">
+          <strong id="me"></strong
+          ><button id="again" class="primary" hidden>再来一场</button
+          ><span id="ammo"></span>
+        </div>
+        <p id="guide">
+          WASD 或方向键移动　鼠标瞄准　左键或空格开火　Tab 战绩　Esc 菜单
+        </p>
+      </div>
+      <p id="status" role="status"></p>
+      <dialog id="modal">
+        <form method="dialog"><button>返回</button></form>
+        <h2 id="title"></h2>
+        <div id="board"></div>
+        <button id="leave">退出房间</button>
+      </dialog>
+    </main>
+    <script type="module" src="pvp.mjs"></script>
+  </body>
+</html>

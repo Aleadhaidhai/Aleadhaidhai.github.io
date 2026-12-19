@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GPT 坦克大乱斗</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="../../" aria-label="返回大厅" id="home">‹</a
+        ><span class="logo">✜</span>
+        <h1>GPT 坦克大乱斗</h1>
+        <button
+          style="background: #ffb126"
+          onclick="location.href = './pvp.html'"
+        >
+          对战
+        </button>
+        <select id="mode" aria-label="驾驶模式">
+          <option value="local">离线 AI</option>
+          <option value="gpt">GPT 战术</option>
+        </select>
+        <button id="rank">♛ 战绩榜</button>
+      </header>
+      <section class="bar">
+        <strong id="round"></strong><span id="live"></span
+        ><span id="feed"></span><b id="clock"></b>
+      </section>
+      <div class="field">
+        <canvas aria-label="坦克对战迷宫"></canvas>
+        <div id="result" hidden></div>
+      </div>
+      <section id="drivers"></section>
+      <footer>
+        <button id="play"></button><button id="next">↻ 换一局</button>
+        <div id="speed">
+          <button class="active">1×</button><button>2×</button
+          ><button>4×</button>
+        </div>
+        <label><input type="checkbox" id="auto" /> 连续比赛</label>
+      </footer>
+      <p id="info" role="status"></p>
+      <dialog>
+        <form method="dialog"><button>关闭</button></form>
+        <h2></h2>
+        <div id="board"></div>
+      </dialog>
+    </main>
+    <script type="module">
+      const params = new URLSearchParams(location.search);
+      if (params.has('room')) location.replace('./pvp.html?' + params);
+      else import('./main.mjs');
+    </script>
+  </body>
+</html>
